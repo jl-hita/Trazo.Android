@@ -77,7 +77,9 @@ data class WorkoutState(
     /** Discomfort reported by exercise id: "mild" or "strong". */
     val discomfort: Map<String, String> = emptyMap(),
     /** What was answered the last time this workout was finished, when it came back to be corrected. */
-    val savedForm: com.trazo.android.data.local.DraftForm? = null
+    val savedForm: com.trazo.android.data.local.DraftForm? = null,
+    /** The first day this workout can be dated (the start of the plan); null while unknown. */
+    val firstDay: java.time.LocalDate? = null
 ) {
     val allSets: Int get() = entries.sumOf { it.sets.size }
     val doneSets: Int get() = entries.sumOf { e -> e.sets.count { it.done } }
@@ -140,6 +142,15 @@ class WorkoutViewModel(
             muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty(), savedForm = draft?.form
         )
         keepExercises(session)
+        findFirstDay()
+    }
+
+    /** The server refuses a workout from before the plan: those days are not offered. Unknown (null) offers every past day. */
+    private fun findFirstDay() {
+        viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { }) {
+            val first = (plans.currentPlan() as? ApiResult.Success)?.value?.value?.earliestLogDate ?: return@launchGuarded
+            _state.update { it.copy(firstDay = runCatching { java.time.LocalDate.parse(first) }.getOrNull()) }
+        }
     }
 
     /** The app was closed in the middle of the workout, perhaps without a connection: the cached week or the draft has it. */
@@ -459,9 +470,8 @@ class WorkoutViewModel(
             )
         }
 
-        /** The same advice (text and next load) for several exercises is one entry with all of them, in the order received. */
-        fun groupAdvice(advice: List<com.trazo.android.data.model.ExerciseAdviceView>) =
-            advice.groupBy { it.explanation to it.nextLoadKg }.values.map { same -> same.first() to same.map { it.exerciseId } }
+        /** The same advice text for several exercises is one entry with all of them, in the order received. */
+        fun groupAdvice(advice: List<com.trazo.android.data.model.ExerciseAdviceView>) = advice.groupBy { it.explanation }.values.toList()
 
         fun formOf(log: LogView) = com.trazo.android.data.local.DraftForm(
             log.nonCompletionReason.takeUnless { it == "None" }, log.sessionRpe, log.painReported, log.notes, log.performedOn

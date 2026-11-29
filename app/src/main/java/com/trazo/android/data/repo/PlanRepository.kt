@@ -133,7 +133,12 @@ class PlanRepository(
     /** Rewrites a pending session of a generated plan. It can reach other sessions, so the week is read again. */
     suspend fun editSession(sessionId: String, request: SessionEditRequest): ApiResult<SessionView> {
         val result = apiCall { api.editSession(sessionId, request) }
-        if (result is ApiResult.Success) { _week.value = null; carried = null; disk { cache.clear() }; currentWeek() }
+        if (result is ApiResult.Success) {
+            _week.value = null; carried = null; disk { cache.clear() }
+            // The current week may not hold it (a later one): the screen it was edited from still has to show it.
+            edited = result.value
+            currentWeek()
+        }
         return result
     }
 
@@ -228,6 +233,9 @@ class PlanRepository(
      * current week does not hold, so the session and workout screens can still open it.
      */
     private var carried: SessionView? = null
+
+    /** The last session edited, as the server answered it. */
+    private var edited: SessionView? = null
     suspend fun progress(): ApiResult<ProgressView> = apiCall { api.progress() }
 
     /** The blocks of the active plan, asked against done; it fails without a plan. */
@@ -434,10 +442,12 @@ class PlanRepository(
         publishQueue()
     }
 
-    fun session(id: String): SessionView? = _week.value?.sessions?.firstOrNull { it.id == id } ?: carried?.takeIf { it.id == id }
+    fun session(id: String): SessionView? =
+        _week.value?.sessions?.firstOrNull { it.id == id } ?: carried?.takeIf { it.id == id } ?: edited?.takeIf { it.id == id }
 
     /** The session ended without the user asking: the copy of the plan goes, the unsent workouts and drafts stay. */
     fun forgetCachedPlan() {
+        edited = null
         _week.value = null
         cache.clear()
         sync.cancel()
@@ -445,6 +455,7 @@ class PlanRepository(
 
     /** Wipes every local copy: used on sign-out, account deletion and when someone else signs in. */
     fun clearLocal() {
+        edited = null
         _week.value = null
         cache.clear()
         queue.clear()

@@ -18,6 +18,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.lazy.items
 import coil.compose.AsyncImage
 import com.trazo.android.R
 import com.trazo.android.ui.theme.TrazoPalette
@@ -41,14 +42,18 @@ fun ExerciseThumb(url: String, name: String, size: Dp = 56.dp, modifier: Modifie
 /** Gallery of the (up to four) images of an exercise, with the attribution the API asks for. */
 @Composable
 fun ExerciseGallery(urls: List<String>, name: String, attribution: String?, modifier: Modifier = Modifier) {
-    if (urls.isEmpty()) return
+    var failed by remember(urls) { mutableStateOf(emptySet<String>()) }
+    // An image that cannot be loaded (never seen and no connection) leaves no empty box behind.
+    val shown = urls.withIndex().filter { it.value !in failed }
+    if (shown.isEmpty()) return
     Column(modifier, verticalArrangement = Arrangement.spacedBy(4.dp)) {
         LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            itemsIndexed(urls) { i, url ->
+            items(shown, key = { it.value }) { (i, url) ->
                 AsyncImage(
                     model = url,
                     contentDescription = stringResource(R.string.exercise_image_n, name, i + 1),
                     contentScale = ContentScale.Fit,
+                    onError = { failed = failed + url },
                     modifier = Modifier.height(220.dp).widthIn(min = 160.dp).clip(RoundedCornerShape(10.dp)).background(TrazoPalette.SecondaryButton)
                 )
             }

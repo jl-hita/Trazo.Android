@@ -197,10 +197,10 @@ private fun DayCard(
                     Text(exercise.name, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
                     TextButton(onClick = { vm.removeExercise(day, exercise.id) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.manual_remove)) }
                 }
-                Stepper(stringResource(R.string.manual_sets, exercise.sets), { vm.changeSets(day, exercise.id, -1) }, { vm.changeSets(day, exercise.id, 1) })
+                val joined = exercise.linkedToNext || routine.exercises.getOrNull(index - 1)?.linkedToNext == true
+                if (!joined) Stepper(stringResource(R.string.manual_sets, exercise.sets), { vm.changeSets(day, exercise.id, -1) }, { vm.changeSets(day, exercise.id, 1) })
                 Stepper(stringResource(R.string.manual_reps, exercise.minReps, exercise.maxReps), { vm.changeReps(day, exercise.id, -1) }, { vm.changeReps(day, exercise.id, 1) })
                 // A superset is not combined with another technique.
-                val joined = exercise.linkedToNext || routine.exercises.getOrNull(index - 1)?.linkedToNext == true
                 if (!joined) TextButton(onClick = { vm.openTechnique(day, exercise.id) }, modifier = Modifier.heightIn(min = MinTouch)) {
                     Text(stringResource(R.string.technique_label, exercise.technique?.let { techniqueName(it.type, it.maxSegments) } ?: stringResource(R.string.technique_straight)))
                 }

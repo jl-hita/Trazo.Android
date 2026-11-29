@@ -133,7 +133,31 @@ class DeviceFindingsTest : ViewModelTestBase() {
     @Test fun `the same advice for several exercises is said once`() {
         fun advice(id: String, text: String) = ExerciseAdviceView(id, "hold", text, null, null)
         val groups = WorkoutViewModel.groupAdvice(listOf(advice("a", "missing"), advice("b", "hold"), advice("c", "missing")))
-        assertEquals(listOf(listOf("a", "c"), listOf("b")), groups.map { it.second })
+        assertEquals(listOf(listOf("a", "c"), listOf("b")), groups.map { same -> same.map { it.exerciseId } })
+    }
+
+    @Test fun `the same advice with different loads is said once too`() {
+        fun advice(id: String, load: Double) = ExerciseAdviceView(id, "hold", "same", load, null)
+        val groups = WorkoutViewModel.groupAdvice(listOf(advice("a", 40.0), advice("b", 30.0)))
+        assertEquals(listOf(40.0, 30.0), groups.single().map { it.nextLoadKg })
+    }
+
+    @Test fun `an edited session of a later week can still be opened`() = runTest(dispatcher) {
+        val repo = plansRepo(api)
+        repo.editSession("later", com.trazo.android.data.model.SessionEditRequest("Session", emptyList(), null))
+        advanceUntilIdle()
+        assertTrue(repo.week.value!!.sessions.none { it.id == "later" })
+        assertEquals("later", repo.session("later")?.id)
+        repo.clearLocal()
+        assertNull(repo.session("later"))
+    }
+
+    @Test fun `a workout with nothing noted is not offered to be taken up again`() {
+        val drafts = WorkoutDraftStore(JsonFileStore(File(tmp.root, "drafts")))
+        fun set(reps: String) = com.trazo.android.data.local.DraftSet("a", 1, "12,5", reps, "", false)
+        drafts.save("empty", listOf(set("")), session = sampleSession("empty"))
+        drafts.save("noted", listOf(set("10")), session = sampleSession("noted"))
+        assertEquals(listOf("noted"), drafts.unfinished().map { it.id })
     }
 
     @Test fun `joining a superset gives both exercises the same sets`() {

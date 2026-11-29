@@ -256,7 +256,11 @@ class WorkoutDraft(
     val session: SessionView? = null,
     /** What was answered when finishing, for a workout taken back to be corrected. */
     val form: DraftForm? = null
-)
+) {
+    /** Something was noted. A weight alone does not count: it comes filled in with the target. */
+    val started: Boolean
+        get() = sets.any { it.done || it.reps.isNotBlank() || it.rir.isNotBlank() } || muscles != null || discomfort != null || form != null
+}
 
 /** The answers of the finish dialog; all optional. */
 class DraftForm(
@@ -278,7 +282,7 @@ class WorkoutDraftStore(private val store: JsonFileStore, private val now: () ->
     fun unfinished(maxAgeMillis: Long = PlanCache.DEFAULT_TTL_MILLIS): List<SessionView> =
         store.names().filter { it.startsWith("draft_") && it.endsWith(".json") }
             .mapNotNull { load(it.removePrefix("draft_").removeSuffix(".json")) }
-            .filter { now() - it.savedAtMillis in 0..maxAgeMillis }
+            .filter { it.started && now() - it.savedAtMillis in 0..maxAgeMillis }
             .sortedByDescending { it.savedAtMillis }
             .mapNotNull { it.session }
 

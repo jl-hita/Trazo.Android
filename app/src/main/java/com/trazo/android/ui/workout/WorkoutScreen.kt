@@ -495,7 +495,9 @@ private fun FinishDialog(state: WorkoutState, onDismiss: () -> Unit, onSend: (Fi
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(stringResource(R.string.workout_progress, state.doneSets, state.allSets), color = TrazoPalette.TextSecondary)
-                WhenPicker(performedOn) { performedOn = it }
+                // A day from before the plan (of a workout taken back to be corrected) falls back to today.
+                val day = performedOn?.takeUnless { d -> state.firstDay?.let { d.isBefore(it) } == true }
+                WhenPicker(day, state.firstDay) { performedOn = it }
                 if (incomplete) {
                     Text(stringResource(R.string.finish_reason))
                     ChipGroup(REASONS, setOfNotNull(reason), Labels::reason, { value -> if (value == "Illness") health { reason = value } else reason = value })
@@ -515,7 +517,10 @@ private fun FinishDialog(state: WorkoutState, onDismiss: () -> Unit, onSend: (Fi
         confirmButton = {
             TextButton(
                 enabled = !sending && (!incomplete || reason != null), modifier = Modifier.heightIn(min = MinTouch),
-                onClick = { onSend(FinishForm(rpe?.toDouble(), pain, notes, reason?.takeIf { incomplete } ?: "None", performedOn)) }
+                onClick = {
+                    val day = performedOn?.takeUnless { d -> state.firstDay?.let { d.isBefore(it) } == true }
+                    onSend(FinishForm(rpe?.toDouble(), pain, notes, reason?.takeIf { incomplete } ?: "None", day))
+                }
             ) { Text(stringResource(if (sending) R.string.finish_sending else R.string.finish_send)) }
         },
         dismissButton = { TextButton(enabled = !sending, onClick = onDismiss) { Text(stringResource(R.string.cancel)) } }
@@ -534,12 +539,18 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit) {
                 if (report.locked) Notice(stringResource(R.string.finish_adaptation_locked))
                 else report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
                 val names = done.result.session.exercises.associate { it.exerciseId to it.name }
-                WorkoutViewModel.groupAdvice(report.exercises).forEach { (advice, ids) ->
+                WorkoutViewModel.groupAdvice(report.exercises).forEach { same ->
                     TrazoCard {
-                        val about = ids.mapNotNull { names[it] }.joinToString(", ")
+                        val about = same.mapNotNull { names[it.exerciseId] }.joinToString(", ")
                         if (about.isNotEmpty()) Text(about, style = MaterialTheme.typography.titleMedium)
-                        Text(advice.explanation)
-                        advice.nextLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Link) }
+                        Text(same.first().explanation)
+                        // One load for all is said once; different ones say whose each is.
+                        val loads = same.mapNotNull { advice -> advice.nextLoadKg?.let { advice.exerciseId to it } }
+                        val shared = loads.size == same.size && loads.map { it.second }.distinct().size == 1
+                        (if (shared) loads.take(1) else loads).forEach { (id, load) ->
+                            val target = stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(load))
+                            Text(if (shared || same.size == 1) target else "${names[id].orEmpty()} · $target", color = TrazoPalette.Link)
+                        }
                     }
                 }
                 if (report.applied.isNotEmpty()) {
@@ -563,7 +574,7 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit) {
 /** Which day the workout happened: today by default, yesterday, or any earlier day. Registering late never changes when it happened. */
 @OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
-private fun WhenPicker(selected: java.time.LocalDate?, onChange: (java.time.LocalDate?) -> Unit) {
+private fun WhenPicker(selected: java.time.LocalDate?, first: java.time.LocalDate?, onChange: (java.time.LocalDate?) -> Unit) {
     val today = java.time.LocalDate.now()
     var picking by remember { mutableStateOf(false) }
     val context = androidx.compose.ui.platform.LocalContext.current
@@ -574,7 +585,12 @@ private fun WhenPicker(selected: java.time.LocalDate?, onChange: (java.time.Loca
     }
     Text(stringResource(R.string.finish_when))
     ChipGroup(
-        listOf("today", "yesterday", "other"), setOf(key),
+        // Days from before the plan are not offered.
+        listOfNotNull(
+            "today",
+            "yesterday".takeIf { first == null || !today.minusDays(1).isBefore(first) },
+            "other".takeIf { first == null || today.minusDays(1).isAfter(first) }
+        ), setOf(key),
         { k ->
             when (k) {
                 "today" -> context.getString(R.string.finish_when_today)
@@ -595,8 +611,10 @@ private fun WhenPicker(selected: java.time.LocalDate?, onChange: (java.time.Loca
         val state = rememberDatePickerState(
             initialSelectedDateMillis = (selected ?: today).atStartOfDay(java.time.ZoneOffset.UTC).toInstant().toEpochMilli(),
             selectableDates = object : SelectableDates {
-                override fun isSelectableDate(utcTimeMillis: Long) =
-                    !java.time.Instant.ofEpochMilli(utcTimeMillis).atZone(java.time.ZoneOffset.UTC).toLocalDate().isAfter(today)
+                override fun isSelectableDate(utcTimeMillis: Long): Boolean {
+                    val day = java.time.Instant.ofEpochMilli(utcTimeMillis).atZone(java.time.ZoneOffset.UTC).toLocalDate()
+                    return !day.isAfter(today) && (first == null || !day.isBefore(first))
+                }
             }
         )
         DatePickerDialog(

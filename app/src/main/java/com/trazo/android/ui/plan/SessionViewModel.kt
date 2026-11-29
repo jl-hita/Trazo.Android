@@ -63,9 +63,7 @@ class SessionViewModel(
         val store = drafts ?: return
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { }) {
             val started = withContext(io) {
-                store.load(sessionId)?.let { draft ->
-                    draft.sets.any { it.done || it.reps.isNotBlank() } || draft.muscles != null || draft.discomfort != null
-                } == true
+                store.load(sessionId)?.started == true
             }
             _state.update { it.copy(started = started) }
         }

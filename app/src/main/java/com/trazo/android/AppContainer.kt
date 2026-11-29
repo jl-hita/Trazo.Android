@@ -190,6 +190,12 @@ class TrazoApp : Application() {
     lateinit var container: AppContainer
         private set
 
+    /** A change of the device configuration resets the default locale too; the background work reads it without any activity. */
+    override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {
+        super.onConfigurationChanged(newConfig)
+        com.trazo.android.data.local.AppLocale.apply(com.trazo.android.data.local.SharedPreferencesLanguageStore(this).choice())
+    }
+
     override fun onCreate() {
         super.onCreate()
         // Before anything reads the locale (labels, API headers): the language the user chose, if any.
