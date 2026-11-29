@@ -656,6 +656,8 @@
     <string name="health_withdraw_confirm">Wycofaj i usuń</string>
     <string name="research_title">Pomóż ulepszać TRAZO (opcjonalnie)</string>
     <string name="research_text">Jeśli to włączysz, TRAZO wykorzysta Twoje dane treningowe (plany, serie, ciężary, powtórzenia, wysiłek, ból i dolegliwości, które zapisujesz, oraz, jeśli go podasz, powód archiwizacji planu; bez Twojego imienia i nazwiska, e-maila i notatek), aby porównywać wersje silnika i badać, jak ulepszać plany. Dane są zastępowane kluczami, które poza daną analizą nikogo nie identyfikują, a wyniki są analizowane zbiorczo. Nie są sprzedawane ani udostępniane. Jeśli usuniesz konto, zachowywane anonimowe liczby dla poszczególnych mięśni mogą być grupowane. Możesz to wyłączyć w każdej chwili: nie będziesz uwzględniany w późniejszych analizach. Podane przez Ciebie powody archiwizacji zostaną usunięte. Nie zmienia to niczego, z czego możesz korzystać.</string>
+    <string name="research_accept">Tak, udostępnij</string>
+    <string name="research_prompt">Twoje dane treningowe posłużyłyby wyłącznie do ulepszania generatorów planów TRAZO.\n\nTo dane, które już zapisujesz (plany, serie, ciężary, powtórzenia, wysiłek, ból i dyskomfort), bez imienia i nazwiska, e-maila i notatek. Nic więcej nie jest zapisywane poza powodem archiwizacji planu, jeśli zechcesz go podać.\n\nNie są sprzedawane ani przekazywane. Jeśli usuniesz konto, zachowywane anonimowe liczby dla mięśni mogą zostać pogrupowane. Możesz to zmienić w sekcji Konto w dowolnej chwili; nie zmienia to niczego, z czego możesz korzystać.</string>
     <string name="technique_straight">Zwykłe serie</string>
     <string name="technique_label">Technika: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

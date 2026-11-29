@@ -115,6 +115,17 @@ class AppContainer(context: Context) {
     val researchConsent = com.trazo.android.data.repo.ResearchConsentRepository(
         network.create(com.trazo.android.data.api.AccountApi::class.java)
     )
+    private val researchPromptStore = com.trazo.android.data.repo.SharedPreferencesResearchPromptStore(appContext)
+    val researchPrompt by lazy {
+        com.trazo.android.data.repo.ResearchPrompt(
+            // Free for everyone, or Premium given away: nobody who pays is asked here.
+            freePremium = {
+                val status = (subscription.status() as? com.trazo.android.data.net.ApiResult.Success)?.value
+                status != null && (!status.enforced || status.source == "promo")
+            },
+            consent = researchConsent::read, save = researchConsent::set, store = researchPromptStore
+        )
+    }
     val healthConsent: com.trazo.android.data.repo.HealthConsentRepository = com.trazo.android.data.repo.HealthConsentRepository(
         network.create(com.trazo.android.data.api.AccountApi::class.java), com.trazo.android.data.repo.SharedPreferencesHealthConsentStore(appContext),
         beforeWithdraw = { plans.flushPending() }, afterWithdraw = { plans.forgetHealthData() }
@@ -125,6 +136,7 @@ class AppContainer(context: Context) {
         plans.clearLocal()
         exerciseCache.clear()
         healthConsent.clear()
+        researchPromptStore.clear()
         owner.set(null)
     }
 

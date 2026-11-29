@@ -651,6 +651,8 @@
     <string name="health_withdraw_confirm">Povuci i izbriši</string>
     <string name="research_title">Pomozi da TRAZO bude bolji (neobavezno)</string>
     <string name="research_text">Ako ovo uključiš, TRAZO će koristiti tvoje podatke o treningu (planove, serije, opterećenja, ponavljanja, napor, bol i nelagodu koje bilježiš i, ako ga navedeš, razlog arhiviranja plana; bez tvog imena, e-pošte i bilješki) kako bi usporedio verzije mehanizma i proučio kako poboljšati planove. Podaci se zamjenjuju ključevima koji nikoga ne identificiraju izvan pojedine analize, a rezultati se promatraju skupno. Ne prodaju se i ne ustupaju. Ako izbrišeš račun, anonimne brojke po mišiću koje se čuvaju mogu se grupirati. Možeš ga isključiti kad god želiš: nećeš biti uključen u kasnije analize. Razlozi arhiviranja koje si naveo/la brišu se. Ne mijenja ništa od onoga što možeš koristiti.</string>
+    <string name="research_accept">Da, podijeli</string>
+    <string name="research_prompt">Tvoji podaci o treningu koristili bi se samo za poboljšanje generatora planova TRAZO.\n\nTo su podaci koje već bilježiš (planovi, serije, opterećenja, ponavljanja, napor, bol i nelagoda), bez imena, e-pošte i bilješki. Ništa se drugo ne sprema, osim razloga arhiviranja plana, ako ga želiš navesti.\n\nNe prodaju se i ne ustupaju. Ako izbrišeš račun, sačuvane anonimne brojke po mišiću mogu se grupirati. Odluku možeš promijeniti u Računu kad god želiš; ne mijenja ništa od onoga što možeš koristiti.</string>
     <string name="technique_straight">Obične serije</string>
     <string name="technique_label">Tehnika: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

@@ -646,6 +646,8 @@
     <string name="health_withdraw_confirm">Retirar e borrar</string>
     <string name="research_title">Axudar a mellorar TRAZO (opcional)</string>
     <string name="research_text">Se o activas, TRAZO usará os teus datos de adestramento (plans, series, cargas, repeticións, esforzo, dor e molestias que rexistres e, se o indicas, o motivo polo que arquivas un plan; sen o teu nome, correo nin notas) para comparar versións do motor e estudar como mellorar os plans. Os datos substitúense por claves que non identifican ninguén fóra de cada análise e os resultados míranse agrupados. Non se venden nin se ceden. Se borras a túa conta, as cifras anónimas por músculo que se conservan poderán agruparse. Podes desactivalo cando queiras: deixarás de incluírte nas análises posteriores. Os motivos de arquivado que indicases bórranse. Non cambia nada do que podes usar.</string>
+    <string name="research_accept">Si, compartir</string>
+    <string name="research_prompt">Os teus datos de adestramento usaríanse só para mellorar os xeradores de plans de TRAZO.\n\nSon os que xa rexistras (plans, series, cargas, repeticións, esforzo, dor e molestias), sen o teu nome, correo nin notas. Non se garda ningún dato máis, agás o motivo polo que arquives un plan, se queres indicalo.\n\nNon se venden nin se ceden. Se borras a conta, as cifras anónimas por músculo que se conservan poderán agruparse. Podes cambialo en Conta cando queiras; non cambia nada do que podes usar.</string>
     <string name="technique_straight">Series normais</string>
     <string name="technique_label">Técnica: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

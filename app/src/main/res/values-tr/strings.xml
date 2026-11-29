@@ -646,6 +646,8 @@
     <string name="health_withdraw_confirm">Geri çek ve sil</string>
     <string name="research_title">TRAZO\'yu geliştirmeye yardım et (isteğe bağlı)</string>
     <string name="research_text">Bunu açarsan TRAZO, motor sürümlerini karşılaştırmak ve planların nasıl iyileştirileceğini incelemek için antrenman verilerini (planlar, setler, yükler, tekrarlar, kaydettiğin efor, ağrı ve rahatsızlıklar ile belirtirsen bir planı arşivleme nedenin; adın, e-postan ve notların olmadan) kullanır. Veriler, her analizin dışında kimseyi tanımlamayan anahtarlarla değiştirilir ve sonuçlar toplu olarak incelenir. Satılmaz ve paylaşılmaz. Hesabını silersen, saklanan anonim kas bazlı rakamlar gruplanabilir. İstediğin zaman kapatabilirsin: sonraki analizlere dahil edilmezsin. Belirttiğin arşivleme nedenleri silinir. Kullanabildiklerinde hiçbir şey değişmez.</string>
+    <string name="research_accept">Evet, paylaş</string>
+    <string name="research_prompt">Antrenman verilerin yalnızca TRAZO\'nun plan oluşturucularını geliştirmek için kullanılır.\n\nZaten kaydettiğin veriler bunlar (planlar, setler, ağırlıklar, tekrarlar, efor, ağrı ve rahatsızlık); adın, e-postan ve notların kullanılmaz. Bir planı arşivleme nedenin dışında (belirtmek istersen) başka veri saklanmaz.\n\nSatılmaz ve başkalarına verilmez. Hesabını silersen, saklanan anonim kas bazlı sayılar gruplanabilir. Bunu istediğin zaman Hesap bölümünden değiştirebilirsin; kullanabildiklerini değiştirmez.</string>
     <string name="technique_straight">Normal setler</string>
     <string name="technique_label">Teknik: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

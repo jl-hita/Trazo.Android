@@ -49,6 +49,10 @@ data class OnboardingState(
     val submitting: Boolean = false,
     val created: Boolean = false,
     val error: ApiError? = null,
+    /** The plan is created and the research consent is being asked before leaving. */
+    val researchQuestion: Boolean = false,
+    val researchSaving: Boolean = false,
+    val researchError: ApiError? = null,
     /** Starting a ready-made program: what it fixes is not asked, and its sheet is shown. */
     val program: ProgramSheetView? = null
 ) {
@@ -62,7 +66,11 @@ data class OnboardingState(
 }
 
 /** Collects the profile the plans API requires (goal, level, days, session length, equipment, limitations) and creates the plan. */
-class OnboardingViewModel(private val plans: PlanRepository, private val programId: String? = null) : ViewModel() {
+class OnboardingViewModel(
+    private val plans: PlanRepository,
+    private val programId: String? = null,
+    private val research: com.trazo.android.data.repo.ResearchPrompt? = null
+) : ViewModel() {
     private val _state = MutableStateFlow(OnboardingState())
     val state: StateFlow<OnboardingState> = _state.asStateFlow()
 
@@ -150,10 +158,33 @@ class OnboardingViewModel(private val plans: PlanRepository, private val program
         viewModelScope.launchGuarded(R.string.feature_onboarding, onFailure = { _state.update { it.copy(submitting = false, error = ApiError(ErrorKind.Unknown)) } }) {
             val request = buildRequest(s, options)
             when (val result = if (programId != null) plans.createProgramPlan(programId, request) else plans.createPlan(request)) {
-                is ApiResult.Success -> _state.update { it.copy(submitting = false, created = true) }
+                is ApiResult.Success -> {
+                    // The form stays disabled while it is found out whether there is something to ask.
+                    val ask = research?.shouldAsk() == true
+                    _state.update { it.copy(submitting = ask, researchQuestion = ask, created = !ask) }
+                }
                 is ApiResult.Failure -> _state.update { it.copy(submitting = false, error = result.error) }
             }
         }
+    }
+
+    fun acceptResearch() {
+        val prompt = research ?: return
+        if (!_state.value.researchQuestion || _state.value.researchSaving) return
+        _state.update { it.copy(researchSaving = true, researchError = null) }
+        val failed = { error: ApiError -> _state.update { it.copy(researchSaving = false, researchError = error) } }
+        viewModelScope.launchGuarded(R.string.feature_onboarding, onFailure = { failed(ApiError(ErrorKind.Unknown)) }) {
+            when (val result = prompt.accept()) {
+                is ApiResult.Success -> _state.update { it.copy(researchSaving = false, researchQuestion = false, created = true) }
+                is ApiResult.Failure -> failed(result.error)
+            }
+        }
+    }
+
+    fun declineResearch() {
+        if (!_state.value.researchQuestion || _state.value.researchSaving) return
+        research?.decline()
+        _state.update { it.copy(researchQuestion = false, researchError = null, created = true) }
     }
 
     companion object {
