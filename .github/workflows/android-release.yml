@@ -1,9 +1,7 @@
 name: Android Release
 
 on:
-  workflow_run:
-    workflows: ["Android CI"]
-    types: [completed]
+  push:
     branches: [main]
   workflow_dispatch:
 
@@ -19,9 +17,7 @@ jobs:
   publish-closed-testing:
     name: Build, sign and publish AAB
     if: >-
-      (github.event_name == 'workflow_run' &&
-       github.event.workflow_run.conclusion == 'success' &&
-       github.event.workflow_run.head_branch == 'main') ||
+      github.event_name == 'push' ||
       (github.event_name == 'workflow_dispatch' &&
        github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
@@ -65,8 +61,8 @@ jobs:
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Verify Android CI for manual publication
-        if: github.event_name == 'workflow_dispatch' && steps.secrets.outputs.ready == 'true'
+      - name: Verify Android CI before publication
+        if: steps.secrets.outputs.ready == 'true'
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -104,7 +100,6 @@ jobs:
         if: steps.secrets.outputs.ready == 'true'
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Set up Java
         if: steps.secrets.outputs.ready == 'true'
