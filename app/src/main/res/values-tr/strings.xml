@@ -11,7 +11,7 @@
     <string name="accept">Tamam</string>
     <string name="close">Kapat</string>
     <string name="continue_label">Devam</string>
-    <string name="offline_copy">Çevrimdışı: son kaydedilen kopya gösteriliyor. Birkaç saat sonra kendiliğinden silinir.</string>
+    <string name="offline_copy">Çevrimdışı: son kaydedilen kopya gösteriliyor.</string>
     <!-- Errors -->
     <string name="err_network">TRAZO\'ya ulaşılamıyor. Bağlantını kontrol edip tekrar dene.</string>
     <string name="err_server">TRAZO şu anda kullanılamıyor. Birkaç dakika sonra tekrar dene.</string>

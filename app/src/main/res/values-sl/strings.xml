@@ -11,7 +11,7 @@
     <string name="accept">V redu</string>
     <string name="close">Zapri</string>
     <string name="continue_label">Nadaljuj</string>
-    <string name="offline_copy">Brez povezave: prikazana je zadnja shranjena kopija. Po nekaj urah se samodejno izbriše.</string>
+    <string name="offline_copy">Brez povezave: prikazana je zadnja shranjena kopija.</string>
     <!-- Errors -->
     <string name="err_network">Povezava s TRAZO ni mogoča. Preveri povezavo in poskusi znova.</string>
     <string name="err_server">TRAZO trenutno ni na voljo. Poskusi znova čez nekaj minut.</string>

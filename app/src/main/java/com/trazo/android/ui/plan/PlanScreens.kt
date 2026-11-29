@@ -57,7 +57,8 @@ fun PlanScreen(
     onPremium: () -> Unit,
     onSendPending: () -> Unit,
     autoNeedsPremium: Boolean = false,
-    onPrograms: () -> Unit = {}
+    onPrograms: () -> Unit = {},
+    onResumeWorkout: (String) -> Unit = {}
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val pending by viewModel.pendingLogs.collectAsStateWithLifecycle()
@@ -69,12 +70,22 @@ fun PlanScreen(
         when {
             state.loading && week == null -> LoadingBox()
             state.needsOnboarding -> OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms)
-            state.error != null && week == null -> ErrorBox(state.error!!, viewModel::load)
+            state.error != null && week == null -> Column {
+                state.unfinished.forEach { session ->
+                    TrazoCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                        Text(session.title, style = MaterialTheme.typography.titleLarge)
+                        TrazoButton(onClick = { onResumeWorkout(session.id) }, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
+                            Text(stringResource(R.string.session_resume))
+                        }
+                    }
+                }
+                ErrorBox(state.error!!, viewModel::load)
+            }
             week != null -> LazyColumn(
                 Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 item { WeekHeader(state.plan, week) }
-                state.next?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan) } }
+                state.next?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache) } }
                 if (state.fromCache) item { Notice(stringResource(R.string.offline_copy)) }
                 if (pending > 0) item {
                     Notice(stringResource(R.string.plan_pending_logs, pending))

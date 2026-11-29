@@ -3,9 +3,12 @@ package com.trazo.android.data.local
 import com.google.gson.Gson
 import com.google.gson.JsonParser
 import com.google.gson.reflect.TypeToken
+import com.trazo.android.data.model.ExerciseView
 import com.trazo.android.data.model.LogSessionRequest
 import com.trazo.android.data.model.withoutHealthData
+import com.trazo.android.data.model.NextSessionView
 import com.trazo.android.data.model.PlanView
+import com.trazo.android.data.model.SessionView
 import com.trazo.android.data.model.WeekView
 import com.trazo.android.data.net.ApiError
 import com.trazo.android.data.net.ErrorKind
@@ -89,10 +92,12 @@ class JsonFileStore(
 
 class CachedWeek(val savedAtMillis: Long, val week: WeekView)
 class CachedPlan(val savedAtMillis: Long, val plan: PlanView)
+class CachedNext(val savedAtMillis: Long, val next: NextSessionView)
 
 /**
- * Short-lived copy of the current week and plan summary, only used when the network fails. The backend serves the current
- * week alone on purpose; this cache never holds more than that and expires after [ttlMillis] or when the week ends.
+ * Copy of the current week, the next session and the plan summary, only used when the server cannot answer: a gym without
+ * signal must not stop a workout. The backend serves the current week alone on purpose; this cache never holds more than
+ * that and expires when the week ends and, at the latest, after [ttlMillis].
  */
 class PlanCache(
     private val store: JsonFileStore,
@@ -102,6 +107,14 @@ class PlanCache(
 ) {
     fun saveWeek(week: WeekView) = store.write(WEEK, CachedWeek(now(), week))
     fun savePlan(plan: PlanView) = store.write(PLAN, CachedPlan(now(), plan))
+    fun saveNext(next: NextSessionView) = store.write(NEXT, CachedNext(now(), next))
+
+    fun next(): NextSessionView? {
+        val cached = store.read<CachedNext>(NEXT, CachedNext::class.java) ?: return null
+        val fresh = now() - cached.savedAtMillis in 0..ttlMillis
+        if (!fresh) store.delete(NEXT)
+        return cached.next.takeIf { fresh }
+    }
 
     fun week(): WeekView? {
         val cached = store.read<CachedWeek>(WEEK, CachedWeek::class.java) ?: return null
@@ -122,9 +135,10 @@ class PlanCache(
     fun clear() = store.clear()
 
     companion object {
-        const val DEFAULT_TTL_MILLIS = 6L * 60 * 60 * 1000
+        const val DEFAULT_TTL_MILLIS = 7L * 24 * 60 * 60 * 1000
         private const val WEEK = "week.json"
         private const val PLAN = "plan.json"
+        private const val NEXT = "next.json"
     }
 }
 
@@ -210,26 +224,38 @@ class WorkoutDraft(
     /** The answers about each muscle; absent in drafts written before they existed. */
     val muscles: Map<String, com.trazo.android.data.model.MuscleFeedbackRequest>? = null,
     /** Discomfort reported by exercise id: "mild" or "strong". */
-    val discomfort: Map<String, String>? = null
+    val discomfort: Map<String, String>? = null,
+    /** The session as it was being trained, so it can be taken up again without the server or the cached week. */
+    val session: SessionView? = null
 )
 
 /** The sets typed so far in a workout, so an interrupted session (app killed, call received) is not lost. */
 class WorkoutDraftStore(private val store: JsonFileStore, private val now: () -> Long = System::currentTimeMillis) {
     fun save(
         sessionId: String, sets: List<DraftSet>,
-        muscles: Map<String, com.trazo.android.data.model.MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap()
-    ) = store.write(name(sessionId), WorkoutDraft(sessionId, sets, now(), muscles.ifEmpty { null }, discomfort.ifEmpty { null }))
+        muscles: Map<String, com.trazo.android.data.model.MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap(),
+        session: SessionView? = null
+    ) = store.write(name(sessionId), WorkoutDraft(sessionId, sets, now(), muscles.ifEmpty { null }, discomfort.ifEmpty { null }, session))
+
+    /** The sessions started in the last [maxAgeMillis] and never finished, the latest first. */
+    fun unfinished(maxAgeMillis: Long = PlanCache.DEFAULT_TTL_MILLIS): List<SessionView> =
+        store.names().filter { it.startsWith("draft_") && it.endsWith(".json") }
+            .mapNotNull { load(it.removePrefix("draft_").removeSuffix(".json")) }
+            .filter { now() - it.savedAtMillis in 0..maxAgeMillis }
+            .sortedByDescending { it.savedAtMillis }
+            .mapNotNull { it.session }
 
     /** For someone who withdrew the consent for health data: the unfinished workouts stay, without their discomfort marks. */
     fun forgetHealthData() = store.names().filter { it.startsWith("draft_") }.forEach { file ->
         val draft = store.read<WorkoutDraft>(file, WorkoutDraft::class.java) ?: return@forEach
-        if (draft.discomfort != null) store.write(file, WorkoutDraft(draft.sessionId, draft.sets, draft.savedAtMillis, draft.muscles))
+        if (draft.discomfort != null) store.write(file, WorkoutDraft(draft.sessionId, draft.sets, draft.savedAtMillis, draft.muscles, session = draft.session))
     }
     /** A draft written by a build whose fields were renamed (or that is damaged) is dropped instead of crashing the session. */
     fun load(sessionId: String): WorkoutDraft? {
         val draft = store.read<WorkoutDraft>(name(sessionId), WorkoutDraft::class.java) ?: return null
         val valid = runCatching {
-            draft.sets.all { (it as Any?) is DraftSet && (it.exerciseId as String?) != null && (it.weight as String?) != null && (it.reps as String?) != null && (it.rir as String?) != null }
+            draft.sets.all { (it as Any?) is DraftSet && (it.exerciseId as String?) != null && (it.weight as String?) != null && (it.reps as String?) != null && (it.rir as String?) != null } &&
+                draft.session?.let { s -> (s.id as String?) != null && (s.title as String?) != null && (s.exercises as List<ExerciseView>?) != null } != false
         }.getOrDefault(false)
         if (!valid) { delete(sessionId); return null }
         return draft

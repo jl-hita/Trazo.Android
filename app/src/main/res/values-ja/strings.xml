@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">閉じる</string>
     <string name="continue_label">続ける</string>
-    <string name="offline_copy">オフライン：最後に保存されたコピーを表示しています。数時間後に自動で削除されます。</string>
+    <string name="offline_copy">オフライン：最後に保存されたコピーを表示しています。</string>
     <!-- Errors -->
     <string name="err_network">TRAZOに接続できません。接続を確認してもう一度お試しください。</string>
     <string name="err_server">現在TRAZOをご利用いただけません。しばらくしてからもう一度お試しください。</string>

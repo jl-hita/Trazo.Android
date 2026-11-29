@@ -22,7 +22,7 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
-/** A value and whether it came from the short-lived local copy because the network failed. */
+/** A value and whether it came from the local copy because the server could not answer. */
 data class Fetched<T>(val value: T, val fromCache: Boolean = false)
 
 sealed interface LogOutcome {
@@ -161,7 +161,7 @@ class PlanRepository(
         val result = apiCall { api.current() }
         return when {
             result is ApiResult.Success -> { disk { cache.savePlan(result.value) }; ApiResult.Success(Fetched(result.value)) }
-            result is ApiResult.Failure && result.error.kind == ErrorKind.Network -> disk { cache.plan() }?.let { ApiResult.Success(Fetched(it, true)) } ?: result
+            result is ApiResult.Failure && result.error.retryable -> disk { cache.plan() }?.let { ApiResult.Success(Fetched(it, true)) } ?: result
             result is ApiResult.Failure -> { if (result.error.code == NO_ACTIVE_PLAN) disk { cache.clear() }; result }
             else -> result as ApiResult.Failure
         }
@@ -173,7 +173,7 @@ class PlanRepository(
         return when (result) {
             is ApiResult.Success -> { disk { cache.saveWeek(result.value) }; _week.value = result.value; ApiResult.Success(Fetched(result.value)) }
             is ApiResult.Failure -> {
-                if (result.error.kind == ErrorKind.Network) {
+                if (result.error.retryable) {
                     val cached = _week.value ?: disk { cache.week() }
                     if (cached != null) { _week.value = cached; return ApiResult.Success(Fetched(cached, true)) }
                 }
@@ -187,11 +187,33 @@ class PlanRepository(
 
     suspend fun block(): ApiResult<BlockView> = apiCall { api.block() }
 
-    /** The session to do next, decided by the backend (program order, whatever its date), with its position and recovery advice. */
+    /**
+     * The session to do next, decided by the backend (program order, whatever its date), with its position and recovery advice.
+     * When the server cannot answer, the last one seen is given without the advice, which would be stale by then.
+     */
     suspend fun next(): ApiResult<NextSessionView> {
         val result = apiCall { api.next() }
-        if (result is ApiResult.Success) carried = result.value.session
-        return result
+        if (result is ApiResult.Success) {
+            carried = result.value.session
+            disk { cache.saveNext(result.value) }
+            return result
+        }
+        if (result !is ApiResult.Failure || !result.error.retryable) return result
+        val saved = disk { cache.next() } ?: return result
+        val session = saved.session?.takeIf { it.id !in _queued.value } ?: return result
+        carried = session
+        return ApiResult.Success(
+            saved.copy(availability = null, availabilityLocked = false, overdue = emptyList(), reentry = null, reschedule = null, adjustment = null)
+        )
+    }
+
+    /** The session [id] from what the phone holds, for a screen opened again without the plan having been loaded. */
+    suspend fun recall(id: String): SessionView? {
+        session(id)?.let { return it }
+        val week = disk { cache.week() }
+        if (week != null && _week.value == null) _week.value = week
+        session(id)?.let { return it }
+        return disk { cache.next() }?.session?.takeIf { it.id == id }?.also { carried = it }
     }
 
     /**

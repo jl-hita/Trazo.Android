@@ -40,13 +40,16 @@ data class PlanUiState(
     val archiving: Boolean = false,
     /** Waiting for the person to say why the plan is archived. */
     val archiveQuestion: ArchiveQuestion? = null,
-    val error: ApiError? = null
+    val error: ApiError? = null,
+    /** Workouts started and not finished, offered when the plan cannot be shown. */
+    val unfinished: List<SessionView> = emptyList()
 )
 
 /** The "Plan" tab: current week with its sessions and the macrocycle summary. */
 class PlanViewModel(
     private val plans: PlanRepository,
-    private val archiveQuestion: suspend () -> ArchiveQuestion? = { null }
+    private val archiveQuestion: suspend () -> ArchiveQuestion? = { null },
+    private val unfinished: suspend () -> List<SessionView> = { emptyList() }
 ) : ViewModel() {
     private val _state = MutableStateFlow(PlanUiState())
     val state: StateFlow<PlanUiState> = _state.asStateFlow()
@@ -160,7 +163,10 @@ class PlanViewModel(
             when (val week = plans.currentWeek()) {
                 is ApiResult.Failure -> {
                     val noPlan = week.error.code == PlanRepository.NO_ACTIVE_PLAN
-                    _state.value = PlanUiState(loading = false, needsOnboarding = noPlan, error = week.error.takeUnless { noPlan })
+                    _state.value = PlanUiState(
+                        loading = false, needsOnboarding = noPlan, error = week.error.takeUnless { noPlan },
+                        unfinished = if (week.error.retryable) unfinished() else emptyList()
+                    )
                 }
                 is ApiResult.Success -> {
                     val plan = (planRequest.await() as? ApiResult.Success)?.value

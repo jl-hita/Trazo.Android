@@ -59,10 +59,11 @@ class AppContainer(context: Context) {
 
     private val network = NetworkModule(BuildConfig.API_BASE_URL, tokens, sessionEvents)
 
-    // The week cache lives in cacheDir (the system may drop it); queued logs and drafts must survive, so they use filesDir.
+    // The week cache, queued logs and drafts all live in filesDir: the system drops cacheDir when space is short, and the cache is
+    // what lets a workout happen without a connection.
     // All three are encrypted with a Keystore key: they hold the user's training data.
     private val localCipher = KeystoreKey.cipher()
-    private val cacheStore = JsonFileStore(File(appContext.cacheDir, "plan"), network.gson, localCipher)
+    private val cacheStore = JsonFileStore(File(appContext.filesDir, "plan"), network.gson, localCipher)
     private val queueStore = JsonFileStore(File(appContext.filesDir, "pending"), network.gson, localCipher, keepUnreadable = true)
     private val draftStore = JsonFileStore(File(appContext.filesDir, "drafts"), network.gson, localCipher)
     val drafts = WorkoutDraftStore(draftStore)

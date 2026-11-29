@@ -11,7 +11,7 @@
     <string name="accept">ОК</string>
     <string name="close">Закрыть</string>
     <string name="continue_label">Продолжить</string>
-    <string name="offline_copy">Нет сети: показана последняя сохранённая копия. Она удалится сама через несколько часов.</string>
+    <string name="offline_copy">Нет сети: показана последняя сохранённая копия.</string>
     <!-- Errors -->
     <string name="err_network">Нет связи с TRAZO. Проверьте подключение и повторите попытку.</string>
     <string name="err_server">TRAZO сейчас недоступен. Повторите попытку через несколько минут.</string>

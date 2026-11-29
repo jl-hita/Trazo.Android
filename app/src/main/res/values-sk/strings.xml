@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Zavrieť</string>
     <string name="continue_label">Pokračovať</string>
-    <string name="offline_copy">Offline: zobrazuje sa naposledy uložená kópia. Po niekoľkých hodinách sa sama vymaže.</string>
+    <string name="offline_copy">Offline: zobrazuje sa naposledy uložená kópia.</string>
     <!-- Errors -->
     <string name="err_network">Nedá sa spojiť s TRAZO. Skontroluj pripojenie a skús to znova.</string>
     <string name="err_server">TRAZO momentálne nie je dostupné. Skús to znova o niekoľko minút.</string>

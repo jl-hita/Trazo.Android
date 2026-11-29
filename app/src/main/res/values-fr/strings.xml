@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Fermer</string>
     <string name="continue_label">Continuer</string>
-    <string name="offline_copy">Hors connexion : la dernière copie enregistrée est affichée. Elle s\'efface d\'elle-même au bout de quelques heures.</string>
+    <string name="offline_copy">Hors connexion : la dernière copie enregistrée est affichée.</string>
     <!-- Errors -->
     <string name="err_network">Impossible de joindre TRAZO. Vérifie ta connexion et réessaie.</string>
     <string name="err_server">TRAZO n\'est pas disponible pour le moment. Réessaie dans quelques minutes.</string>

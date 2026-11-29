@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Chiudi</string>
     <string name="continue_label">Continua</string>
-    <string name="offline_copy">Offline: viene mostrata l\'ultima copia salvata. Si cancella da sola dopo qualche ora.</string>
+    <string name="offline_copy">Offline: viene mostrata l\'ultima copia salvata.</string>
     <!-- Errors -->
     <string name="err_network">Impossibile raggiungere TRAZO. Controlla la connessione e riprova.</string>
     <string name="err_server">TRAZO non è disponibile al momento. Riprova tra qualche minuto.</string>

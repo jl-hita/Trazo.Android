@@ -48,7 +48,7 @@ class SessionViewModel(
     val state: StateFlow<SessionUiState> = _state.asStateFlow()
 
     init {
-        if (plans.session(sessionId) == null) findInBlock()
+        if (plans.session(sessionId) == null) findElsewhere()
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { }) {
             val plan = (plans.currentPlan() as? ApiResult.Success)?.value?.value
             _state.update { it.copy(generated = plan?.origin == "Generated") }
@@ -71,10 +71,13 @@ class SessionViewModel(
     /** Before leaving to edit: what a swap left on screen would hide what the edit changes. */
     fun forgetSwapped() = _state.update { it.copy(swapped = null) }
 
-    private fun findInBlock() {
+    /** Not in what is loaded: the copy on the phone, the unfinished workout and, with a connection, the block. */
+    private fun findElsewhere() {
         _state.update { it.copy(searching = true) }
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { it.copy(searching = false) } }) {
-            val found = (plans.block() as? ApiResult.Success)?.value?.weeks?.flatMap { it.sessions }?.firstOrNull { it.id == sessionId }
+            val found = plans.recall(sessionId)
+                ?: withContext(io) { drafts?.load(sessionId)?.session }
+                ?: (plans.block() as? ApiResult.Success)?.value?.weeks?.flatMap { it.sessions }?.firstOrNull { it.id == sessionId }
             _state.update { it.copy(found = found, searching = false) }
         }
     }

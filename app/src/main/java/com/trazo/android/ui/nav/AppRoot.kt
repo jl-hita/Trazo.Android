@@ -1,5 +1,7 @@
 package com.trazo.android.ui.nav
 
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.Dispatchers
 import android.Manifest
 import android.widget.Toast
 import com.trazo.android.diagnostics.guarded
@@ -145,7 +147,9 @@ private val TABS = listOf(
 private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLogout: () -> Unit, onAccountDeleted: () -> Unit, pushKind: String? = null, onPushHandled: () -> Unit = {}) {
     val c = container()
     val nav = rememberNavController()
-    val planVm: PlanViewModel = containerViewModel { PlanViewModel(it.plans, it.researchConsent::archiveQuestion) }
+    val planVm: PlanViewModel = containerViewModel { container ->
+        PlanViewModel(container.plans, container.researchConsent::archiveQuestion, unfinished = { withContext(Dispatchers.IO) { container.drafts.unfinished() } })
+    }
     // Bumped when a purchase is confirmed, so the account tab asks the backend again instead of showing the state it loaded earlier.
     var subscriptionVersion by rememberSaveable { mutableIntStateOf(0) }
     // What the backend said about the account when the app opened, refreshed when a purchase is confirmed. Null (unknown, e.g.
@@ -234,6 +238,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         onCreatePlan = { if (access?.canUpgrade == true) premiumPrompt = true else nav.navigate(Routes.ONBOARDING) },
                         onCreateManualPlan = { nav.navigate(Routes.MANUAL_PLAN) },
                         onPrograms = { nav.navigate(Routes.PROGRAMS) },
+                        onResumeWorkout = { nav.navigate(Routes.workout(it)) },
                         onPremium = { nav.navigate(Routes.premium("plan")) },
                         onSendPending = { planVm.sendPending() },
                         autoNeedsPremium = access?.canUpgrade == true

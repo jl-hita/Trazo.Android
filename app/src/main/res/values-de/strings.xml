@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Schließen</string>
     <string name="continue_label">Weiter</string>
-    <string name="offline_copy">Offline: Es wird die zuletzt gespeicherte Kopie angezeigt. Sie wird nach einigen Stunden automatisch gelöscht.</string>
+    <string name="offline_copy">Offline: Es wird die zuletzt gespeicherte Kopie angezeigt.</string>
     <!-- Errors -->
     <string name="err_network">TRAZO ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.</string>
     <string name="err_server">TRAZO ist gerade nicht verfügbar. Bitte versuche es in ein paar Minuten erneut.</string>

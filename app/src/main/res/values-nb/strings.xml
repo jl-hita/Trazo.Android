@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Lukk</string>
     <string name="continue_label">Fortsett</string>
-    <string name="offline_copy">Frakoblet: den sist lagrede kopien vises. Den slettes av seg selv etter noen timer.</string>
+    <string name="offline_copy">Frakoblet: den sist lagrede kopien vises.</string>
     <!-- Errors -->
     <string name="err_network">Får ikke kontakt med TRAZO. Sjekk tilkoblingen og prøv igjen.</string>
     <string name="err_server">TRAZO er ikke tilgjengelig akkurat nå. Prøv igjen om noen minutter.</string>
