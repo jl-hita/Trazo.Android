@@ -718,4 +718,7 @@
     <string name="auth_err_account">Revisa o correo e escribe un nome de polo menos 2 caracteres.</string>
     <string name="auth_err_too_many">Demasiados intentos. Agarda un minuto e volve probar.</string>
     <string name="auth_err_server">TRAZO non está dispoñible agora mesmo. Téntao de novo nun momento.</string>
+    <string name="undo_log_action">Corrixir este adestramento</string>
+    <string name="undo_log_text">Bórrase o rexistro e o que anotaches volve para que o corrixas e o envíes de novo. Desfanse os cambios que provocou nas próximas sesións.</string>
+    <string name="undo_log_confirm">Desfacer o rexistro</string>
 </resources>

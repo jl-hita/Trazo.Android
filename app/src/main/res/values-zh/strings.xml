@@ -713,4 +713,7 @@
     <string name="auth_err_account">请检查邮箱，并输入至少 2 个字符的名称。</string>
     <string name="auth_err_too_many">尝试次数过多。请等待一分钟后再试。</string>
     <string name="auth_err_server">TRAZO 暂时无法使用，请稍后再试。</string>
+    <string name="undo_log_action">更正本次训练</string>
+    <string name="undo_log_text">记录将被删除，你填写的内容会恢复，方便修改后重新发送。它对后续训练造成的改动也会撤销。</string>
+    <string name="undo_log_confirm">撤销记录</string>
 </resources>

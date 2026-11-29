@@ -723,4 +723,7 @@
     <string name="auth_err_account">Confira o e-mail e digite um nome com pelo menos 2 caracteres.</string>
     <string name="auth_err_too_many">Muitas tentativas. Espere um minuto e tente de novo.</string>
     <string name="auth_err_server">O TRAZO não está disponível agora. Tente novamente em instantes.</string>
+    <string name="undo_log_action">Corrigir este treino</string>
+    <string name="undo_log_text">O registro é apagado e o que você anotou volta para ser corrigido e enviado de novo. As mudanças que ele causou nas próximas sessões são desfeitas.</string>
+    <string name="undo_log_confirm">Desfazer registro</string>
 </resources>

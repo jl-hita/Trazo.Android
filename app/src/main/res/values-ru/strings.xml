@@ -728,4 +728,7 @@
     <string name="auth_err_account">Проверьте адрес эл. почты и введите имя не короче 2 символов.</string>
     <string name="auth_err_too_many">Слишком много попыток. Подождите минуту и повторите.</string>
     <string name="auth_err_server">TRAZO сейчас недоступен. Повторите попытку чуть позже.</string>
+    <string name="undo_log_action">Исправить тренировку</string>
+    <string name="undo_log_text">Запись удаляется, а введённые данные возвращаются, чтобы их можно было исправить и отправить снова. Изменения в следующих тренировках, вызванные ею, отменяются.</string>
+    <string name="undo_log_confirm">Отменить запись</string>
 </resources>

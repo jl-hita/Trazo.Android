@@ -713,4 +713,7 @@
     <string name="auth_err_account">メールアドレスを確認し、2文字以上の名前を入力してください。</string>
     <string name="auth_err_too_many">試行回数が多すぎます。1分待ってからもう一度お試しください。</string>
     <string name="auth_err_server">現在TRAZOを利用できません。しばらくしてからもう一度お試しください。</string>
+    <string name="undo_log_action">このトレーニングを修正</string>
+    <string name="undo_log_text">記録を削除し、入力内容を戻すので、修正して再送信できます。この記録による今後のセッションの変更は元に戻ります。</string>
+    <string name="undo_log_confirm">記録を取り消す</string>
 </resources>

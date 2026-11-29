@@ -718,4 +718,7 @@
     <string name="auth_err_account">Tarkista sähköposti ja kirjoita vähintään 2 merkin nimi.</string>
     <string name="auth_err_too_many">Liian monta yritystä. Odota minuutti ja yritä uudelleen.</string>
     <string name="auth_err_server">TRAZO ei ole juuri nyt käytettävissä. Yritä hetken kuluttua uudelleen.</string>
+    <string name="undo_log_action">Korjaa tämä treeni</string>
+    <string name="undo_log_text">Kirjaus poistetaan ja merkintäsi palautuvat, jotta voit korjata ne ja lähettää uudelleen. Sen aiheuttamat muutokset tuleviin treeneihin perutaan.</string>
+    <string name="undo_log_confirm">Peru kirjaus</string>
 </resources>

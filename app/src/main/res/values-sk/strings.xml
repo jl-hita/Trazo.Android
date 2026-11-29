@@ -728,4 +728,7 @@
     <string name="auth_err_account">Skontrolujte e-mail a zadajte meno s aspoň 2 znakmi.</string>
     <string name="auth_err_too_many">Príliš veľa pokusov. Počkajte minútu a skúste to znova.</string>
     <string name="auth_err_server">TRAZO momentálne nie je dostupné. Skúste to o chvíľu znova.</string>
+    <string name="undo_log_action">Opraviť tento tréning</string>
+    <string name="undo_log_text">Záznam sa vymaže a zapísané údaje sa vrátia, aby sa dali opraviť a odoslať znova. Zmeny, ktoré spôsobil v ďalších tréningoch, sa vrátia späť.</string>
+    <string name="undo_log_confirm">Zrušiť záznam</string>
 </resources>

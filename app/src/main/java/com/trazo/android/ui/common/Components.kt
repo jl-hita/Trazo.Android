@@ -30,6 +30,8 @@ fun apiErrorText(error: ApiError): String = when {
     error.code == "active_plan_exists" -> stringResource(R.string.err_active_plan_exists)
     error.code == "plan_generation_failed" -> stringResource(R.string.err_plan_generation_failed)
     error.code == "session_out_of_window" -> stringResource(R.string.err_session_out_of_window)
+    // The server says why, in the language of the app.
+    error.code == "log_not_undoable" -> error.serverMessage ?: stringResource(R.string.err_conflict)
     error.code == "session_already_logged" -> stringResource(R.string.err_session_already_logged)
     error.code == "purchase_already_linked" -> stringResource(R.string.err_purchase_already_linked)
     error.code == "purchase_account_mismatch" -> stringResource(R.string.err_purchase_account_mismatch)

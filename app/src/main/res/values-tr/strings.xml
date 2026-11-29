@@ -718,4 +718,7 @@
     <string name="auth_err_account">E-postayı kontrol edin ve en az 2 karakterlik bir ad girin.</string>
     <string name="auth_err_too_many">Çok fazla deneme. Bir dakika bekleyip tekrar deneyin.</string>
     <string name="auth_err_server">TRAZO şu anda kullanılamıyor. Birazdan tekrar deneyin.</string>
+    <string name="undo_log_action">Bu antrenmanı düzelt</string>
+    <string name="undo_log_text">Kayıt silinir ve girdiklerin, düzeltip yeniden gönderebilmen için geri gelir. Sonraki seanslarda yol açtığı değişiklikler geri alınır.</string>
+    <string name="undo_log_confirm">Kaydı geri al</string>
 </resources>

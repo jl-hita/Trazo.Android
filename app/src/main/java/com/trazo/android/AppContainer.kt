@@ -103,6 +103,9 @@ class AppContainer(context: Context) {
                 log.request.muscleFeedback.orEmpty(), com.trazo.android.ui.workout.WorkoutViewModel.discomfortOf(log.request)
             )
         },
+        restoreSets = { session, log ->
+            drafts.save(session.id, com.trazo.android.ui.workout.WorkoutViewModel.draftOf(log), session = session)
+        },
         forgetDraftHealthData = drafts::forgetHealthData,
         deleteDraft = drafts::delete, beforeHealthData = { healthConsent.sync() })
     val researchConsent = com.trazo.android.data.repo.ResearchConsentRepository(

@@ -728,4 +728,7 @@
     <string name="auth_err_account">Sprawdź e-mail i wpisz imię mające co najmniej 2 znaki.</string>
     <string name="auth_err_too_many">Zbyt wiele prób. Odczekaj minutę i spróbuj ponownie.</string>
     <string name="auth_err_server">TRAZO jest teraz niedostępne. Spróbuj ponownie za chwilę.</string>
+    <string name="undo_log_action">Popraw ten trening</string>
+    <string name="undo_log_text">Zapis zostanie usunięty, a wpisane dane wrócą, aby je poprawić i wysłać ponownie. Zmiany wprowadzone przez niego w kolejnych sesjach zostaną cofnięte.</string>
+    <string name="undo_log_confirm">Cofnij zapis</string>
 </resources>

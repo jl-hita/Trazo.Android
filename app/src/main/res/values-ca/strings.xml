@@ -723,4 +723,7 @@
     <string name="auth_err_account">Revisa el correu i escriu un nom d’almenys 2 caràcters.</string>
     <string name="auth_err_too_many">Massa intents. Espera un minut i torna-ho a provar.</string>
     <string name="auth_err_server">TRAZO no està disponible ara mateix. Torna-ho a provar d’aquí a un moment.</string>
+    <string name="undo_log_action">Corregir aquest entrenament</string>
+    <string name="undo_log_text">S’esborra el registre i el que vas anotar torna perquè ho corregeixis i ho enviïs de nou. Es desfan els canvis que va provocar en les properes sessions.</string>
+    <string name="undo_log_confirm">Desfer el registre</string>
 </resources>

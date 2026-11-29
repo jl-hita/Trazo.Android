@@ -718,4 +718,7 @@
     <string name="auth_err_account">Kontrollera e-postadressen och ange ett namn med minst 2 tecken.</string>
     <string name="auth_err_too_many">För många försök. Vänta en minut och försök igen.</string>
     <string name="auth_err_server">TRAZO är inte tillgängligt just nu. Försök igen om en stund.</string>
+    <string name="undo_log_action">Rätta det här passet</string>
+    <string name="undo_log_text">Loggen tas bort och det du antecknade kommer tillbaka så att du kan rätta och skicka igen. Ändringarna den orsakade i kommande pass ångras.</string>
+    <string name="undo_log_confirm">Ångra loggen</string>
 </resources>

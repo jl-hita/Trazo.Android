@@ -723,4 +723,7 @@
     <string name="auth_err_account">Controlla l’email e inserisci un nome di almeno 2 caratteri.</string>
     <string name="auth_err_too_many">Troppi tentativi. Aspetta un minuto e riprova.</string>
     <string name="auth_err_server">TRAZO non è disponibile in questo momento. Riprova tra poco.</string>
+    <string name="undo_log_action">Correggi questo allenamento</string>
+    <string name="undo_log_text">La registrazione viene eliminata e i dati inseriti tornano disponibili per correggerli e inviarli di nuovo. Le modifiche causate alle prossime sessioni vengono annullate.</string>
+    <string name="undo_log_confirm">Annulla registrazione</string>
 </resources>

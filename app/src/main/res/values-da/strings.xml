@@ -718,4 +718,7 @@
     <string name="auth_err_account">Tjek e-mailen, og skriv et navn på mindst 2 tegn.</string>
     <string name="auth_err_too_many">For mange forsøg. Vent et minut, og prøv igen.</string>
     <string name="auth_err_server">TRAZO er ikke tilgængelig lige nu. Prøv igen om et øjeblik.</string>
+    <string name="undo_log_action">Ret dette pas</string>
+    <string name="undo_log_text">Registreringen slettes, og det, du noterede, kommer tilbage, så du kan rette og sende det igen. Ændringerne i dine næste pas fortrydes.</string>
+    <string name="undo_log_confirm">Fortryd registrering</string>
 </resources>

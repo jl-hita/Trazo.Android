@@ -718,4 +718,7 @@
     <string name="auth_err_account">Controleer het e-mailadres en vul een naam van minstens 2 tekens in.</string>
     <string name="auth_err_too_many">Te veel pogingen. Wacht een minuut en probeer het opnieuw.</string>
     <string name="auth_err_server">TRAZO is nu niet beschikbaar. Probeer het zo meteen opnieuw.</string>
+    <string name="undo_log_action">Deze training corrigeren</string>
+    <string name="undo_log_text">De registratie wordt verwijderd en je invoer komt terug, zodat je die kunt aanpassen en opnieuw verzenden. Wijzigingen in je volgende trainingen worden teruggedraaid.</string>
+    <string name="undo_log_confirm">Registratie ongedaan maken</string>
 </resources>

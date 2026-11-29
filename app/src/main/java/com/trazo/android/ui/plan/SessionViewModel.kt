@@ -31,7 +31,10 @@ data class SessionUiState(
     /** A generated plan: its pending sessions can be edited. */
     val generated: Boolean = false,
     /** Something of this session was noted and not sent yet: the workout can be taken up where it was left. */
-    val started: Boolean = false
+    val started: Boolean = false,
+    /** The log of this session is being undone. */
+    val undoing: Boolean = false,
+    val undoError: ApiError? = null
 )
 
 /** What the session screen does besides showing the prescription: finds past sessions and swaps an exercise before the workout starts. */
@@ -79,6 +82,18 @@ class SessionViewModel(
                 ?: withContext(io) { drafts?.load(sessionId)?.session }
                 ?: (plans.block() as? ApiResult.Success)?.value?.weeks?.flatMap { it.sessions }?.firstOrNull { it.id == sessionId }
             _state.update { it.copy(found = found, searching = false) }
+        }
+    }
+
+    /** Deletes the log of [session] so it can be corrected; the server refuses when later work rests on it. */
+    fun undo(session: SessionView) {
+        if (_state.value.undoing) return
+        _state.update { it.copy(undoing = true, undoError = null) }
+        viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { it.copy(undoing = false, undoError = ApiError(ErrorKind.Unknown)) } }) {
+            when (val r = plans.undoLog(session)) {
+                is ApiResult.Success -> _state.update { it.copy(undoing = false, swapped = r.value, found = null, started = true) }
+                is ApiResult.Failure -> _state.update { it.copy(undoing = false, undoError = r.error) }
+            }
         }
     }
 

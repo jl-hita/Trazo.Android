@@ -718,4 +718,7 @@
     <string name="auth_err_account">Sjekk e-posten og skriv et navn på minst 2 tegn.</string>
     <string name="auth_err_too_many">For mange forsøk. Vent et minutt og prøv igjen.</string>
     <string name="auth_err_server">TRAZO er ikke tilgjengelig akkurat nå. Prøv igjen om litt.</string>
+    <string name="undo_log_action">Rett denne økten</string>
+    <string name="undo_log_text">Loggen slettes, og det du noterte kommer tilbake så du kan rette og sende på nytt. Endringene den førte til i de neste øktene angres.</string>
+    <string name="undo_log_confirm">Angre loggen</string>
 </resources>

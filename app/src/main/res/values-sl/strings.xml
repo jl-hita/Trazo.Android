@@ -728,4 +728,7 @@
     <string name="auth_err_account">Preverite e-poštni naslov in vnesite ime z vsaj 2 znakoma.</string>
     <string name="auth_err_too_many">Preveč poskusov. Počakajte minuto in poskusite znova.</string>
     <string name="auth_err_server">TRAZO trenutno ni na voljo. Poskusite znova čez trenutek.</string>
+    <string name="undo_log_action">Popravi ta trening</string>
+    <string name="undo_log_text">Zapis se izbriše, vneseni podatki pa se vrnejo, da jih popraviš in znova pošlješ. Spremembe, ki jih je povzročil v naslednjih treningih, se razveljavijo.</string>
+    <string name="undo_log_confirm">Razveljavi zapis</string>
 </resources>
