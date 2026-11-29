@@ -65,6 +65,7 @@ fun PlanScreen(
     val queued by viewModel.queuedSessions.collectAsStateWithLifecycle()
     val rejected by viewModel.rejectedLogs.collectAsStateWithLifecycle()
     state.archiveQuestion?.let { ArchiveReasonDialog(it, onAnswer = viewModel::archiveBecause, onCancel = viewModel::cancelArchive) }
+    LaunchedEffect(Unit) { viewModel.refreshUnfinished() }
     Column(Modifier.fillMaxSize().statusBarsPadding()) {
         val week = state.week
         when {
@@ -85,11 +86,26 @@ fun PlanScreen(
                 Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 item { WeekHeader(state.plan, week) }
+                // Only what is still to be logged: not what the server already has, nor what waits to be sent.
+                val halfDone = state.unfinished.filter { draft ->
+                    draft.id !in queued && rejected.none { it.sessionId == draft.id } &&
+                        (week.sessions.firstOrNull { it.id == draft.id } ?: state.next?.session?.takeIf { it.id == draft.id })
+                            ?.let { it.log == null && it.status == "Planned" } == true
+                }
+                items(halfDone, key = { "resume-" + it.id }) { session ->
+                    TrazoCard {
+                        Text(session.title, style = MaterialTheme.typography.titleLarge)
+                        TrazoButton(onClick = { onResumeWorkout(session.id) }, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
+                            Text(stringResource(R.string.session_resume))
+                        }
+                    }
+                }
                 state.next?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache) } }
                 if (state.fromCache) item { Notice(stringResource(R.string.offline_copy)) }
                 if (pending > 0) item {
                     Notice(stringResource(R.string.plan_pending_logs, pending))
                     TrazoLink(onClick = onSendPending, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_send_now)) }
+                    if (state.sendStillPending) Notice(stringResource(R.string.finish_queued))
                 }
                 if (rejected.isNotEmpty()) item { RejectedLogs(rejected, viewModel::retryRejected, viewModel::discardRejected) }
                 if (week.timeline == "Finished") item {

@@ -148,7 +148,10 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
     val c = container()
     val nav = rememberNavController()
     val planVm: PlanViewModel = containerViewModel { container ->
-        PlanViewModel(container.plans, container.researchConsent::archiveQuestion, unfinished = { withContext(Dispatchers.IO) { container.drafts.unfinished() } })
+        PlanViewModel(
+            container.plans, container.researchConsent::archiveQuestion, unfinished = { withContext(Dispatchers.IO) { container.drafts.unfinished() } },
+            keepOffline = container.exercises::keepForOffline
+        )
     }
     // Bumped when a purchase is confirmed, so the account tab asks the backend again instead of showing the state it loaded earlier.
     var subscriptionVersion by rememberSaveable { mutableIntStateOf(0) }

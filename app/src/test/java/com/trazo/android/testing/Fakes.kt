@@ -195,5 +195,6 @@ class FakeExercisesApi : ExercisesApi {
         Response.success(ExercisePage(listOf(item), page, pageSize, 1, 1))
     override suspend fun detail(id: String): Response<ExerciseDetail> = detailResponse
     override suspend fun localizedDetail(id: String): Response<LocalizedExerciseText> = localizedResponse
-    override suspend fun images(id: String): Response<ExerciseImageSlots> = TODO()
+    var imagesResponse: Response<ExerciseImageSlots> = Response.success(ExerciseImageSlots(listOf(0), "RepDB"))
+    override suspend fun images(id: String): Response<ExerciseImageSlots> = imagesResponse
 }

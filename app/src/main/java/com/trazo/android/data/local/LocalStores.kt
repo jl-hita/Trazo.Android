@@ -3,6 +3,8 @@ package com.trazo.android.data.local
 import com.google.gson.Gson
 import com.google.gson.JsonParser
 import com.google.gson.reflect.TypeToken
+import com.trazo.android.data.model.ExerciseDetail
+import com.trazo.android.data.model.ExerciseImageSlots
 import com.trazo.android.data.model.ExerciseView
 import com.trazo.android.data.model.LogSessionRequest
 import com.trazo.android.data.model.withoutHealthData
@@ -142,6 +144,31 @@ class PlanCache(
     }
 }
 
+/** What the phone keeps about an exercise of a workout, in the language it was read in. */
+class CachedExercise(val savedAtMillis: Long, val language: String, val detail: ExerciseDetail, val images: ExerciseImageSlots?)
+
+/** The exercises of the workouts to come, only used when the server cannot answer. Same time limit as the cached plan. */
+class ExerciseCache(
+    private val store: JsonFileStore,
+    private val now: () -> Long = System::currentTimeMillis,
+    private val language: () -> String = { java.util.Locale.getDefault().toLanguageTag() },
+    private val ttlMillis: Long = PlanCache.DEFAULT_TTL_MILLIS
+) {
+    fun save(id: String, detail: ExerciseDetail, images: ExerciseImageSlots?) =
+        store.write(name(id), CachedExercise(now(), language(), detail, images))
+
+    fun get(id: String): CachedExercise? {
+        val cached = store.read<CachedExercise>(name(id), CachedExercise::class.java) ?: return null
+        val fresh = now() - cached.savedAtMillis in 0..ttlMillis && cached.language == language()
+        if (!fresh) store.delete(name(id))
+        return cached.takeIf { fresh }
+    }
+
+    fun clear() = store.clear()
+
+    private fun name(id: String) = "exercise_${id.filter { it.isLetterOrDigit() || it == '-' }}.json"
+}
+
 /**
  * A session log the server has not accepted yet. Without a failure it waits to be sent; with one the server refused it and
  * it stays until the user decides what to do. The failure is kept as plain fields (this class is stored as JSON).
@@ -226,16 +253,26 @@ class WorkoutDraft(
     /** Discomfort reported by exercise id: "mild" or "strong". */
     val discomfort: Map<String, String>? = null,
     /** The session as it was being trained, so it can be taken up again without the server or the cached week. */
-    val session: SessionView? = null
+    val session: SessionView? = null,
+    /** What was answered when finishing, for a workout taken back to be corrected. */
+    val form: DraftForm? = null
 )
+
+/** The answers of the finish dialog; all optional. */
+class DraftForm(
+    val reason: String? = null, val sessionRpe: Double? = null, val pain: Boolean = false, val notes: String? = null,
+    val performedOn: String? = null
+) {
+    fun withoutHealthData() = DraftForm(reason?.takeIf { it != "Illness" }, sessionRpe, false, notes, performedOn)
+}
 
 /** The sets typed so far in a workout, so an interrupted session (app killed, call received) is not lost. */
 class WorkoutDraftStore(private val store: JsonFileStore, private val now: () -> Long = System::currentTimeMillis) {
     fun save(
         sessionId: String, sets: List<DraftSet>,
         muscles: Map<String, com.trazo.android.data.model.MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap(),
-        session: SessionView? = null
-    ) = store.write(name(sessionId), WorkoutDraft(sessionId, sets, now(), muscles.ifEmpty { null }, discomfort.ifEmpty { null }, session))
+        session: SessionView? = null, form: DraftForm? = null
+    ) = store.write(name(sessionId), WorkoutDraft(sessionId, sets, now(), muscles.ifEmpty { null }, discomfort.ifEmpty { null }, session, form))
 
     /** The sessions started in the last [maxAgeMillis] and never finished, the latest first. */
     fun unfinished(maxAgeMillis: Long = PlanCache.DEFAULT_TTL_MILLIS): List<SessionView> =
@@ -248,7 +285,9 @@ class WorkoutDraftStore(private val store: JsonFileStore, private val now: () ->
     /** For someone who withdrew the consent for health data: the unfinished workouts stay, without their discomfort marks. */
     fun forgetHealthData() = store.names().filter { it.startsWith("draft_") }.forEach { file ->
         val draft = store.read<WorkoutDraft>(file, WorkoutDraft::class.java) ?: return@forEach
-        if (draft.discomfort != null) store.write(file, WorkoutDraft(draft.sessionId, draft.sets, draft.savedAtMillis, draft.muscles, session = draft.session))
+        if (draft.discomfort != null || draft.form != null) {
+            store.write(file, WorkoutDraft(draft.sessionId, draft.sets, draft.savedAtMillis, draft.muscles, session = draft.session, form = draft.form?.withoutHealthData()))
+        }
     }
     /** A draft written by a build whose fields were renamed (or that is damaged) is dropped instead of crashing the session. */
     fun load(sessionId: String): WorkoutDraft? {

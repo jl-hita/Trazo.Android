@@ -203,7 +203,8 @@ class ManualPlanViewModel(
             val changed = if (i == index) e.copy(linkedToNext = linked) else e
             if (joined) changed.copy(technique = null) else changed
         }
-        if (linked && runLength(next, index) > MAX_SUPERSET) d else d.copy(exercises = next)
+        if (linked && runLength(next, index) > MAX_SUPERSET) d
+        else d.copy(exercises = if (linked) evenSets(next, index) else next)
     }
 
     fun changeSets(day: String, id: String, delta: Int) = updateExercise(day, id) {
@@ -372,6 +373,15 @@ class ManualPlanViewModel(
             var end = index
             while (end < list.lastIndex && list[end].linkedToNext) end++
             return end - start + 1
+        }
+
+        /** The exercises of the superset that holds [index] do the same rounds: the most any of them had. */
+        fun evenSets(list: List<ManualExercise>, index: Int): List<ManualExercise> {
+            var start = index
+            while (start > 0 && list[start - 1].linkedToNext) start--
+            val end = start + runLength(list, index)
+            val rounds = list.subList(start, end).maxOf { it.sets }
+            return list.mapIndexed { i, e -> if (i in start until end) e.copy(sets = rounds) else e }
         }
 
         /** The last exercise cannot link to a next one. */

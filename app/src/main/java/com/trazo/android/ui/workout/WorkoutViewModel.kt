@@ -75,7 +75,9 @@ data class WorkoutState(
     /** The answers about each muscle, by muscle name. */
     val muscles: Map<String, MuscleFeedbackRequest> = emptyMap(),
     /** Discomfort reported by exercise id: "mild" or "strong". */
-    val discomfort: Map<String, String> = emptyMap()
+    val discomfort: Map<String, String> = emptyMap(),
+    /** What was answered the last time this workout was finished, when it came back to be corrected. */
+    val savedForm: com.trazo.android.data.local.DraftForm? = null
 ) {
     val allSets: Int get() = entries.sumOf { it.sets.size }
     val doneSets: Int get() = entries.sumOf { e -> e.sets.count { it.done } }
@@ -125,12 +127,19 @@ class WorkoutViewModel(
         if (session != null) open(session) else restore(io)
     }
 
+    /** The technique of every exercise of the workout stays readable if the connection is lost halfway. */
+    private fun keepExercises(session: SessionView) {
+        val repo = exercises ?: return
+        viewModelScope.launchGuarded(R.string.feature_workout) { repo.keepForOffline(session.exercises.map { it.exerciseId }) }
+    }
+
     private fun open(session: SessionView) {
         val draft = drafts.load(sessionId)
         _state.value = WorkoutState(
             session, entries = buildEntries(session, draft?.sets.orEmpty()),
-            muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty()
+            muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty(), savedForm = draft?.form
         )
+        keepExercises(session)
     }
 
     /** The app was closed in the middle of the workout, perhaps without a connection: the cached week or the draft has it. */
@@ -372,7 +381,7 @@ class WorkoutViewModel(
             }
         }
         // Not tied to viewModelScope: leaving the screen right after typing must still persist the last edit.
-        CoroutineScope(draftWriter).launchGuarded(R.string.feature_workout) { drafts.save(sessionId, sets, state.muscles, state.discomfort, state.session) }
+        CoroutineScope(draftWriter).launchGuarded(R.string.feature_workout) { drafts.save(sessionId, sets, state.muscles, state.discomfort, state.session, state.savedForm) }
     }
 
     override fun onCleared() { timer?.cancel(); alarms.cancel() }
@@ -449,6 +458,22 @@ class WorkoutViewModel(
                 it.rir?.let(::formatKg).orEmpty(), it.completed, it.segment ?: 0
             )
         }
+
+        /** The same advice (text and next load) for several exercises is one entry with all of them, in the order received. */
+        fun groupAdvice(advice: List<com.trazo.android.data.model.ExerciseAdviceView>) =
+            advice.groupBy { it.explanation to it.nextLoadKg }.values.map { same -> same.first() to same.map { it.exerciseId } }
+
+        fun formOf(log: LogView) = com.trazo.android.data.local.DraftForm(
+            log.nonCompletionReason.takeUnless { it == "None" }, log.sessionRpe, log.painReported, log.notes, log.performedOn
+        )
+
+        fun formOf(request: LogSessionRequest) = com.trazo.android.data.local.DraftForm(
+            request.nonCompletionReason.takeUnless { it == "None" }, request.sessionRpe, request.painReported, request.notes,
+            // The request holds the instant: the day is the one it was on this phone.
+            request.performedAt?.let { at ->
+                runCatching { java.time.Instant.parse(at).atZone(java.time.ZoneId.systemDefault()).toLocalDate().toString() }.getOrNull()
+            }
+        )
 
         fun draftOf(log: LogView): List<DraftSet> = log.sets.map {
             DraftSet(

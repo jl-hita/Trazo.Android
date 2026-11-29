@@ -348,7 +348,7 @@ private fun RestBar(rest: RestTimer, onAdjust: (Int) -> Unit, onSkip: () -> Unit
                 TrazoLink(onClick = { onAdjust(-15) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_rest_minus)) }
                 TrazoLink(onClick = { onAdjust(15) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_rest_plus)) }
                 Spacer(Modifier.weight(1f))
-                TrazoLink(onClick = onSkip, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_rest_skip)) }
+                TrazoLink(onClick = onSkip, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(if (rest.remainingSeconds == 0) R.string.close else R.string.workout_rest_skip)) }
             }
         }
     }
@@ -478,18 +478,20 @@ private val REASONS = listOf("Time", "Fatigue", "Equipment", "Motivation", "Illn
 
 @Composable
 private fun FinishDialog(state: WorkoutState, onDismiss: () -> Unit, onSend: (FinishForm) -> Unit) {
-    var rpe by remember { mutableStateOf<Float?>(null) }
-    var pain by remember { mutableStateOf(false) }
-    var notes by remember { mutableStateOf("") }
+    // A workout taken back to be corrected starts with what was answered the first time.
+    val saved = state.savedForm
+    var rpe by remember { mutableStateOf(saved?.sessionRpe?.toFloat()) }
+    var pain by remember { mutableStateOf(saved?.pain == true) }
+    var notes by remember { mutableStateOf(saved?.notes.orEmpty()) }
     // No answer is assumed: the reason changes what the plan does next (fatigue holds progression), so the person picks it.
-    var reason by remember { mutableStateOf<String?>(null) }
-    var performedOn by remember { mutableStateOf<java.time.LocalDate?>(null) }
+    var reason by remember { mutableStateOf(saved?.reason?.takeIf { it in REASONS }) }
+    var performedOn by remember { mutableStateOf(saved?.performedOn?.let { runCatching { java.time.LocalDate.parse(it) }.getOrNull() }) }
     val health = com.trazo.android.ui.common.LocalHealthGate.current
     val incomplete = state.doneSets < state.allSets
     val sending = state.finish is FinishState.Sending
     AlertDialog(
         onDismissRequest = { if (!sending) onDismiss() },
-        title = { Text(stringResource(R.string.finish_title)) },
+        title = { Text(stringResource(R.string.workout_finish)) },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(stringResource(R.string.workout_progress, state.doneSets, state.allSets), color = TrazoPalette.TextSecondary)
@@ -531,8 +533,11 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit) {
                 SectionTitle(stringResource(R.string.finish_adaptation))
                 if (report.locked) Notice(stringResource(R.string.finish_adaptation_locked))
                 else report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
-                report.exercises.forEach { advice ->
+                val names = done.result.session.exercises.associate { it.exerciseId to it.name }
+                WorkoutViewModel.groupAdvice(report.exercises).forEach { (advice, ids) ->
                     TrazoCard {
+                        val about = ids.mapNotNull { names[it] }.joinToString(", ")
+                        if (about.isNotEmpty()) Text(about, style = MaterialTheme.typography.titleMedium)
                         Text(advice.explanation)
                         advice.nextLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Link) }
                     }

@@ -168,7 +168,6 @@
     <string name="workout_leave_title">Napustiti trening?</string>
     <string name="workout_leave_text">Ono što si uneo sačuvano je na ovom uređaju i možeš da nastaviš.</string>
     <string name="workout_leave">Napusti</string>
-    <string name="finish_title">Zatvori trening</string>
     <string name="finish_rpe">Napor treninga: %1$s od 10</string>
     <string name="finish_pain">Osetio sam bol</string>
     <string name="finish_reason">Zašto nije dovršen?</string>
@@ -450,7 +449,7 @@
     <string name="progress_muscles">Serije po mišiću</string>
     <string name="progress_muscles_note">Svaka serija računa 1 za svaki mišić koji zaista radi; delovi serije zajedno dodaju 0,5. Zelena traka je ova nedelja.</string>
     <string name="progress_planned">Planirano: %1$s nedeljno</string>
-    <string name="progress_muscle_sessions">%1$d treninga ove nedelje</string>
+    <string name="progress_muscle_sessions">Treninga ove nedelje: %1$d</string>
     <string name="progress_blocks">Blok po blok</string>
     <string name="progress_block_title">Blok %1$d · nedelje %2$d–%3$d</string>
     <string name="progress_block_sessions">%1$d od %2$d treninga</string>

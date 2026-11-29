@@ -43,16 +43,16 @@
     <string name="plan_adjustments">Прилагодувања на TRAZO</string>
     <string name="feature_adaptations">прилагодувања</string>
     <string name="adjustments_title">Прилагодувања на TRAZO</string>
-    <string name="adjustments_totals_block">Овој блок: %1$d прилагодување(а) во %2$d тренинзи · %3$d прегледи без промена</string>
-    <string name="adjustments_totals_plan">Целиот план: %1$d прилагодување(а) во %2$d тренинзи · %3$d прегледи без промена</string>
+    <string name="adjustments_totals_block">Овој блок · Прилагодувања: %1$d · Прилагодени тренинзи: %2$d · Прегледи без промена: %3$d</string>
+    <string name="adjustments_totals_plan">Целиот план · Прилагодувања: %1$d · Прилагодени тренинзи: %2$d · Прегледи без промена: %3$d</string>
     <string name="adjustments_block_empty">Во овој блок сè уште нема прилагодувања.</string>
-    <string name="adjustments_whole_plan">Прикажи го целиот план (%1$d прилагодување(а))</string>
+    <string name="adjustments_whole_plan">Прикажи го целиот план · Прилагодувања: %1$d</string>
     <string name="adjustments_only_block">Прикажи само овој блок</string>
     <string name="adjustments_after">Потоа: %1$s</string>
     <string name="adjustments_empty">Сè уште нема прилагодувања. Секој пат кога ќе евидентираш тренинг, TRAZO го прегледува и овде гледаш што се променило и зошто, или дека планот останува каков што е.</string>
     <string name="adjustments_empty_manual">Овде ги гледаш тренинзите што ги прескокнуваш или ги поместуваш. Автоматските прилагодувања на серии, тежини и растоварувања се дел од Premium.</string>
     <string name="workout_proposal_estimate">Предложена тежина: %1$s kg (проценето според твоите последни %2$d тренинзи со оваа вежба)</string>
-    <string name="finish_recalculated">TRAZO ги пресмета повторно твоите следни тренинзи со овој тренинг: %1$d прилагодување(а).</string>
+    <string name="finish_recalculated">TRAZO ги пресмета повторно твоите следни тренинзи со овој тренинг. Прилагодувања: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO го прегледа овој тренинг и твојот план останува каков што е: не требаше ништо да се менува.</string>
     <string name="plan_session_minutes">%1$d мин</string>
     <string name="plan_session_exercises">%1$d вежби</string>
@@ -168,7 +168,6 @@
     <string name="workout_leave_title">Да го напуштиш тренингот?</string>
     <string name="workout_leave_text">Она што го внесе е зачувано на овој уред и можеш да продолжиш.</string>
     <string name="workout_leave">Напушти</string>
-    <string name="finish_title">Затвори го тренингот</string>
     <string name="finish_rpe">Напор на тренингот: %1$s од 10</string>
     <string name="finish_pain">Почувствував болка</string>
     <string name="finish_reason">Зошто не беше завршен?</string>
@@ -450,7 +449,7 @@
     <string name="progress_muscles">Серии по мускул</string>
     <string name="progress_muscles_note">Секоја серија брои 1 за секој мускул што навистина работи; деловите од серијата заедно додаваат 0,5. Зелената лента е оваа недела.</string>
     <string name="progress_planned">Планирано: %1$s неделно</string>
-    <string name="progress_muscle_sessions">%1$d тренинзи оваа недела</string>
+    <string name="progress_muscle_sessions">Тренинзи оваа недела: %1$d</string>
     <string name="progress_blocks">Блок по блок</string>
     <string name="progress_block_title">Блок %1$d · недели %2$d–%3$d</string>
     <string name="progress_block_sessions">%1$d од %2$d тренинзи</string>
@@ -463,7 +462,7 @@
     <string name="advice_open_session">Отвори тренинг</string>
     <string name="progress_sets_this_week">Серии оваа недела: %1$s</string>
     <string name="progress_exercises">По вежба</string>
-    <string name="progress_sessions">%1$d тренинзи</string>
+    <string name="progress_sessions">Тренинзи: %1$d</string>
     <string name="progress_sets">%1$d серии</string>
     <string name="progress_chart_1rm">Проценет 1RM (kg)</string>
     <string name="progress_chart_reps">Повторувања</string>

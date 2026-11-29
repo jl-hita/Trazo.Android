@@ -161,14 +161,14 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 }
 
                 Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
+                    Column(Modifier.weight(1f).padding(end = 12.dp)) {
                         SectionTitle(stringResource(R.string.onb_deload))
                         Text(stringResource(R.string.onb_deload_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                     }
                     Switch(checked = state.includeDeload, onCheckedChange = viewModel::setIncludeDeload)
                 }
                 if (state.includeDeload) {
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         listOf(null, 4, 5, 6).forEach { every ->
                             FilterChip(
                                 selected = state.deloadEvery == every, onClick = { viewModel.setDeloadEvery(every) },
