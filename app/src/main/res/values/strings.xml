@@ -490,7 +490,7 @@
     <string name="manual_edit_note">Changes apply from today. What you already logged and past days stay as they are; loads TRAZO had adjusted for the coming sessions are reset.</string>
     <string name="manual_save">Save changes</string>
     <string name="manual_saving">Saving…</string>
-    <string name="fb_hint">Optional. With Premium, TRAZO adjusts your sets from your answers; discomfort is never automated: we flag it so you can review it.</string>
+    <string name="fb_hint">Optional. With Premium, TRAZO adjusts your sets from your answers. Reporting discomfort does not change your exercises.</string>
     <string name="mq_recovery">%1$s: recovered since last time?</string>
     <string name="mq_fresh">Fully</string>
     <string name="mq_ready">Just about</string>

@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Wijzigingen gelden vanaf vandaag. Wat je al hebt vastgelegd en vorige dagen blijven zoals ze zijn; gewichten die TRAZO voor de komende trainingen had aangepast, worden teruggezet.</string>
     <string name="manual_save">Wijzigingen opslaan</string>
     <string name="manual_saving">Opslaan…</string>
-    <string name="fb_hint">Optioneel. Met Premium past TRAZO je sets aan op basis van je antwoorden; ongemak wordt nooit geautomatiseerd: we markeren het zodat je het kunt bekijken.</string>
+    <string name="fb_hint">Optioneel. Met Premium past TRAZO je sets aan op basis van je antwoorden. Ongemak melden verandert je oefeningen niet.</string>
     <string name="mq_recovery">%1$s: hersteld sinds de vorige keer?</string>
     <string name="mq_fresh">Ruimschoots</string>
     <string name="mq_ready">Net</string>

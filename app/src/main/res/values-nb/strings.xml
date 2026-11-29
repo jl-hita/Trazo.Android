@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Endringene gjelder fra i dag. Det du allerede har registrert, og tidligere dager blir som de er; vekter TRAZO hadde justert for de kommende øktene, tilbakestilles.</string>
     <string name="manual_save">Lagre endringer</string>
     <string name="manual_saving">Lagrer…</string>
-    <string name="fb_hint">Valgfritt. Med Premium justerer TRAZO settene dine ut fra svarene dine; ubehag automatiseres aldri: vi markerer det så du kan se på det.</string>
+    <string name="fb_hint">Valgfritt. Med Premium justerer TRAZO settene dine ut fra svarene dine. Å melde ubehag endrer ikke øvelsene dine.</string>
     <string name="mq_recovery">%1$s: var du restituert siden sist?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Så vidt</string>

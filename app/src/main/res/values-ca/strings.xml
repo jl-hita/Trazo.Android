@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Els canvis s\'apliquen des d\'avui. El que ja has registrat i els dies passats es queden com estan; les càrregues que TRAZO havia ajustat per a les properes sessions es restableixen.</string>
     <string name="manual_save">Desa els canvis</string>
     <string name="manual_saving">Desant…</string>
-    <string name="fb_hint">Opcional. Amb Premium, TRAZO ajusta les teves sèries segons les respostes; les molèsties no s\'automatitzen mai: te les assenyalem perquè les revisis.</string>
+    <string name="fb_hint">Opcional. Amb Premium, TRAZO ajusta les teves sèries segons les respostes. Marcar molèsties no canvia els teus exercicis.</string>
     <string name="mq_recovery">%1$s: t\'havies recuperat des de l\'última vegada?</string>
     <string name="mq_fresh">De sobres</string>
     <string name="mq_ready">Just</string>

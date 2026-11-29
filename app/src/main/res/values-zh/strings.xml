@@ -476,7 +476,7 @@
     <string name="manual_edit_note">更改从今天起生效。你已记录的内容和过去的日期保持不变；TRAZO 为之后训练调整过的重量会被重置。</string>
     <string name="manual_save">保存更改</string>
     <string name="manual_saving">正在保存…</string>
-    <string name="fb_hint">可选。使用 Premium，TRAZO 会根据你的回答调整组数；不适感绝不会被自动处理：我们会标记出来供你自行判断。</string>
+    <string name="fb_hint">可选。使用 Premium，TRAZO 会根据你的回答调整组数。标记不适不会更换你的动作。</string>
     <string name="mq_recovery">%1$s：距上次是否已恢复？</string>
     <string name="mq_fresh">完全恢复</string>
     <string name="mq_ready">刚好</string>

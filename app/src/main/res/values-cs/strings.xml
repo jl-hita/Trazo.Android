@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Změny platí od dneška. Co jsi už zapsal(a), a minulé dny zůstanou beze změny; zátěže, které TRAZO upravilo pro nadcházející tréninky, se vynulují.</string>
     <string name="manual_save">Uložit změny</string>
     <string name="manual_saving">Ukládání…</string>
-    <string name="fb_hint">Volitelné. S Premium TRAZO upravuje tvé série podle odpovědí; nepohodlí se nikdy neautomatizuje: označíme ho, abys ho mohl(a) posoudit.</string>
+    <string name="fb_hint">Volitelné. S Premium TRAZO upravuje tvé série podle odpovědí. Nahlášení nepohodlí tvé cviky nezmění.</string>
     <string name="mq_recovery">%1$s: zotavili jste se od minula?</string>
     <string name="mq_fresh">Úplně</string>
     <string name="mq_ready">Tak akorát</string>

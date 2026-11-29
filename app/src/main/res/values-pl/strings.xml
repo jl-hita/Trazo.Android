@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Zmiany obowiązują od dziś. To, co już zapisałeś, i minione dni pozostają bez zmian; obciążenia, które TRAZO dostosowało na nadchodzące sesje, są zerowane.</string>
     <string name="manual_save">Zapisz zmiany</string>
     <string name="manual_saving">Zapisywanie…</string>
-    <string name="fb_hint">Opcjonalnie. Z Premium TRAZO dostosowuje Twoje serie na podstawie odpowiedzi; dyskomfort nigdy nie jest automatyzowany: oznaczamy go, abyś mógł go sprawdzić.</string>
+    <string name="fb_hint">Opcjonalnie. Z Premium TRAZO dostosowuje Twoje serie na podstawie odpowiedzi. Zgłoszenie dyskomfortu nie zmienia Twoich ćwiczeń.</string>
     <string name="mq_recovery">%1$s: czy była regeneracja od ostatniego razu?</string>
     <string name="mq_fresh">Pełna</string>
     <string name="mq_ready">Ledwo</string>

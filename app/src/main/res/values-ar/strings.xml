@@ -476,7 +476,7 @@
     <string name="manual_edit_note">تسري التغييرات من اليوم. ما سجّلته مسبقًا والأيام الماضية يبقيان كما هما؛ وتُعاد تهيئة الأوزان التي عدّلها TRAZO للتمارين القادمة.</string>
     <string name="manual_save">حفظ التغييرات</string>
     <string name="manual_saving">جارٍ الحفظ…</string>
-    <string name="fb_hint">اختياري. مع Premium يعدّل TRAZO مجموعاتك بناءً على إجاباتك؛ أما الانزعاج فلا يُؤتمت أبدًا: نُشير إليه لتراجعه بنفسك.</string>
+    <string name="fb_hint">اختياري. مع Premium يعدّل TRAZO مجموعاتك بناءً على إجاباتك. الإبلاغ عن انزعاج لا يغيّر تمارينك.</string>
     <string name="mq_recovery">%1$s: هل تعافيت منذ المرة السابقة؟</string>
     <string name="mq_fresh">تمامًا</string>
     <string name="mq_ready">بالكاد</string>

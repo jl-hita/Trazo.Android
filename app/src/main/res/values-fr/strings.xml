@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Les modifications s\'appliquent à partir d\'aujourd\'hui. Ce que tu as déjà enregistré et les jours passés restent tels quels ; les charges que TRAZO avait ajustées pour les prochaines séances sont réinitialisées.</string>
     <string name="manual_save">Enregistrer les modifications</string>
     <string name="manual_saving">Enregistrement…</string>
-    <string name="fb_hint">Facultatif. Avec Premium, TRAZO ajuste tes séries d\'après tes réponses ; la gêne n\'est jamais automatisée : nous la signalons pour que tu la passes en revue.</string>
+    <string name="fb_hint">Facultatif. Avec Premium, TRAZO ajuste tes séries d\'après tes réponses. Signaler une gêne ne change pas tes exercices.</string>
     <string name="mq_recovery">%1$s : récupéré depuis la dernière fois ?</string>
     <string name="mq_fresh">Largement</string>
     <string name="mq_ready">Tout juste</string>

@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Muutokset tulevat voimaan tänään. Jo kirjaamasi ja menneet päivät pysyvät ennallaan; painot, jotka TRAZO oli säätänyt tuleviin treeneihin, nollataan.</string>
     <string name="manual_save">Tallenna muutokset</string>
     <string name="manual_saving">Tallennetaan…</string>
-    <string name="fb_hint">Valinnainen. Premiumilla TRAZO säätää settejäsi vastaustesi perusteella; epämukavuutta ei automatisoida koskaan: merkitsemme sen, jotta voit tarkistaa sen.</string>
+    <string name="fb_hint">Valinnainen. Premiumilla TRAZO säätää settejäsi vastaustesi perusteella. Epämukavuuden ilmoittaminen ei muuta harjoitteitasi.</string>
     <string name="mq_recovery">%1$s: olitko palautunut viime kerrasta?</string>
     <string name="mq_fresh">Täysin</string>
     <string name="mq_ready">Juuri ja juuri</string>

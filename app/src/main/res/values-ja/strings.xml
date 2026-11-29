@@ -476,7 +476,7 @@
     <string name="manual_edit_note">変更は今日から適用されます。すでに記録した内容と過去の日はそのままです。TRAZOが今後のトレーニング向けに調整した重量はリセットされます。</string>
     <string name="manual_save">変更を保存</string>
     <string name="manual_saving">保存中…</string>
-    <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。不快感は自動化されることはありません。確認できるよう印を付けてお知らせします。</string>
+    <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。違和感を記録しても、種目は変わりません。</string>
     <string name="mq_recovery">%1$s：前回から回復していましたか？</string>
     <string name="mq_fresh">十分に</string>
     <string name="mq_ready">ぎりぎり</string>

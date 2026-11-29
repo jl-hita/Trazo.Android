@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Değişiklikler bugünden itibaren geçerli. Daha önce kaydettiklerin ve geçmiş günler olduğu gibi kalır; TRAZO\'nun yaklaşan seanslar için ayarladığı yükler sıfırlanır.</string>
     <string name="manual_save">Değişiklikleri kaydet</string>
     <string name="manual_saving">Kaydediliyor…</string>
-    <string name="fb_hint">İsteğe bağlı. Premium ile TRAZO setlerini yanıtlarına göre ayarlar; rahatsızlık asla otomatikleştirilmez: incelemen için işaretleriz.</string>
+    <string name="fb_hint">İsteğe bağlı. Premium ile TRAZO setlerini yanıtlarına göre ayarlar. Rahatsızlık bildirmek egzersizlerini değiştirmez.</string>
     <string name="mq_recovery">%1$s: son seferden beri toparlandın mı?</string>
     <string name="mq_fresh">Tamamen</string>
     <string name="mq_ready">Ancak</string>

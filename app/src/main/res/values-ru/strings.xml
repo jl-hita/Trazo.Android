@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Изменения действуют с сегодняшнего дня. Записанное ранее и прошедшие дни остаются как есть; веса, которые TRAZO подобрал для ближайших тренировок, сбрасываются.</string>
     <string name="manual_save">Сохранить изменения</string>
     <string name="manual_saving">Сохранение…</string>
-    <string name="fb_hint">Необязательно. С Premium TRAZO подстраивает ваши подходы по ответам; дискомфорт никогда не автоматизируется: мы отмечаем его, чтобы вы могли обратить на него внимание.</string>
+    <string name="fb_hint">Необязательно. С Premium TRAZO подстраивает ваши подходы по ответам. Отметка о дискомфорте не меняет ваши упражнения.</string>
     <string name="mq_recovery">%1$s: восстановились после прошлого раза?</string>
     <string name="mq_fresh">Полностью</string>
     <string name="mq_ready">Едва</string>

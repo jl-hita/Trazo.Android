@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Ændringer gælder fra i dag. Det, du allerede har registreret, og tidligere dage forbliver, som de er; vægte, TRAZO havde justeret til de kommende pas, nulstilles.</string>
     <string name="manual_save">Gem ændringer</string>
     <string name="manual_saving">Gemmer…</string>
-    <string name="fb_hint">Valgfrit. Med Premium justerer TRAZO dine sæt ud fra dine svar; ubehag automatiseres aldrig: vi markerer det, så du kan se på det.</string>
+    <string name="fb_hint">Valgfrit. Med Premium justerer TRAZO dine sæt ud fra dine svar. Angiver du ubehag, ændres dine øvelser ikke.</string>
     <string name="mq_recovery">%1$s: var du restitueret siden sidst?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Lige akkurat</string>

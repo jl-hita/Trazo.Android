@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Le modifiche si applicano da oggi. Quello che hai già registrato e i giorni passati restano com\'è; i carichi che TRAZO aveva regolato per le prossime sessioni vengono azzerati.</string>
     <string name="manual_save">Salva le modifiche</string>
     <string name="manual_saving">Salvataggio…</string>
-    <string name="fb_hint">Facoltativo. Con Premium, TRAZO regola le tue serie in base alle risposte; il fastidio non viene mai automatizzato: lo segnaliamo perché tu lo valuti.</string>
+    <string name="fb_hint">Facoltativo. Con Premium, TRAZO regola le tue serie in base alle risposte. Segnalare un fastidio non cambia i tuoi esercizi.</string>
     <string name="mq_recovery">%1$s: recuperato dall\'ultima volta?</string>
     <string name="mq_fresh">Del tutto</string>
     <string name="mq_ready">Appena</string>

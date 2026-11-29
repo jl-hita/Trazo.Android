@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Os cambios aplícanse desde hoxe. O que xa rexistraches e os días pasados quedan como están; as cargas que TRAZO axustara para as próximas sesións restablécense.</string>
     <string name="manual_save">Gardar os cambios</string>
     <string name="manual_saving">Gardando…</string>
-    <string name="fb_hint">Opcional. Con Premium, TRAZO axusta as túas series segundo as respostas; as molestias nunca se automatizan: sinalámolas para que as revises.</string>
+    <string name="fb_hint">Opcional. Con Premium, TRAZO axusta as túas series segundo as respostas. Marcar molestias non cambia os teus exercicios.</string>
     <string name="mq_recovery">%1$s: recuperaras desde a última vez?</string>
     <string name="mq_fresh">De sobra</string>
     <string name="mq_ready">Xusto</string>

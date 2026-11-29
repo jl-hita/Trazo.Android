@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Spremembe veljajo od danes. Kar si že zabeležil, in pretekli dnevi ostanejo nespremenjeni; obremenitve, ki jih je TRAZO prilagodil za prihodnje treninge, se ponastavijo.</string>
     <string name="manual_save">Shrani spremembe</string>
     <string name="manual_saving">Shranjevanje …</string>
-    <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore; nelagodje se nikoli ne avtomatizira: označimo ga, da ga lahko pregledaš.</string>
+    <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore. Prijava nelagodja ne spremeni tvojih vaj.</string>
     <string name="mq_recovery">%1$s: ste si od zadnjič opomogli?</string>
     <string name="mq_fresh">Popolnoma</string>
     <string name="mq_ready">Ravno prav</string>

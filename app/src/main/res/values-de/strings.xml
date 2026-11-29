@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Änderungen gelten ab heute. Bereits Erfasstes und vergangene Tage bleiben unverändert; Gewichte, die TRAZO für die kommenden Einheiten angepasst hatte, werden zurückgesetzt.</string>
     <string name="manual_save">Änderungen speichern</string>
     <string name="manual_saving">Wird gespeichert…</string>
-    <string name="fb_hint">Optional. Mit Premium passt TRAZO deine Sätze anhand deiner Antworten an; Beschwerden werden nie automatisiert: Wir markieren sie, damit du sie prüfen kannst.</string>
+    <string name="fb_hint">Optional. Mit Premium passt TRAZO deine Sätze anhand deiner Antworten an. Beschwerden anzugeben ändert deine Übungen nicht.</string>
     <string name="mq_recovery">%1$s: seit dem letzten Mal erholt?</string>
     <string name="mq_fresh">Vollständig</string>
     <string name="mq_ready">Gerade so</string>
