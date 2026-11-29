@@ -52,7 +52,7 @@ class AppViewModel(
     private fun bootstrap() {
         viewModelScope.launchGuarded(R.string.feature_session) {
             if (!stored()) { _state.value = AppState.SignedOut; return@launchGuarded }
-            val restored = auth.restoreSession()
+            val restored = withContext(io) { auth.restoreSession() }
             if (!restored) {
                 // Refresh failed for good (tokens cleared) → sign in again; failed only because we are offline → keep going.
                 _state.value = if (stored()) AppState.Ready(null, null) else AppState.SignedOut

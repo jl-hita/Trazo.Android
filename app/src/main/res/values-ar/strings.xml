@@ -733,4 +733,9 @@
     <string name="export_button">تنزيل بياناتي</string>
     <string name="export_saved">تم حفظ الملف.</string>
     <string name="export_save_failed">تعذر حفظ الملف.</string>
+    <string name="login_password_rules">من 12 إلى 128 حرفًا، تتضمن حرفًا كبيرًا وحرفًا صغيرًا ورقمًا.</string>
+    <string name="auth_err_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة. بعد عدة محاولات فاشلة يجب الانتظار بضع دقائق.</string>
+    <string name="auth_err_account">تحقق من البريد الإلكتروني وأدخل اسمًا من حرفين على الأقل.</string>
+    <string name="auth_err_too_many">محاولات كثيرة جدًا. انتظر دقيقة ثم أعد المحاولة.</string>
+    <string name="auth_err_server">TRAZO غير متاح الآن. أعد المحاولة بعد قليل.</string>
 </resources>

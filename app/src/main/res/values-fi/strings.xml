@@ -713,4 +713,9 @@
     <string name="export_button">Lataa tietoni</string>
     <string name="export_saved">Tiedosto tallennettu.</string>
     <string name="export_save_failed">Tiedostoa ei voitu tallentaa.</string>
+    <string name="login_password_rules">12–128 merkkiä, joissa on iso kirjain, pieni kirjain ja numero.</string>
+    <string name="auth_err_credentials">Väärä sähköposti tai salasana. Usean epäonnistuneen yrityksen jälkeen on odotettava muutama minuutti.</string>
+    <string name="auth_err_account">Tarkista sähköposti ja kirjoita vähintään 2 merkin nimi.</string>
+    <string name="auth_err_too_many">Liian monta yritystä. Odota minuutti ja yritä uudelleen.</string>
+    <string name="auth_err_server">TRAZO ei ole juuri nyt käytettävissä. Yritä hetken kuluttua uudelleen.</string>
 </resources>

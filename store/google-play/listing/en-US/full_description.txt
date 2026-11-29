@@ -8,7 +8,7 @@ PLANS
 TRAIN
 • Log sets, weight, repetitions and RIR with fast entry, suggested loads and a rest timer.
 • Swap an exercise for an alternative that fits your equipment and limitations, or add one on the fly.
-• Works offline: your workouts are saved on the device and sent when you are back online.
+• Your workouts are saved on the device and sent when you are back online.
 
 PROGRESS
 • Personal records, estimated 1RM, sets per muscle and your weekly streak.
@@ -18,6 +18,6 @@ ADAPTATION (Premium)
 • After each session tell TRAZO how it went: it adjusts loads, sets and deloads for the next ones and explains every change.
 
 PREMIUM
-Free trial included. Cancel any time from Google Play. Creating and using manual plans is always free.
+Cancel any time from Google Play. Creating and using manual plans is always free.
 
 TRAZO's guidance is general and does not replace a doctor or a qualified coach.

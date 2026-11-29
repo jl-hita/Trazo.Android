@@ -723,4 +723,9 @@
     <string name="export_button">Скачать мои данные</string>
     <string name="export_saved">Файл сохранён.</string>
     <string name="export_save_failed">Не удалось сохранить файл.</string>
+    <string name="login_password_rules">От 12 до 128 символов, включая заглавную букву, строчную букву и цифру.</string>
+    <string name="auth_err_credentials">Неверный адрес эл. почты или пароль. После нескольких неудачных попыток нужно подождать несколько минут.</string>
+    <string name="auth_err_account">Проверьте адрес эл. почты и введите имя не короче 2 символов.</string>
+    <string name="auth_err_too_many">Слишком много попыток. Подождите минуту и повторите.</string>
+    <string name="auth_err_server">TRAZO сейчас недоступен. Повторите попытку чуть позже.</string>
 </resources>

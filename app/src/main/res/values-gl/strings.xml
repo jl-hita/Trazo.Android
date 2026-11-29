@@ -713,4 +713,9 @@
     <string name="export_button">Descargar os meus datos</string>
     <string name="export_saved">Ficheiro gardado.</string>
     <string name="export_save_failed">Non se puido gardar o ficheiro.</string>
+    <string name="login_password_rules">Entre 12 e 128 caracteres, cunha maiúscula, unha minúscula e un número.</string>
+    <string name="auth_err_credentials">Correo ou contrasinal incorrectos. Tras varios intentos fallidos hai que agardar uns minutos.</string>
+    <string name="auth_err_account">Revisa o correo e escribe un nome de polo menos 2 caracteres.</string>
+    <string name="auth_err_too_many">Demasiados intentos. Agarda un minuto e volve probar.</string>
+    <string name="auth_err_server">TRAZO non está dispoñible agora mesmo. Téntao de novo nun momento.</string>
 </resources>

@@ -8,7 +8,7 @@ PLANOVI
 TRENIRAJ
 • Bilježi serije, težinu, ponavljanja i RIR uz brz unos, predložene težine i mjerač odmora.
 • Zamijeni vježbu alternativom koja odgovara tvojoj opremi i ograničenjima ili dodaj novu u hodu.
-• Radi izvan mreže: treninzi se spremaju na uređaj i šalju kad se ponovno povežeš.
+• Treninzi se spremaju na uređaj i šalju kad se ponovno povežeš.
 
 NAPREDAK
 • Osobni rekordi, procijenjeni 1RM, serije po mišiću i tvoj tjedni niz.
@@ -18,6 +18,6 @@ PRILAGODBA (Premium)
 • Nakon svakog treninga reci TRAZO-u kako je prošao: prilagodit će težine, serije i rasterećenja sljedećih i objasniti svaku promjenu.
 
 PREMIUM
-Besplatno probno razdoblje uključeno. Otkaži kad god želiš u Google Playu. Izrada i korištenje ručnih planova uvijek je besplatno.
+Otkaži kad god želiš u Google Playu. Izrada i korištenje ručnih planova uvijek je besplatno.
 
 Smjernice TRAZO-a su opće i ne zamjenjuju liječnika ni kvalificiranog trenera.

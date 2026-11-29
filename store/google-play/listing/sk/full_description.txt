@@ -8,7 +8,7 @@ PLÁNY
 TRÉNUJ
 • Zapisuj série, váhu, opakovania a RIR s rýchlym zadávaním, navrhovanými záťažami a časovačom pauz.
 • Vymeň cvik za alternatívu, ktorá sedí tvojmu vybaveniu a obmedzeniam, alebo pridaj ďalší za pochodu.
-• Funguje offline: tréningy sa ukladajú do zariadenia a odošlú sa, hneď ako budeš znova online.
+• Tréningy sa ukladajú do zariadenia a odošlú sa, hneď ako budeš znova online.
 
 POKROK
 • Osobné rekordy, odhadované 1RM, série na sval a tvoja týždenná séria.
@@ -18,6 +18,6 @@ PRISPÔSOBENIE (Premium)
 • Po každom tréningu povedz TRAZO, ako sa ti darilo: upraví záťaže, série a odľahčenia ďalších tréningov a vysvetlí každú zmenu.
 
 PREMIUM
-Skúšobné obdobie zadarmo v cene. Zrušiť môžeš kedykoľvek v Google Play. Vytváranie a používanie ručných plánov je vždy zadarmo.
+Zrušiť môžeš kedykoľvek v Google Play. Vytváranie a používanie ručných plánov je vždy zadarmo.
 
 Rady TRAZO sú všeobecné a nenahrádzajú lekára ani kvalifikovaného trénera.

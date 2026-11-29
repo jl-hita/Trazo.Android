@@ -42,7 +42,29 @@ fun authErrorText(context: Context, code: AuthError): String = context.getString
         AuthError.LinkGoogle -> R.string.auth_err_link_google
         AuthError.GoogleEmailInUse -> R.string.auth_err_google_email_in_use
         AuthError.EmailInUse -> R.string.auth_err_email_in_use
+        AuthError.BadCredentials -> R.string.auth_err_credentials
+        AuthError.InvalidAccount -> R.string.auth_err_account
+        AuthError.WeakPassword -> R.string.login_password_rules
+        AuthError.TooManyAttempts -> R.string.auth_err_too_many
+        AuthError.Unavailable -> R.string.auth_err_server
     }
+)
+
+/** What an account e-mail request or link says: too many attempts and a server in trouble are not "sent" nor "invalid link". */
+fun accountRequestText(context: Context, status: Int, success: Int, failure: Int): String = context.getString(
+    when {
+        status in 200..299 -> success
+        status == 429 -> R.string.auth_err_too_many
+        status >= 500 -> R.string.auth_err_server
+        else -> failure
+    }
+)
+
+@Composable
+private fun PasswordRules(password: String) = Text(
+    stringResource(R.string.login_password_rules),
+    style = MaterialTheme.typography.bodySmall,
+    color = if (password.isEmpty() || isAcceptablePassword(password)) TrazoPalette.TextSecondary else MaterialTheme.colorScheme.error
 )
 
 fun googleResultText(context: Context, result: GoogleResult): String? = when (result) {
@@ -81,8 +103,9 @@ fun LoginScreen(
     LaunchedEffect(actionType, actionToken) {
         if (actionType == "verify-email" && !actionToken.isNullOrBlank()) {
             message = try {
-                if (repo.verifyEmail(actionToken).isSuccessful) str(R.string.login_email_verified)
-                else { offerResend = true; str(R.string.login_link_invalid) }
+                val response = repo.verifyEmail(actionToken)
+                if (!response.isSuccessful) offerResend = true
+                accountRequestText(context, response.code(), R.string.login_email_verified, R.string.login_link_invalid)
             } catch (e: Exception) { Diagnostics.report(e); offerResend = true; str(R.string.login_verify_failed) }
         }
     }
@@ -112,11 +135,12 @@ fun LoginScreen(
                 if (actionType == "reset-password" && !actionToken.isNullOrBlank()) {
                     Text(stringResource(R.string.login_reset_title), style = MaterialTheme.typography.titleLarge)
                     TrazoField(newPassword, { newPassword = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_new_password)) }, visualTransformation = PasswordVisualTransformation())
-                    TrazoButton(enabled = !busy && newPassword.length >= 12, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
+                    PasswordRules(newPassword)
+                    TrazoButton(enabled = !busy && isAcceptablePassword(newPassword), modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
                         busy = true
                         scope.launch {
                             message = try {
-                                if (repo.resetPassword(actionToken, newPassword).isSuccessful) str(R.string.login_password_updated) else str(R.string.login_link_invalid)
+                                accountRequestText(context, repo.resetPassword(actionToken, newPassword).code(), R.string.login_password_updated, R.string.login_link_invalid)
                             } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_reset_failed) } finally { busy = false }
                         }
                     }) { Text(stringResource(R.string.login_save_password)) }
@@ -130,10 +154,12 @@ fun LoginScreen(
                     if (register) TrazoField(name, { name = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_name)) })
                     TrazoField(email, { email = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_email)) }, KeyboardOptions(keyboardType = KeyboardType.Email))
                     TrazoField(password, { password = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_password)) }, visualTransformation = PasswordVisualTransformation())
+                    if (register) PasswordRules(password)
                     if (register) TrazoField(referralCode, { referralCode = it.take(20) }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.referral_code_field)) })
                     Spacer(Modifier.height(12.dp))
                     TrazoButton(
-                        enabled = !busy && email.isNotBlank() && password.isNotBlank() && (!register || name.isNotBlank()),
+                        enabled = !busy && email.isNotBlank() && password.isNotBlank() &&
+                            (!register || (name.trim().length >= 2 && isAcceptablePassword(password))),
                         modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
                         onClick = {
                             busy = true
@@ -148,12 +174,12 @@ fun LoginScreen(
                     }
                     TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
                         scope.launch {
-                            message = try { repo.resendVerification(email); str(R.string.login_resend_sent) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_resend_failed) }
+                            message = try { accountRequestText(context, repo.resendVerification(email).code(), R.string.login_resend_sent, R.string.login_resend_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_resend_failed) }
                         }
                     }) { Text(stringResource(R.string.login_resend)) }
                     TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
                         scope.launch {
-                            message = try { repo.forgotPassword(email); str(R.string.login_forgot_sent) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_forgot_failed) }
+                            message = try { accountRequestText(context, repo.forgotPassword(email).code(), R.string.login_forgot_sent, R.string.login_forgot_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_forgot_failed) }
                         }
                     }) { Text(stringResource(R.string.login_forgot)) }
                     if (googleClientId.isNotBlank()) {
@@ -175,7 +201,7 @@ fun LoginScreen(
                     TrazoButton(enabled = !busy && email.isNotBlank(), secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
                         busy = true
                         scope.launch {
-                            message = try { repo.resendVerification(email); str(R.string.login_resend_sent) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_resend_failed) } finally { busy = false }
+                            message = try { accountRequestText(context, repo.resendVerification(email).code(), R.string.login_resend_sent, R.string.login_resend_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_resend_failed) } finally { busy = false }
                         }
                     }) { Text(stringResource(R.string.login_resend_button)) }
                     if (email.isBlank()) Text(stringResource(R.string.login_resend_need_email), style = MaterialTheme.typography.bodySmall)

@@ -718,4 +718,9 @@
     <string name="export_button">Télécharger mes données</string>
     <string name="export_saved">Fichier enregistré.</string>
     <string name="export_save_failed">Impossible d\'enregistrer le fichier.</string>
+    <string name="login_password_rules">De 12 à 128 caractères, avec une majuscule, une minuscule et un chiffre.</string>
+    <string name="auth_err_credentials">E-mail ou mot de passe incorrect. Après plusieurs échecs, il faut attendre quelques minutes.</string>
+    <string name="auth_err_account">Vérifiez l’e-mail et saisissez un nom d’au moins 2 caractères.</string>
+    <string name="auth_err_too_many">Trop de tentatives. Attendez une minute et réessayez.</string>
+    <string name="auth_err_server">TRAZO n’est pas disponible pour le moment. Réessayez dans un instant.</string>
 </resources>

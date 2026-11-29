@@ -708,4 +708,9 @@
     <string name="export_button">データをダウンロード</string>
     <string name="export_saved">ファイルを保存しました。</string>
     <string name="export_save_failed">ファイルを保存できませんでした。</string>
+    <string name="login_password_rules">12～128文字で、大文字・小文字・数字をそれぞれ1文字以上含めてください。</string>
+    <string name="auth_err_credentials">メールアドレスまたはパスワードが違います。何度も失敗した場合は数分お待ちください。</string>
+    <string name="auth_err_account">メールアドレスを確認し、2文字以上の名前を入力してください。</string>
+    <string name="auth_err_too_many">試行回数が多すぎます。1分待ってからもう一度お試しください。</string>
+    <string name="auth_err_server">現在TRAZOを利用できません。しばらくしてからもう一度お試しください。</string>
 </resources>

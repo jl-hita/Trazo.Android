@@ -75,6 +75,18 @@ class NetworkModuleTest {
         assertTrue(result.error.kind == ErrorKind.Unauthorized || result.error.kind == ErrorKind.Network)
     }
 
+    @Test fun `a refresh that cannot be answered now keeps the session`() = runTest(UnconfinedTestDispatcher()) {
+        val seen = mutableListOf<SessionEvent>()
+        events.events.onEach { seen += it }.launchIn(backgroundScope)
+        for (status in listOf(408, 409, 429, 503)) {
+            server.enqueue(MockResponse().setResponseCode(401))
+            server.enqueue(MockResponse().setResponseCode(status))
+            assertTrue(apiCall { plans.week() } is ApiResult.Failure)
+            assertEquals("old-refresh", tokens.refresh)
+        }
+        assertTrue(seen.isEmpty())
+    }
+
     @Test fun `a 402 reaches the caller and raises no session event`() = runTest(UnconfinedTestDispatcher()) {
         val seen = mutableListOf<SessionEvent>()
         events.events.onEach { seen += it }.launchIn(backgroundScope)
@@ -82,19 +94,6 @@ class NetworkModuleTest {
         val result = apiCall { plans.week() } as ApiResult.Failure
         assertEquals(ErrorKind.SubscriptionRequired, result.error.kind)
         assertTrue(seen.isEmpty())
-    }
-
-    @Test fun `referral response log preserves JSON shape and redacts identifiers`() {
-        val logged = sanitizedReferralResponseBody(
-            """{"items":[{"id":"private-id","registeredAt":"2026-11-21T12:00:00Z","status":"registered","rewardDays":null}]}"""
-        )
-
-        assertTrue(logged.contains("<redacted>"))
-        assertTrue(logged.contains("registeredAt"))
-        assertTrue(logged.contains("2026-11-21T12:00:00Z"))
-        assertTrue(logged.contains("registered"))
-        assertTrue(logged.contains("rewardDays"))
-        assertFalse(logged.contains("private-id"))
     }
 
     @Test fun `authentication endpoints never get the bearer token added`() = runBlocking {

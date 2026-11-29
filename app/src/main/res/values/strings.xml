@@ -757,4 +757,9 @@
     <string name="export_button">Download my data</string>
     <string name="export_saved">File saved.</string>
     <string name="export_save_failed">The file could not be saved.</string>
+    <string name="login_password_rules">12 to 128 characters, with an uppercase letter, a lowercase letter and a number.</string>
+    <string name="auth_err_credentials">Wrong email or password. After several failed attempts you have to wait a few minutes.</string>
+    <string name="auth_err_account">Check the email and enter a name of at least 2 characters.</string>
+    <string name="auth_err_too_many">Too many attempts. Wait a minute and try again.</string>
+    <string name="auth_err_server">TRAZO is not available right now. Try again in a moment.</string>
 </resources>

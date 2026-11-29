@@ -718,4 +718,9 @@
     <string name="export_button">Baixar meus dados</string>
     <string name="export_saved">Arquivo salvo.</string>
     <string name="export_save_failed">Não foi possível salvar o arquivo.</string>
+    <string name="login_password_rules">De 12 a 128 caracteres, com uma letra maiúscula, uma minúscula e um número.</string>
+    <string name="auth_err_credentials">E-mail ou senha incorretos. Depois de várias tentativas sem sucesso, é preciso esperar alguns minutos.</string>
+    <string name="auth_err_account">Confira o e-mail e digite um nome com pelo menos 2 caracteres.</string>
+    <string name="auth_err_too_many">Muitas tentativas. Espere um minuto e tente de novo.</string>
+    <string name="auth_err_server">O TRAZO não está disponível agora. Tente novamente em instantes.</string>
 </resources>

@@ -713,4 +713,9 @@
     <string name="export_button">Преземи ги моите податоци</string>
     <string name="export_saved">Датотеката е зачувана.</string>
     <string name="export_save_failed">Датотеката не можеше да се зачува.</string>
+    <string name="login_password_rules">Од 12 до 128 знаци, со голема буква, мала буква и бројка.</string>
+    <string name="auth_err_credentials">Погрешна е-пошта или лозинка. По неколку неуспешни обиди треба да почекате неколку минути.</string>
+    <string name="auth_err_account">Проверете ја е-поштата и внесете име од најмалку 2 знака.</string>
+    <string name="auth_err_too_many">Премногу обиди. Почекајте една минута и обидете се повторно.</string>
+    <string name="auth_err_server">TRAZO моментално не е достапен. Обидете се повторно за кратко.</string>
 </resources>

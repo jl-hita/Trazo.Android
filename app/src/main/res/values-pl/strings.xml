@@ -723,4 +723,9 @@
     <string name="export_button">Pobierz moje dane</string>
     <string name="export_saved">Plik zapisany.</string>
     <string name="export_save_failed">Nie udało się zapisać pliku.</string>
+    <string name="login_password_rules">Od 12 do 128 znaków, z wielką literą, małą literą i cyfrą.</string>
+    <string name="auth_err_credentials">Błędny e-mail lub hasło. Po kilku nieudanych próbach trzeba odczekać kilka minut.</string>
+    <string name="auth_err_account">Sprawdź e-mail i wpisz imię mające co najmniej 2 znaki.</string>
+    <string name="auth_err_too_many">Zbyt wiele prób. Odczekaj minutę i spróbuj ponownie.</string>
+    <string name="auth_err_server">TRAZO jest teraz niedostępne. Spróbuj ponownie za chwilę.</string>
 </resources>

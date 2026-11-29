@@ -8,7 +8,7 @@ PLANNEN
 TRAIN
 • Leg sets, gewicht, herhalingen en RIR vast met snelle invoer, voorgestelde gewichten en een rusttimer.
 • Vervang een oefening door een alternatief dat past bij je materiaal en beperkingen, of voeg er ter plekke een toe.
-• Werkt offline: je trainingen worden op het apparaat bewaard en verzonden zodra je weer online bent.
+• Je trainingen worden op het apparaat bewaard en verzonden zodra je weer online bent.
 
 VOORTGANG
 • Persoonlijke records, geschat 1RM, sets per spier en je weekreeks.
@@ -18,6 +18,6 @@ AANPASSING (Premium)
 • Vertel TRAZO na elke training hoe het ging: het past gewichten, sets en deloads van de volgende aan en legt elke wijziging uit.
 
 PREMIUM
-Gratis proefperiode inbegrepen. Op elk moment opzegbaar via Google Play. Handmatige plannen maken en gebruiken is altijd gratis.
+Op elk moment opzegbaar via Google Play. Handmatige plannen maken en gebruiken is altijd gratis.
 
 De richtlijnen van TRAZO zijn algemeen en vervangen geen arts of gekwalificeerde coach.

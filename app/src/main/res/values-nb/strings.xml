@@ -713,4 +713,9 @@
     <string name="export_button">Last ned mine data</string>
     <string name="export_saved">Filen er lagret.</string>
     <string name="export_save_failed">Filen kunne ikke lagres.</string>
+    <string name="login_password_rules">12 til 128 tegn med en stor bokstav, en liten bokstav og et tall.</string>
+    <string name="auth_err_credentials">Feil e-post eller passord. Etter flere mislykkede forsøk må du vente noen minutter.</string>
+    <string name="auth_err_account">Sjekk e-posten og skriv et navn på minst 2 tegn.</string>
+    <string name="auth_err_too_many">For mange forsøk. Vent et minutt og prøv igjen.</string>
+    <string name="auth_err_server">TRAZO er ikke tilgjengelig akkurat nå. Prøv igjen om litt.</string>
 </resources>

@@ -8,7 +8,7 @@ PLANY
 TRENUJ
 • Zapisuj serie, ciężar, powtórzenia i RIR dzięki szybkiemu wprowadzaniu, sugerowanym ciężarom i timerowi przerw.
 • Zamień ćwiczenie na alternatywę pasującą do Twojego sprzętu i ograniczeń albo dodaj nowe w trakcie treningu.
-• Działa offline: treningi zapisują się na urządzeniu i są wysyłane, gdy wrócisz do sieci.
+• Treningi zapisują się na urządzeniu i są wysyłane, gdy wrócisz do sieci.
 
 POSTĘPY
 • Rekordy osobiste, szacowane 1RM, serie na mięsień i tygodniowa regularność.
@@ -18,6 +18,6 @@ DOSTOSOWANIE (Premium)
 • Po każdej sesji powiedz TRAZO, jak poszło: dostosuje ciężary, serie i odciążenia w kolejnych sesjach i wyjaśni każdą zmianę.
 
 PREMIUM
-Bezpłatny okres próbny w cenie. Anuluj w dowolnej chwili w Google Play. Tworzenie i używanie planów ręcznych jest zawsze bezpłatne.
+Anuluj w dowolnej chwili w Google Play. Tworzenie i używanie planów ręcznych jest zawsze bezpłatne.
 
 Wskazówki TRAZO mają charakter ogólny i nie zastępują lekarza ani wykwalifikowanego trenera.

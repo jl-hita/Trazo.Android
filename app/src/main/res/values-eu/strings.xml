@@ -713,4 +713,9 @@
     <string name="export_button">Deskargatu nire datuak</string>
     <string name="export_saved">Fitxategia gordeta.</string>
     <string name="export_save_failed">Ezin izan da fitxategia gorde.</string>
+    <string name="login_password_rules">12 eta 128 karaktere artean, letra larri bat, letra xehe bat eta zenbaki bat dituena.</string>
+    <string name="auth_err_credentials">Helbide elektronikoa edo pasahitza okerra da. Hainbat saiakera huts egin ondoren, minutu batzuk itxaron behar da.</string>
+    <string name="auth_err_account">Egiaztatu helbide elektronikoa eta idatzi gutxienez 2 karaktereko izena.</string>
+    <string name="auth_err_too_many">Saiakera gehiegi. Itxaron minutu bat eta saiatu berriro.</string>
+    <string name="auth_err_server">TRAZO ez dago erabilgarri une honetan. Saiatu berriro pixka bat barru.</string>
 </resources>

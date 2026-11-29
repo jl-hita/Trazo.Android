@@ -718,4 +718,9 @@
     <string name="export_button">Baixa les meves dades</string>
     <string name="export_saved">Fitxer desat.</string>
     <string name="export_save_failed">No s\'ha pogut desar el fitxer.</string>
+    <string name="login_password_rules">Entre 12 i 128 caràcters, amb una majúscula, una minúscula i un número.</string>
+    <string name="auth_err_credentials">Correu o contrasenya incorrectes. Després de diversos intents fallits cal esperar uns minuts.</string>
+    <string name="auth_err_account">Revisa el correu i escriu un nom d’almenys 2 caràcters.</string>
+    <string name="auth_err_too_many">Massa intents. Espera un minut i torna-ho a provar.</string>
+    <string name="auth_err_server">TRAZO no està disponible ara mateix. Torna-ho a provar d’aquí a un moment.</string>
 </resources>

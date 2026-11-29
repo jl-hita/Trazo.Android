@@ -8,7 +8,7 @@ OHJELMAT
 TREENAA
 • Kirjaa setit, paino, toistot ja RIR nopealla syötöllä, ehdotetuilla painoilla ja lepoajastimella.
 • Vaihda liike vaihtoehtoon, joka sopii välineisiisi ja rajoituksiisi, tai lisää liike lennosta.
-• Toimii ilman yhteyttä: treenit tallentuvat laitteelle ja lähetetään, kun olet taas verkossa.
+• Treenit tallentuvat laitteelle ja lähetetään, kun olet taas verkossa.
 
 EDISTYMINEN
 • Henkilökohtaiset ennätykset, arvioitu 1RM, setit lihasta kohti ja viikoittainen putkesi.
@@ -18,6 +18,6 @@ MUKAUTUS (Premium)
 • Kerro TRAZOlle jokaisen treenin jälkeen, miten meni: se säätää seuraavien treenien painot, setit ja kevennykset ja selittää jokaisen muutoksen.
 
 PREMIUM
-Ilmainen kokeilu sisältyy. Peruuta milloin tahansa Google Playssa. Manuaalisten ohjelmien luominen ja käyttö on aina ilmaista.
+Peruuta milloin tahansa Google Playssa. Manuaalisten ohjelmien luominen ja käyttö on aina ilmaista.
 
 TRAZOn ohjeet ovat yleisiä eivätkä korvaa lääkäriä tai pätevää valmentajaa.
