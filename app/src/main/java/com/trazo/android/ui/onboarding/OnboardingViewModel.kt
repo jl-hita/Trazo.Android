@@ -51,8 +51,6 @@ data class OnboardingState(
     val error: ApiError? = null,
     /** The plan is created and the research consent is being asked before leaving. */
     val researchQuestion: Boolean = false,
-    val researchSaving: Boolean = false,
-    val researchError: ApiError? = null,
     /** Starting a ready-made program: what it fixes is not asked, and its sheet is shown. */
     val program: ProgramSheetView? = null
 ) {
@@ -168,23 +166,15 @@ class OnboardingViewModel(
         }
     }
 
-    fun acceptResearch() {
-        val prompt = research ?: return
-        if (!_state.value.researchQuestion || _state.value.researchSaving) return
-        _state.update { it.copy(researchSaving = true, researchError = null) }
-        val failed = { error: ApiError -> _state.update { it.copy(researchSaving = false, researchError = error) } }
-        viewModelScope.launchGuarded(R.string.feature_onboarding, onFailure = { failed(ApiError(ErrorKind.Unknown)) }) {
-            when (val result = prompt.accept()) {
-                is ApiResult.Success -> _state.update { it.copy(researchSaving = false, researchQuestion = false, created = true) }
-                is ApiResult.Failure -> failed(result.error)
-            }
-        }
-    }
+    fun acceptResearch() = answerResearch { it.accept() }
 
-    fun declineResearch() {
-        if (!_state.value.researchQuestion || _state.value.researchSaving) return
-        research?.decline()
-        _state.update { it.copy(researchQuestion = false, researchError = null, created = true) }
+    fun declineResearch() = answerResearch { it.decline() }
+
+    private fun answerResearch(answer: (com.trazo.android.data.repo.ResearchPrompt) -> Unit) {
+        val prompt = research ?: return
+        if (!_state.value.researchQuestion) return
+        answer(prompt)
+        _state.update { it.copy(researchQuestion = false, created = true) }
     }
 
     companion object {

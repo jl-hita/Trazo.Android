@@ -45,6 +45,36 @@ class WorkManagerSyncScheduler(context: Context) : SyncScheduler {
     }
 }
 
+/** Asks the system to deliver a research consent that could not be sent, as soon as there is a connection. */
+class WorkManagerResearchScheduler(context: Context) : SyncScheduler {
+    private val workManager by lazy { WorkManager.getInstance(context.applicationContext) }
+
+    override fun schedule() {
+        val request = OneTimeWorkRequestBuilder<ResearchConsentSyncWorker>()
+            .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
+            .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 30L, TimeUnit.SECONDS)
+            .build()
+        // APPEND_OR_REPLACE: a run that is just ending may have missed this one.
+        workManager.enqueueUniqueWork(UNIQUE_NAME, ExistingWorkPolicy.APPEND_OR_REPLACE, request)
+    }
+
+    override fun cancel() { workManager.cancelUniqueWork(UNIQUE_NAME) }
+
+    private companion object { const val UNIQUE_NAME = "research-consent-sync" }
+}
+
+class ResearchConsentSyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
+    override suspend fun doWork(): Result = try {
+        if ((applicationContext as TrazoApp).container.researchPrompt.sync()) Result.success() else Result.retry()
+    } catch (e: kotlinx.coroutines.CancellationException) {
+        throw e
+    } catch (e: Exception) {
+        Diagnostics.report(e)
+        // It stays pending; try again a few times, then wait for the next start.
+        if (runAttemptCount < 5) Result.retry() else Result.failure()
+    }
+}
+
 /** Delivers the queued workout logs. Retries while some are still waiting, so a log is never left behind. */
 class PendingLogSyncWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {

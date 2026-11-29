@@ -5,6 +5,7 @@ import com.trazo.android.data.net.ApiResult
 import com.trazo.android.data.net.ErrorKind
 import com.trazo.android.data.repo.ResearchPrompt
 import com.trazo.android.data.repo.ResearchPromptStore
+import com.trazo.android.data.sync.SyncScheduler
 import com.trazo.android.testing.*
 import com.trazo.android.ui.onboarding.OnboardingViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -19,7 +20,10 @@ class ResearchPromptTest : ViewModelTestBase() {
     private class Store(var value: Boolean = false) : ResearchPromptStore {
         override fun asked() = value
         override fun markAsked() { value = true }
-        override fun clear() { value = false }
+        var waiting = false
+        override fun pending() = waiting
+        override fun setPending(value: Boolean) { waiting = value }
+        override fun clear() { value = false; waiting = false }
     }
 
     private val store = Store()
@@ -27,7 +31,13 @@ class ResearchPromptTest : ViewModelTestBase() {
     private var consented = false
     private val saved = mutableListOf<Boolean>()
     private var saveResult: ApiResult<Unit> = ApiResult.Success(Unit)
-    private val prompt = ResearchPrompt({ free }, { ApiResult.Success(consented) }, { saved += it; saveResult }, store)
+    private var scheduled = 0
+    private val scheduler = object : SyncScheduler {
+        override fun schedule() { scheduled++ }
+        override fun cancel() = Unit
+    }
+    private val prompt = ResearchPrompt({ free }, { ApiResult.Success(consented) }, { saved += it; saveResult }, store, scheduler)
+    private val offline = ApiResult.Failure(ApiError(ErrorKind.Network))
 
     private fun createdPlan(): OnboardingViewModel {
         val viewModel = OnboardingViewModel(plansRepo(FakePlansApi()), research = prompt)
@@ -47,11 +57,12 @@ class ResearchPromptTest : ViewModelTestBase() {
         assertTrue(saved.isEmpty())
 
         viewModel.acceptResearch()
-        advanceUntilIdle()
 
-        assertEquals(listOf(true), saved)
         assertTrue(viewModel.state.value.created)
-        assertTrue(store.value)
+        assertEquals(1, scheduled)
+        assertTrue(prompt.sync())
+        assertEquals(listOf(true), saved)
+        assertFalse(store.waiting)
     }
 
     @Test fun `a no is not sent and is not asked again`() = runTest(dispatcher) {
@@ -63,15 +74,29 @@ class ResearchPromptTest : ViewModelTestBase() {
         assertFalse(prompt.shouldAsk())
     }
 
-    @Test fun `a yes the server did not get keeps the question open`() = runTest(dispatcher) {
-        saveResult = ApiResult.Failure(ApiError(ErrorKind.Network))
-        val viewModel = createdPlan()
-        viewModel.acceptResearch()
-        advanceUntilIdle()
+    @Test fun `a yes the server did not get is kept and sent later`() = runTest(dispatcher) {
+        saveResult = offline
+        createdPlan().acceptResearch()
 
-        assertTrue(viewModel.state.value.researchQuestion)
-        assertNotNull(viewModel.state.value.researchError)
-        assertFalse(store.value)
+        assertFalse(prompt.sync())
+        assertTrue(store.waiting)
+        assertEquals(ApiResult.Success(true), prompt.read())
+        prompt.resume()
+        assertEquals(2, scheduled)
+
+        saveResult = ApiResult.Success(Unit)
+        assertTrue(prompt.sync())
+        assertFalse(store.waiting)
+    }
+
+    @Test fun `switching it off drops a yes still to be sent, even offline`() = runTest(dispatcher) {
+        saveResult = offline
+        prompt.accept()
+        prompt.change(false)
+        saved.clear()
+
+        assertTrue(prompt.sync())
+        assertTrue(saved.isEmpty())
     }
 
     @Test fun `nobody who pays or already consented is asked`() = runTest(dispatcher) {

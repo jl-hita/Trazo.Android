@@ -123,7 +123,8 @@ class AppContainer(context: Context) {
                 val status = (subscription.status() as? com.trazo.android.data.net.ApiResult.Success)?.value
                 status != null && (!status.enforced || status.source == "promo")
             },
-            consent = researchConsent::read, save = researchConsent::set, store = researchPromptStore
+            consent = researchConsent::read, save = researchConsent::set, store = researchPromptStore,
+            retry = com.trazo.android.data.sync.WorkManagerResearchScheduler(appContext)
         )
     }
     val healthConsent: com.trazo.android.data.repo.HealthConsentRepository = com.trazo.android.data.repo.HealthConsentRepository(
@@ -222,6 +223,7 @@ class TrazoApp : Application() {
         val startup = CoroutineScope(SupervisorJob() + Dispatchers.IO)
         startup.launchGuarded { container.errorReporter.flush() }
         startup.launchGuarded { container.plans.resumePendingSync() }
+        startup.launchGuarded(R.string.feature_account) { container.researchPrompt.resume() }
         startup.launchGuarded { container.readInstallReferrer() }
         // Firebase has to be running before a message or a token refresh wakes the app's service.
         startup.launchGuarded(R.string.feature_push) { container.push.startFromCache() }
