@@ -136,8 +136,16 @@
     <string name="workout_title">Træningspas</string>
     <string name="workout_set">Sæt %1$d</string>
     <string name="workout_weight">Vægt (kg)</string>
-    <string name="workout_reps">Reps</string>
+    <string name="workout_reps">Gentagelser</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Hvad er RIR?</string>
+    <string name="rir_help_text">RIR (gentagelser i reserve) viser, hvor mange gentagelser mere du kunne have lavet efter et sæt med god teknik.</string>
+    <string name="rir_help_meaning">Betydning</string>
+    <string name="rir_help_0">Du kunne ikke have lavet en eneste gentagelse mere</string>
+    <string name="rir_help_1">Du kunne have lavet én gentagelse mere</string>
+    <string name="rir_help_2">Du kunne have lavet to gentagelser mere</string>
+    <string name="rir_help_3">Du kunne have lavet tre gentagelser mere</string>
+    <string name="rir_help_note">Det er et skøn. Du behøver ikke ramme helt præcist.</string>
     <string name="workout_set_done">Sæt %1$d færdigt</string>
     <string name="workout_mark_set">Markér sæt %1$d som færdigt</string>
     <string name="workout_need_reps">Angiv gentagelserne for at markere sættet.</string>

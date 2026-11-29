@@ -129,8 +129,16 @@
     <string name="workout_title">Träningspass</string>
     <string name="workout_set">Set %1$d</string>
     <string name="workout_weight">Vikt (kg)</string>
-    <string name="workout_reps">Reps</string>
+    <string name="workout_reps">Repetitioner</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Vad är RIR?</string>
+    <string name="rir_help_text">RIR (repetitioner i reserv) visar hur många repetitioner till du hade klarat i slutet av ett set med god teknik.</string>
+    <string name="rir_help_meaning">Betydelse</string>
+    <string name="rir_help_0">Du hade inte klarat en enda repetition till</string>
+    <string name="rir_help_1">Du hade klarat en repetition till</string>
+    <string name="rir_help_2">Du hade klarat två repetitioner till</string>
+    <string name="rir_help_3">Du hade klarat tre repetitioner till</string>
+    <string name="rir_help_note">Det är en uppskattning. Du behöver inte träffa helt exakt.</string>
     <string name="workout_set_done">Set %1$d klart</string>
     <string name="workout_mark_set">Markera set %1$d som klart</string>
     <string name="workout_need_reps">Ange antal reps för att markera setet.</string>

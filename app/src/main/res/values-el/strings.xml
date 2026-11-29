@@ -136,8 +136,16 @@
     <string name="workout_title">Προπόνηση</string>
     <string name="workout_set">Σετ %1$d</string>
     <string name="workout_weight">Βάρος (kg)</string>
-    <string name="workout_reps">Επαν</string>
+    <string name="workout_reps">Επαναλήψεις</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Τι είναι το RIR;</string>
+    <string name="rir_help_text">Το RIR (επαναλήψεις σε εφεδρεία) δείχνει πόσες ακόμη επαναλήψεις θα μπορούσες να κάνεις στο τέλος ενός σετ διατηρώντας καλή τεχνική.</string>
+    <string name="rir_help_meaning">Σημασία</string>
+    <string name="rir_help_0">Δεν θα μπορούσες να κάνεις άλλη επανάληψη</string>
+    <string name="rir_help_1">Θα μπορούσες να κάνεις μία ακόμη επανάληψη</string>
+    <string name="rir_help_2">Θα μπορούσες να κάνεις δύο ακόμη επαναλήψεις</string>
+    <string name="rir_help_3">Θα μπορούσες να κάνεις τρεις ακόμη επαναλήψεις</string>
+    <string name="rir_help_note">Είναι μια εκτίμηση. Δεν χρειάζεται να είναι απόλυτα ακριβής.</string>
     <string name="workout_set_done">Το σετ %1$d ολοκληρώθηκε</string>
     <string name="workout_mark_set">Σήμανση του σετ %1$d ως ολοκληρωμένου</string>
     <string name="workout_need_reps">Γράψε τις επαναλήψεις για να σημάνεις το σετ.</string>

@@ -138,6 +138,14 @@
     <string name="workout_weight">중량(kg)</string>
     <string name="workout_reps">횟수</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">RIR이란?</string>
+    <string name="rir_help_text">RIR(남은 반복 횟수)은 세트를 마쳤을 때 올바른 자세를 유지하며 몇 번 더 할 수 있었는지를 나타냅니다.</string>
+    <string name="rir_help_meaning">의미</string>
+    <string name="rir_help_0">한 번도 더 할 수 없었음</string>
+    <string name="rir_help_1">한 번 더 할 수 있었음</string>
+    <string name="rir_help_2">두 번 더 할 수 있었음</string>
+    <string name="rir_help_3">세 번 더 할 수 있었음</string>
+    <string name="rir_help_note">어디까지나 추정치입니다. 아주 정확할 필요는 없습니다.</string>
     <string name="workout_set_done">%1$d세트 완료</string>
     <string name="workout_mark_set">%1$d세트를 완료로 표시</string>
     <string name="workout_need_reps">세트를 표시하려면 횟수를 입력하세요.</string>

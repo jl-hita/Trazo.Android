@@ -136,8 +136,16 @@
     <string name="workout_title">Tréning</string>
     <string name="workout_set">Séria %1$d</string>
     <string name="workout_weight">Váha (kg)</string>
-    <string name="workout_reps">Opak</string>
+    <string name="workout_reps">Opakovania</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Čo je RIR?</string>
+    <string name="rir_help_text">RIR (opakovania v rezerve) udáva, koľko ďalších opakovaní by si na konci série ešte zvládol so správnou technikou.</string>
+    <string name="rir_help_meaning">Význam</string>
+    <string name="rir_help_0">Žiadne ďalšie opakovanie by si nezvládol</string>
+    <string name="rir_help_1">Zvládol by si ešte jedno opakovanie</string>
+    <string name="rir_help_2">Zvládol by si ešte dve opakovania</string>
+    <string name="rir_help_3">Zvládol by si ešte tri opakovania</string>
+    <string name="rir_help_note">Je to odhad. Nemusíš sa trafiť úplne presne.</string>
     <string name="workout_set_done">Séria %1$d hotová</string>
     <string name="workout_mark_set">Označiť sériu %1$d ako hotovú</string>
     <string name="workout_need_reps">Zadaj opakovania, aby si sériu označil(a).</string>

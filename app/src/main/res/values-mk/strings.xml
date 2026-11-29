@@ -136,8 +136,16 @@
     <string name="workout_title">Тренинг</string>
     <string name="workout_set">Серија %1$d</string>
     <string name="workout_weight">Тег (kg)</string>
-    <string name="workout_reps">Повт</string>
+    <string name="workout_reps">Повторувања</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Што е RIR?</string>
+    <string name="rir_help_text">RIR (повторувања во резерва) покажува колку повторувања повеќе можеше да направиш на крајот од серијата со добра техника.</string>
+    <string name="rir_help_meaning">Значење</string>
+    <string name="rir_help_0">Не можеше да направиш ниту едно повторување повеќе</string>
+    <string name="rir_help_1">Можеше да направиш уште едно повторување</string>
+    <string name="rir_help_2">Можеше да направиш уште две повторувања</string>
+    <string name="rir_help_3">Можеше да направиш уште три повторувања</string>
+    <string name="rir_help_note">Тоа е проценка. Не мора да биде сосема прецизна.</string>
     <string name="workout_set_done">Серија %1$d готова</string>
     <string name="workout_mark_set">Означи ја серијата %1$d како готова</string>
     <string name="workout_need_reps">Внеси ги повторувањата за да ја означиш серијата.</string>
