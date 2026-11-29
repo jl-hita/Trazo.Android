@@ -3,14 +3,7 @@ name: Android Release
 on:
   push:
     branches: [main]
-  # Testers only get a build when someone asks for it here; a push stays on the internal track.
   workflow_dispatch:
-    inputs:
-      track:
-        description: "Google Play track"
-        type: choice
-        options: [internal, alpha]
-        default: internal
 
 permissions:
   actions: read
@@ -205,18 +198,17 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
-      - name: Publish to Google Play
+      - name: Publish to Google Play closed testing
         if: steps.secrets.outputs.ready == 'true'
         shell: bash
         env:
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-          # "alpha" is the closed test.
-          PLAY_STORE_TRACK: ${{ inputs.track || 'internal' }}
+          PLAY_STORE_TRACK: ${{ vars.PLAY_STORE_TRACK }}
         run: |
           set -euo pipefail
           printf '%s' "$GOOGLE_PLAY_SERVICE_ACCOUNT_JSON" > "$RUNNER_TEMP/google-play-service-account.json"
           chmod 600 "$RUNNER_TEMP/google-play-service-account.json"
-          TRACK="$PLAY_STORE_TRACK"
+          TRACK="${PLAY_STORE_TRACK:-alpha}"
           # Install Fastlane into an isolated runner-local gem home and add its bin directory to PATH.
           export GEM_HOME="$RUNNER_TEMP/fastlane-gems"
           gem install fastlane --no-document --install-dir "$GEM_HOME" --bindir "$GEM_HOME/bin"
