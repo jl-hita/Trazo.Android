@@ -11,7 +11,7 @@
     <string name="accept">موافق</string>
     <string name="close">إغلاق</string>
     <string name="continue_label">متابعة</string>
-    <string name="offline_copy">لا يوجد اتصال: يتم عرض آخر نسخة محفوظة. تُحذف تلقائيًا بعد بضع ساعات.</string>
+    <string name="offline_copy">لا يوجد اتصال: يتم عرض آخر نسخة محفوظة.</string>
     <!-- Errors -->
     <string name="err_network">تعذّر الاتصال بـ TRAZO. تحقق من اتصالك وحاول مرة أخرى.</string>
     <string name="err_server">TRAZO غير متاح حاليًا. حاول مرة أخرى بعد دقائق قليلة.</string>

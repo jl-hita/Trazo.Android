@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Sluiten</string>
     <string name="continue_label">Doorgaan</string>
-    <string name="offline_copy">Offline: de laatst opgeslagen kopie wordt getoond. Die wordt na enkele uren vanzelf gewist.</string>
+    <string name="offline_copy">Offline: de laatst opgeslagen kopie wordt getoond.</string>
     <!-- Errors -->
     <string name="err_network">Geen verbinding met TRAZO. Controleer je verbinding en probeer het opnieuw.</string>
     <string name="err_server">TRAZO is op dit moment niet beschikbaar. Probeer het over een paar minuten opnieuw.</string>

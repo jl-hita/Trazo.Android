@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Fechar</string>
     <string name="continue_label">Continuar</string>
-    <string name="offline_copy">Sem conexão: mostrando a última cópia salva. Ela se apaga sozinha depois de algumas horas.</string>
+    <string name="offline_copy">Sem conexão: mostrando a última cópia salva.</string>
     <!-- Errors -->
     <string name="err_network">Não foi possível conectar ao TRAZO. Verifique sua conexão e tente de novo.</string>
     <string name="err_server">O TRAZO não está disponível no momento. Tente de novo em alguns minutos.</string>

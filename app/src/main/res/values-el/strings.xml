@@ -11,7 +11,7 @@
     <string name="accept">ΟΚ</string>
     <string name="close">Κλείσιμο</string>
     <string name="continue_label">Συνέχεια</string>
-    <string name="offline_copy">Εκτός σύνδεσης: εμφανίζεται το τελευταίο αποθηκευμένο αντίγραφο. Διαγράφεται μόνο του μετά από λίγες ώρες.</string>
+    <string name="offline_copy">Εκτός σύνδεσης: εμφανίζεται το τελευταίο αποθηκευμένο αντίγραφο.</string>
     <!-- Errors -->
     <string name="err_network">Δεν υπάρχει σύνδεση με το TRAZO. Έλεγξε τη σύνδεσή σου και δοκίμασε ξανά.</string>
     <string name="err_server">Το TRAZO δεν είναι διαθέσιμο αυτή τη στιγμή. Δοκίμασε ξανά σε λίγα λεπτά.</string>

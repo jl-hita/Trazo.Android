@@ -11,7 +11,7 @@
     <string name="accept">Ados</string>
     <string name="close">Itxi</string>
     <string name="continue_label">Jarraitu</string>
-    <string name="offline_copy">Konexiorik gabe: gordetako azken kopia erakusten da. Ordu batzuk igarotakoan bere kabuz ezabatzen da.</string>
+    <string name="offline_copy">Konexiorik gabe: gordetako azken kopia erakusten da.</string>
     <!-- Errors -->
     <string name="err_network">Ezin da TRAZOrekin konektatu. Egiaztatu zure konexioa eta saiatu berriro.</string>
     <string name="err_server">TRAZO ez dago erabilgarri une honetan. Saiatu berriro minutu batzuk barru.</string>

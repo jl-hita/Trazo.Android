@@ -78,7 +78,10 @@ fun WorkoutScreen(
 
     Column(Modifier.fillMaxSize().imePadding()) {
         TrazoTopBar(state.session?.title ?: stringResource(R.string.workout_title), onBack = { confirmLeave = true })
-        if (state.session == null) { EmptyBox(stringResource(R.string.err_not_found)); return@Column }
+        if (state.session == null) {
+            if (state.restoring) com.trazo.android.ui.common.LoadingBox() else EmptyBox(stringResource(R.string.err_not_found))
+            return@Column
+        }
         Text(
             stringResource(R.string.workout_progress, state.doneSets, state.allSets),
             color = TrazoPalette.TextSecondary, modifier = Modifier.padding(horizontal = 16.dp)

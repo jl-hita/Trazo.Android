@@ -11,7 +11,7 @@
     <string name="accept">确定</string>
     <string name="close">关闭</string>
     <string name="continue_label">继续</string>
-    <string name="offline_copy">离线：显示的是最近保存的副本。几个小时后会自动清除。</string>
+    <string name="offline_copy">离线：显示的是最近保存的副本。</string>
     <!-- Errors -->
     <string name="err_network">无法连接到 TRAZO。请检查网络后重试。</string>
     <string name="err_server">TRAZO 目前不可用。请几分钟后再试。</string>

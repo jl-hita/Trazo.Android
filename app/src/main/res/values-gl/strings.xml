@@ -11,7 +11,7 @@
     <string name="accept">Aceptar</string>
     <string name="close">Pechar</string>
     <string name="continue_label">Continuar</string>
-    <string name="offline_copy">Sen conexión: móstrase a última copia gardada. Bórrase soa ao cabo dunhas horas.</string>
+    <string name="offline_copy">Sen conexión: móstrase a última copia gardada.</string>
     <!-- Errors -->
     <string name="err_network">Non hai conexión con TRAZO. Comproba a túa conexión e téntao de novo.</string>
     <string name="err_server">TRAZO non está dispoñible agora mesmo. Téntao de novo dentro duns minutos.</string>

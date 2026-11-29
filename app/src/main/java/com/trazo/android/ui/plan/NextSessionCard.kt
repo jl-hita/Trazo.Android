@@ -60,7 +60,9 @@ fun formatAvailableAt(iso: String): String = runCatching {
 fun NextSessionCard(
     next: NextSessionView, openable: (String) -> Boolean, onOpenSession: (String) -> Unit,
     rescheduling: Boolean = false, onReschedule: () -> Unit = {},
-    skipping: Boolean = false, onSkip: (String, String) -> Unit = { _, _ -> }, onRebuild: () -> Unit = {}
+    skipping: Boolean = false, onSkip: (String, String) -> Unit = { _, _ -> }, onRebuild: () -> Unit = {},
+    /** The card comes from the copy on the phone: nothing that needs the server is offered. */
+    offline: Boolean = false
 ) {
     var skipDialog by rememberSaveable { mutableStateOf(false) }
     var rebuildDialog by rememberSaveable { mutableStateOf(false) }
@@ -124,7 +126,7 @@ fun NextSessionCard(
             Text(stringResource(R.string.next_view))
         }
         // Omitting is always the user's decision: the session is not done, not counted as training and the plan goes on with the next one.
-        if (adjustment?.canSkip != false) TrazoLink(onClick = { skipDialog = true }, modifier = Modifier.heightIn(min = MinTouch)) {
+        if (!offline && adjustment?.canSkip != false) TrazoLink(onClick = { skipDialog = true }, modifier = Modifier.heightIn(min = MinTouch)) {
             Text(stringResource(if (skipping) R.string.next_skip_busy else R.string.next_skip_action))
         }
     }

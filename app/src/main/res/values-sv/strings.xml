@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Stäng</string>
     <string name="continue_label">Fortsätt</string>
-    <string name="offline_copy">Offline: den senast sparade kopian visas. Den rensas av sig själv efter några timmar.</string>
+    <string name="offline_copy">Offline: den senast sparade kopian visas.</string>
     <!-- Errors -->
     <string name="err_network">Det går inte att nå TRAZO. Kontrollera anslutningen och försök igen.</string>
     <string name="err_server">TRAZO är inte tillgängligt just nu. Försök igen om några minuter.</string>

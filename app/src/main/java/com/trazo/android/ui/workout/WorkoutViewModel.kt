@@ -63,6 +63,8 @@ sealed interface FinishState {
 
 data class WorkoutState(
     val session: SessionView? = null,
+    /** The session is being read from what the phone holds. */
+    val restoring: Boolean = false,
     val entries: List<ExerciseEntry> = emptyList(),
     val rest: RestTimer? = null,
     val alternatives: AlternativesState? = null,
@@ -120,12 +122,23 @@ class WorkoutViewModel(
 
     init {
         val session = plans.session(sessionId)
-        if (session != null) {
-            val draft = drafts.load(sessionId)
-            _state.value = WorkoutState(
-                session, buildEntries(session, draft?.sets.orEmpty()),
-                muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty()
-            )
+        if (session != null) open(session) else restore(io)
+    }
+
+    private fun open(session: SessionView) {
+        val draft = drafts.load(sessionId)
+        _state.value = WorkoutState(
+            session, entries = buildEntries(session, draft?.sets.orEmpty()),
+            muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty()
+        )
+    }
+
+    /** The app was closed in the middle of the workout, perhaps without a connection: the cached week or the draft has it. */
+    private fun restore(io: CoroutineDispatcher) {
+        _state.value = WorkoutState(restoring = true)
+        viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { it.copy(restoring = false) } }) {
+            val found = plans.recall(sessionId) ?: withContext(io) { drafts.load(sessionId)?.session }
+            if (found != null) open(found) else _state.update { it.copy(restoring = false) }
         }
     }
 
@@ -359,7 +372,7 @@ class WorkoutViewModel(
             }
         }
         // Not tied to viewModelScope: leaving the screen right after typing must still persist the last edit.
-        CoroutineScope(draftWriter).launchGuarded(R.string.feature_workout) { drafts.save(sessionId, sets, state.muscles, state.discomfort) }
+        CoroutineScope(draftWriter).launchGuarded(R.string.feature_workout) { drafts.save(sessionId, sets, state.muscles, state.discomfort, state.session) }
     }
 
     override fun onCleared() { timer?.cancel(); alarms.cancel() }

@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Sulje</string>
     <string name="continue_label">Jatka</string>
-    <string name="offline_copy">Ei yhteyttä: näytetään viimeksi tallennettu kopio. Se poistuu itsestään muutaman tunnin kuluttua.</string>
+    <string name="offline_copy">Ei yhteyttä: näytetään viimeksi tallennettu kopio.</string>
     <!-- Errors -->
     <string name="err_network">TRAZOon ei saada yhteyttä. Tarkista yhteytesi ja yritä uudelleen.</string>
     <string name="err_server">TRAZO ei ole juuri nyt käytettävissä. Yritä uudelleen muutaman minuutin kuluttua.</string>

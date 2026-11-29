@@ -11,7 +11,7 @@
     <string name="accept">Во ред</string>
     <string name="close">Затвори</string>
     <string name="continue_label">Продолжи</string>
-    <string name="offline_copy">Без врска: се прикажува последната зачувана копија. Се брише сама по неколку часа.</string>
+    <string name="offline_copy">Без врска: се прикажува последната зачувана копија.</string>
     <!-- Errors -->
     <string name="err_network">Нема врска со TRAZO. Провери ја врската и обиди се повторно.</string>
     <string name="err_server">TRAZO моментално не е достапен. Обиди се повторно за неколку минути.</string>

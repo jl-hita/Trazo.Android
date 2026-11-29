@@ -11,7 +11,7 @@
     <string name="accept">D\'acord</string>
     <string name="close">Tanca</string>
     <string name="continue_label">Continua</string>
-    <string name="offline_copy">Sense connexió: es mostra l\'última còpia desada. S\'esborra sola al cap d\'unes hores.</string>
+    <string name="offline_copy">Sense connexió: es mostra l\'última còpia desada.</string>
     <!-- Errors -->
     <string name="err_network">No hi ha connexió amb TRAZO. Comprova la connexió i torna-ho a provar.</string>
     <string name="err_server">TRAZO no està disponible ara mateix. Torna-ho a provar d\'aquí a uns minuts.</string>

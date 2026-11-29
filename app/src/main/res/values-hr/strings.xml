@@ -11,7 +11,7 @@
     <string name="accept">U redu</string>
     <string name="close">Zatvori</string>
     <string name="continue_label">Nastavi</string>
-    <string name="offline_copy">Izvan mreže: prikazuje se zadnja spremljena kopija. Briše se sama nakon nekoliko sati.</string>
+    <string name="offline_copy">Izvan mreže: prikazuje se zadnja spremljena kopija.</string>
     <!-- Errors -->
     <string name="err_network">Nema veze s TRAZO-om. Provjeri vezu i pokušaj ponovno.</string>
     <string name="err_server">TRAZO trenutačno nije dostupan. Pokušaj ponovno za nekoliko minuta.</string>

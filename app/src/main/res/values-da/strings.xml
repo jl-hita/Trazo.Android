@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Luk</string>
     <string name="continue_label">Fortsæt</string>
-    <string name="offline_copy">Offline: den senest gemte kopi vises. Den slettes af sig selv efter nogle timer.</string>
+    <string name="offline_copy">Offline: den senest gemte kopi vises.</string>
     <!-- Errors -->
     <string name="err_network">Der er ingen forbindelse til TRAZO. Tjek din forbindelse og prøv igen.</string>
     <string name="err_server">TRAZO er ikke tilgængelig lige nu. Prøv igen om nogle minutter.</string>

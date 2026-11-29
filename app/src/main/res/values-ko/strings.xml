@@ -11,7 +11,7 @@
     <string name="accept">확인</string>
     <string name="close">닫기</string>
     <string name="continue_label">계속</string>
-    <string name="offline_copy">오프라인: 마지막으로 저장된 사본을 표시하고 있습니다. 몇 시간 후 자동으로 삭제됩니다.</string>
+    <string name="offline_copy">오프라인: 마지막으로 저장된 사본을 표시하고 있습니다.</string>
     <!-- Errors -->
     <string name="err_network">TRAZO에 연결할 수 없습니다. 연결을 확인하고 다시 시도하세요.</string>
     <string name="err_server">TRAZO를 지금 사용할 수 없습니다. 몇 분 후에 다시 시도하세요.</string>

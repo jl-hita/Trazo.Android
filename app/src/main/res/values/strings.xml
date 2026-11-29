@@ -13,7 +13,7 @@
     <string name="accept">OK</string>
     <string name="close">Close</string>
     <string name="continue_label">Continue</string>
-    <string name="offline_copy">Offline: showing the last saved copy. It clears itself after a few hours.</string>
+    <string name="offline_copy">Offline: showing the last saved copy.</string>
 
     <!-- Errors -->
     <string name="err_network">Can\'t reach TRAZO. Check your connection and try again.</string>

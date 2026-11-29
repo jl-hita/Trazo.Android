@@ -12,7 +12,7 @@
     <string name="accept">Aceptar</string>
     <string name="close">Cerrar</string>
     <string name="continue_label">Continuar</string>
-    <string name="offline_copy">Sin conexión: se muestra la última copia guardada. Se borra sola al cabo de unas horas.</string>
+    <string name="offline_copy">Sin conexión: se muestra la última copia guardada.</string>
 
     <!-- Errors -->
     <string name="err_network">No hay conexión con TRAZO. Comprueba tu conexión e inténtalo de nuevo.</string>

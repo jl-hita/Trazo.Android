@@ -11,7 +11,7 @@
     <string name="accept">OK</string>
     <string name="close">Zamknij</string>
     <string name="continue_label">Dalej</string>
-    <string name="offline_copy">Tryb offline: wyświetlana jest ostatnia zapisana kopia. Usuwa się sama po kilku godzinach.</string>
+    <string name="offline_copy">Tryb offline: wyświetlana jest ostatnia zapisana kopia.</string>
     <!-- Errors -->
     <string name="err_network">Nie można połączyć się z TRAZO. Sprawdź połączenie i spróbuj ponownie.</string>
     <string name="err_server">TRAZO jest teraz niedostępne. Spróbuj ponownie za kilka minut.</string>
