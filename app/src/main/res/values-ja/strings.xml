@@ -476,7 +476,7 @@
     <string name="manual_edit_note">変更は今日から適用されます。すでに記録した内容と過去の日はそのままです。TRAZOが今後のトレーニング向けに調整した重量はリセットされます。</string>
     <string name="manual_save">変更を保存</string>
     <string name="manual_saving">保存中…</string>
-    <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。不快感は自動化されることはありません。確認できるよう印を付けてお知らせします。</string>
+    <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。違和感を記録しても、種目は変わりません。</string>
     <string name="mq_recovery">%1$s：前回から回復していましたか？</string>
     <string name="mq_fresh">十分に</string>
     <string name="mq_ready">ぎりぎり</string>
@@ -641,6 +641,8 @@
     <string name="health_withdraw_confirm">撤回して削除</string>
     <string name="research_title">TRAZOの改善に協力する（任意）</string>
     <string name="research_text">オンにすると、TRAZOはあなたのトレーニングデータ（プラン、セット、重量、回数、記録した運動強度、痛み、違和感、および回答した場合はプランをアーカイブする理由。氏名、メールアドレス、メモは含みません）を使い、エンジンのバージョンを比較してプランの改善方法を調べます。データは各分析の外では誰も特定できないキーに置き換えられ、結果はまとめて確認します。販売や提供はしません。アカウントを削除した場合、保持される筋肉ごとの匿名の数値はまとめて集計されることがあります。いつでもオフにでき、以後の分析には含まれません。それまでに回答したアーカイブの理由は削除されます。利用できる機能は何も変わりません。</string>
+    <string name="research_accept">はい、共有する</string>
+    <string name="research_prompt">トレーニングデータは、TRAZOのプラン生成機能を改善するためだけに使われます。\n\n使うのは、すでに記録している内容（プラン、セット、重量、回数、努力度、痛みや違和感）です。名前、メールアドレス、メモは使いません。ほかのデータは保存しません。ただし、プランをアーカイブする理由を入力した場合は保存します。\n\n販売や第三者への提供はしません。アカウントを削除した場合、保持される匿名の筋肉別の数値はまとめられることがあります。この設定は「アカウント」でいつでも変更でき、使える機能は変わりません。</string>
     <string name="technique_straight">通常セット</string>
     <string name="technique_label">テクニック：%1$s</string>
     <string name="technique_drop_set">ドロップセット</string>

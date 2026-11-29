@@ -115,6 +115,18 @@ class AppContainer(context: Context) {
     val researchConsent = com.trazo.android.data.repo.ResearchConsentRepository(
         network.create(com.trazo.android.data.api.AccountApi::class.java)
     )
+    private val researchPromptStore = com.trazo.android.data.repo.SharedPreferencesResearchPromptStore(appContext)
+    val researchPrompt by lazy {
+        com.trazo.android.data.repo.ResearchPrompt(
+            // Free for everyone, or Premium given away: nobody who pays is asked here.
+            freePremium = {
+                val status = (subscription.status() as? com.trazo.android.data.net.ApiResult.Success)?.value
+                status != null && (!status.enforced || status.source == "promo")
+            },
+            consent = researchConsent::read, save = researchConsent::set, store = researchPromptStore,
+            retry = com.trazo.android.data.sync.WorkManagerResearchScheduler(appContext)
+        )
+    }
     val healthConsent: com.trazo.android.data.repo.HealthConsentRepository = com.trazo.android.data.repo.HealthConsentRepository(
         network.create(com.trazo.android.data.api.AccountApi::class.java), com.trazo.android.data.repo.SharedPreferencesHealthConsentStore(appContext),
         beforeWithdraw = { plans.flushPending() }, afterWithdraw = { plans.forgetHealthData() }
@@ -125,6 +137,7 @@ class AppContainer(context: Context) {
         plans.clearLocal()
         exerciseCache.clear()
         healthConsent.clear()
+        researchPromptStore.clear()
         owner.set(null)
     }
 
@@ -190,6 +203,12 @@ class TrazoApp : Application() {
     lateinit var container: AppContainer
         private set
 
+    /** A change of the device configuration resets the default locale too; the background work reads it without any activity. */
+    override fun onConfigurationChanged(newConfig: android.content.res.Configuration) {
+        super.onConfigurationChanged(newConfig)
+        com.trazo.android.data.local.AppLocale.apply(com.trazo.android.data.local.SharedPreferencesLanguageStore(this).choice())
+    }
+
     override fun onCreate() {
         super.onCreate()
         // Before anything reads the locale (labels, API headers): the language the user chose, if any.
@@ -204,6 +223,7 @@ class TrazoApp : Application() {
         val startup = CoroutineScope(SupervisorJob() + Dispatchers.IO)
         startup.launchGuarded { container.errorReporter.flush() }
         startup.launchGuarded { container.plans.resumePendingSync() }
+        startup.launchGuarded(R.string.feature_account) { container.researchPrompt.resume() }
         startup.launchGuarded { container.readInstallReferrer() }
         // Firebase has to be running before a message or a token refresh wakes the app's service.
         startup.launchGuarded(R.string.feature_push) { container.push.startFromCache() }

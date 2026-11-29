@@ -20,7 +20,9 @@ data class PlanView(
     /** "Calendar" (weeks and days) or "Sequence" (the program follows the order of its sessions; no days or dates). */
     val schedulingMode: String = "Calendar", val sessionsPerPeriod: Int = 0,
     /** Muscle to "Emphasize" or "Maintain"; a muscle that is absent is "Grow". Null when an older server does not send it (read it with [priorities]). */
-    val musclePriorities: Map<String, String>? = null
+    val musclePriorities: Map<String, String>? = null,
+    /** The first day a workout of this plan can be dated; null when an older server does not send it. */
+    val earliestLogDate: String? = null
 ) {
     val priorities: Map<String, String> get() = musclePriorities.orEmpty()
 }

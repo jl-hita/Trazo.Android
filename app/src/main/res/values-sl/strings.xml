@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Spremembe veljajo od danes. Kar si že zabeležil, in pretekli dnevi ostanejo nespremenjeni; obremenitve, ki jih je TRAZO prilagodil za prihodnje treninge, se ponastavijo.</string>
     <string name="manual_save">Shrani spremembe</string>
     <string name="manual_saving">Shranjevanje …</string>
-    <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore; nelagodje se nikoli ne avtomatizira: označimo ga, da ga lahko pregledaš.</string>
+    <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore. Prijava nelagodja ne spremeni tvojih vaj.</string>
     <string name="mq_recovery">%1$s: ste si od zadnjič opomogli?</string>
     <string name="mq_fresh">Popolnoma</string>
     <string name="mq_ready">Ravno prav</string>
@@ -656,6 +656,8 @@
     <string name="health_withdraw_confirm">Prekliči in izbriši</string>
     <string name="research_title">Pomagaj izboljšati TRAZO (neobvezno)</string>
     <string name="research_text">Če to vklopiš, bo TRAZO uporabil tvoje podatke o treningu (načrte, serije, bremena, ponovitve, napor, bolečine in nelagodje, ki jih beležiš, ter, če ga navedeš, razlog za arhiviranje načrta; brez tvojega imena, e-pošte in zapiskov) za primerjavo različic pogona in preučevanje, kako izboljšati načrte. Podatki se nadomestijo s ključi, ki zunaj posamezne analize nikogar ne razkrivajo, rezultati pa se obravnavajo združeno. Ne prodajajo se in ne posredujejo. Če izbrišeš račun, se anonimne številke po mišicah, ki se ohranijo, lahko združijo v skupine. Kadar koli ga lahko izklopiš: v poznejše analize ne boš več vključen. Navedeni razlogi za arhiviranje se izbrišejo. Nič od tega, kar lahko uporabljaš, se ne spremeni.</string>
+    <string name="research_accept">Da, deli</string>
+    <string name="research_prompt">Tvoji podatki o treningih bi se uporabljali samo za izboljšanje generatorjev načrtov TRAZO.\n\nTo so podatki, ki jih že beležiš (načrti, serije, bremena, ponovitve, napor, bolečina in nelagodje), brez imena, e-pošte in zapiskov. Nič drugega se ne shrani, razen razloga za arhiviranje načrta, če ga želiš navesti.\n\nNe prodajajo se in se ne posredujejo. Če izbrišeš račun, se lahko ohranjene anonimne številke po mišicah združijo v skupine. Izbiro lahko kadar koli spremeniš v Računu; nič od tega, kar lahko uporabljaš, se ne spremeni.</string>
     <string name="technique_straight">Običajne serije</string>
     <string name="technique_label">Tehnika: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

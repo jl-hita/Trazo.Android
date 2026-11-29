@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Aldaketak gaurtik aurrera aplikatzen dira. Dagoeneko erregistratutakoa eta iraganeko egunak dauden bezala geratzen dira; TRAZOk hurrengo saioetarako doitutako kargak berrezartzen dira.</string>
     <string name="manual_save">Gorde aldaketak</string>
     <string name="manual_saving">Gordetzen…</string>
-    <string name="fb_hint">Aukerakoa. Premium-ekin, TRAZOk zure serieak doitzen ditu erantzunen arabera; deserosotasuna ez da inoiz automatizatzen: markatu egiten dugu berrikus dezazun.</string>
+    <string name="fb_hint">Aukerakoa. Premium-ekin, TRAZOk zure serieak doitzen ditu erantzunen arabera. Ondoeza adierazteak ez ditu zure ariketak aldatzen.</string>
     <string name="mq_recovery">%1$s: azken aldiaz geroztik errekuperatu zara?</string>
     <string name="mq_fresh">Guztiz</string>
     <string name="mq_ready">Justu</string>
@@ -646,6 +646,8 @@
     <string name="health_withdraw_confirm">Kendu eta ezabatu</string>
     <string name="research_title">Lagundu TRAZO hobetzen (aukerakoa)</string>
     <string name="research_text">Aktibatzen baduzu, TRAZOk zure entrenamendu-datuak erabiliko ditu (planak, serieak, kargak, errepikapenak, ahalegina eta erregistratzen dituzun minak eta molestiak eta, adierazten baduzu, plan bat artxibatzeko arrazoia; zure izenik, helbide elektronikorik eta oharrik gabe) motorraren bertsioak alderatzeko eta planak nola hobetu aztertzeko. Datuak analisi bakoitzetik kanpo inor identifikatzen ez duten gakoekin ordezten dira, eta emaitzak multzoka aztertzen dira. Ez dira saltzen ez lagatzen. Kontua ezabatzen baduzu, gordetzen diren muskuluz muskuluko zifra anonimoak multzokatu ahal izango dira. Nahi duzunean desaktiba dezakezu: ez zara hurrengo analisietan sartuko. Adierazitako artxibatze-arrazoiak ezabatu egiten dira. Ez du ezer aldatzen erabil dezakezunean.</string>
+    <string name="research_accept">Bai, partekatu</string>
+    <string name="research_prompt">Zure entrenamendu-datuak TRAZOren plan-sortzaileak hobetzeko bakarrik erabiliko lirateke.\n\nDagoeneko erregistratzen dituzunak dira (planak, serieak, kargak, errepikapenak, ahalegina, mina eta deserosotasuna), zure izenik, posta elektronikorik eta oharrik gabe. Ez da beste daturik gordetzen, plan bat artxibatzeko arrazoia izan ezik, adierazi nahi baduzu.\n\nEz dira saltzen ez lagatzen. Kontua ezabatzen baduzu, gordetzen diren muskuluz muskuluko zifra anonimoak multzokatu ahal izango dira. Edozein unetan alda dezakezu Kontua atalean; ez du aldatzen erabil dezakezun ezer.</string>
     <string name="technique_straight">Serie arruntak</string>
     <string name="technique_label">Teknika: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

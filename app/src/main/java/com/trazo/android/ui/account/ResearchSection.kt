@@ -11,21 +11,21 @@ import androidx.compose.ui.semantics.Role
 import com.trazo.android.R
 import com.trazo.android.data.net.ApiError
 import com.trazo.android.data.net.ApiResult
-import com.trazo.android.data.repo.ResearchConsentRepository
+import com.trazo.android.data.repo.ResearchPrompt
 import com.trazo.android.diagnostics.launchGuarded
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.theme.TrazoPalette
 
 /** The research consent: a switch that stays disabled until the server has said how it is. */
 @Composable
-fun ResearchSection(repository: ResearchConsentRepository) {
+fun ResearchSection(research: ResearchPrompt) {
     var consent by remember { mutableStateOf<Boolean?>(null) }
     var busy by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<ApiError?>(null) }
     val scope = rememberCoroutineScope()
     LaunchedEffect(Unit) {
         scope.launchGuarded(R.string.feature_account) {
-            when (val result = repository.read()) {
+            when (val result = research.read()) {
                 is ApiResult.Success -> consent = result.value
                 is ApiResult.Failure -> error = result.error
             }
@@ -36,7 +36,7 @@ fun ResearchSection(repository: ResearchConsentRepository) {
         busy = true
         error = null
         scope.launchGuarded(R.string.feature_account, onFailure = { busy = false }) {
-            when (val result = repository.set(wanted)) {
+            when (val result = research.change(wanted)) {
                 is ApiResult.Success -> consent = wanted
                 is ApiResult.Failure -> error = result.error
             }

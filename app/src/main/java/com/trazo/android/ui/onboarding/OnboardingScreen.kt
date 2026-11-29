@@ -29,6 +29,7 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
     if (state.error?.kind == com.trazo.android.data.net.ErrorKind.SubscriptionRequired && !promptDismissed) {
         com.trazo.android.ui.billing.PremiumRequiredDialog(onPremium = onPremium, onManualPlan = onManualPlan, onDismiss = { promptDismissed = true })
     }
+    if (state.researchQuestion) ResearchQuestion(viewModel::acceptResearch, viewModel::declineResearch)
     if (showEquipmentDialog && state.options != null) {
         val equipmentOptions = availableEquipmentOptions
         AlertDialog(
@@ -281,4 +282,29 @@ private fun StartDatePicker(selected: java.time.LocalDate?, onChange: (java.time
             dismissButton = { TextButton(onClick = { picking = false }) { Text(stringResource(R.string.cancel)) } }
         ) { DatePicker(state) }
     }
+}
+
+/** Both answers weigh the same and neither is preselected; closing the dialog is a "no". */
+@Composable
+private fun ResearchQuestion(onAccept: () -> Unit, onDecline: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDecline,
+        properties = androidx.compose.ui.window.DialogProperties(dismissOnClickOutside = false),
+        title = { Text(stringResource(R.string.research_title)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(stringResource(R.string.research_prompt))
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onAccept, modifier = Modifier.heightIn(min = MinTouch)) {
+                Text(stringResource(R.string.research_accept))
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDecline, modifier = Modifier.heightIn(min = MinTouch)) {
+                Text(stringResource(R.string.health_decline))
+            }
+        }
+    )
 }

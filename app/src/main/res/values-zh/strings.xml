@@ -476,7 +476,7 @@
     <string name="manual_edit_note">更改从今天起生效。你已记录的内容和过去的日期保持不变；TRAZO 为之后训练调整过的重量会被重置。</string>
     <string name="manual_save">保存更改</string>
     <string name="manual_saving">正在保存…</string>
-    <string name="fb_hint">可选。使用 Premium，TRAZO 会根据你的回答调整组数；不适感绝不会被自动处理：我们会标记出来供你自行判断。</string>
+    <string name="fb_hint">可选。使用 Premium，TRAZO 会根据你的回答调整组数。标记不适不会更换你的动作。</string>
     <string name="mq_recovery">%1$s：距上次是否已恢复？</string>
     <string name="mq_fresh">完全恢复</string>
     <string name="mq_ready">刚好</string>
@@ -641,6 +641,8 @@
     <string name="health_withdraw_confirm">撤回并删除</string>
     <string name="research_title">帮助改进 TRAZO（可选）</string>
     <string name="research_text">开启后，TRAZO 将使用你的训练数据（计划、组数、负重、次数、你记录的强度、疼痛和不适，以及你选择说明时归档计划的原因；不含你的姓名、邮箱和备注）来比较引擎版本，并研究如何改进计划。数据会替换为在单次分析之外无法识别任何人的键值，结果以汇总方式查看。数据不会出售或提供给他人。如果你删除账号，保留下来的按肌群统计的匿名数据可能会被汇总。你可以随时关闭：之后的分析将不再包含你。你此前说明的归档原因会被删除。这不会改变你可以使用的任何功能。</string>
+    <string name="research_accept">是，分享</string>
+    <string name="research_prompt">你的训练数据仅用于改进 TRAZO 的计划生成器。\n\n使用的是你本来就记录的内容（计划、组数、重量、次数、用力程度、疼痛和不适），不含姓名、邮箱或备注。不会保存任何其他数据；唯一的例外是归档计划的原因（如果你愿意填写）。\n\n不会出售或转让。如果你删除账户，保留下来的匿名肌群数据可能会按组归类。你可以随时在“账户”中更改；这不影响你能使用的任何功能。</string>
     <string name="technique_straight">常规组</string>
     <string name="technique_label">训练技巧：%1$s</string>
     <string name="technique_drop_set">递减组</string>

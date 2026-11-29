@@ -493,7 +493,7 @@
     <string name="manual_edit_note">Los cambios se aplican desde hoy. Lo que ya has registrado y los días pasados no se tocan; las cargas que había ajustado TRAZO en las próximas sesiones se reinician.</string>
     <string name="manual_save">Guardar cambios</string>
     <string name="manual_saving">Guardando…</string>
-    <string name="fb_hint">Opcional. Con Premium, TRAZO ajusta las series a partir de tus respuestas; las molestias nunca se automatizan: te avisamos para que lo revises.</string>
+    <string name="fb_hint">Opcional. Con Premium, TRAZO ajusta las series a partir de tus respuestas. Marcar molestias no cambia tus ejercicios.</string>
     <string name="mq_recovery">%1$s: ¿te habías recuperado desde la última vez?</string>
     <string name="mq_fresh">De sobra</string>
     <string name="mq_ready">Justo</string>
@@ -667,6 +667,8 @@
     <string name="health_withdraw_confirm">Retirar y borrar</string>
     <string name="research_title">Ayudar a mejorar TRAZO (opcional)</string>
     <string name="research_text">Si lo activas, TRAZO usará tus datos de entrenamiento (planes, series, cargas, repeticiones, esfuerzo, dolor y molestias que registres y, si lo indicas, el motivo por el que archivas un plan; sin tu nombre, correo ni notas) para comparar versiones del motor y estudiar cómo mejorar los planes. Los datos se sustituyen por claves que no identifican a nadie fuera de cada análisis y los resultados se miran agrupados. No se venden ni se ceden. Si borras tu cuenta, las cifras anónimas por músculo que se conservan podrán agruparse. Puedes desactivarlo cuando quieras: dejarás de incluirte en los análisis posteriores. Los motivos de archivado que hubieras indicado se borran. No cambia nada de lo que puedes usar.</string>
+    <string name="research_accept">Sí, compartir</string>
+    <string name="research_prompt">Tus datos de entrenamiento se usarían solo para mejorar los generadores de planes de TRAZO.\n\nSon los que ya registras (planes, series, cargas, repeticiones, esfuerzo, dolor y molestias), sin tu nombre, correo ni notas. No se guarda ningún dato más, salvo el motivo por el que archives un plan, si quieres indicarlo.\n\nNo se venden ni se ceden. Si borras tu cuenta, las cifras anónimas por músculo que se conservan podrán agruparse. Puedes cambiarlo en Cuenta cuando quieras; no cambia nada de lo que puedes usar.</string>
     <string name="technique_straight">Series normales</string>
     <string name="technique_label">Técnica: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

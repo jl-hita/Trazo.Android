@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Promene važe od danas. Ono što si već zabeležio i prošli dani ostaju kakvi jesu; težine koje je TRAZO prilagodio za predstojeće treninge vraćaju se na početne.</string>
     <string name="manual_save">Sačuvaj promene</string>
     <string name="manual_saving">Čuvanje…</string>
-    <string name="fb_hint">Opciono. Uz Premium TRAZO prilagođava tvoje serije prema odgovorima; nelagodnost se nikad ne obrađuje automatski: označimo je da bi mogao da je pregledaš.</string>
+    <string name="fb_hint">Opciono. Uz Premium TRAZO prilagođava tvoje serije prema odgovorima. Prijava nelagodnosti ne menja tvoje vežbe.</string>
     <string name="mq_recovery">%1$s: da li ste se oporavili od prošlog puta?</string>
     <string name="mq_fresh">Potpuno</string>
     <string name="mq_ready">Taman</string>
@@ -651,6 +651,8 @@
     <string name="health_withdraw_confirm">Povuci i obriši</string>
     <string name="research_title">Pomozi da TRAZO bude bolji (opciono)</string>
     <string name="research_text">Ako ovo uključiš, TRAZO će koristiti tvoje podatke o treningu (planove, serije, opterećenja, ponavljanja, napor, bol i nelagodu koje beležiš i, ako ga navedeš, razlog arhiviranja plana; bez tvog imena, e-pošte i beleški) da uporedi verzije mehanizma i prouči kako da planovi budu bolji. Podaci se zamenjuju ključevima koji nikoga ne identifikuju van svake analize, a rezultati se posmatraju grupno. Ne prodaju se i ne ustupaju. Ako obrišeš nalog, anonimne brojke po mišiću koje se čuvaju mogu biti grupisane. Možeš ga isključiti kad god želiš: nećeš biti u kasnijim analizama. Razlozi arhiviranja koje si naveo/la brišu se. Ne menja ništa od onoga što možeš da koristiš.</string>
+    <string name="research_accept">Da, podeli</string>
+    <string name="research_prompt">Tvoji podaci o treningu koristili bi se samo za poboljšanje generatora planova TRAZO.\n\nTo su podaci koje već beležiš (planovi, serije, opterećenja, ponavljanja, napor, bol i nelagodnost), bez imena, e-pošte i beležaka. Ništa drugo se ne čuva, osim razloga arhiviranja plana, ako želiš da ga navedeš.\n\nNe prodaju se i ne ustupaju. Ako izbrišeš nalog, sačuvane anonimne brojke po mišiću mogu se grupisati. Odluku možeš da promeniš u Nalogu kad god želiš; ne menja ništa od onoga što možeš da koristiš.</string>
     <string name="technique_straight">Obične serije</string>
     <string name="technique_label">Tehnika: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

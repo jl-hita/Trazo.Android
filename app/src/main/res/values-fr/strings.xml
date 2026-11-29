@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Les modifications s\'appliquent à partir d\'aujourd\'hui. Ce que tu as déjà enregistré et les jours passés restent tels quels ; les charges que TRAZO avait ajustées pour les prochaines séances sont réinitialisées.</string>
     <string name="manual_save">Enregistrer les modifications</string>
     <string name="manual_saving">Enregistrement…</string>
-    <string name="fb_hint">Facultatif. Avec Premium, TRAZO ajuste tes séries d\'après tes réponses ; la gêne n\'est jamais automatisée : nous la signalons pour que tu la passes en revue.</string>
+    <string name="fb_hint">Facultatif. Avec Premium, TRAZO ajuste tes séries d\'après tes réponses. Signaler une gêne ne change pas tes exercices.</string>
     <string name="mq_recovery">%1$s : récupéré depuis la dernière fois ?</string>
     <string name="mq_fresh">Largement</string>
     <string name="mq_ready">Tout juste</string>
@@ -651,6 +651,8 @@
     <string name="health_withdraw_confirm">Retirer et effacer</string>
     <string name="research_title">Aider à améliorer TRAZO (facultatif)</string>
     <string name="research_text">Si vous l’activez, TRAZO utilisera vos données d’entraînement (programmes, séries, charges, répétitions, effort, douleurs et gênes que vous enregistrez et, si vous l’indiquez, la raison pour laquelle vous archivez un programme ; sans votre nom, votre e-mail ni vos notes) pour comparer les versions du moteur et étudier comment améliorer les programmes. Les données sont remplacées par des clés qui n’identifient personne en dehors de chaque analyse, et les résultats sont examinés de façon groupée. Elles ne sont ni vendues ni cédées. Si vous supprimez votre compte, les chiffres anonymes par muscle qui sont conservés pourront être regroupés. Vous pouvez le désactiver à tout moment : vous ne serez plus inclus dans les analyses ultérieures. Les motifs d’archivage que vous aviez indiqués sont effacés. Cela ne change rien à ce que vous pouvez utiliser.</string>
+    <string name="research_accept">Oui, partager</string>
+    <string name="research_prompt">Tes données d\'entraînement serviraient uniquement à améliorer les générateurs de programmes de TRAZO.\n\nCe sont celles que tu enregistres déjà (programmes, séries, charges, répétitions, effort, douleur et gêne), sans ton nom, ton e-mail ni tes notes. Aucune autre donnée n\'est conservée, sauf la raison pour laquelle tu archives un programme, si tu veux l\'indiquer.\n\nElles ne sont ni vendues ni cédées. Si tu supprimes ton compte, les chiffres anonymes par muscle conservés pourront être regroupés. Tu peux changer ce choix dans Compte à tout moment ; cela ne change rien à ce que tu peux utiliser.</string>
     <string name="technique_straight">Séries classiques</string>
     <string name="technique_label">Technique : %1$s</string>
     <string name="technique_drop_set">Drop set</string>

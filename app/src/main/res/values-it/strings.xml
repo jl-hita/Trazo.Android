@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Le modifiche si applicano da oggi. Quello che hai già registrato e i giorni passati restano com\'è; i carichi che TRAZO aveva regolato per le prossime sessioni vengono azzerati.</string>
     <string name="manual_save">Salva le modifiche</string>
     <string name="manual_saving">Salvataggio…</string>
-    <string name="fb_hint">Facoltativo. Con Premium, TRAZO regola le tue serie in base alle risposte; il fastidio non viene mai automatizzato: lo segnaliamo perché tu lo valuti.</string>
+    <string name="fb_hint">Facoltativo. Con Premium, TRAZO regola le tue serie in base alle risposte. Segnalare un fastidio non cambia i tuoi esercizi.</string>
     <string name="mq_recovery">%1$s: recuperato dall\'ultima volta?</string>
     <string name="mq_fresh">Del tutto</string>
     <string name="mq_ready">Appena</string>
@@ -651,6 +651,8 @@
     <string name="health_withdraw_confirm">Revoca e cancella</string>
     <string name="research_title">Aiuta a migliorare TRAZO (facoltativo)</string>
     <string name="research_text">Se lo attivi, TRAZO userà i tuoi dati di allenamento (piani, serie, carichi, ripetizioni, sforzo, dolore e fastidi che registri e, se lo indichi, il motivo per cui archivi un piano; senza nome, e-mail né note) per confrontare le versioni del motore e studiare come migliorare i piani. I dati vengono sostituiti da chiavi che non identificano nessuno al di fuori di ogni analisi e i risultati si esaminano in forma aggregata. Non vengono venduti né ceduti. Se elimini l’account, le cifre anonime per muscolo che vengono conservate potranno essere raggruppate. Puoi disattivarlo quando vuoi: non sarai più incluso nelle analisi successive. I motivi di archiviazione che avevi indicato vengono cancellati. Non cambia nulla di ciò che puoi usare.</string>
+    <string name="research_accept">Sì, condividi</string>
+    <string name="research_prompt">I tuoi dati di allenamento verrebbero usati solo per migliorare i generatori di programmi di TRAZO.\n\nSono quelli che già registri (programmi, serie, carichi, ripetizioni, sforzo, dolore e fastidi), senza nome, e-mail né note. Non viene salvato nessun altro dato, tranne il motivo per cui archivi un programma, se vuoi indicarlo.\n\nNon vengono venduti né ceduti. Se elimini l\'account, le cifre anonime per muscolo che vengono conservate potranno essere raggruppate. Puoi cambiare la scelta in Account quando vuoi; non cambia nulla di ciò che puoi usare.</string>
     <string name="technique_straight">Serie classiche</string>
     <string name="technique_label">Tecnica: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

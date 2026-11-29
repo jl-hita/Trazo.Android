@@ -17,11 +17,15 @@ class MainActivity : ComponentActivity() {
     private var pushKind by mutableStateOf<String?>(null)
 
     override fun attachBaseContext(newBase: android.content.Context) {
-        super.attachBaseContext(com.trazo.android.data.local.AppLocale.wrap(newBase, com.trazo.android.data.local.SharedPreferencesLanguageStore(newBase).choice()))
+        val choice = com.trazo.android.data.local.SharedPreferencesLanguageStore(newBase).choice()
+        super.attachBaseContext(com.trazo.android.data.local.AppLocale.wrap(newBase, choice))
+        // Android puts the locale of the device back when it creates the activity: dates, labels and API calls read the default.
+        com.trazo.android.data.local.AppLocale.apply(choice)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        applyLanguage()
         actionUri = trustedLink(intent)
         keepInvitation(intent)
         pushKind = pushKindOf(intent)
@@ -38,6 +42,13 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+
+    override fun onResume() {
+        super.onResume()
+        applyLanguage()
+    }
+
+    private fun applyLanguage() = com.trazo.android.data.local.AppLocale.apply(com.trazo.android.data.local.SharedPreferencesLanguageStore(this).choice())
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)

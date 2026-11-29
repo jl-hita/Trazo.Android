@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Ændringer gælder fra i dag. Det, du allerede har registreret, og tidligere dage forbliver, som de er; vægte, TRAZO havde justeret til de kommende pas, nulstilles.</string>
     <string name="manual_save">Gem ændringer</string>
     <string name="manual_saving">Gemmer…</string>
-    <string name="fb_hint">Valgfrit. Med Premium justerer TRAZO dine sæt ud fra dine svar; ubehag automatiseres aldrig: vi markerer det, så du kan se på det.</string>
+    <string name="fb_hint">Valgfrit. Med Premium justerer TRAZO dine sæt ud fra dine svar. Angiver du ubehag, ændres dine øvelser ikke.</string>
     <string name="mq_recovery">%1$s: var du restitueret siden sidst?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Lige akkurat</string>
@@ -646,6 +646,8 @@
     <string name="health_withdraw_confirm">Træk tilbage og slet</string>
     <string name="research_title">Hjælp med at gøre TRAZO bedre (valgfrit)</string>
     <string name="research_text">Hvis du slår dette til, bruger TRAZO dine træningsdata (planer, sæt, belastninger, gentagelser, anstrengelse, smerter og ubehag, du registrerer, og, hvis du oplyser det, hvorfor du arkiverer en plan; uden dit navn, din e-mail eller dine noter) til at sammenligne versioner af motoren og undersøge, hvordan planerne kan blive bedre. Dataene erstattes af nøgler, der ikke identificerer nogen uden for den enkelte analyse, og resultaterne ses samlet. De sælges eller videregives ikke. Sletter du din konto, kan de anonyme tal pr. muskel, der gemmes, blive samlet i grupper. Du kan slå det fra når som helst: du indgår ikke i senere analyser. De årsager til arkivering, du har oplyst, slettes. Det ændrer intet ved, hvad du kan bruge.</string>
+    <string name="research_accept">Ja, del</string>
+    <string name="research_prompt">Dine træningsdata bruges kun til at forbedre TRAZOs plangeneratorer.\n\nDet er dem, du allerede registrerer (planer, sæt, vægte, gentagelser, anstrengelse, smerte og ubehag), uden dit navn, din e-mail eller dine noter. Der gemmes ikke andet, bortset fra årsagen til, at du arkiverer en plan, hvis du vil angive den.\n\nDe sælges eller videregives ikke. Sletter du din konto, må de anonyme tal pr. muskel, der bevares, grupperes. Du kan altid ændre dit valg under Konto; det ændrer intet ved, hvad du kan bruge.</string>
     <string name="technique_straight">Almindelige sæt</string>
     <string name="technique_label">Teknik: %1$s</string>
     <string name="technique_drop_set">Drop sæt</string>

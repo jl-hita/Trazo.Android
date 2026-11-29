@@ -476,7 +476,7 @@
     <string name="manual_edit_note">As mudanças valem a partir de hoje. O que você já registrou e os dias passados permanecem como estão; as cargas que o TRAZO tinha ajustado para as próximas sessões são redefinidas.</string>
     <string name="manual_save">Salvar alterações</string>
     <string name="manual_saving">Salvando…</string>
-    <string name="fb_hint">Opcional. Com o Premium, o TRAZO ajusta suas séries a partir das suas respostas; o desconforto nunca é automatizado: nós o sinalizamos para você revisar.</string>
+    <string name="fb_hint">Opcional. Com o Premium, o TRAZO ajusta suas séries a partir das suas respostas. Marcar desconforto não muda seus exercícios.</string>
     <string name="mq_recovery">%1$s: tinha recuperado desde a última vez?</string>
     <string name="mq_fresh">De sobra</string>
     <string name="mq_ready">À justa</string>
@@ -651,6 +651,8 @@
     <string name="health_withdraw_confirm">Retirar e apagar</string>
     <string name="research_title">Ajudar a melhorar o TRAZO (opcional)</string>
     <string name="research_text">Se ativares esta opção, o TRAZO vai usar os teus dados de treino (planos, séries, cargas, repetições, esforço, dor e desconforto que registares e, se o indicares, o motivo pelo qual arquivas um plano; sem o teu nome, email nem notas) para comparar versões do motor e estudar como melhorar os planos. Os dados são substituídos por chaves que não identificam ninguém fora de cada análise e os resultados são vistos de forma agrupada. Não são vendidos nem cedidos. Se eliminares a conta, os números anónimos por músculo que são conservados poderão ser agrupados. Podes desativar quando quiseres: deixas de ser incluído nas análises posteriores. Os motivos de arquivamento que tenhas indicado são apagados. Não muda nada do que podes usar.</string>
+    <string name="research_accept">Sim, compartilhar</string>
+    <string name="research_prompt">Seus dados de treino seriam usados apenas para melhorar os geradores de planos do TRAZO.\n\nSão os que você já registra (planos, séries, cargas, repetições, esforço, dor e desconforto), sem seu nome, e-mail ou notas. Nada mais é armazenado, exceto o motivo pelo qual você arquivar um plano, se quiser informá-lo.\n\nNão são vendidos nem compartilhados com terceiros. Se você excluir sua conta, os números anônimos por músculo que são mantidos poderão ser agrupados. Você pode mudar isso em Conta quando quiser; não muda nada do que você pode usar.</string>
     <string name="technique_straight">Séries normais</string>
     <string name="technique_label">Técnica: %1$s</string>
     <string name="technique_drop_set">Drop set</string>

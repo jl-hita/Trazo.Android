@@ -476,7 +476,7 @@
     <string name="manual_edit_note">Změny platí od dneška. Co jsi už zapsal(a), a minulé dny zůstanou beze změny; zátěže, které TRAZO upravilo pro nadcházející tréninky, se vynulují.</string>
     <string name="manual_save">Uložit změny</string>
     <string name="manual_saving">Ukládání…</string>
-    <string name="fb_hint">Volitelné. S Premium TRAZO upravuje tvé série podle odpovědí; nepohodlí se nikdy neautomatizuje: označíme ho, abys ho mohl(a) posoudit.</string>
+    <string name="fb_hint">Volitelné. S Premium TRAZO upravuje tvé série podle odpovědí. Nahlášení nepohodlí tvé cviky nezmění.</string>
     <string name="mq_recovery">%1$s: zotavili jste se od minula?</string>
     <string name="mq_fresh">Úplně</string>
     <string name="mq_ready">Tak akorát</string>
@@ -656,6 +656,8 @@
     <string name="health_withdraw_confirm">Odvolat a smazat</string>
     <string name="research_title">Pomoz zlepšit TRAZO (volitelné)</string>
     <string name="research_text">Pokud to zapneš, TRAZO použije tvá tréninková data (plány, série, zátěže, opakování, úsilí, bolest a nepohodlí, které zaznamenáš, a pokud ho uvedeš, i důvod archivace plánu; bez tvého jména, e-mailu a poznámek) k porovnání verzí systému a zkoumání, jak plány zlepšit. Data se nahrazují klíči, které mimo jednotlivé analýzy nikoho neidentifikují, a výsledky se vyhodnocují souhrnně. Neprodávají se ani nepředávají. Pokud smažeš účet, anonymní údaje o svalech, které se uchovávají, mohou být seskupeny. Můžeš to kdykoli vypnout: do pozdějších analýz už nebudeš zahrnut. Uvedené důvody archivace se smažou. Nic z toho, co můžeš používat, se nemění.</string>
+    <string name="research_accept">Ano, sdílet</string>
+    <string name="research_prompt">Tvá tréninková data by sloužila jen ke zlepšování generátorů plánů TRAZO.\n\nJde o data, která už zaznamenáváš (plány, série, zátěže, opakování, úsilí, bolest a nepohodlí), bez jména, e-mailu a poznámek. Nic dalšího se neukládá, kromě důvodu archivace plánu, pokud ho chceš uvést.\n\nNeprodávají se ani nepředávají. Pokud smažeš účet, zachované anonymní údaje po svalech se mohou seskupit. Volbu můžeš kdykoli změnit v Účtu; nic z toho, co můžeš používat, se nemění.</string>
     <string name="technique_straight">Běžné série</string>
     <string name="technique_label">Technika: %1$s</string>
     <string name="technique_drop_set">Drop set</string>
