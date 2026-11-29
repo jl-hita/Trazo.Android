@@ -723,4 +723,9 @@
     <string name="export_button">Stáhnout moje data</string>
     <string name="export_saved">Soubor uložen.</string>
     <string name="export_save_failed">Soubor se nepodařilo uložit.</string>
+    <string name="login_password_rules">12 až 128 znaků, s velkým písmenem, malým písmenem a číslicí.</string>
+    <string name="auth_err_credentials">Nesprávný e-mail nebo heslo. Po několika neúspěšných pokusech je nutné pár minut počkat.</string>
+    <string name="auth_err_account">Zkontrolujte e-mail a zadejte jméno o délce alespoň 2 znaků.</string>
+    <string name="auth_err_too_many">Příliš mnoho pokusů. Počkejte minutu a zkuste to znovu.</string>
+    <string name="auth_err_server">TRAZO teď není dostupné. Zkuste to za chvíli znovu.</string>
 </resources>

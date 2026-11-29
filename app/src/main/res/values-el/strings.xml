@@ -713,4 +713,9 @@
     <string name="export_button">Λήψη των δεδομένων μου</string>
     <string name="export_saved">Το αρχείο αποθηκεύτηκε.</string>
     <string name="export_save_failed">Δεν ήταν δυνατή η αποθήκευση του αρχείου.</string>
+    <string name="login_password_rules">12 έως 128 χαρακτήρες, με ένα κεφαλαίο, ένα πεζό γράμμα και έναν αριθμό.</string>
+    <string name="auth_err_credentials">Λάθος email ή κωδικός πρόσβασης. Μετά από αρκετές αποτυχημένες προσπάθειες πρέπει να περιμένετε λίγα λεπτά.</string>
+    <string name="auth_err_account">Ελέγξτε το email και γράψτε όνομα με τουλάχιστον 2 χαρακτήρες.</string>
+    <string name="auth_err_too_many">Πάρα πολλές προσπάθειες. Περιμένετε ένα λεπτό και δοκιμάστε ξανά.</string>
+    <string name="auth_err_server">Το TRAZO δεν είναι διαθέσιμο αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγο.</string>
 </resources>

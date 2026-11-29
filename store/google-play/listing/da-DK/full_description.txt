@@ -8,7 +8,7 @@ PLANER
 TRÆN
 • Registrér sæt, vægt, gentagelser og RIR med hurtig indtastning, foreslåede vægte og hviletimer.
 • Byt en øvelse ud med et alternativ, der passer til dit udstyr og dine begrænsninger, eller tilføj en på stedet.
-• Virker offline: dine træningspas gemmes på enheden og sendes, når du er online igen.
+• Dine træningspas gemmes på enheden og sendes, når du er online igen.
 
 FREMGANG
 • Personlige rekorder, estimeret 1RM, sæt pr. muskel og din ugentlige stribe.
@@ -18,6 +18,6 @@ TILPASNING (Premium)
 • Fortæl TRAZO efter hvert pas, hvordan det gik: den justerer vægte, sæt og deloads for de næste og forklarer hver ændring.
 
 PREMIUM
-Gratis prøveperiode inkluderet. Opsig når som helst via Google Play. Det er altid gratis at oprette og bruge manuelle planer.
+Opsig når som helst via Google Play. Det er altid gratis at oprette og bruge manuelle planer.
 
 TRAZO's vejledning er generel og erstatter ikke en læge eller en kvalificeret træner.

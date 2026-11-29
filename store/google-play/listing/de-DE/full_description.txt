@@ -8,7 +8,7 @@ PLÄNE
 TRAINIERE
 • Erfasse Sätze, Gewicht, Wiederholungen und RIR mit schneller Eingabe, Gewichtsvorschlägen und Pausentimer.
 • Tausche eine Übung gegen eine Alternative, die zu deiner Ausrüstung und deinen Einschränkungen passt, oder füge spontan eine hinzu.
-• Funktioniert offline: Deine Trainings werden auf dem Gerät gespeichert und gesendet, sobald du wieder online bist.
+• Deine Trainings werden auf dem Gerät gespeichert und gesendet, sobald du wieder online bist.
 
 FORTSCHRITT
 • Persönliche Rekorde, geschätztes 1RM, Sätze pro Muskel und deine Wochenserie.
@@ -18,6 +18,6 @@ ANPASSUNG (Premium)
 • Sag TRAZO nach jeder Einheit, wie sie lief: Es passt Gewichte, Sätze und Entlastungen der nächsten an und erklärt jede Änderung.
 
 PREMIUM
-Kostenlose Testphase inklusive. Jederzeit über Google Play kündbar. Manuelle Pläne zu erstellen und zu nutzen ist immer kostenlos.
+Jederzeit über Google Play kündbar. Manuelle Pläne zu erstellen und zu nutzen ist immer kostenlos.
 
 Die Hinweise von TRAZO sind allgemein und ersetzen keinen Arzt und keinen qualifizierten Trainer.

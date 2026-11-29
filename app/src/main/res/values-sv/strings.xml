@@ -713,4 +713,9 @@
     <string name="export_button">Ladda ner mina uppgifter</string>
     <string name="export_saved">Filen har sparats.</string>
     <string name="export_save_failed">Filen kunde inte sparas.</string>
+    <string name="login_password_rules">12 till 128 tecken med en stor bokstav, en liten bokstav och en siffra.</string>
+    <string name="auth_err_credentials">Fel e-post eller lösenord. Efter flera misslyckade försök måste du vänta några minuter.</string>
+    <string name="auth_err_account">Kontrollera e-postadressen och ange ett namn med minst 2 tecken.</string>
+    <string name="auth_err_too_many">För många försök. Vänta en minut och försök igen.</string>
+    <string name="auth_err_server">TRAZO är inte tillgängligt just nu. Försök igen om en stund.</string>
 </resources>

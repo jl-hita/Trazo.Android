@@ -8,7 +8,7 @@ PLANES
 ENTRENA
 • Registra series, peso, repeticiones y RIR con una entrada rápida, cargas sugeridas y temporizador de descanso.
 • Cambia un ejercicio por una alternativa que encaje con tu material y tus limitaciones, o añade uno sobre la marcha.
-• Funciona sin conexión: tus entrenamientos se guardan en el dispositivo y se envían cuando vuelves a tener red.
+• Tus entrenamientos se guardan en el dispositivo y se envían cuando vuelves a tener red.
 
 PROGRESO
 • Récords personales, 1RM estimado, series por músculo y tu racha semanal.
@@ -18,6 +18,6 @@ ADAPTACIÓN (Premium)
 • Al terminar cada sesión cuéntale a TRAZO cómo fue: ajusta cargas, series y descargas de las siguientes y te explica cada cambio.
 
 PREMIUM
-Prueba gratuita incluida. Cancela cuando quieras desde Google Play. Crear y usar planes manuales es siempre gratis.
+Cancela cuando quieras desde Google Play. Crear y usar planes manuales es siempre gratis.
 
 Las orientaciones de TRAZO son generales y no sustituyen a un médico ni a un entrenador cualificado.

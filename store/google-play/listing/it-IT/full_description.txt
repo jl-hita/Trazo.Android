@@ -8,7 +8,7 @@ PIANI
 ALLENATI
 • Registra serie, peso, ripetizioni e RIR con un inserimento rapido, carichi suggeriti e timer di recupero.
 • Sostituisci un esercizio con un'alternativa adatta alla tua attrezzatura e alle tue limitazioni, o aggiungine uno al volo.
-• Funziona offline: i tuoi allenamenti vengono salvati sul dispositivo e inviati quando torna la connessione.
+• I tuoi allenamenti vengono salvati sul dispositivo e inviati quando torna la connessione.
 
 PROGRESSI
 • Record personali, 1RM stimato, serie per muscolo e la tua costanza settimanale.
@@ -18,6 +18,6 @@ ADATTAMENTO (Premium)
 • Dopo ogni sessione racconta a TRAZO com'è andata: regola carichi, serie e scarichi delle successive e ti spiega ogni cambiamento.
 
 PREMIUM
-Prova gratuita inclusa. Annulla quando vuoi da Google Play. Creare e usare piani manuali è sempre gratis.
+Annulla quando vuoi da Google Play. Creare e usare piani manuali è sempre gratis.
 
 Le indicazioni di TRAZO sono generali e non sostituiscono un medico o un allenatore qualificato.

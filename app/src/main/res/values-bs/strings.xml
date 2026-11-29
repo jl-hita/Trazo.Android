@@ -718,4 +718,9 @@
     <string name="export_button">Preuzmi moje podatke</string>
     <string name="export_saved">Datoteka je sačuvana.</string>
     <string name="export_save_failed">Datoteku nije bilo moguće sačuvati.</string>
+    <string name="login_password_rules">Od 12 do 128 znakova, s velikim slovom, malim slovom i brojem.</string>
+    <string name="auth_err_credentials">Pogrešna e-mail adresa ili lozinka. Nakon više neuspjelih pokušaja morate sačekati nekoliko minuta.</string>
+    <string name="auth_err_account">Provjerite e-mail adresu i unesite ime od najmanje 2 znaka.</string>
+    <string name="auth_err_too_many">Previše pokušaja. Sačekajte minutu i pokušajte ponovo.</string>
+    <string name="auth_err_server">TRAZO trenutno nije dostupan. Pokušajte ponovo za koji trenutak.</string>
 </resources>

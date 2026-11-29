@@ -723,4 +723,9 @@
     <string name="export_button">Prenesi moje podatke</string>
     <string name="export_saved">Datoteka shranjena.</string>
     <string name="export_save_failed">Datoteke ni bilo mogoče shraniti.</string>
+    <string name="login_password_rules">Od 12 do 128 znakov z veliko črko, malo črko in številko.</string>
+    <string name="auth_err_credentials">Napačen e-poštni naslov ali geslo. Po več neuspelih poskusih je treba počakati nekaj minut.</string>
+    <string name="auth_err_account">Preverite e-poštni naslov in vnesite ime z vsaj 2 znakoma.</string>
+    <string name="auth_err_too_many">Preveč poskusov. Počakajte minuto in poskusite znova.</string>
+    <string name="auth_err_server">TRAZO trenutno ni na voljo. Poskusite znova čez trenutek.</string>
 </resources>

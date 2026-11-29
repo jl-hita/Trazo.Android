@@ -89,7 +89,7 @@ class AppContainer(context: Context) {
 
     /** The invitation code waiting for a registration (from a link or the Play install referrer). */
     val pendingReferral = com.trazo.android.data.referral.SharedPreferencesPendingReferralStore(appContext)
-    val auth = AuthRepository(network.create(AuthApi::class.java), tokens, pendingReferral)
+    val auth = AuthRepository(network.create(AuthApi::class.java), tokens, pendingReferral, network.renewer)
     val referrals = com.trazo.android.data.referral.ReferralRepository(network.create(com.trazo.android.data.referral.ReferralApi::class.java))
     private val referralAnonymous = network.createAnonymous(com.trazo.android.data.referral.ReferralAnonymousApi::class.java)
     val language = com.trazo.android.data.repo.LanguageRepository(network.create(com.trazo.android.data.api.AccountApi::class.java), com.trazo.android.data.local.SharedPreferencesLanguageStore(appContext))

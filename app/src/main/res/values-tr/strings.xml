@@ -713,4 +713,9 @@
     <string name="export_button">Verilerimi indir</string>
     <string name="export_saved">Dosya kaydedildi.</string>
     <string name="export_save_failed">Dosya kaydedilemedi.</string>
+    <string name="login_password_rules">12 ile 128 karakter arasında; bir büyük harf, bir küçük harf ve bir rakam içermeli.</string>
+    <string name="auth_err_credentials">E-posta veya şifre yanlış. Birkaç başarısız denemeden sonra birkaç dakika beklemeniz gerekir.</string>
+    <string name="auth_err_account">E-postayı kontrol edin ve en az 2 karakterlik bir ad girin.</string>
+    <string name="auth_err_too_many">Çok fazla deneme. Bir dakika bekleyip tekrar deneyin.</string>
+    <string name="auth_err_server">TRAZO şu anda kullanılamıyor. Birazdan tekrar deneyin.</string>
 </resources>

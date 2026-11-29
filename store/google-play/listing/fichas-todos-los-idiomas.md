@@ -29,7 +29,7 @@ PLANES
 ENTRENA
 • Registra series, peso, repeticiones y RIR con una entrada rápida, cargas sugeridas y temporizador de descanso.
 • Cambia un ejercicio por una alternativa que encaje con tu material y tus limitaciones, o añade uno sobre la marcha.
-• Funciona sin conexión: tus entrenamientos se guardan en el dispositivo y se envían cuando vuelves a tener red.
+• Tus entrenamientos se guardan en el dispositivo y se envían cuando vuelves a tener red.
 
 PROGRESO
 • Récords personales, 1RM estimado, series por músculo y tu racha semanal.
@@ -39,7 +39,7 @@ ADAPTACIÓN (Premium)
 • Al terminar cada sesión cuéntale a TRAZO cómo fue: ajusta cargas, series y descargas de las siguientes y te explica cada cambio.
 
 PREMIUM
-Prueba gratuita incluida. Cancela cuando quieras desde Google Play. Crear y usar planes manuales es siempre gratis.
+Cancela cuando quieras desde Google Play. Crear y usar planes manuales es siempre gratis.
 
 Las orientaciones de TRAZO son generales y no sustituyen a un médico ni a un entrenador cualificado.
 ```
@@ -82,7 +82,7 @@ PLANS
 TRAIN
 • Log sets, weight, repetitions and RIR with fast entry, suggested loads and a rest timer.
 • Swap an exercise for an alternative that fits your equipment and limitations, or add one on the fly.
-• Works offline: your workouts are saved on the device and sent when you are back online.
+• Your workouts are saved on the device and sent when you are back online.
 
 PROGRESS
 • Personal records, estimated 1RM, sets per muscle and your weekly streak.
@@ -92,7 +92,7 @@ ADAPTATION (Premium)
 • After each session tell TRAZO how it went: it adjusts loads, sets and deloads for the next ones and explains every change.
 
 PREMIUM
-Free trial included. Cancel any time from Google Play. Creating and using manual plans is always free.
+Cancel any time from Google Play. Creating and using manual plans is always free.
 
 TRAZO's guidance is general and does not replace a doctor or a qualified coach.
 ```
@@ -135,7 +135,7 @@ TRAZO: خطط تمارين القوة
 تدرّب
 • سجّل المجموعات والوزن والتكرارات وRIR بإدخال سريع وأوزان مقترحة ومؤقّت للراحة.
 • استبدل تمرينًا ببديل يناسب معداتك وقيودك، أو أضف تمرينًا في أثناء التدريب.
-• يعمل دون اتصال: تُحفظ تمارينك على الجهاز وتُرسل عند عودة الاتصال.
+• تُحفظ تمارينك على الجهاز وتُرسل عند عودة الاتصال.
 
 التقدّم
 • أرقام قياسية شخصية، و1RM مقدّر، ومجموعات لكل عضلة، وسلسلتك الأسبوعية.
@@ -145,7 +145,7 @@ TRAZO: خطط تمارين القوة
 • بعد كل تمرين أخبر TRAZO كيف سار: يعدّل الأوزان والمجموعات وأسابيع التخفيف للتمارين التالية ويشرح لك كل تغيير.
 
 PREMIUM
-تجربة مجانية مشمولة. ألغِ في أي وقت من Google Play. إنشاء الخطط اليدوية واستخدامها مجاني دائمًا.
+ألغِ في أي وقت من Google Play. إنشاء الخطط اليدوية واستخدامها مجاني دائمًا.
 
 إرشادات TRAZO عامة ولا تغني عن الطبيب أو المدرّب المؤهل.
 ```
@@ -190,7 +190,7 @@ PLANOVI
 TRENIRAJ
 • Bilježi serije, težinu, ponavljanja i RIR uz brz unos, predložene težine i mjerač odmora.
 • Zamijeni vježbu alternativom koja odgovara tvojoj opremi i ograničenjima ili dodaj novu u hodu.
-• Radi bez mreže: treninzi se spremaju na uređaj i šalju kad se ponovo povežeš.
+• Treninzi se spremaju na uređaj i šalju kad se ponovo povežeš.
 
 NAPREDAK
 • Lični rekordi, procijenjeni 1RM, serije po mišiću i tvoj sedmični niz.
@@ -200,7 +200,7 @@ PRILAGOĐAVANJE (Premium)
 • Nakon svakog treninga reci TRAZO-u kako je prošao: prilagodit će težine, serije i rasterećenja sljedećih i objasniti svaku promjenu.
 
 PREMIUM
-Besplatan probni period je uključen. Otkaži kad god želiš u Google Playu. Kreiranje i korištenje ručnih planova uvijek je besplatno.
+Otkaži kad god želiš u Google Playu. Kreiranje i korištenje ručnih planova uvijek je besplatno.
 
 Smjernice TRAZO-a su opće i ne zamjenjuju ljekara ni kvalificiranog trenera.
 ```
@@ -243,7 +243,7 @@ PLANS
 ENTRENA
 • Registra sèries, pes, repeticions i RIR amb una entrada ràpida, càrregues suggerides i temporitzador de descans.
 • Canvia un exercici per una alternativa que s'ajusti al teu material i a les teves limitacions, o afegeix-ne un sobre la marxa.
-• Funciona sense connexió: els teus entrenaments es desen al dispositiu i s'envien quan torni la xarxa.
+• Els teus entrenaments es desen al dispositiu i s'envien quan torni la xarxa.
 
 PROGRÉS
 • Rècords personals, 1RM estimat, sèries per múscul i la teva ratxa setmanal.
@@ -253,7 +253,7 @@ ADAPTACIÓ (Premium)
 • En acabar cada sessió explica a TRAZO com ha anat: ajusta càrregues, sèries i descàrregues de les properes i t'explica cada canvi.
 
 PREMIUM
-Prova gratuïta inclosa. Cancel·la quan vulguis des de Google Play. Crear i utilitzar plans manuals és sempre gratuït.
+Cancel·la quan vulguis des de Google Play. Crear i utilitzar plans manuals és sempre gratuït.
 
 Les orientacions de TRAZO són generals i no substitueixen un metge ni un entrenador qualificat.
 ```
@@ -296,7 +296,7 @@ PLÁNY
 TRÉNUJ
 • Zapisuj série, váhu, opakování a RIR s rychlým zadáváním, navrhovanými zátěžemi a časovačem pauz.
 • Vyměň cvik za alternativu, která sedí tvému vybavení a omezením, nebo přidej další za pochodu.
-• Funguje offline: tréninky se ukládají do zařízení a odešlou se, jakmile budeš zase online.
+• Tréninky se ukládají do zařízení a odešlou se, jakmile budeš zase online.
 
 POKROK
 • Osobní rekordy, odhadované 1RM, série na sval a tvá týdenní řada.
@@ -306,7 +306,7 @@ PŘIZPŮSOBENÍ (Premium)
 • Po každém tréninku řekni TRAZO, jak se ti dařil: upraví zátěže, série a odlehčení dalších tréninků a vysvětlí každou změnu.
 
 PREMIUM
-Zkušební období zdarma v ceně. Zrušit můžeš kdykoli v Google Play. Vytváření a používání ručních plánů je vždy zdarma.
+Zrušit můžeš kdykoli v Google Play. Vytváření a používání ručních plánů je vždy zdarma.
 
 Rady TRAZO jsou obecné a nenahrazují lékaře ani kvalifikovaného trenéra.
 ```
@@ -349,7 +349,7 @@ PLANER
 TRÆN
 • Registrér sæt, vægt, gentagelser og RIR med hurtig indtastning, foreslåede vægte og hviletimer.
 • Byt en øvelse ud med et alternativ, der passer til dit udstyr og dine begrænsninger, eller tilføj en på stedet.
-• Virker offline: dine træningspas gemmes på enheden og sendes, når du er online igen.
+• Dine træningspas gemmes på enheden og sendes, når du er online igen.
 
 FREMGANG
 • Personlige rekorder, estimeret 1RM, sæt pr. muskel og din ugentlige stribe.
@@ -359,7 +359,7 @@ TILPASNING (Premium)
 • Fortæl TRAZO efter hvert pas, hvordan det gik: den justerer vægte, sæt og deloads for de næste og forklarer hver ændring.
 
 PREMIUM
-Gratis prøveperiode inkluderet. Opsig når som helst via Google Play. Det er altid gratis at oprette og bruge manuelle planer.
+Opsig når som helst via Google Play. Det er altid gratis at oprette og bruge manuelle planer.
 
 TRAZO's vejledning er generel og erstatter ikke en læge eller en kvalificeret træner.
 ```
@@ -402,7 +402,7 @@ PLÄNE
 TRAINIERE
 • Erfasse Sätze, Gewicht, Wiederholungen und RIR mit schneller Eingabe, Gewichtsvorschlägen und Pausentimer.
 • Tausche eine Übung gegen eine Alternative, die zu deiner Ausrüstung und deinen Einschränkungen passt, oder füge spontan eine hinzu.
-• Funktioniert offline: Deine Trainings werden auf dem Gerät gespeichert und gesendet, sobald du wieder online bist.
+• Deine Trainings werden auf dem Gerät gespeichert und gesendet, sobald du wieder online bist.
 
 FORTSCHRITT
 • Persönliche Rekorde, geschätztes 1RM, Sätze pro Muskel und deine Wochenserie.
@@ -412,7 +412,7 @@ ANPASSUNG (Premium)
 • Sag TRAZO nach jeder Einheit, wie sie lief: Es passt Gewichte, Sätze und Entlastungen der nächsten an und erklärt jede Änderung.
 
 PREMIUM
-Kostenlose Testphase inklusive. Jederzeit über Google Play kündbar. Manuelle Pläne zu erstellen und zu nutzen ist immer kostenlos.
+Jederzeit über Google Play kündbar. Manuelle Pläne zu erstellen und zu nutzen ist immer kostenlos.
 
 Die Hinweise von TRAZO sind allgemein und ersetzen keinen Arzt und keinen qualifizierten Trainer.
 ```
@@ -455,7 +455,7 @@ TRAZO: προγράμματα δύναμης
 ΠΡΟΠΟΝΗΣΟΥ
 • Κατάγραψε σετ, βάρος, επαναλήψεις και RIR με γρήγορη εισαγωγή, προτεινόμενα βάρη και χρονόμετρο ξεκούρασης.
 • Αντικατάστησε μια άσκηση με εναλλακτική που ταιριάζει στον εξοπλισμό και τους περιορισμούς σου ή πρόσθεσε μία εν κινήσει.
-• Λειτουργεί χωρίς σύνδεση: οι προπονήσεις αποθηκεύονται στη συσκευή και στέλνονται όταν επανέλθει το δίκτυο.
+• Οι προπονήσεις αποθηκεύονται στη συσκευή και στέλνονται όταν επανέλθει το δίκτυο.
 
 ΠΡΟΟΔΟΣ
 • Προσωπικά ρεκόρ, εκτιμώμενο 1RM, σετ ανά μυ και το εβδομαδιαίο σερί σου.
@@ -465,7 +465,7 @@ TRAZO: προγράμματα δύναμης
 • Μετά από κάθε προπόνηση πες στο TRAZO πώς πήγε: προσαρμόζει βάρη, σετ και αποφορτίσεις των επόμενων και σου εξηγεί κάθε αλλαγή.
 
 PREMIUM
-Περιλαμβάνεται δωρεάν δοκιμή. Ακύρωσε όποτε θέλεις από το Google Play. Η δημιουργία και η χρήση χειροκίνητων προγραμμάτων είναι πάντα δωρεάν.
+Ακύρωσε όποτε θέλεις από το Google Play. Η δημιουργία και η χρήση χειροκίνητων προγραμμάτων είναι πάντα δωρεάν.
 
 Οι οδηγίες του TRAZO είναι γενικές και δεν αντικαθιστούν γιατρό ή εξειδικευμένο προπονητή.
 ```
@@ -508,7 +508,7 @@ PLANAK
 ENTRENATU
 • Erregistratu serieak, pisua, errepikapenak eta RIR sarrera azkarrarekin, kargen proposamenekin eta atseden-tenporizadorearekin.
 • Aldatu ariketa bat zure materialari eta mugei egokitzen zaien alternatiba batengatik, edo gehitu bat zuzenean.
-• Konexiorik gabe funtzionatzen du: entrenamenduak gailuan gordetzen dira eta sarea itzultzen denean bidaltzen dira.
+• Entrenamenduak gailuan gordetzen dira eta sarea itzultzen denean bidaltzen dira.
 
 AURRERAPENA
 • Errekor pertsonalak, 1RM estimatua, serieak giharreko eta zure asteko bolada.
@@ -518,7 +518,7 @@ EGOKITZAPENA (Premium)
 • Saio bakoitzaren ondoren kontatu TRAZOri nola joan den: hurrengoen kargak, serieak eta arintzeak doitzen ditu eta aldaketa bakoitza azaltzen dizu.
 
 PREMIUM
-Doako proba barne. Utzi nahi duzunean Google Playtik. Eskuzko planak sortzea eta erabiltzea beti da doakoa.
+Utzi nahi duzunean Google Playtik. Eskuzko planak sortzea eta erabiltzea beti da doakoa.
 
 TRAZOren orientabideak orokorrak dira eta ez dute mediku bat edo entrenatzaile kualifikatu bat ordezkatzen.
 ```
@@ -561,7 +561,7 @@ OHJELMAT
 TREENAA
 • Kirjaa setit, paino, toistot ja RIR nopealla syötöllä, ehdotetuilla painoilla ja lepoajastimella.
 • Vaihda liike vaihtoehtoon, joka sopii välineisiisi ja rajoituksiisi, tai lisää liike lennosta.
-• Toimii ilman yhteyttä: treenit tallentuvat laitteelle ja lähetetään, kun olet taas verkossa.
+• Treenit tallentuvat laitteelle ja lähetetään, kun olet taas verkossa.
 
 EDISTYMINEN
 • Henkilökohtaiset ennätykset, arvioitu 1RM, setit lihasta kohti ja viikoittainen putkesi.
@@ -571,7 +571,7 @@ MUKAUTUS (Premium)
 • Kerro TRAZOlle jokaisen treenin jälkeen, miten meni: se säätää seuraavien treenien painot, setit ja kevennykset ja selittää jokaisen muutoksen.
 
 PREMIUM
-Ilmainen kokeilu sisältyy. Peruuta milloin tahansa Google Playssa. Manuaalisten ohjelmien luominen ja käyttö on aina ilmaista.
+Peruuta milloin tahansa Google Playssa. Manuaalisten ohjelmien luominen ja käyttö on aina ilmaista.
 
 TRAZOn ohjeet ovat yleisiä eivätkä korvaa lääkäriä tai pätevää valmentajaa.
 ```
@@ -614,7 +614,7 @@ PLANS
 ENTRAÎNE-TOI
 • Enregistre séries, poids, répétitions et RIR avec une saisie rapide, des charges suggérées et un minuteur de repos.
 • Remplace un exercice par une alternative adaptée à ton matériel et à tes limitations, ou ajoutes-en un à la volée.
-• Fonctionne hors connexion : tes entraînements sont enregistrés sur l'appareil et envoyés dès que le réseau revient.
+• Tes entraînements sont enregistrés sur l'appareil et envoyés dès que le réseau revient.
 
 PROGRESSION
 • Records personnels, 1RM estimé, séries par muscle et ta série hebdomadaire.
@@ -624,7 +624,7 @@ ADAPTATION (Premium)
 • Après chaque séance, dis à TRAZO comment elle s'est passée : il ajuste charges, séries et décharges des suivantes et t'explique chaque changement.
 
 PREMIUM
-Essai gratuit inclus. Annule quand tu veux depuis Google Play. Créer et utiliser des plans manuels est toujours gratuit.
+Annule quand tu veux depuis Google Play. Créer et utiliser des plans manuels est toujours gratuit.
 
 Les conseils de TRAZO sont généraux et ne remplacent ni un médecin ni un coach qualifié.
 ```
@@ -667,7 +667,7 @@ PLANS
 ADESTRA
 • Rexistra series, peso, repeticións e RIR cunha entrada rápida, cargas suxeridas e temporizador de descanso.
 • Cambia un exercicio por unha alternativa que encaixe co teu material e as túas limitacións, ou engade un sobre a marcha.
-• Funciona sen conexión: os teus adestramentos gárdanse no dispositivo e envíanse cando volva a rede.
+• Os teus adestramentos gárdanse no dispositivo e envíanse cando volva a rede.
 
 PROGRESO
 • Récords persoais, 1RM estimado, series por músculo e a túa racha semanal.
@@ -677,7 +677,7 @@ ADAPTACIÓN (Premium)
 • Ao rematar cada sesión conta a TRAZO como foi: axusta cargas, series e descargas das seguintes e explícache cada cambio.
 
 PREMIUM
-Proba gratuíta incluída. Cancela cando queiras desde Google Play. Crear e usar plans manuais é sempre gratuíto.
+Cancela cando queiras desde Google Play. Crear e usar plans manuais é sempre gratuíto.
 
 As orientacións de TRAZO son xerais e non substitúen a un médico nin a un adestrador cualificado.
 ```
@@ -720,7 +720,7 @@ PLANOVI
 TRENIRAJ
 • Bilježi serije, težinu, ponavljanja i RIR uz brz unos, predložene težine i mjerač odmora.
 • Zamijeni vježbu alternativom koja odgovara tvojoj opremi i ograničenjima ili dodaj novu u hodu.
-• Radi izvan mreže: treninzi se spremaju na uređaj i šalju kad se ponovno povežeš.
+• Treninzi se spremaju na uređaj i šalju kad se ponovno povežeš.
 
 NAPREDAK
 • Osobni rekordi, procijenjeni 1RM, serije po mišiću i tvoj tjedni niz.
@@ -730,7 +730,7 @@ PRILAGODBA (Premium)
 • Nakon svakog treninga reci TRAZO-u kako je prošao: prilagodit će težine, serije i rasterećenja sljedećih i objasniti svaku promjenu.
 
 PREMIUM
-Besplatno probno razdoblje uključeno. Otkaži kad god želiš u Google Playu. Izrada i korištenje ručnih planova uvijek je besplatno.
+Otkaži kad god želiš u Google Playu. Izrada i korištenje ručnih planova uvijek je besplatno.
 
 Smjernice TRAZO-a su opće i ne zamjenjuju liječnika ni kvalificiranog trenera.
 ```
@@ -773,7 +773,7 @@ PIANI
 ALLENATI
 • Registra serie, peso, ripetizioni e RIR con un inserimento rapido, carichi suggeriti e timer di recupero.
 • Sostituisci un esercizio con un'alternativa adatta alla tua attrezzatura e alle tue limitazioni, o aggiungine uno al volo.
-• Funziona offline: i tuoi allenamenti vengono salvati sul dispositivo e inviati quando torna la connessione.
+• I tuoi allenamenti vengono salvati sul dispositivo e inviati quando torna la connessione.
 
 PROGRESSI
 • Record personali, 1RM stimato, serie per muscolo e la tua costanza settimanale.
@@ -783,7 +783,7 @@ ADATTAMENTO (Premium)
 • Dopo ogni sessione racconta a TRAZO com'è andata: regola carichi, serie e scarichi delle successive e ti spiega ogni cambiamento.
 
 PREMIUM
-Prova gratuita inclusa. Annulla quando vuoi da Google Play. Creare e usare piani manuali è sempre gratis.
+Annulla quando vuoi da Google Play. Creare e usare piani manuali è sempre gratis.
 
 Le indicazioni di TRAZO sono generali e non sostituiscono un medico o un allenatore qualificato.
 ```
@@ -826,7 +826,7 @@ TRAZOは筋力トレーニングを計画し、あなたのトレーニングに
 トレーニング
 • セット、重量、回数、RIRをすばやく入力。提案重量と休憩タイマーも使えます。
 • 種目を、器具や制限に合った代替種目に入れ替えたり、その場で追加したりできます。
-• オフラインでも使えます。トレーニングは端末に保存され、接続できしだい送信されます。
+• トレーニングは端末に保存され、接続できしだい送信されます。
 
 進捗
 • 自己ベスト、推定1RM、筋肉ごとのセット数、週ごとの継続。
@@ -836,7 +836,7 @@ TRAZOは筋力トレーニングを計画し、あなたのトレーニングに
 • トレーニングのたびに感触をTRAZOに伝えると、次回以降の重量・セット数・ディロードを調整し、変更点を説明します。
 
 PREMIUM
-無料トライアル付き。Google Playからいつでも解約できます。手動プランの作成と利用は常に無料です。
+Google Playからいつでも解約できます。手動プランの作成と利用は常に無料です。
 
 TRAZOのガイダンスは一般的なものであり、医師や資格を持つトレーナーに代わるものではありません。
 ```
@@ -879,7 +879,7 @@ TRAZO는 근력 운동을 계획하고, 운동하는 방식에 맞춰 조정합�
 운동
 • 세트, 중량, 횟수, RIR을 빠르게 입력하고 제안 중량과 휴식 타이머를 사용하세요.
 • 운동을 장비와 제한에 맞는 대체 운동으로 바꾸거나 즉석에서 추가할 수 있습니다.
-• 오프라인에서도 작동합니다. 운동 기록은 기기에 저장되었다가 연결되면 전송됩니다.
+• 운동 기록은 기기에 저장되었다가 연결되면 전송됩니다.
 
 진행 상황
 • 개인 기록, 추정 1RM, 근육별 세트 수, 주간 연속 기록.
@@ -889,7 +889,7 @@ TRAZO는 근력 운동을 계획하고, 운동하는 방식에 맞춰 조정합�
 • 운동이 끝날 때마다 어땠는지 TRAZO에 알려 주세요. 다음 운동의 중량, 세트, 디로드를 조정하고 모든 변경을 설명해 줍니다.
 
 PREMIUM
-무료 체험이 포함되어 있습니다. Google Play에서 언제든지 해지할 수 있습니다. 수동 플랜을 만들고 사용하는 것은 항상 무료입니다.
+Google Play에서 언제든지 해지할 수 있습니다. 수동 플랜을 만들고 사용하는 것은 항상 무료입니다.
 
 TRAZO의 안내는 일반적인 내용이며 의사나 자격을 갖춘 트레이너를 대신할 수 없습니다.
 ```
@@ -932,7 +932,7 @@ TRAZO го планира твојот тренинг на сила и го пр
 ТРЕНИРАЈ
 • Евидентирај серии, тежина, повторувања и RIR со брз внес, предложени тежини и мерач на одмор.
 • Замени вежба со алтернатива што одговара на твојата опрема и ограничувања или додај нова во движење.
-• Работи без врска: тренинзите се зачувуваат на уредот и се испраќаат кога повторно ќе се поврзеш.
+• Тренинзите се зачувуваат на уредот и се испраќаат кога повторно ќе се поврзеш.
 
 НАПРЕДОК
 • Лични рекорди, проценет 1RM, серии по мускул и твојата неделна низа.
@@ -942,7 +942,7 @@ TRAZO го планира твојот тренинг на сила и го пр
 • По секој тренинг кажи му на TRAZO како поминал: ги прилагодува тежините, сериите и растоварувањата на следните и ти објаснува секоја промена.
 
 PREMIUM
-Бесплатен пробен период е вклучен. Откажи кога сакаш преку Google Play. Создавањето и користењето рачни планови е секогаш бесплатно.
+Откажи кога сакаш преку Google Play. Создавањето и користењето рачни планови е секогаш бесплатно.
 
 Насоките на TRAZO се општи и не заменуваат лекар ниту квалификуван тренер.
 ```
@@ -985,7 +985,7 @@ PLANNEN
 TRAIN
 • Leg sets, gewicht, herhalingen en RIR vast met snelle invoer, voorgestelde gewichten en een rusttimer.
 • Vervang een oefening door een alternatief dat past bij je materiaal en beperkingen, of voeg er ter plekke een toe.
-• Werkt offline: je trainingen worden op het apparaat bewaard en verzonden zodra je weer online bent.
+• Je trainingen worden op het apparaat bewaard en verzonden zodra je weer online bent.
 
 VOORTGANG
 • Persoonlijke records, geschat 1RM, sets per spier en je weekreeks.
@@ -995,7 +995,7 @@ AANPASSING (Premium)
 • Vertel TRAZO na elke training hoe het ging: het past gewichten, sets en deloads van de volgende aan en legt elke wijziging uit.
 
 PREMIUM
-Gratis proefperiode inbegrepen. Op elk moment opzegbaar via Google Play. Handmatige plannen maken en gebruiken is altijd gratis.
+Op elk moment opzegbaar via Google Play. Handmatige plannen maken en gebruiken is altijd gratis.
 
 De richtlijnen van TRAZO zijn algemeen en vervangen geen arts of gekwalificeerde coach.
 ```
@@ -1038,7 +1038,7 @@ PLANER
 TREN
 • Registrer sett, vekt, repetisjoner og RIR med rask inntasting, foreslåtte vekter og hviletimer.
 • Bytt en øvelse mot et alternativ som passer utstyret og begrensningene dine, eller legg til en underveis.
-• Fungerer frakoblet: treningsøktene lagres på enheten og sendes når du er på nett igjen.
+• Treningsøktene lagres på enheten og sendes når du er på nett igjen.
 
 FREMGANG
 • Personlige rekorder, estimert 1RM, sett per muskel og ukerekken din.
@@ -1048,7 +1048,7 @@ TILPASNING (Premium)
 • Fortell TRAZO etter hver økt hvordan den gikk: den justerer vekter, sett og avlastninger for de neste og forklarer hver endring.
 
 PREMIUM
-Gratis prøveperiode inkludert. Si opp når som helst via Google Play. Det er alltid gratis å lage og bruke manuelle planer.
+Si opp når som helst via Google Play. Det er alltid gratis å lage og bruke manuelle planer.
 
 TRAZOs veiledning er generell og erstatter ikke en lege eller en kvalifisert trener.
 ```
@@ -1091,7 +1091,7 @@ PLANY
 TRENUJ
 • Zapisuj serie, ciężar, powtórzenia i RIR dzięki szybkiemu wprowadzaniu, sugerowanym ciężarom i timerowi przerw.
 • Zamień ćwiczenie na alternatywę pasującą do Twojego sprzętu i ograniczeń albo dodaj nowe w trakcie treningu.
-• Działa offline: treningi zapisują się na urządzeniu i są wysyłane, gdy wrócisz do sieci.
+• Treningi zapisują się na urządzeniu i są wysyłane, gdy wrócisz do sieci.
 
 POSTĘPY
 • Rekordy osobiste, szacowane 1RM, serie na mięsień i tygodniowa regularność.
@@ -1101,7 +1101,7 @@ DOSTOSOWANIE (Premium)
 • Po każdej sesji powiedz TRAZO, jak poszło: dostosuje ciężary, serie i odciążenia w kolejnych sesjach i wyjaśni każdą zmianę.
 
 PREMIUM
-Bezpłatny okres próbny w cenie. Anuluj w dowolnej chwili w Google Play. Tworzenie i używanie planów ręcznych jest zawsze bezpłatne.
+Anuluj w dowolnej chwili w Google Play. Tworzenie i używanie planów ręcznych jest zawsze bezpłatne.
 
 Wskazówki TRAZO mają charakter ogólny i nie zastępują lekarza ani wykwalifikowanego trenera.
 ```
@@ -1144,7 +1144,7 @@ PLANOS
 TREINE
 • Registre séries, peso, repetições e RIR com entrada rápida, cargas sugeridas e cronômetro de descanso.
 • Troque um exercício por uma alternativa que combine com seus equipamentos e limitações, ou adicione um na hora.
-• Funciona offline: seus treinos ficam salvos no aparelho e são enviados quando a conexão voltar.
+• Seus treinos ficam salvos no aparelho e são enviados quando a conexão voltar.
 
 PROGRESSO
 • Recordes pessoais, 1RM estimado, séries por músculo e sua sequência semanal.
@@ -1154,7 +1154,7 @@ ADAPTAÇÃO (Premium)
 • Ao fim de cada sessão conte ao TRAZO como foi: ele ajusta cargas, séries e descargas das próximas e explica cada mudança.
 
 PREMIUM
-Teste gratuito incluído. Cancele quando quiser pelo Google Play. Criar e usar planos manuais é sempre grátis.
+Cancele quando quiser pelo Google Play. Criar e usar planos manuais é sempre grátis.
 
 As orientações do TRAZO são gerais e não substituem um médico nem um treinador qualificado.
 ```
@@ -1197,7 +1197,7 @@ TRAZO планирует ваши силовые тренировки и под�
 ТРЕНИРУЙТЕСЬ
 • Записывайте подходы, вес, повторения и RIR с быстрым вводом, предлагаемыми весами и таймером отдыха.
 • Заменяйте упражнение альтернативой под ваше оборудование и ограничения или добавляйте новое на ходу.
-• Работает без сети: тренировки сохраняются на устройстве и отправляются, когда появится связь.
+• Тренировки сохраняются на устройстве и отправляются, когда появится связь.
 
 ПРОГРЕСС
 • Личные рекорды, оценка 1ПМ, подходы по мышцам и недельная серия.
@@ -1207,7 +1207,7 @@ TRAZO планирует ваши силовые тренировки и под�
 • После каждой тренировки расскажите TRAZO, как она прошла: он скорректирует веса, подходы и разгрузки следующих и объяснит каждое изменение.
 
 PREMIUM
-Бесплатный пробный период включён. Отменить можно в любой момент в Google Play. Создавать и использовать ручные планы всегда бесплатно.
+Отменить можно в любой момент в Google Play. Создавать и использовать ручные планы всегда бесплатно.
 
 Рекомендации TRAZO носят общий характер и не заменяют врача или квалифицированного тренера.
 ```
@@ -1250,7 +1250,7 @@ PLÁNY
 TRÉNUJ
 • Zapisuj série, váhu, opakovania a RIR s rýchlym zadávaním, navrhovanými záťažami a časovačom pauz.
 • Vymeň cvik za alternatívu, ktorá sedí tvojmu vybaveniu a obmedzeniam, alebo pridaj ďalší za pochodu.
-• Funguje offline: tréningy sa ukladajú do zariadenia a odošlú sa, hneď ako budeš znova online.
+• Tréningy sa ukladajú do zariadenia a odošlú sa, hneď ako budeš znova online.
 
 POKROK
 • Osobné rekordy, odhadované 1RM, série na sval a tvoja týždenná séria.
@@ -1260,7 +1260,7 @@ PRISPÔSOBENIE (Premium)
 • Po každom tréningu povedz TRAZO, ako sa ti darilo: upraví záťaže, série a odľahčenia ďalších tréningov a vysvetlí každú zmenu.
 
 PREMIUM
-Skúšobné obdobie zadarmo v cene. Zrušiť môžeš kedykoľvek v Google Play. Vytváranie a používanie ručných plánov je vždy zadarmo.
+Zrušiť môžeš kedykoľvek v Google Play. Vytváranie a používanie ručných plánov je vždy zadarmo.
 
 Rady TRAZO sú všeobecné a nenahrádzajú lekára ani kvalifikovaného trénera.
 ```
@@ -1303,7 +1303,7 @@ NAČRTI
 TRENIRAJ
 • Beleži serije, težo, ponovitve in RIR s hitrim vnosom, predlaganimi obremenitvami in časovnikom počitka.
 • Zamenjaj vajo za alternativo, ki ustreza tvoji opremi in omejitvam, ali dodaj novo sproti.
-• Deluje brez povezave: treningi se shranijo v napravi in pošljejo, ko si spet na spletu.
+• Treningi se shranijo v napravi in pošljejo, ko si spet na spletu.
 
 NAPREDEK
 • Osebni rekordi, ocenjeni 1RM, serije na mišico in tvoj tedenski niz.
@@ -1313,7 +1313,7 @@ PRILAGAJANJE (Premium)
 • Po vsakem treningu povej TRAZO, kako je šlo: prilagodi obremenitve, serije in razbremenitve naslednjih in pojasni vsako spremembo.
 
 PREMIUM
-Brezplačno preizkusno obdobje je vključeno. Prekličeš lahko kadar koli v Google Play. Ustvarjanje in uporaba ročnih načrtov je vedno brezplačna.
+Prekličeš lahko kadar koli v Google Play. Ustvarjanje in uporaba ročnih načrtov je vedno brezplačna.
 
 Smernice TRAZO so splošne in ne nadomeščajo zdravnika ali usposobljenega trenerja.
 ```
@@ -1356,7 +1356,7 @@ PLANOVI
 TRENIRAJ
 • Beleži serije, težinu, ponavljanja i RIR uz brz unos, predložene težine i merač odmora.
 • Zameni vežbu alternativom koja odgovara tvojoj opremi i ograničenjima ili dodaj novu u hodu.
-• Radi bez mreže: treninzi se čuvaju na uređaju i šalju kad se ponovo povežeš.
+• Treninzi se čuvaju na uređaju i šalju kad se ponovo povežeš.
 
 NAPREDAK
 • Lični rekordi, procenjeni 1RM, serije po mišiću i tvoj nedeljni niz.
@@ -1366,7 +1366,7 @@ PRILAGOĐAVANJE (Premium)
 • Posle svakog treninga reci TRAZO-u kako je prošao: prilagodiće težine, serije i rasterećenja sledećih i objasniti svaku promenu.
 
 PREMIUM
-Besplatan probni period je uključen. Otkaži kad god želiš u Google Playu. Pravljenje i korišćenje ručnih planova uvek je besplatno.
+Otkaži kad god želiš u Google Playu. Pravljenje i korišćenje ručnih planova uvek je besplatno.
 
 Smernice TRAZO-a su opšte i ne zamenjuju lekara ni kvalifikovanog trenera.
 ```
@@ -1409,7 +1409,7 @@ PLANER
 TRÄNA
 • Logga set, vikt, repetitioner och RIR med snabb inmatning, föreslagna vikter och vilotimer.
 • Byt en övning mot ett alternativ som passar din utrustning och dina begränsningar, eller lägg till en direkt.
-• Fungerar offline: dina träningspass sparas på enheten och skickas när du är online igen.
+• Dina träningspass sparas på enheten och skickas när du är online igen.
 
 FRAMSTEG
 • Personliga rekord, uppskattad 1RM, set per muskel och din veckostreak.
@@ -1419,7 +1419,7 @@ ANPASSNING (Premium)
 • Berätta för TRAZO efter varje pass hur det gick: den justerar vikter, set och avlastningar för de nästa och förklarar varje ändring.
 
 PREMIUM
-Gratis provperiod ingår. Avsluta när du vill via Google Play. Det är alltid gratis att skapa och använda manuella planer.
+Avsluta när du vill via Google Play. Det är alltid gratis att skapa och använda manuella planer.
 
 TRAZO:s vägledning är allmän och ersätter inte en läkare eller en kvalificerad tränare.
 ```
@@ -1462,7 +1462,7 @@ PLANLAR
 ANTRENMAN YAP
 • Setleri, ağırlığı, tekrarları ve RIR'ı hızlı girişle, önerilen yüklerle ve dinlenme sayacıyla kaydet.
 • Bir egzersizi ekipmanına ve kısıtlamalarına uygun bir alternatifle değiştir ya da anında yenisini ekle.
-• Çevrimdışı çalışır: antrenmanların cihazda saklanır ve bağlantı gelince gönderilir.
+• Antrenmanların cihazda saklanır ve bağlantı gelince gönderilir.
 
 İLERLEME
 • Kişisel rekorlar, tahmini 1RM, kas başına set ve haftalık serin.
@@ -1472,7 +1472,7 @@ UYARLAMA (Premium)
 • Her seanstan sonra TRAZO'ya nasıl geçtiğini söyle: sonraki seansların yüklerini, setlerini ve hafifletmelerini ayarlar ve her değişikliği açıklar.
 
 PREMIUM
-Ücretsiz deneme dahildir. Google Play'den istediğin zaman iptal et. Elle plan oluşturmak ve kullanmak her zaman ücretsizdir.
+Google Play'den istediğin zaman iptal et. Elle plan oluşturmak ve kullanmak her zaman ücretsizdir.
 
 TRAZO'nun yönlendirmeleri geneldir; doktorun ya da nitelikli bir antrenörün yerini tutmaz.
 ```
@@ -1515,7 +1515,7 @@ TRAZO 为你规划力量训练，并根据你的训练情况自动调整。
 训练
 • 快速记录组数、重量、次数和 RIR，提供建议重量和休息计时。
 • 把动作换成适合你的器材和限制的替代动作，或在训练中随时添加动作。
-• 离线可用：训练保存在设备上，联网后自动发送。
+• 训练保存在设备上，联网后自动发送。
 
 进步
 • 个人纪录、估算 1RM、各肌群组数和每周连续训练。
@@ -1525,7 +1525,7 @@ TRAZO 为你规划力量训练，并根据你的训练情况自动调整。
 • 每次训练后告诉 TRAZO 感觉如何：它会调整之后训练的重量、组数和减负周，并说明每一项变化。
 
 PREMIUM
-包含免费试用。可随时在 Google Play 取消。创建和使用手动计划始终免费。
+可随时在 Google Play 取消。创建和使用手动计划始终免费。
 
 TRAZO 的建议仅为一般性指导，不能替代医生或合格教练。
 ```

@@ -713,4 +713,9 @@
     <string name="export_button">Meine Daten herunterladen</string>
     <string name="export_saved">Datei gespeichert.</string>
     <string name="export_save_failed">Die Datei konnte nicht gespeichert werden.</string>
+    <string name="login_password_rules">12 bis 128 Zeichen mit einem Großbuchstaben, einem Kleinbuchstaben und einer Zahl.</string>
+    <string name="auth_err_credentials">E-Mail oder Passwort falsch. Nach mehreren Fehlversuchen musst du einige Minuten warten.</string>
+    <string name="auth_err_account">Prüfe die E-Mail und gib einen Namen mit mindestens 2 Zeichen ein.</string>
+    <string name="auth_err_too_many">Zu viele Versuche. Warte eine Minute und versuche es erneut.</string>
+    <string name="auth_err_server">TRAZO ist gerade nicht erreichbar. Versuche es gleich noch einmal.</string>
 </resources>

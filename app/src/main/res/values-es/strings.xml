@@ -734,4 +734,9 @@
     <string name="export_button">Descargar mis datos</string>
     <string name="export_saved">Archivo guardado.</string>
     <string name="export_save_failed">No se pudo guardar el archivo.</string>
+    <string name="login_password_rules">Entre 12 y 128 caracteres, con una mayúscula, una minúscula y un número.</string>
+    <string name="auth_err_credentials">Correo o contraseña incorrectos. Tras varios intentos fallidos hay que esperar unos minutos.</string>
+    <string name="auth_err_account">Revisa el correo y escribe un nombre de al menos 2 caracteres.</string>
+    <string name="auth_err_too_many">Demasiados intentos. Espera un minuto y vuelve a probar.</string>
+    <string name="auth_err_server">TRAZO no está disponible ahora mismo. Inténtalo dentro de un momento.</string>
 </resources>

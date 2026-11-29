@@ -713,4 +713,9 @@
     <string name="export_button">Mijn gegevens downloaden</string>
     <string name="export_saved">Bestand opgeslagen.</string>
     <string name="export_save_failed">Het bestand kon niet worden opgeslagen.</string>
+    <string name="login_password_rules">12 tot 128 tekens, met een hoofdletter, een kleine letter en een cijfer.</string>
+    <string name="auth_err_credentials">Onjuist e-mailadres of wachtwoord. Na meerdere mislukte pogingen moet je een paar minuten wachten.</string>
+    <string name="auth_err_account">Controleer het e-mailadres en vul een naam van minstens 2 tekens in.</string>
+    <string name="auth_err_too_many">Te veel pogingen. Wacht een minuut en probeer het opnieuw.</string>
+    <string name="auth_err_server">TRAZO is nu niet beschikbaar. Probeer het zo meteen opnieuw.</string>
 </resources>
