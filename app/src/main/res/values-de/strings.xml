@@ -718,4 +718,7 @@
     <string name="auth_err_account">Prüfe die E-Mail und gib einen Namen mit mindestens 2 Zeichen ein.</string>
     <string name="auth_err_too_many">Zu viele Versuche. Warte eine Minute und versuche es erneut.</string>
     <string name="auth_err_server">TRAZO ist gerade nicht erreichbar. Versuche es gleich noch einmal.</string>
+    <string name="undo_log_action">Training korrigieren</string>
+    <string name="undo_log_text">Der Eintrag wird gelöscht und deine Angaben stehen wieder bereit, damit du sie korrigieren und neu senden kannst. Änderungen an deinen nächsten Einheiten werden zurückgenommen.</string>
+    <string name="undo_log_confirm">Eintrag zurücknehmen</string>
 </resources>

@@ -718,4 +718,7 @@
     <string name="auth_err_account">Проверете ја е-поштата и внесете име од најмалку 2 знака.</string>
     <string name="auth_err_too_many">Премногу обиди. Почекајте една минута и обидете се повторно.</string>
     <string name="auth_err_server">TRAZO моментално не е достапен. Обидете се повторно за кратко.</string>
+    <string name="undo_log_action">Поправи го тренингот</string>
+    <string name="undo_log_text">Записот се брише, а внесеното се враќа за да го поправиш и пратиш повторно. Се враќаат промените што ги предизвикал во следните тренинзи.</string>
+    <string name="undo_log_confirm">Врати го записот</string>
 </resources>

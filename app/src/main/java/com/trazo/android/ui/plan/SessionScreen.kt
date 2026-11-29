@@ -42,6 +42,7 @@ fun SessionScreen(
     val current by week.collectAsStateWithLifecycle()
     val ui by viewModel.state.collectAsStateWithLifecycle()
     var info by remember { mutableStateOf<String?>(null) }
+    var confirmUndo by remember { mutableStateOf(false) }
     val queued by viewModel.queuedSessions.collectAsStateWithLifecycle()
     LaunchedEffect(sessionId) { viewModel.checkDraft() }
     val session = ui.swapped ?: current?.sessions?.firstOrNull { it.id == sessionId } ?: lookup(sessionId) ?: ui.found
@@ -87,9 +88,22 @@ fun SessionScreen(
                 Text(stringResource(if (ui.started) R.string.session_resume else R.string.session_start))
             }
         } else {
-            Text(stringResource(R.string.session_done), color = TrazoPalette.Ok, modifier = Modifier.padding(16.dp))
+            Column(Modifier.padding(16.dp)) {
+                Text(stringResource(R.string.session_done), color = TrazoPalette.Ok)
+                ui.undoError?.let { com.trazo.android.ui.common.InlineError(it) }
+                TrazoLink(enabled = !ui.undoing, onClick = { confirmUndo = true }, modifier = Modifier.heightIn(min = MinTouch)) {
+                    Text(stringResource(R.string.undo_log_action))
+                }
+            }
         }
     }
+    if (confirmUndo) AlertDialog(
+        onDismissRequest = { confirmUndo = false },
+        title = { Text(stringResource(R.string.undo_log_action)) },
+        text = { Text(stringResource(R.string.undo_log_text)) },
+        confirmButton = { TextButton(onClick = { confirmUndo = false; viewModel.undo(session!!) }) { Text(stringResource(R.string.undo_log_confirm)) } },
+        dismissButton = { TextButton(onClick = { confirmUndo = false }) { Text(stringResource(R.string.cancel)) } }
+    )
     ui.alternatives?.let { AlternativesDialog(it, ui.swapError, viewModel::swap, viewModel::dismissAlternatives, onInfo = { id -> info = id }) }
     info?.let { id -> ExerciseInfoDialog(id, viewModel.catalog, onDismiss = { info = null }) }
 }

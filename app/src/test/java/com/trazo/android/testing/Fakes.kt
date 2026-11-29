@@ -21,6 +21,8 @@ fun <T> httpError(code: Int, json: String = "{}"): Response<T> = Response.error(
 fun problem(code: Int, title: String): String = """{"title":"$title","status":$code,"detail":"detalle"}"""
 
 class FakePlansApi : PlansApi {
+    var undoResponse: () -> Response<SessionView> = { Response.success(sampleSession()) }
+    override suspend fun undoLog(sessionId: String) = undoResponse()
     var weekResponse: () -> Response<WeekView> = { Response.success(sampleWeek()) }
     /** What the server keeps after a limitations update, so the plan read afterwards shows it. */
     var storedLimitations: List<String> = emptyList()

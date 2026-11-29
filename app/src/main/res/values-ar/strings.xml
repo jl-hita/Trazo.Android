@@ -738,4 +738,7 @@
     <string name="auth_err_account">تحقق من البريد الإلكتروني وأدخل اسمًا من حرفين على الأقل.</string>
     <string name="auth_err_too_many">محاولات كثيرة جدًا. انتظر دقيقة ثم أعد المحاولة.</string>
     <string name="auth_err_server">TRAZO غير متاح الآن. أعد المحاولة بعد قليل.</string>
+    <string name="undo_log_action">تصحيح هذا التمرين</string>
+    <string name="undo_log_text">يُحذف السجل ويعود ما دوّنته لتصححه وترسله من جديد. تُلغى التغييرات التي أحدثها في حصصك القادمة.</string>
+    <string name="undo_log_confirm">إلغاء السجل</string>
 </resources>

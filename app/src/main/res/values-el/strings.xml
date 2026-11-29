@@ -718,4 +718,7 @@
     <string name="auth_err_account">Ελέγξτε το email και γράψτε όνομα με τουλάχιστον 2 χαρακτήρες.</string>
     <string name="auth_err_too_many">Πάρα πολλές προσπάθειες. Περιμένετε ένα λεπτό και δοκιμάστε ξανά.</string>
     <string name="auth_err_server">Το TRAZO δεν είναι διαθέσιμο αυτή τη στιγμή. Δοκιμάστε ξανά σε λίγο.</string>
+    <string name="undo_log_action">Διόρθωση προπόνησης</string>
+    <string name="undo_log_text">Η καταγραφή διαγράφεται και όσα σημείωσες επιστρέφουν για να τα διορθώσεις και να τα στείλεις ξανά. Οι αλλαγές που προκάλεσε στις επόμενες προπονήσεις αναιρούνται.</string>
+    <string name="undo_log_confirm">Αναίρεση καταγραφής</string>
 </resources>

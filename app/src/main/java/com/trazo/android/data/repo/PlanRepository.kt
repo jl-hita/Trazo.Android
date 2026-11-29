@@ -44,6 +44,8 @@ class PlanRepository(
     private val sync: SyncScheduler = SyncScheduler.None,
     /** Puts the sets of a rejected log back in the workout screen, so it can be corrected. */
     private val restoreDraft: (PendingLog) -> Unit = {},
+    /** Puts the sets of an undone log back in the workout screen. */
+    private val restoreSets: (SessionView, LogView) -> Unit = { _, _ -> },
     private val deleteDraft: (String) -> Unit = {},
     private val forgetDraftHealthData: () -> Unit = {},
     /**
@@ -302,6 +304,24 @@ class PlanRepository(
             replaceSession(result.value)
             // The answer holds only this session; the others the change reached are read again so the saved week does not keep the old exercise.
             if (remainingBlock) currentWeek()
+        }
+        return result
+    }
+
+    /**
+     * Deletes the last registered workout so it can be corrected. What was recorded is left as the draft of the session, and the
+     * saved copies are dropped: the server also takes back the changes that log made to later sessions.
+     */
+    suspend fun undoLog(session: SessionView): ApiResult<SessionView> {
+        val result = apiCall { api.undoLog(session.id) }
+        if (result is ApiResult.Success) {
+            disk {
+                session.log?.let { restoreSets(result.value, it) }
+                cache.clear()
+            }
+            _week.value = null
+            carried = result.value
+            currentWeek()
         }
         return result
     }

@@ -723,4 +723,7 @@
     <string name="auth_err_account">Provjerite e-mail adresu i unesite ime od najmanje 2 znaka.</string>
     <string name="auth_err_too_many">Previše pokušaja. Sačekajte minutu i pokušajte ponovo.</string>
     <string name="auth_err_server">TRAZO trenutno nije dostupan. Pokušajte ponovo za koji trenutak.</string>
+    <string name="undo_log_action">Ispravi ovaj trening</string>
+    <string name="undo_log_text">Zapis se briše, a ono što si unio vraća se da ga ispraviš i ponovo pošalješ. Poništavaju se izmjene koje je izazvao u narednim treninzima.</string>
+    <string name="undo_log_confirm">Poništi zapis</string>
 </resources>

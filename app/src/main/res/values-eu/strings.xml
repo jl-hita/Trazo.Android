@@ -718,4 +718,7 @@
     <string name="auth_err_account">Egiaztatu helbide elektronikoa eta idatzi gutxienez 2 karaktereko izena.</string>
     <string name="auth_err_too_many">Saiakera gehiegi. Itxaron minutu bat eta saiatu berriro.</string>
     <string name="auth_err_server">TRAZO ez dago erabilgarri une honetan. Saiatu berriro pixka bat barru.</string>
+    <string name="undo_log_action">Zuzendu entrenamendu hau</string>
+    <string name="undo_log_text">Erregistroa ezabatu eta idatzitakoa itzuli egiten da, zuzendu eta berriro bidal dezazun. Hurrengo saioetan eragindako aldaketak desegiten dira.</string>
+    <string name="undo_log_confirm">Desegin erregistroa</string>
 </resources>

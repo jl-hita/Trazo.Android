@@ -713,4 +713,7 @@
     <string name="auth_err_account">이메일을 확인하고 2자 이상의 이름을 입력하세요.</string>
     <string name="auth_err_too_many">시도 횟수가 너무 많습니다. 1분 후에 다시 시도하세요.</string>
     <string name="auth_err_server">지금은 TRAZO를 이용할 수 없습니다. 잠시 후 다시 시도하세요.</string>
+    <string name="undo_log_action">이 운동 수정</string>
+    <string name="undo_log_text">기록이 삭제되고 입력한 내용이 다시 나타나 수정 후 다시 보낼 수 있습니다. 이 기록으로 바뀐 이후 운동은 원래대로 돌아갑니다.</string>
+    <string name="undo_log_confirm">기록 취소</string>
 </resources>

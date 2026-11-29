@@ -41,6 +41,8 @@ interface PlansApi {
     @POST("api/v1/plans/current/archive") suspend fun archive(@Body request: com.trazo.android.data.model.ArchivePlanRequest): Response<Unit>
     @POST("api/v1/plans/current/sessions/{sessionId}/log")
     suspend fun log(@Path("sessionId") sessionId: String, @Body request: LogSessionRequest): Response<LogResult>
+    @DELETE("api/v1/plans/current/sessions/{sessionId}/log")
+    suspend fun undoLog(@Path("sessionId") sessionId: String): Response<SessionView>
     @GET("api/v1/plans/current/sessions/{sessionId}/exercises/{exerciseId}/alternatives")
     suspend fun alternatives(@Path("sessionId") sessionId: String, @Path("exerciseId") exerciseId: String, @Query("limit") limit: Int = 5): Response<AlternativesResult>
     @PUT("api/v1/plans/current/sessions/{sessionId}/exercises")

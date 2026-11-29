@@ -450,6 +450,13 @@ class WorkoutViewModel(
             )
         }
 
+        fun draftOf(log: LogView): List<DraftSet> = log.sets.map {
+            DraftSet(
+                it.exerciseId, it.setNumber, it.weightKg?.let(::formatKg).orEmpty(), it.repetitions?.toString().orEmpty(),
+                it.rir?.let(::formatKg).orEmpty(), it.completed, it.segment
+            )
+        }
+
         fun buildEntries(session: SessionView, draft: List<DraftSet>): List<ExerciseEntry> = session.exercises.map { ex ->
             val mine = draft.filter { it.exerciseId == ex.exerciseId }
             val saved = mine.filter { it.segment == 0 }.associateBy { it.setNumber }
