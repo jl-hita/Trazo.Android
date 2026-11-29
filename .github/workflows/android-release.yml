@@ -1,11 +1,14 @@
 name: Android Release
 
 on:
-  push:
+  workflow_run:
+    workflows: ["Android CI"]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
 
 concurrency:
@@ -15,6 +18,12 @@ concurrency:
 jobs:
   publish-closed-testing:
     name: Build, sign and publish AAB
+    if: >-
+      (github.event_name == 'workflow_run' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_branch == 'main') ||
+      (github.event_name == 'workflow_dispatch' &&
+       github.ref == 'refs/heads/main')
     runs-on: ubuntu-latest
     steps:
       - name: Check publication secrets
@@ -56,9 +65,46 @@ jobs:
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Verify Android CI for manual publication
+        if: github.event_name == 'workflow_dispatch' && steps.secrets.outputs.ready == 'true'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 180); do
+            RESPONSE="$(curl --fail --silent --show-error \
+              -H "Authorization: Bearer $GH_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/workflows/android-ci.yml/runs?event=push&head_sha=$TARGET_SHA&per_page=20")"
+            CONCLUSION="$(jq -r --arg sha "$TARGET_SHA" \
+              '[.workflow_runs[] | select(.head_sha == $sha and .event == "push")] |
+               sort_by(.run_started_at // .created_at) | last // {} | .conclusion // empty' \
+              <<< "$RESPONSE")"
+            STATUS="$(jq -r --arg sha "$TARGET_SHA" \
+              '[.workflow_runs[] | select(.head_sha == $sha and .event == "push")] |
+               sort_by(.run_started_at // .created_at) | last // {} | .status // empty' \
+              <<< "$RESPONSE")"
+            if [[ "$CONCLUSION" == "success" ]]; then
+              echo "Android CI passed for $TARGET_SHA."
+              exit 0
+            fi
+            if [[ "$STATUS" == "completed" ]]; then
+              echo "::error::Android CI did not pass for $TARGET_SHA (conclusion: ${CONCLUSION:-unknown})."
+              exit 1
+            fi
+            echo "Waiting for Android CI on $TARGET_SHA (attempt $attempt/180)..."
+            sleep 15
+          done
+          echo "::error::Timed out waiting for Android CI on $TARGET_SHA."
+          exit 1
+
       - name: Checkout
         if: steps.secrets.outputs.ready == 'true'
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Set up Java
         if: steps.secrets.outputs.ready == 'true'
@@ -113,7 +159,7 @@ jobs:
           APP_VERSION="${VERSION_NAME}+${VERSION_CODE}"
           echo "Building Trazo version $APP_VERSION"
           echo "app_version=$APP_VERSION" >> "$GITHUB_OUTPUT"
-          gradle --no-daemon :app:testDebugUnitTest :app:bundleRelease \
+          gradle --no-daemon :app:bundleRelease \
             -PversionCode="$VERSION_CODE" \
             -PversionName="$VERSION_NAME" \
             -PapiBaseUrl="$TRAZO_API_BASE_URL" \
