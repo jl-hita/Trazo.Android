@@ -136,8 +136,16 @@
     <string name="workout_title">Workout</string>
     <string name="workout_set">Set %1$d</string>
     <string name="workout_weight">Weight (kg)</string>
-    <string name="workout_reps">Reps</string>
+    <string name="workout_reps">Repetitions</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">What is RIR?</string>
+    <string name="rir_help_text">RIR (repetitions in reserve) is how many more repetitions you could have done at the end of a set while keeping good technique.</string>
+    <string name="rir_help_meaning">Meaning</string>
+    <string name="rir_help_0">You could not have done another repetition</string>
+    <string name="rir_help_1">You could have done one more repetition</string>
+    <string name="rir_help_2">You could have done two more repetitions</string>
+    <string name="rir_help_3">You could have done three more repetitions</string>
+    <string name="rir_help_note">It is an estimate. You do not need to be exactly right.</string>
     <string name="workout_set_done">Set %1$d done</string>
     <string name="workout_mark_set">Mark set %1$d as done</string>
     <string name="workout_need_reps">Enter the reps to mark the set.</string>

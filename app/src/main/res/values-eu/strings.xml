@@ -136,8 +136,16 @@
     <string name="workout_title">Entrenamendua</string>
     <string name="workout_set">%1$d. seria</string>
     <string name="workout_weight">Pisua (kg)</string>
-    <string name="workout_reps">Err.</string>
+    <string name="workout_reps">Errepikapenak</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Zer da RIR?</string>
+    <string name="rir_help_text">RIR (erreserban geratzen diren errepikapenak) adierazleak esaten du serie bat amaitzean beste zenbat errepikapen egin ahal izango zenituzkeen teknika onari eutsiz.</string>
+    <string name="rir_help_meaning">Esanahia</string>
+    <string name="rir_help_0">Ezin izango zenuen beste errepikapenik egin</string>
+    <string name="rir_help_1">Beste errepikapen bat egin ahal izango zenuen</string>
+    <string name="rir_help_2">Beste bi errepikapen egin ahal izango zenituen</string>
+    <string name="rir_help_3">Beste hiru errepikapen egin ahal izango zenituen</string>
+    <string name="rir_help_note">Estimazio bat da. Ez duzu zertan guztiz zehatz asmatu.</string>
     <string name="workout_set_done">%1$d. seria eginda</string>
     <string name="workout_mark_set">Markatu %1$d. seria eginda gisa</string>
     <string name="workout_need_reps">Sartu errepikapenak seria markatzeko.</string>

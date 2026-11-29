@@ -136,8 +136,16 @@
     <string name="workout_title">Trening</string>
     <string name="workout_set">Serija %1$d</string>
     <string name="workout_weight">Težina (kg)</string>
-    <string name="workout_reps">Pon.</string>
+    <string name="workout_reps">Ponavljanja</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Šta je RIR?</string>
+    <string name="rir_help_text">RIR (ponavljanja u rezervi) pokazuje koliko si još ponavljanja mogao uraditi na kraju serije uz dobru tehniku.</string>
+    <string name="rir_help_meaning">Značenje</string>
+    <string name="rir_help_0">Nisi mogao uraditi nijedno ponavljanje više</string>
+    <string name="rir_help_1">Mogao si uraditi još jedno ponavljanje</string>
+    <string name="rir_help_2">Mogao si uraditi još dva ponavljanja</string>
+    <string name="rir_help_3">Mogao si uraditi još tri ponavljanja</string>
+    <string name="rir_help_note">To je procjena. Ne moraš pogoditi sasvim precizno.</string>
     <string name="workout_set_done">Serija %1$d gotova</string>
     <string name="workout_mark_set">Označi seriju %1$d kao gotovu</string>
     <string name="workout_need_reps">Unesi ponavljanja da označiš seriju.</string>

@@ -131,6 +131,14 @@
     <string name="workout_weight">重量（kg）</string>
     <string name="workout_reps">次数</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">什么是 RIR？</string>
+    <string name="rir_help_text">RIR（保留次数）表示一组结束时，在保持动作规范的情况下你还能再做几次。</string>
+    <string name="rir_help_meaning">含义</string>
+    <string name="rir_help_0">一次也做不了了</string>
+    <string name="rir_help_1">还能再做 1 次</string>
+    <string name="rir_help_2">还能再做 2 次</string>
+    <string name="rir_help_3">还能再做 3 次</string>
+    <string name="rir_help_note">这只是估计，不必非常精确。</string>
     <string name="workout_set_done">第 %1$d 组已完成</string>
     <string name="workout_mark_set">将第 %1$d 组标记为已完成</string>
     <string name="workout_need_reps">请输入次数以标记该组。</string>

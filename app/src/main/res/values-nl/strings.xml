@@ -136,8 +136,16 @@
     <string name="workout_title">Training</string>
     <string name="workout_set">Set %1$d</string>
     <string name="workout_weight">Gewicht (kg)</string>
-    <string name="workout_reps">Herh.</string>
+    <string name="workout_reps">Herhalingen</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Wat is RIR?</string>
+    <string name="rir_help_text">RIR (herhalingen in reserve) geeft aan hoeveel herhalingen je aan het einde van een set nog had kunnen doen met een goede techniek.</string>
+    <string name="rir_help_meaning">Betekenis</string>
+    <string name="rir_help_0">Je had geen enkele herhaling meer kunnen doen</string>
+    <string name="rir_help_1">Je had nog één herhaling kunnen doen</string>
+    <string name="rir_help_2">Je had nog twee herhalingen kunnen doen</string>
+    <string name="rir_help_3">Je had nog drie herhalingen kunnen doen</string>
+    <string name="rir_help_note">Het is een schatting. Je hoeft niet precies goed te zitten.</string>
     <string name="workout_set_done">Set %1$d klaar</string>
     <string name="workout_mark_set">Markeer set %1$d als klaar</string>
     <string name="workout_need_reps">Vul de herhalingen in om de set te markeren.</string>

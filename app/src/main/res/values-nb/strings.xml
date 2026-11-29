@@ -136,8 +136,16 @@
     <string name="workout_title">Treningsøkt</string>
     <string name="workout_set">Sett %1$d</string>
     <string name="workout_weight">Vekt (kg)</string>
-    <string name="workout_reps">Reps</string>
+    <string name="workout_reps">Repetisjoner</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Hva er RIR?</string>
+    <string name="rir_help_text">RIR (repetisjoner i reserve) viser hvor mange repetisjoner til du kunne ha tatt etter et sett med god teknikk.</string>
+    <string name="rir_help_meaning">Betydning</string>
+    <string name="rir_help_0">Du kunne ikke ha tatt en eneste repetisjon til</string>
+    <string name="rir_help_1">Du kunne ha tatt én repetisjon til</string>
+    <string name="rir_help_2">Du kunne ha tatt to repetisjoner til</string>
+    <string name="rir_help_3">Du kunne ha tatt tre repetisjoner til</string>
+    <string name="rir_help_note">Det er et anslag. Du trenger ikke treffe helt nøyaktig.</string>
     <string name="workout_set_done">Sett %1$d ferdig</string>
     <string name="workout_mark_set">Merk sett %1$d som ferdig</string>
     <string name="workout_need_reps">Skriv inn repetisjonene for å merke settet.</string>

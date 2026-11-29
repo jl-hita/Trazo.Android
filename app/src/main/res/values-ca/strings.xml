@@ -129,8 +129,16 @@
     <string name="workout_title">Entrenament</string>
     <string name="workout_set">Sèrie %1$d</string>
     <string name="workout_weight">Pes (kg)</string>
-    <string name="workout_reps">Reps</string>
+    <string name="workout_reps">Repeticions</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Què és el RIR?</string>
+    <string name="rir_help_text">El RIR (repeticions en reserva) indica quantes repeticions més hauries pogut fer en acabar una sèrie mantenint una bona tècnica.</string>
+    <string name="rir_help_meaning">Significat</string>
+    <string name="rir_help_0">No hauries pogut fer cap repetició més</string>
+    <string name="rir_help_1">Hauries pogut fer una repetició més</string>
+    <string name="rir_help_2">Hauries pogut fer dues repeticions més</string>
+    <string name="rir_help_3">Hauries pogut fer tres repeticions més</string>
+    <string name="rir_help_note">És una estimació. No cal que l’encertis amb total precisió.</string>
     <string name="workout_set_done">Sèrie %1$d feta</string>
     <string name="workout_mark_set">Marca la sèrie %1$d com a feta</string>
     <string name="workout_need_reps">Introdueix les repeticions per marcar la sèrie.</string>

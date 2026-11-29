@@ -129,8 +129,16 @@
     <string name="workout_title">Antrenman</string>
     <string name="workout_set">Set %1$d</string>
     <string name="workout_weight">Ağırlık (kg)</string>
-    <string name="workout_reps">Tek.</string>
+    <string name="workout_reps">Tekrarlar</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">RIR nedir?</string>
+    <string name="rir_help_text">RIR (yedekte kalan tekrar), bir seti bitirdiğinde iyi tekniği koruyarak kaç tekrar daha yapabileceğini gösterir.</string>
+    <string name="rir_help_meaning">Anlamı</string>
+    <string name="rir_help_0">Bir tekrar daha yapamazdın</string>
+    <string name="rir_help_1">Bir tekrar daha yapabilirdin</string>
+    <string name="rir_help_2">İki tekrar daha yapabilirdin</string>
+    <string name="rir_help_3">Üç tekrar daha yapabilirdin</string>
+    <string name="rir_help_note">Bu bir tahmindir. Tam olarak isabet etmen gerekmez.</string>
     <string name="workout_set_done">Set %1$d tamamlandı</string>
     <string name="workout_mark_set">Set %1$d\'i tamamlandı olarak işaretle</string>
     <string name="workout_need_reps">Seti işaretlemek için tekrar sayısını gir.</string>

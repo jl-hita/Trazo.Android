@@ -129,8 +129,16 @@
     <string name="workout_title">Training</string>
     <string name="workout_set">Satz %1$d</string>
     <string name="workout_weight">Gewicht (kg)</string>
-    <string name="workout_reps">Wdh.</string>
+    <string name="workout_reps">Wiederholungen</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Was ist RIR?</string>
+    <string name="rir_help_text">RIR (Wiederholungen in Reserve) gibt an, wie viele Wiederholungen du am Ende eines Satzes mit sauberer Technik noch geschafft hättest.</string>
+    <string name="rir_help_meaning">Bedeutung</string>
+    <string name="rir_help_0">Du hättest keine Wiederholung mehr geschafft</string>
+    <string name="rir_help_1">Du hättest noch eine Wiederholung geschafft</string>
+    <string name="rir_help_2">Du hättest noch zwei Wiederholungen geschafft</string>
+    <string name="rir_help_3">Du hättest noch drei Wiederholungen geschafft</string>
+    <string name="rir_help_note">Es ist eine Schätzung. Du musst nicht ganz genau treffen.</string>
     <string name="workout_set_done">Satz %1$d erledigt</string>
     <string name="workout_mark_set">Satz %1$d als erledigt markieren</string>
     <string name="workout_need_reps">Gib die Wiederholungen ein, um den Satz zu markieren.</string>

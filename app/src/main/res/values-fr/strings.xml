@@ -129,8 +129,16 @@
     <string name="workout_title">Entraînement</string>
     <string name="workout_set">Série %1$d</string>
     <string name="workout_weight">Poids (kg)</string>
-    <string name="workout_reps">Reps</string>
+    <string name="workout_reps">Répétitions</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Qu’est-ce que le RIR ?</string>
+    <string name="rir_help_text">Le RIR (répétitions en réserve) indique combien de répétitions de plus tu aurais pu faire à la fin d’une série en gardant une bonne technique.</string>
+    <string name="rir_help_meaning">Signification</string>
+    <string name="rir_help_0">Tu n’aurais pu faire aucune répétition de plus</string>
+    <string name="rir_help_1">Tu aurais pu faire une répétition de plus</string>
+    <string name="rir_help_2">Tu aurais pu faire deux répétitions de plus</string>
+    <string name="rir_help_3">Tu aurais pu faire trois répétitions de plus</string>
+    <string name="rir_help_note">C’est une estimation. Pas besoin d’être parfaitement précis.</string>
     <string name="workout_set_done">Série %1$d terminée</string>
     <string name="workout_mark_set">Marquer la série %1$d comme terminée</string>
     <string name="workout_need_reps">Saisis les répétitions pour marquer la série.</string>

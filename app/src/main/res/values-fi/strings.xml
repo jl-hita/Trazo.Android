@@ -136,8 +136,16 @@
     <string name="workout_title">Treeni</string>
     <string name="workout_set">Setti %1$d</string>
     <string name="workout_weight">Paino (kg)</string>
-    <string name="workout_reps">Toist.</string>
+    <string name="workout_reps">Toistot</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Mikä on RIR?</string>
+    <string name="rir_help_text">RIR (varalle jääneet toistot) kertoo, montako toistoa olisit vielä pystynyt tekemään sarjan lopussa hyvällä tekniikalla.</string>
+    <string name="rir_help_meaning">Merkitys</string>
+    <string name="rir_help_0">Et olisi pystynyt yhteenkään toistoon enempää</string>
+    <string name="rir_help_1">Olisit pystynyt vielä yhteen toistoon</string>
+    <string name="rir_help_2">Olisit pystynyt vielä kahteen toistoon</string>
+    <string name="rir_help_3">Olisit pystynyt vielä kolmeen toistoon</string>
+    <string name="rir_help_note">Se on arvio. Sen ei tarvitse osua aivan tarkasti.</string>
     <string name="workout_set_done">Setti %1$d tehty</string>
     <string name="workout_mark_set">Merkitse setti %1$d tehdyksi</string>
     <string name="workout_need_reps">Syötä toistot merkitäksesi setin.</string>

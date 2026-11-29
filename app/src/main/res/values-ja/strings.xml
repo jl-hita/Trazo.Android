@@ -138,6 +138,14 @@
     <string name="workout_weight">重量（kg）</string>
     <string name="workout_reps">回数</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">RIRとは？</string>
+    <string name="rir_help_text">RIR（余力レップ数）は、セットを終えた時点で、正しいフォームを保ったままあと何回できたかを表します。</string>
+    <string name="rir_help_meaning">意味</string>
+    <string name="rir_help_0">もう1回もできなかった</string>
+    <string name="rir_help_1">あと1回できた</string>
+    <string name="rir_help_2">あと2回できた</string>
+    <string name="rir_help_3">あと3回できた</string>
+    <string name="rir_help_note">あくまで目安です。正確である必要はありません。</string>
     <string name="workout_set_done">セット%1$d完了</string>
     <string name="workout_mark_set">セット%1$dを完了にする</string>
     <string name="workout_need_reps">セットを完了にするには回数を入力してください。</string>

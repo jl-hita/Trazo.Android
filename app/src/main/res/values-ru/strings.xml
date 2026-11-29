@@ -136,8 +136,16 @@
     <string name="workout_title">Тренировка</string>
     <string name="workout_set">Подход %1$d</string>
     <string name="workout_weight">Вес (кг)</string>
-    <string name="workout_reps">Повт</string>
+    <string name="workout_reps">Повторения</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">Что такое RIR?</string>
+    <string name="rir_help_text">RIR (повторения в запасе) показывает, сколько ещё повторений вы могли бы выполнить в конце подхода, сохраняя правильную технику.</string>
+    <string name="rir_help_meaning">Значение</string>
+    <string name="rir_help_0">Вы не смогли бы сделать больше ни одного повторения</string>
+    <string name="rir_help_1">Вы могли бы сделать ещё одно повторение</string>
+    <string name="rir_help_2">Вы могли бы сделать ещё два повторения</string>
+    <string name="rir_help_3">Вы могли бы сделать ещё три повторения</string>
+    <string name="rir_help_note">Это оценка. Абсолютная точность не нужна.</string>
     <string name="workout_set_done">Подход %1$d выполнен</string>
     <string name="workout_mark_set">Отметить подход %1$d выполненным</string>
     <string name="workout_need_reps">Введите повторения, чтобы отметить подход.</string>

@@ -136,8 +136,16 @@
     <string name="workout_title">التمرين</string>
     <string name="workout_set">المجموعة %1$d</string>
     <string name="workout_weight">الوزن (كغ)</string>
-    <string name="workout_reps">تكرار</string>
+    <string name="workout_reps">التكرارات</string>
     <string name="workout_rir">RIR</string>
+    <string name="rir_help_title">ما هو RIR؟</string>
+    <string name="rir_help_text">يشير RIR (التكرارات المتبقية) إلى عدد التكرارات الإضافية التي كان بإمكانك أداؤها عند انتهاء المجموعة مع الحفاظ على أداء صحيح.</string>
+    <string name="rir_help_meaning">المعنى</string>
+    <string name="rir_help_0">لم يكن بإمكانك أداء أي تكرار إضافي</string>
+    <string name="rir_help_1">كان بإمكانك أداء تكرار إضافي واحد</string>
+    <string name="rir_help_2">كان بإمكانك أداء تكرارين إضافيين</string>
+    <string name="rir_help_3">كان بإمكانك أداء ثلاثة تكرارات إضافية</string>
+    <string name="rir_help_note">إنه تقدير، ولا يلزم أن يكون دقيقًا تمامًا.</string>
     <string name="workout_set_done">اكتملت المجموعة %1$d</string>
     <string name="workout_mark_set">تعليم المجموعة %1$d كمكتملة</string>
     <string name="workout_need_reps">أدخل التكرارات لتعليم المجموعة.</string>

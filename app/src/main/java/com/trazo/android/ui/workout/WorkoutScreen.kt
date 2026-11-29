@@ -6,10 +6,13 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -17,10 +20,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
@@ -35,6 +42,10 @@ import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoField
 import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
+
+private val SetTitleWidth = 52.dp
+// Lower than a button to keep the exercise compact; Compose still gives a small clickable the minimum touch target.
+private val HeaderHeight = 32.dp
 
 @Composable
 fun WorkoutScreen(
@@ -57,6 +68,7 @@ fun WorkoutScreen(
     var showFinish by remember { mutableStateOf(false) }
     // The exercise whose explanation is open (steps and photos), reachable from the photo and from the swap picker.
     var info by remember { mutableStateOf<String?>(null) }
+    var rirHelp by rememberSaveable { mutableStateOf(false) }
     val done = state.finish as? FinishState.Done
 
     BackHandler(enabled = done == null) { confirmLeave = true }
@@ -117,6 +129,7 @@ fun WorkoutScreen(
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                         techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
                     }
+                    SetHeader(onRirHelp = { rirHelp = true })
                     entry.sets.forEachIndexed { index, set ->
                         SetRow(
                             stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
@@ -183,6 +196,7 @@ fun WorkoutScreen(
     state.alternatives?.let { AlternativesDialog(it, state.swapError, viewModel::swap, viewModel::dismissAlternatives, onInfo = { info = it }) }
     info?.let { id -> viewModel.catalog?.let { ExerciseInfoDialog(id, it, onDismiss = { info = null }) } }
     state.adding?.let { AddExerciseDialog(it, viewModel) }
+    if (rirHelp) RirHelpDialog(onDismiss = { rirHelp = false })
     if (showFinish) FinishDialog(state, onDismiss = { showFinish = false; viewModel.dismissFinishError() }, onSend = viewModel::finish)
 }
 
@@ -207,16 +221,83 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean) {
     )
 }
 
+/**
+ * The names of the columns of the sets, once per exercise: inside the narrow fields a whole word such as "Repetitions" does not fit.
+ * The repetitions heading is given more room than its field, and every heading shrinks before it would be cut.
+ */
+@Composable
+private fun SetHeader(onRirHelp: () -> Unit) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        Spacer(Modifier.width(SetTitleWidth))
+        ColumnName(stringResource(R.string.workout_weight), Modifier.weight(0.95f))
+        ColumnName(stringResource(R.string.workout_reps), Modifier.weight(1.2f))
+        val help = stringResource(R.string.rir_help_title)
+        Row(
+            Modifier.weight(0.75f).heightIn(min = HeaderHeight).clickable(onClickLabel = help, role = Role.Button, onClick = onRirHelp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center
+        ) {
+            Text(stringResource(R.string.workout_rir), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelSmall, maxLines = 1)
+            Icon(Icons.Filled.Info, contentDescription = help, tint = TrazoPalette.Link, modifier = Modifier.padding(start = 3.dp).size(14.dp))
+        }
+        Spacer(Modifier.width(MinTouch))
+    }
+}
+
+@Composable
+private fun ColumnName(text: String, modifier: Modifier) {
+    val style = MaterialTheme.typography.labelSmall
+    BasicText(
+        text, modifier, style = style.copy(color = TrazoPalette.TextSecondary, textAlign = TextAlign.Center), maxLines = 1,
+        autoSize = TextAutoSize.StepBased(minFontSize = 7.sp, maxFontSize = style.fontSize, stepSize = 0.5.sp)
+    )
+}
+
+@Composable
+private fun RirHelpDialog(onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.rir_help_title)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(stringResource(R.string.rir_help_text))
+                RirRow(stringResource(R.string.workout_rir), stringResource(R.string.rir_help_meaning), MaterialTheme.typography.labelMedium)
+                HorizontalDivider(color = TrazoPalette.Border)
+                listOf(R.string.rir_help_0, R.string.rir_help_1, R.string.rir_help_2, R.string.rir_help_3).forEachIndexed { rir, meaning ->
+                    RirRow(rir.toString(), stringResource(meaning), MaterialTheme.typography.bodyMedium)
+                }
+                Text(stringResource(R.string.rir_help_note), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
+    )
+}
+
+/** One line of the table; read aloud as a whole. */
+@Composable
+private fun RirRow(value: String, meaning: String, style: TextStyle) {
+    Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(value, Modifier.width(32.dp), style = style)
+        Text(meaning, Modifier.weight(1f), style = style)
+    }
+}
+
 @Composable
 private fun SetRow(title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(title, Modifier.width(52.dp), style = MaterialTheme.typography.bodySmall)
+        Text(title, Modifier.width(SetTitleWidth), style = MaterialTheme.typography.bodySmall)
+        // The column names are above the first set; each field still says its own to a screen reader.
+        val weight = "$title, ${stringResource(R.string.workout_weight)}"
+        val reps = "$title, ${stringResource(R.string.workout_reps)}"
+        val rir = "$title, ${stringResource(R.string.workout_rir)}"
         // A value out of range is not sent: it is shown as wrong instead of being dropped without a word.
-        TrazoField(set.weight, { v -> onChange { it.copy(weight = v) } }, Modifier.weight(1.2f), { Text(stringResource(R.string.workout_weight), maxLines = 1) }, KeyboardOptions(keyboardType = KeyboardType.Decimal),
+        TrazoField(set.weight, { v -> onChange { it.copy(weight = v) } }, Modifier.weight(1.2f).semantics { contentDescription = weight },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
             isError = set.weight.isNotBlank() && WorkoutViewModel.parseWeight(set.weight) == null)
-        TrazoField(set.reps, { v -> onChange { it.copy(reps = v.filter(Char::isDigit).take(3)) } }, Modifier.weight(0.9f), { Text(stringResource(R.string.workout_reps), maxLines = 1) }, KeyboardOptions(keyboardType = KeyboardType.Number),
+        TrazoField(set.reps, { v -> onChange { it.copy(reps = v.filter(Char::isDigit).take(3)) } }, Modifier.weight(0.9f).semantics { contentDescription = reps },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
             isError = set.reps.isNotBlank() && WorkoutViewModel.parseReps(set.reps) == null)
-        TrazoField(set.rir, { v -> onChange { it.copy(rir = v) } }, Modifier.weight(0.8f), { Text(stringResource(R.string.workout_rir), maxLines = 1) }, KeyboardOptions(keyboardType = KeyboardType.Decimal),
+        TrazoField(set.rir, { v -> onChange { it.copy(rir = v) } }, Modifier.weight(0.8f).semantics { contentDescription = rir },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
             isError = set.rir.isNotBlank() && WorkoutViewModel.parseRir(set.rir) == null)
         val label = if (set.done) doneLabel else markLabel
         FilledIconToggleButton(
