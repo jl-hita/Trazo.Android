@@ -72,6 +72,11 @@ class PlanRepository(
 
     private val _rejected = MutableStateFlow<List<PendingLog>>(emptyList())
 
+    private val _delivered = MutableStateFlow(0)
+
+    /** Grows every time queued workouts stop waiting (sent or refused), so a screen showing the plan knows it is out of date. */
+    val delivered: StateFlow<Int> = _delivered.asStateFlow()
+
     /** Logs the server refused. They stay on the phone until the user sends them again, corrects them or deletes them. */
     val rejected: StateFlow<List<PendingLog>> = _rejected.asStateFlow()
 
@@ -409,6 +414,7 @@ class PlanRepository(
             }
         }
         publishQueue()
+        if (settled > 0) _delivered.value += settled
         settled
     }
 

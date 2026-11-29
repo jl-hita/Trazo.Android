@@ -100,11 +100,15 @@ class AppContainer(context: Context) {
         restoreDraft = { log ->
             if (drafts.load(log.sessionId) == null) drafts.save(
                 log.sessionId, com.trazo.android.ui.workout.WorkoutViewModel.draftOf(log.request),
-                log.request.muscleFeedback.orEmpty(), com.trazo.android.ui.workout.WorkoutViewModel.discomfortOf(log.request)
+                log.request.muscleFeedback.orEmpty(), com.trazo.android.ui.workout.WorkoutViewModel.discomfortOf(log.request),
+                form = com.trazo.android.ui.workout.WorkoutViewModel.formOf(log.request)
             )
         },
         restoreSets = { session, log ->
-            drafts.save(session.id, com.trazo.android.ui.workout.WorkoutViewModel.draftOf(log), session = session)
+            drafts.save(
+                session.id, com.trazo.android.ui.workout.WorkoutViewModel.draftOf(log), session = session,
+                form = com.trazo.android.ui.workout.WorkoutViewModel.formOf(log)
+            )
         },
         forgetDraftHealthData = drafts::forgetHealthData,
         deleteDraft = drafts::delete, beforeHealthData = { healthConsent.sync() })
@@ -119,11 +123,15 @@ class AppContainer(context: Context) {
     /** Everything stored on this phone for the signed-in account, except the session token. */
     fun clearAccountData() {
         plans.clearLocal()
+        exerciseCache.clear()
         healthConsent.clear()
         owner.set(null)
     }
 
-    val exercises = ExerciseRepository(network.create(ExercisesApi::class.java), BuildConfig.API_BASE_URL)
+    private val exerciseCache = com.trazo.android.data.local.ExerciseCache(
+        com.trazo.android.data.local.JsonFileStore(java.io.File(appContext.filesDir, "exercise-cache"))
+    )
+    val exercises = ExerciseRepository(network.create(ExercisesApi::class.java), BuildConfig.API_BASE_URL, exerciseCache)
     val subscription = SubscriptionRepository(network.create(SubscriptionApi::class.java))
     val analytics = AnalyticsRepository(network.create(com.trazo.android.data.api.AnalyticsApi::class.java))
 

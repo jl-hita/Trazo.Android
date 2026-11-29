@@ -15,6 +15,8 @@ import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -41,15 +43,19 @@ data class PlanUiState(
     /** Waiting for the person to say why the plan is archived. */
     val archiveQuestion: ArchiveQuestion? = null,
     val error: ApiError? = null,
-    /** Workouts started and not finished, offered when the plan cannot be shown. */
-    val unfinished: List<SessionView> = emptyList()
+    /** Workouts started and not finished, offered so they can be taken up again. */
+    val unfinished: List<SessionView> = emptyList(),
+    /** "Send now" could not deliver anything: the workouts keep waiting. */
+    val sendStillPending: Boolean = false
 )
 
 /** The "Plan" tab: current week with its sessions and the macrocycle summary. */
 class PlanViewModel(
     private val plans: PlanRepository,
     private val archiveQuestion: suspend () -> ArchiveQuestion? = { null },
-    private val unfinished: suspend () -> List<SessionView> = { emptyList() }
+    private val unfinished: suspend () -> List<SessionView> = { emptyList() },
+    /** Saves on the phone what is needed to read about these exercises without a connection. */
+    private val keepOffline: suspend (List<String>) -> Unit = {}
 ) : ViewModel() {
     private val _state = MutableStateFlow(PlanUiState())
     val state: StateFlow<PlanUiState> = _state.asStateFlow()
@@ -57,7 +63,25 @@ class PlanViewModel(
     val queuedSessions: StateFlow<Set<String>> = plans.queuedSessions
     val rejectedLogs: StateFlow<List<com.trazo.android.data.local.PendingLog>> = plans.rejected
 
-    init { load() }
+    /** The deliveries the plan on screen already reflects. */
+    private var shownDeliveries = 0
+
+    init {
+        load()
+        // A workout can be sent while this screen is open or kept in memory (background sync, the connection coming back).
+        viewModelScope.launchGuarded(R.string.feature_plan) {
+            combine(plans.delivered, _state.map { it.loading }) { count, loading -> !loading && count > shownDeliveries }
+                .collect { outdated -> if (outdated) load() }
+        }
+    }
+
+    /** Reads again which workouts are started and not finished: called each time the screen comes into view. */
+    fun refreshUnfinished() {
+        viewModelScope.launchGuarded(R.string.feature_plan) {
+            val found = unfinished()
+            _state.update { it.copy(unfinished = found) }
+        }
+    }
 
     /** The plan on screen, so an archive and its reason never reach another one. */
     private var archivedPlanId: String? = null
@@ -149,18 +173,31 @@ class PlanViewModel(
         }
     }
 
-    fun sendPending() { viewModelScope.launchGuarded(R.string.feature_plan) { if (plans.flushPending() > 0) load() } }
+    fun sendPending() {
+        _state.update { it.copy(sendStillPending = false) }
+        viewModelScope.launchGuarded(R.string.feature_plan) {
+            // What is delivered reloads the plan by itself.
+            if (plans.flushPending() == 0 && plans.pendingCount.value > 0) _state.update { it.copy(sendStillPending = true) }
+        }
+    }
 
-    fun retryRejected(log: com.trazo.android.data.local.PendingLog) { viewModelScope.launchGuarded(R.string.feature_plan) { if (plans.retryRejected(log) > 0) load() } }
+    fun retryRejected(log: com.trazo.android.data.local.PendingLog) { viewModelScope.launchGuarded(R.string.feature_plan) { plans.retryRejected(log) } }
 
     fun discardRejected(log: com.trazo.android.data.local.PendingLog) { viewModelScope.launchGuarded(R.string.feature_plan) { plans.discardRejected(log) } }
 
     fun load() {
         _state.update { it.copy(loading = true, error = null) }
-        viewModelScope.launchGuarded(R.string.feature_plan, onFailure = { _state.value = PlanUiState(loading = false, error = ApiError(ErrorKind.Unknown)) }) {
+        viewModelScope.launchGuarded(R.string.feature_plan, onFailure = {
+            // A load that broke is not tried again by itself.
+            shownDeliveries = plans.delivered.value
+            _state.value = PlanUiState(loading = false, error = ApiError(ErrorKind.Unknown))
+        }) {
             // The plan summary does not depend on the week: ask for both at once instead of one after the other.
             val planRequest = async { plans.currentPlan() }
-            when (val week = plans.currentWeek()) {
+            val result = plans.currentWeek()
+            // Reading the week sends the queue first: what it delivered is already in the answer.
+            shownDeliveries = plans.delivered.value
+            when (val week = result) {
                 is ApiResult.Failure -> {
                     val noPlan = week.error.code == PlanRepository.NO_ACTIVE_PLAN
                     _state.value = PlanUiState(
@@ -170,12 +207,16 @@ class PlanViewModel(
                 }
                 is ApiResult.Success -> {
                     val plan = (planRequest.await() as? ApiResult.Success)?.value
+                    // Asked after the week, not with it: both can generate the plan's next block and must not race for it.
+                    val next = (plans.next() as? ApiResult.Success)?.value
                     _state.value = PlanUiState(
-                        loading = false, plan = plan?.value, week = week.value.value,
-                        // Asked after the week, not with it: both can generate the plan's next block and must not race for it.
-                        next = (plans.next() as? ApiResult.Success)?.value,
-                        fromCache = week.value.fromCache || plan?.fromCache == true
+                        loading = false, plan = plan?.value, week = week.value.value, next = next,
+                        fromCache = week.value.fromCache || plan?.fromCache == true, unfinished = unfinished()
                     )
+                    val upcoming = next?.session?.exercises?.map { it.exerciseId }.orEmpty()
+                    if (!week.value.fromCache && upcoming.isNotEmpty()) {
+                        viewModelScope.launchGuarded(R.string.feature_plan) { keepOffline(upcoming) }
+                    }
                 }
             }
         }
