@@ -185,7 +185,7 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 Slider(
                     value = state.sessionMinutes.toFloat(),
                     onValueChange = { viewModel.setSessionMinutes((it / 5).toInt() * 5) },
-                    valueRange = options.minimumSessionMinutes.toFloat()..options.maximumSessionMinutes.toFloat(),
+                    valueRange = minOf(options.minimumSessionMinutes, state.program?.program?.sessionMinutes ?: options.minimumSessionMinutes).toFloat()..options.maximumSessionMinutes.toFloat(),
                     modifier = Modifier.heightIn(min = MinTouch)
                 )
                 Text(stringResource(R.string.onb_weeks, state.totalWeeks))
