@@ -88,6 +88,18 @@ fun ProgramSheet(sheet: ProgramSheetView) {
         if (sheet.equipment.isNotEmpty()) {
             Text(sheet.equipment.joinToString(" · ", transform = Labels::equipment), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
         }
+        val shortest = sheet.shortestSessionMinutes
+        val longest = sheet.longestSessionMinutes
+        if (shortest != null && longest != null && longest > 0) {
+            Text(stringResource(R.string.program_session_range, shortest, longest), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        }
+        val untrained = sheet.untrainedMuscles.orEmpty()
+        if (untrained.isNotEmpty()) {
+            Text(
+                stringResource(R.string.program_untrained, Labels.muscles(untrained)),
+                color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+            )
+        }
         SectionTitle(stringResource(R.string.program_weekly_sets))
         TrazoCard(Modifier.fillMaxWidth()) {
             sheet.weeklySets.forEach { Text("${Labels.muscle(it.muscle)}: ${WorkoutViewModel.formatKg(it.weeklySets)}") }

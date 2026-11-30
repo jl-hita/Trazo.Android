@@ -683,11 +683,14 @@
     <string name="programs_title">Programmes prêts à l’emploi</string>
     <string name="programs_link">Commencer avec un programme prêt à l’emploi</string>
     <string name="program_days">%1$d jours par semaine</string>
-    <string name="program_minutes">%1$d min par séance</string>
+    <string name="program_minutes">Jusqu’à %1$d min par séance</string>
     <string name="program_level">À partir du niveau : %1$s</string>
     <string name="program_weekly_sets">Séries hebdomadaires par muscle</string>
     <string name="program_sample">Séance d’exemple</string>
     <string name="program_start">Commencer ce programme</string>
+    <string name="program_choose_muscles">Choisissez de 1 à %1$d muscles à prioriser</string>
+    <string name="program_session_range">Avec vos choix, des séances de %1$d à %2$d min</string>
+    <string name="program_untrained">Aucun exercice de la semaine ne travaille : %1$s</string>
     <string name="workout_segment">Partie %1$d</string>
     <string name="workout_segment_done">%1$s terminée</string>
     <string name="workout_add_segment">Ajouter une partie</string>

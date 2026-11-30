@@ -74,8 +74,13 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
             else -> Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 // A ready-made program says what it is instead of asking what it fixes.
                 val program = state.program
-                if (program != null) ProgramSheet(program)
-                else {
+                if (program != null) {
+                    ProgramSheet(program)
+                    if (state.muscleChoices > 0) {
+                        SectionTitle(stringResource(R.string.program_choose_muscles, state.muscleChoices))
+                        ChipGroup(MusclePriorities.muscles, state.musclePriorities.keys, Labels::muscle, viewModel::toggleProgramMuscle)
+                    }
+                } else {
                     Text(stringResource(R.string.onb_intro), color = TrazoPalette.TextSecondary)
 
                     SectionTitle(stringResource(R.string.onb_goal))

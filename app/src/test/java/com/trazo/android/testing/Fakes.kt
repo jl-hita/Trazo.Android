@@ -62,11 +62,14 @@ class FakePlansApi : PlansApi {
     }
     override suspend fun blockSummaries(): Response<BlockSummaries> = Response.success(BlockSummaries(
         listOf(1, 2).map { BlockSummary(it, false, it * 4 - 3, 4, 12, 10, listOf(BlockMuscle("Chest", 40.0, 36.0)), emptyList()) }))
-    val program = ProgramView("full-body-3", "Full body", "x", "Beginner", 3, "Calendar", "FullBody", 60, 12)
+    var program = ProgramView("full-body-3", "Full body", "x", "Beginner", 3, "Calendar", "FullBody", 60, 12)
+    val sheetRequests = mutableListOf<PlanProfileRequest>()
     var programCreated: Pair<String, PlanProfileRequest>? = null
     override suspend fun programs(): Response<List<ProgramView>> = Response.success(listOf(program))
-    override suspend fun programSheet(id: String, request: PlanProfileRequest): Response<ProgramSheetView> =
-        Response.success(ProgramSheetView(program, listOf("dumbbell"), listOf(ProgramMuscleSets("Chest", 8.0)), ProgramSampleSession("A", 55, emptyList())))
+    override suspend fun programSheet(id: String, request: PlanProfileRequest): Response<ProgramSheetView> {
+        sheetRequests += request
+        return Response.success(ProgramSheetView(program, listOf("dumbbell"), listOf(ProgramMuscleSets("Chest", 8.0)), ProgramSampleSession("A", 55, emptyList())))
+    }
     override suspend fun createProgram(id: String, request: PlanProfileRequest): Response<PlanView> { programCreated = id to request; return Response.success(samplePlan()) }
     override suspend fun clearAdjustments(): Response<Unit> { adjustmentsCleared++; return Response.success(204, Unit) }
     override suspend fun load() = loadResponse()

@@ -35,7 +35,7 @@ internal fun acceptLanguage(): String {
 }
 
 /** What this build can show; without it the server answers with plain sets. */
-const val CAPABILITIES = "techniques-1"
+const val CAPABILITIES = "techniques-1,program-muscles-1"
 
 /**
  * Tells the API who is asking: the language of the app (Spanish unless the device is English) and the time zone of the device, so

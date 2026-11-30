@@ -673,11 +673,14 @@
     <string name="programs_title">준비된 프로그램</string>
     <string name="programs_link">준비된 프로그램으로 시작</string>
     <string name="program_days">주 %1$d일</string>
-    <string name="program_minutes">세션당 %1$d분</string>
+    <string name="program_minutes">세션당 최대 %1$d분</string>
     <string name="program_level">%1$s 수준부터</string>
     <string name="program_weekly_sets">근육별 주간 세트</string>
     <string name="program_sample">예시 세션</string>
     <string name="program_start">이 프로그램 시작</string>
+    <string name="program_choose_muscles">우선할 근육을 1~%1$d개 선택하세요</string>
+    <string name="program_session_range">선택한 조건에서 세션은 %1$d~%2$d분입니다</string>
+    <string name="program_untrained">이번 주 어떤 운동도 훈련하지 않는 부위: %1$s</string>
     <string name="workout_segment">파트 %1$d</string>
     <string name="workout_segment_done">%1$s 완료</string>
     <string name="workout_add_segment">파트 추가</string>

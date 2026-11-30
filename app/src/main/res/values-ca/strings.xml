@@ -683,11 +683,14 @@
     <string name="programs_title">Programes preparats</string>
     <string name="programs_link">Comença amb un programa preparat</string>
     <string name="program_days">%1$d dies per setmana</string>
-    <string name="program_minutes">%1$d min per sessió</string>
+    <string name="program_minutes">Fins a %1$d min per sessió</string>
     <string name="program_level">A partir del nivell: %1$s</string>
     <string name="program_weekly_sets">Sèries setmanals per múscul</string>
     <string name="program_sample">Sessió d\'exemple</string>
     <string name="program_start">Començar aquest programa</string>
+    <string name="program_choose_muscles">Tria d’1 a %1$d músculs per prioritzar</string>
+    <string name="program_session_range">Amb el que has triat, sessions de %1$d a %2$d min</string>
+    <string name="program_untrained">Cap exercici de la setmana treballa: %1$s</string>
     <string name="workout_segment">Part %1$d</string>
     <string name="workout_segment_done">%1$s feta</string>
     <string name="workout_add_segment">Afegeix una part</string>

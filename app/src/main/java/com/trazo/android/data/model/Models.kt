@@ -190,7 +190,11 @@ data class ProgramView(
     val id: String, val name: String, val description: String, val minimumExperience: String, val sessionsPerWeek: Int,
     val schedulingMode: String, val split: String, val sessionMinutes: Int, val totalWeeks: Int,
     val emphasisedMuscles: List<String> = emptyList(), val locked: Boolean = false,
-    val minimumSessionMinutes: Int? = null
+    val minimumSessionMinutes: Int? = null,
+    /** "Hypertrophy" or "Strength"; absent from an older server, whose programs are all of hypertrophy. */
+    val goal: String? = null,
+    /** Above zero, the person chooses which muscles (one to this many) the program emphasises. */
+    val maximumChosenMuscles: Int? = null
 )
 
 data class ProgramMuscleSets(val muscle: String, val weeklySets: Double)
@@ -201,7 +205,9 @@ data class ProgramSampleSession(val title: String, val estimatedDurationMinutes:
 
 /** A program as it would look for the equipment sent: nothing is created by reading it. */
 data class ProgramSheetView(
-    val program: ProgramView, val equipment: List<String>, val weeklySets: List<ProgramMuscleSets>, val sampleSession: ProgramSampleSession
+    val program: ProgramView, val equipment: List<String>, val weeklySets: List<ProgramMuscleSets>, val sampleSession: ProgramSampleSession,
+    /** How long the sessions of a normal week really are for what was sent, and the main muscles nothing trains in it. */
+    val shortestSessionMinutes: Int? = null, val longestSessionMinutes: Int? = null, val untrainedMuscles: List<String>? = null
 )
 
 /** Replaces every priority of the current plan: an empty map clears them. */
