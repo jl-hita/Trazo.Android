@@ -189,7 +189,8 @@ data class PlanProfileRequest(
 data class ProgramView(
     val id: String, val name: String, val description: String, val minimumExperience: String, val sessionsPerWeek: Int,
     val schedulingMode: String, val split: String, val sessionMinutes: Int, val totalWeeks: Int,
-    val emphasisedMuscles: List<String> = emptyList(), val locked: Boolean = false
+    val emphasisedMuscles: List<String> = emptyList(), val locked: Boolean = false,
+    val minimumSessionMinutes: Int? = null
 )
 
 data class ProgramMuscleSets(val muscle: String, val weeklySets: Double)
