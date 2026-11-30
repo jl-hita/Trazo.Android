@@ -17,6 +17,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 
 data class OnboardingState(
     val loadingOptions: Boolean = true,
@@ -69,6 +71,7 @@ class OnboardingViewModel(
     private val programId: String? = null,
     private val research: com.trazo.android.data.repo.ResearchPrompt? = null
 ) : ViewModel() {
+    private var programSheetRefreshJob: Job? = null
     private val _state = MutableStateFlow(OnboardingState())
     val state: StateFlow<OnboardingState> = _state.asStateFlow()
 
@@ -101,7 +104,8 @@ class OnboardingViewModel(
         val s = _state.value
         val options = s.options ?: return
         val request = PlanProfileRequest(
-            goal = "Hypertrophy", experience = s.experience, availableEquipment = options.equipment.filter { it in s.equipment },
+            goal = "Hypertrophy", experience = s.experience, maxSessionMinutes = s.sessionMinutes.takeUnless { first },
+            availableEquipment = options.equipment.filter { it in s.equipment },
             limitations = options.limitations.filter { it in s.limitations }
         )
         when (val result = plans.programSheet(id, request)) {
@@ -130,7 +134,17 @@ class OnboardingViewModel(
     fun setIncludeDeload(value: Boolean) = _state.update { it.copy(includeDeload = value) }
     fun setDeloadEvery(value: Int?) = _state.update { it.copy(deloadEvery = value) }
     fun setStartDate(value: java.time.LocalDate?) = _state.update { it.copy(startDate = value) }
-    fun setSessionMinutes(value: Int) = _state.update { it.copy(sessionMinutes = value) }
+    fun setSessionMinutes(value: Int) {
+        _state.update { it.copy(sessionMinutes = value) }
+        val id = programId ?: return
+        if (_state.value.program == null) return
+        // Avoid regenerating a sample for every slider tick; refresh once the user pauses.
+        programSheetRefreshJob?.cancel()
+        programSheetRefreshJob = viewModelScope.launch {
+            delay(350)
+            loadSheet(id, first = false)
+        }
+    }
     fun setTotalWeeks(value: Int) = _state.update { s ->
         val o = s.options
         val prep = o?.preparation
