@@ -62,7 +62,10 @@ data class OnboardingState(
         else if (program != null) days.size == program.program.sessionsPerWeek
         else days.size in it.minimumTrainingDays..it.maximumTrainingDays
     } ?: false
-    val canSubmit: Boolean get() = options != null && daysOk && !submitting
+    /** How many muscles the program asks the person to choose; zero for every other plan. */
+    val muscleChoices: Int get() = program?.program?.maximumChosenMuscles ?: 0
+    val musclesOk: Boolean get() = muscleChoices == 0 || musclePriorities.isNotEmpty()
+    val canSubmit: Boolean get() = options != null && daysOk && musclesOk && !submitting
 }
 
 /** Collects the profile the plans API requires (goal, level, days, session length, equipment, limitations) and creates the plan. */
@@ -104,16 +107,17 @@ class OnboardingViewModel(
         val s = _state.value
         val options = s.options ?: return
         val request = PlanProfileRequest(
-            goal = "Hypertrophy", experience = s.experience, maxSessionMinutes = s.sessionMinutes.takeUnless { first },
+            goal = s.program?.program?.goal ?: "Hypertrophy", experience = s.experience, maxSessionMinutes = s.sessionMinutes.takeUnless { first },
             availableEquipment = options.equipment.filter { it in s.equipment },
-            limitations = options.limitations.filter { it in s.limitations }
+            limitations = options.limitations.filter { it in s.limitations },
+            musclePriorities = s.musclePriorities.takeIf { s.muscleChoices > 0 && it.isNotEmpty() }
         )
         when (val result = plans.programSheet(id, request)) {
             is ApiResult.Success -> _state.update {
                 val p = result.value.program
                 if (!first) it.copy(program = result.value, error = null)
                 else it.copy(
-                    program = result.value, goal = "Hypertrophy", experience = p.minimumExperience, schedulingMode = p.schedulingMode,
+                    program = result.value, goal = p.goal ?: "Hypertrophy", experience = p.minimumExperience, schedulingMode = p.schedulingMode,
                     sessionsPerPeriod = p.sessionsPerWeek, sessionMinutes = p.sessionMinutes, totalWeeks = p.totalWeeks,
                     days = defaultDays(options.days, p.sessionsPerWeek)
                 )
@@ -136,9 +140,13 @@ class OnboardingViewModel(
     fun setStartDate(value: java.time.LocalDate?) = _state.update { it.copy(startDate = value) }
     fun setSessionMinutes(value: Int) {
         _state.update { it.copy(sessionMinutes = value) }
+        refreshProgramSoon()
+    }
+
+    private fun refreshProgramSoon() {
         val id = programId ?: return
         if (_state.value.program == null) return
-        // Avoid regenerating a sample for every slider tick; refresh once the user pauses.
+        // Avoid regenerating a sample for every slider tick or chosen muscle; refresh once the user pauses.
         programSheetRefreshJob?.cancel()
         programSheetRefreshJob = viewModelScope.launch {
             delay(350)
@@ -158,6 +166,19 @@ class OnboardingViewModel(
     fun setSessionsPerPeriod(value: Int) = _state.update { it.copy(sessionsPerPeriod = value) }
     fun setMusclePriority(muscle: String, priority: String) =
         _state.update { it.copy(musclePriorities = MusclePriorities.with(it.musclePriorities, muscle, priority)) }
+    /** The muscles a program lets the person emphasise: choosing one more than it takes changes nothing. */
+    fun toggleProgramMuscle(muscle: String) {
+        val s = _state.value
+        val chosen = s.musclePriorities
+        val next = when {
+            muscle in chosen -> chosen - muscle
+            chosen.size < s.muscleChoices && muscle in MusclePriorities.muscles -> chosen + (muscle to MusclePriorities.EMPHASIZE)
+            else -> return
+        }
+        _state.update { it.copy(musclePriorities = next) }
+        refreshProgramSoon()
+    }
+
     fun toggleDay(day: String) = _state.update { it.copy(days = it.days.toggle(day)) }
     fun toggleEquipment(item: String) = _state.update { it.copy(equipment = it.equipment.toggle(item)) }
     fun toggleLimitation(area: String) = _state.update { it.copy(limitations = it.limitations.toggle(area)) }

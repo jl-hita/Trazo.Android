@@ -683,11 +683,14 @@
     <string name="programs_title">Gotovi programi</string>
     <string name="programs_link">Počni od gotovog programa</string>
     <string name="program_days">%1$d dana tjedno</string>
-    <string name="program_minutes">%1$d min po treningu</string>
+    <string name="program_minutes">Do %1$d min po treningu</string>
     <string name="program_level">Od razine: %1$s</string>
     <string name="program_weekly_sets">Tjedne serije po mišiću</string>
     <string name="program_sample">Primjer treninga</string>
     <string name="program_start">Počni ovaj program</string>
+    <string name="program_choose_muscles">Odaberite od 1 do %1$d mišića za prioritet</string>
+    <string name="program_session_range">Prema vašem odabiru treninzi traju od %1$d do %2$d min</string>
+    <string name="program_untrained">Nijedna vježba u tjednu ne trenira: %1$s</string>
     <string name="workout_segment">Dio %1$d</string>
     <string name="workout_segment_done">Odrađeno: %1$s</string>
     <string name="workout_add_segment">Dodaj dio</string>

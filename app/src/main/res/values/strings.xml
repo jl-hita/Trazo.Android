@@ -722,11 +722,14 @@
     <string name="programs_title">Ready-made programs</string>
     <string name="programs_link">Start from a ready-made program</string>
     <string name="program_days">%1$d days a week</string>
-    <string name="program_minutes">%1$d min per session</string>
+    <string name="program_minutes">Up to %1$d min per session</string>
     <string name="program_level">From level: %1$s</string>
     <string name="program_weekly_sets">Weekly sets per muscle</string>
     <string name="program_sample">Sample session</string>
     <string name="program_start">Start this program</string>
+    <string name="program_choose_muscles">Choose 1 to %1$d muscles to emphasise</string>
+    <string name="program_session_range">With your choices, sessions of %1$d to %2$d min</string>
+    <string name="program_untrained">No exercise of the week trains: %1$s</string>
     <string name="workout_segment">Part %1$d</string>
     <string name="workout_segment_done">%1$s done</string>
     <string name="workout_add_segment">Add a part</string>

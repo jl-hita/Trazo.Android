@@ -214,6 +214,37 @@ class TechniquesTest : ViewModelTestBase() {
         assertEquals(3, api.programCreated!!.second.trainingDays!!.size)
     }
 
+    @Test fun `a program that asks for muscles needs one, takes no more than it says and sends them`() = runTest(dispatcher) {
+        val api = FakePlansApi()
+        api.program = api.program.copy(id = "muscle-focus-4", maximumChosenMuscles = 2)
+        val vm = com.trazo.android.ui.onboarding.OnboardingViewModel(plansRepo(api), "muscle-focus-4")
+        advanceUntilIdle()
+        assertFalse(vm.state.value.canSubmit)
+
+        listOf("Chest", "Biceps", "Calves").forEach(vm::toggleProgramMuscle)
+        advanceUntilIdle()
+        assertEquals(setOf("Chest", "Biceps"), vm.state.value.musclePriorities.keys)
+        assertEquals(setOf("Chest", "Biceps"), api.sheetRequests.last().musclePriorities!!.keys)
+        vm.toggleProgramMuscle("Chest")
+        vm.submit()
+        advanceUntilIdle()
+        assertEquals(mapOf("Biceps" to "Emphasize"), api.programCreated!!.second.musclePriorities)
+    }
+
+    @Test fun `a strength program is sent and previewed as strength`() = runTest(dispatcher) {
+        val api = FakePlansApi()
+        api.program = api.program.copy(id = "strength-3", goal = "Strength")
+        val vm = com.trazo.android.ui.onboarding.OnboardingViewModel(plansRepo(api), "strength-3")
+        advanceUntilIdle()
+        assertEquals("Strength", vm.state.value.goal)
+        vm.refreshProgram()
+        advanceUntilIdle()
+        assertEquals("Strength", api.sheetRequests.last().goal)
+        vm.submit()
+        advanceUntilIdle()
+        assertEquals("Strength", api.programCreated!!.second.goal)
+    }
+
     @Test fun `the time per session of a plan is saved and shown`() = runTest(dispatcher) {
         val api = FakePlansApi()
         val vm = com.trazo.android.ui.plan.PlanViewModel(plansRepo(api))

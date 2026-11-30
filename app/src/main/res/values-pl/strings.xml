@@ -688,11 +688,14 @@
     <string name="programs_title">Gotowe programy</string>
     <string name="programs_link">Zacznij od gotowego programu</string>
     <string name="program_days">%1$d dni w tygodniu</string>
-    <string name="program_minutes">%1$d min na trening</string>
+    <string name="program_minutes">Do %1$d min na trening</string>
     <string name="program_level">Od poziomu: %1$s</string>
     <string name="program_weekly_sets">Serie tygodniowo na mięsień</string>
     <string name="program_sample">Przykładowy trening</string>
     <string name="program_start">Rozpocznij ten program</string>
+    <string name="program_choose_muscles">Wybierz od 1 do %1$d mięśni priorytetowych</string>
+    <string name="program_session_range">Przy tych wyborach treningi trwają od %1$d do %2$d min</string>
+    <string name="program_untrained">Żadne ćwiczenie w tygodniu nie trenuje: %1$s</string>
     <string name="workout_segment">Część %1$d</string>
     <string name="workout_segment_done">Zrobione: %1$s</string>
     <string name="workout_add_segment">Dodaj część</string>

@@ -678,11 +678,14 @@
     <string name="programs_title">Færdige programmer</string>
     <string name="programs_link">Start med et færdigt program</string>
     <string name="program_days">%1$d dage om ugen</string>
-    <string name="program_minutes">%1$d min pr. pas</string>
+    <string name="program_minutes">Op til %1$d min. pr. pas</string>
     <string name="program_level">Fra niveau: %1$s</string>
     <string name="program_weekly_sets">Ugentlige sæt pr. muskel</string>
     <string name="program_sample">Eksempelpas</string>
     <string name="program_start">Start dette program</string>
+    <string name="program_choose_muscles">Vælg 1 til %1$d muskler, der skal prioriteres</string>
+    <string name="program_session_range">Med dine valg varer passene %1$d til %2$d min.</string>
+    <string name="program_untrained">Ingen øvelse i ugen træner: %1$s</string>
     <string name="workout_segment">Del %1$d</string>
     <string name="workout_segment_done">%1$s udført</string>
     <string name="workout_add_segment">Tilføj en del</string>

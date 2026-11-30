@@ -678,11 +678,14 @@
     <string name="programs_title">Prestatutako programak</string>
     <string name="programs_link">Hasi prestatutako programa batekin</string>
     <string name="program_days">%1$d egun astean</string>
-    <string name="program_minutes">%1$d min saioko</string>
+    <string name="program_minutes">Gehienez %1$d min saio bakoitzeko</string>
     <string name="program_level">Maila honetatik: %1$s</string>
     <string name="program_weekly_sets">Asteko serieak giharreko</string>
     <string name="program_sample">Adibideko saioa</string>
     <string name="program_start">Hasi programa hau</string>
+    <string name="program_choose_muscles">Aukeratu lehenesteko 1 eta %1$d gihar artean</string>
+    <string name="program_session_range">Zure aukerekin, saioak %1$d eta %2$d min artekoak dira</string>
+    <string name="program_untrained">Asteko ariketa bakar batek ere ez ditu lantzen: %1$s</string>
     <string name="workout_segment">%1$d. zatia</string>
     <string name="workout_segment_done">Eginda: %1$s</string>
     <string name="workout_add_segment">Gehitu zati bat</string>

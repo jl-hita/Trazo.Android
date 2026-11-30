@@ -678,11 +678,14 @@
     <string name="programs_title">Kant-en-klare schema\'s</string>
     <string name="programs_link">Begin met een kant-en-klaar schema</string>
     <string name="program_days">%1$d dagen per week</string>
-    <string name="program_minutes">%1$d min per training</string>
+    <string name="program_minutes">Tot %1$d min per training</string>
     <string name="program_level">Vanaf niveau: %1$s</string>
     <string name="program_weekly_sets">Sets per spier per week</string>
     <string name="program_sample">Voorbeeldtraining</string>
     <string name="program_start">Dit schema starten</string>
+    <string name="program_choose_muscles">Kies 1 tot %1$d spieren om voorrang te geven</string>
+    <string name="program_session_range">Met jouw keuzes duren de trainingen %1$d tot %2$d min</string>
+    <string name="program_untrained">Geen oefening van de week traint: %1$s</string>
     <string name="workout_segment">Deel %1$d</string>
     <string name="workout_segment_done">%1$s klaar</string>
     <string name="workout_add_segment">Deel toevoegen</string>

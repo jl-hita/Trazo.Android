@@ -673,11 +673,14 @@
     <string name="programs_title">用意されたプログラム</string>
     <string name="programs_link">用意されたプログラムから始める</string>
     <string name="program_days">週%1$d日</string>
-    <string name="program_minutes">1回%1$d分</string>
+    <string name="program_minutes">1回最大%1$d分</string>
     <string name="program_level">対象レベル：%1$s以上</string>
     <string name="program_weekly_sets">部位ごとの週間セット数</string>
     <string name="program_sample">セッション例</string>
     <string name="program_start">このプログラムを始める</string>
+    <string name="program_choose_muscles">優先する筋肉を1～%1$dつ選んでください</string>
+    <string name="program_session_range">選んだ内容では1回%1$d～%2$d分です</string>
+    <string name="program_untrained">今週どの種目でも鍛えない部位：%1$s</string>
     <string name="workout_segment">パート%1$d</string>
     <string name="workout_segment_done">%1$s 完了</string>
     <string name="workout_add_segment">パートを追加</string>
