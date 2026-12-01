@@ -13,39 +13,60 @@ Estado: propuesta para revisar. Afecta al backend (`Trazo`) y a la app. Origen: 
 - Caso inverso: `assisted-pull-ups` (máquina asistida) es un ejercicio de carga externa donde el peso es la **ayuda**; subir el
   número lo hace más fácil. El motor no lo distingue y, al llegar al tope del rango, recomendaría subir la ayuda. A verificar y
   corregir con este mismo cambio.
-- Los isométricos (`plank`, `side-plank`) se miden en segundos, no en repeticiones, y el modelo actual no lo recoge. Fuera de
-  alcance aquí; se anota en §9.
+- Los isométricos (`plank`, `side-plank`) se prescriben con tiempo y volumen, no con repeticiones, y el modelo actual no lo
+  recoge (§2b). El paseo del granjero (`dumbbell-farmers-walk`) es un caso parecido (carga transportada, medida en tiempo o distancia).
 
 ## 2. Propuesta: un campo `loadMode` de cuatro valores
 
 | Valor | Qué significa el peso | Campo de peso en la app | Cómo progresa |
 |---|---|---|---|
 | `External` | La carga que mueves (barra, mancuerna, máquina) | Obligatorio | Doble progresión actual |
-| `Bodyweight` | No hay carga | Oculto | Repeticiones; al tope del rango, variante más difícil |
-| `BodyweightLoadable` | Lastre añadido; vacío o 0 = «solo mi cuerpo» | Opcional («Lastre, kg») | Repeticiones; al tope, lastre mínimo |
+| `Bodyweight` | No hay carga | Oculto | Repeticiones (el rango sube hasta ~30); después, variante con carga |
+| `BodyweightLoadable` | Lastre añadido; vacío o 0 = «solo mi cuerpo» | Opcional («Lastre, kg») | Doble progresión con lastre desde 0 |
 | `Assisted` | La ayuda que se resta del cuerpo | Obligatorio, con texto «ayuda» | Doble progresión **invertida** (menos ayuda) |
 
 Un enum en vez de dos booleanos evita combinaciones absurdas y deja sitio para `Assisted`. Va en el catálogo y en cada ejercicio
 del plan. `isBodyweight` se mantiene por compatibilidad.
 
-Principio de clasificación: si el catálogo ya tiene una variante con carga como ejercicio propio (`weighted-pull-up`,
-`weighted-dip`, `goblet-squat`, `reverse-lunge`), la versión corporal es `Bodyweight` y la progresión es **cambiar de variante**,
-no añadir lastre. `BodyweightLoadable` queda para los ejercicios sin variante propia.
+Criterio de clasificación (decidido):
+- `BodyweightLoadable`: el peso corporal interviene pero el ejercicio se carga de forma habitual con peso externo
+  (mancuernas, barra, lastre): sentadilla, zancada, dominadas, puentes de glúteo, elevaciones de talón, subidas al escalón.
+- `Bodyweight`: no se carga de forma habitual, o su progresión natural es pasar a **otra variante** ya presente en el catálogo
+  (fondos → `weighted-dip`, flexiones → variantes más difíciles).
+- Un `Bodyweight` sin variante con carga **sube el rango de repeticiones** hasta un tope razonable de hipertrofia (en torno a 30
+  si se llega cerca del fallo) y, a partir de ahí, migra a un ejercicio de carga externa.
 
-## 3. Clasificación propuesta de los 31 (editando el seed, no con el endpoint de administración)
+## 2b. Medida del ejercicio: `measure` (repeticiones o tiempo)
 
-**`BodyweightLoadable` (4):** `glute-bridge` y `single-leg-glute-bridge` (decidido), `bodyweight-calf-raise`, `step-ups`.
+Los isométricos (`plank`, `side-plank`) se prescriben con **tiempo y volumen** (series × segundos), no con repeticiones.
+Campo nuevo `measure` (`Repetitions` | `Duration`), independiente de `loadMode`:
+- Prescripción: rango de segundos (`minSeconds`/`maxSeconds`) en lugar de repeticiones; el registro de series lleva `durationSeconds`.
+- Progresión: sube el tiempo dentro del rango; al tope, variante más difícil o paso a un ejercicio con carga. El tope de tiempo y la
+  cadena de variantes son decisión de producto (pendiente, §9).
+- App: la tabla de series muestra «Segundos» en vez de «Repeticiones» y, en sesión y entreno, «3 × 30–45 s».
+- Candidatos hoy: `plank`, `side-plank`. El paseo del granjero (carga transportada) podría entrar después con su propia medida.
 
-**`Bodyweight` (27):**
+## 3. Clasificación de los 31 (editando el seed, no con el endpoint de administración)
+
+**`BodyweightLoadable` (9):** `glute-bridge` y `single-leg-glute-bridge` (decidido), `pull-up`, `chin-ups` (decidido: se cargan con
+barra o mancuernas), `bodyweight-squat`, `bodyweight-reverse-lunge` (decidido), `bodyweight-calf-raise` (elevación de talones de pie),
+`step-ups` (subida a un cajón o banco con una pierna), `pistol-squat` (por confirmar: se carga con una mancuerna, pero es poco habitual).
+
+**`Bodyweight` (22):**
 - Flexiones y pino: `push-up` (decidido), `knee-push-ups`, `incline-push-ups`, `pike-push-up`, `elevated-pike-push-up`, `handstand-push-up`.
-- Tracción y fondos: `pull-up`, `chin-ups`, `negative-pull-up`, `parallel-bar-dips`, `bent-knee-inverted-row`. Dominadas y fondos
-  tienen `weighted-pull-up` y `weighted-dip` como variante siguiente.
-- Piernas: `bodyweight-squat` (→ `goblet-squat`), `bodyweight-reverse-lunge` (→ `reverse-lunge`), `pistol-squat`,
-  `nordic-hamstring-curl`, `reverse-nordic-curl`, `standing-hip-abduction`, `side-lying-hip-abduction`, `side-lying-hip-adduction`.
-- Core: `plank`, `side-plank`, `dead-bug`, `dragon-flag`, `lying-leg-raise` (elevación de piernas tumbado, en el suelo),
-  `hanging-leg-raise` (elevación de piernas colgado de la barra, avanzado), `hanging-knee-raise`, `captains-chair-knee-raise`.
+- Tracción y fondos: `parallel-bar-dips` (decidido; variante siguiente `weighted-dip`), `negative-pull-up`, `bent-knee-inverted-row`.
+- Piernas: `nordic-hamstring-curl`, `reverse-nordic-curl`, `standing-hip-abduction`, `side-lying-hip-abduction`, `side-lying-hip-adduction`.
+- Core: `plank` y `side-plank` (además `measure = Duration`), `dead-bug`, `dragon-flag`, `lying-leg-raise` (elevación de piernas
+  tumbado, en el suelo), `hanging-leg-raise` (elevación de piernas colgado de la barra, avanzado), `hanging-knee-raise`,
+  `captains-chair-knee-raise`.
 
-**`Assisted` (1):** `assisted-pull-ups` (hoy `External`).
+**`Assisted` (1):** `assisted-pull-ups` (hoy `External`). Entra en la primera entrega (decidido).
+
+Nota de nombres: «Elevación de Gemelos con Peso Corporal» nombra un músculo, no el movimiento. El ejercicio es la **elevación de
+talones** (de puntas); se propone renombrarlo así en el seed, y revisar el resto de «elevación de gemelos» por coherencia.
+
+Duplicados a revisar: con `pull-up` y `chin-ups` cargables, `weighted-pull-up` duplica el movimiento (el catálogo lo tiene como ejercicio
+de carga externa con mancuerna). Mantener uno solo evita que el buscador de alternativas ofrezca el mismo ejercicio dos veces.
 
 Datos a revisar en el seed: `bent-knee-inverted-row` figura como `isBodyweight` pero exige barra y rack; `nordic-hamstring-curl`
 exige glute-ham developer.
@@ -61,10 +82,13 @@ exige glute-ham developer.
 ## 5. Motor (backend)
 
 1. `AnalyzeExposure`: para `Bodyweight` el peso no se valida ni se exige; para `BodyweightLoadable` es opcional y 0 es válido.
-2. Progresión de `Bodyweight`: `AddRepetitions` como hoy. Al tope del rango, dos exposiciones seguidas, una acción nueva
-   `AdvanceVariation` propone la variante siguiente (buscador de alternativas existente, respetando nivel mínimo y equipo); si no
-   hay, mantiene y sube el rango. La cadena de variantes se declara en el seed (`progressesTo`).
-3. Progresión de `BodyweightLoadable`: al tope, el lastre mínimo del motor, sin superar el porcentaje máximo de subida.
+2. Progresión de `Bodyweight`: `AddRepetitions` como hoy. Al tope del rango, dos exposiciones seguidas:
+   - con variante siguiente en el catálogo (`progressesTo`, p. ej. fondos → `weighted-dip`): acción nueva `AdvanceVariation`,
+     respetando nivel mínimo y equipo;
+   - sin variante con carga: **sube el rango de repeticiones** hasta el tope de hipertrofia (en torno a 30 si se llega cerca del
+     fallo); alcanzado el tope, `AdvanceVariation` hacia un ejercicio de carga externa del mismo patrón.
+3. Progresión de `BodyweightLoadable`: doble progresión como un ejercicio de carga, con el lastre empezando en 0 («solo mi cuerpo»);
+   al tope del rango, el lastre mínimo del motor, sin superar el porcentaje máximo de subida.
 4. `Assisted`: la recomendación de carga se invierte (menos ayuda) y no se aplica 1RM.
 5. El 1RM y el «Volumen total» usan solo carga externa o lastre; el lastre nunca se compara con la carga de otros ejercicios.
 6. Endpoint de progreso: para `Bodyweight` devuelve repeticiones máximas y volumen en repeticiones, no 1RM.
@@ -96,15 +120,20 @@ Para dominadas, fondos o flexiones, el peso del usuario es lo que hace comparabl
 ## 8. Orden de trabajo
 
 1. Backend A: `loadMode` en el seed, el catálogo y el payload del plan (con capacidad) + motor tolerante (`Bodyweight`,
-   `BodyweightLoadable`, `Assisted`).
+   `BodyweightLoadable`, `Assisted`) + corrección del fallo latente de `assisted-pull-ups`. Incluye el renombrado de la elevación de talones.
 2. App: ocultar el campo, textos, etiquetas, plan manual y progreso.
-3. Backend B: `bodyWeightKg` (consentimiento, exportación, borrado) y app: pantalla y aviso.
-4. `AdvanceVariation` y `progressesTo` (cadena de variantes); puede ir después de 1 y 2.
+3. Backend B y app: `measure` / `Duration` para isométricos (prescripción, registro, progresión y tabla de series).
+4. Backend C y app: `bodyWeightKg` (consentimiento, exportación, borrado), pantalla y aviso.
+5. `AdvanceVariation`, `progressesTo` y el ascenso del rango de repeticiones hasta el tope; puede ir con 1 si el equipo lo prefiere.
 
-## 9. Preguntas abiertas
+## 9. Decisiones y preguntas abiertas
 
-- Confirmar la clasificación de §3, sobre todo dominadas y fondos (`Bodyweight` con variante lastrada) y `step-ups` y gemelos
-  (`BodyweightLoadable`).
-- Qué hacer al tope de un ejercicio `Bodyweight` sin variante siguiente: subir el rango de repeticiones o solo mantener.
-- Isométricos (plancha): un modelo de «segundos» como medida alternativa a las repeticiones.
-- Si `Assisted` entra en la primera entrega o se corrige aparte (hoy es un fallo latente).
+Decidido: `Assisted` entra en la primera entrega; los `Bodyweight` sin variante con carga suben el rango hasta ~30 repeticiones y luego
+migran a carga externa; los isométricos se prescriben con tiempo y volumen; sentadilla, zancada y dominadas son `BodyweightLoadable`,
+fondos son `Bodyweight` con variante lastrada; edición por seed.
+
+Abiertas:
+- Confirmar `pistol-squat` (¿`BodyweightLoadable` o `Bodyweight`?).
+- Tope exacto del rango de repeticiones (propuesta: 30 si se llega cerca del fallo) y regla para decidir «cerca del fallo» (RIR del último registro).
+- Tope de tiempo de los isométricos y su cadena de variantes (plancha → plancha con elevación de brazo, etc.).
+- Qué hacer con `weighted-pull-up` (duplicado de `pull-up` cargable): conservarlo, o marcarlo inactivo.
