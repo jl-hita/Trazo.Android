@@ -34,12 +34,10 @@ val signingKeyPassword = secret("trazoSigningKeyPassword", "TRAZO_SIGNING_KEY_PA
 val hasReleaseSigning = !signingKeystorePath.isNullOrBlank() && rootProject.file(signingKeystorePath).exists() &&
  !signingKeystorePassword.isNullOrBlank() && !signingKeyAlias.isNullOrBlank() && !signingKeyPassword.isNullOrBlank()
 
-// versionCode = major*1_000_000 + minor*10_000 + patch*100 + buildNumber, so it only ever grows with versionName.
+// CI supplies a unique Play versionCode with -PversionCode. Local builds use the historical baseline only;
+// never upload a local build without overriding it with a code greater than the latest one in Play Console.
 val appVersionName = "0.2.2"
 val configuredVersionName = providers.gradleProperty("versionName").orNull ?: appVersionName
-val buildNumber = (providers.gradleProperty("buildNumber").orNull ?: System.getenv("TRAZO_BUILD_NUMBER") ?: "0").toInt()
-require(buildNumber in 0..99) { "buildNumber debe estar entre 0 y 99." }
-val appVersionCode = appVersionName.split(".").map { it.toInt() }.let { (ma, mi, pa) -> ma * 1_000_000 + mi * 10_000 + pa * 100 } + buildNumber
 // Subscription product used by the (inactive) Play Billing flow. Change it here or with -PbillingProductId=...
 val billingProductId = providers.gradleProperty("billingProductId").orElse("trazo_premium").get()
 val releaseApiUrl = explicitApiBaseUrl ?: if (hasExplicitReleaseEndpoint) composedApiUrl else "https://api.example.invalid/"
