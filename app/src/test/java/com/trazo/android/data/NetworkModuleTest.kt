@@ -81,6 +81,8 @@ class NetworkModuleTest {
         for (status in listOf(408, 409, 429, 503)) {
             server.enqueue(MockResponse().setResponseCode(401))
             server.enqueue(MockResponse().setResponseCode(status))
+            // OkHttp repeats a request answered with 408 once by itself; without a second answer it waits out the 30 s read timeout.
+            if (status == 408) server.enqueue(MockResponse().setResponseCode(status))
             assertTrue(apiCall { plans.week() } is ApiResult.Failure)
             assertEquals("old-refresh", tokens.refresh)
         }
