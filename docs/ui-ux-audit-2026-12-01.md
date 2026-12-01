@@ -27,10 +27,11 @@ Prioridad: **P1** corrige un fallo o confunde en un momento clave · **P2** mejo
   (ni en la sesión ni en el entreno). Es justo la persona que más ayuda necesita. *Propuesta:* una línea contextual
   «Primera vez con este ejercicio: elige un peso con el que llegues a 8–12 repeticiones dejando 2 en reserva», y un
   texto en la sesión del tipo «Sin objetivo: lo calibras tú hoy». Si hay propuesta del servidor, mostrarla también aquí.
-- **P1 · Se pregunta «¿te habías recuperado desde la última vez?» en la primera sesión.** No hay «última vez», así que la
-  pregunta no tiene sentido y ocupa un tercio de la primera pantalla del entreno (Pecho, y en piernas dos bloques de
-  tres botones). *Propuesta:* ocultarla cuando no hay entrenamiento previo del músculo; en el resto de casos
-  plegarla en un solo control compacto («Recuperación: ¿cómo vienes?») en vez de un bloque por músculo.
+- **Retirado (error de la prueba) · Pregunta de recuperación en la primera sesión.** En una primera prueba salía «¿te habías
+  recuperado desde la última vez?» sin haber entrenado nunca, pero era un artefacto: el mock servía la semana 3 y la app
+  solo oculta la pregunta antes del primer registro (`hasTrainedBefore`). Con un plan de semana 1 sin historial la pregunta
+  ya no aparece (verificado). Sigue siendo válida la idea, más suave, de compactar los bloques de tres botones por músculo
+  cuando hay varios (P3).
 - **P1 · El calentamiento no aparece en el entreno.** La sesión dice «Series de calentamiento: 2 — Empieza con poco
   peso…», pero la vista de entreno (la que se mira con la barra en la mano) no muestra ni el número ni la nota.
   *Propuesta:* línea «Calentamiento: 2 series» sobre la tabla, o filas «C1/C2» opcionales.
@@ -185,7 +186,7 @@ segundo plano, y validación de campos (valores extremos de peso/reps).
 ## 8. Orden de trabajo sugerido
 
 1. Duplicado «descarga · descarga», plan terminado incoherente y formato de fecha (hecho en `fix/ui-audit-quick-wins`).
-2. Primera sesión: guía de peso, ocultar recuperación sin histórico, calentamiento en el entreno.
+2. Primera sesión: guía de peso y calentamiento en el entreno (hecho en `feature/first-session-guidance`, PR #147).
 3. Wizard: desplegable para «Tu punto de partida» y «Reparto» (hecho); motivo del botón deshabilitado, plegar prioridades.
 4. Acciones del Plan (renombrar «Ajustes de TRAZO», agrupar accesos), formatos de fecha, estados con icono.
 5. Rediseño de Cuenta por grupos y banner sin conexión con caché.
