@@ -84,6 +84,26 @@ class FakePlansApi : PlansApi {
     override suspend fun updateLimitations(request: UpdateLimitationsRequest): Response<PlanView> {
         limitationsSent += request.limitations; storedLimitations = request.limitations; return limitationsResponse(request.limitations)
     }
+    /** Echoes the request as the server would: the split asked for (or "Automatic"), a change when it differs from the sample plan. */
+    var daysPreviewResponse: (TrainingDaysRequest) -> Response<TrainingDaysPreview> = { request ->
+        val plan = samplePlan()
+        val split = request.split ?: "Automatic"
+        Response.success(TrainingDaysPreview(
+            fromWeek = 2, fromDate = "2026-11-23", days = request.days, split = split, currentSplit = plan.split,
+            splits = listOf("Automatic", "FullBody"), recommendedSplit = "Automatic",
+            changes = request.days.toSet() != plan.trainingDays.toSet() || (request.split != null && request.split != plan.split),
+            comparison = null, replacedSessions = 0, adjustedSessions = 0, lostAdjustments = emptyList()
+        ))
+    }
+    val daysPreviewed = mutableListOf<TrainingDaysRequest>()
+    val daysSent = mutableListOf<TrainingDaysRequest>()
+    override suspend fun previewTrainingDays(request: TrainingDaysRequest): Response<TrainingDaysPreview> {
+        daysPreviewed += request; return daysPreviewResponse(request)
+    }
+    override suspend fun updateTrainingDays(request: TrainingDaysRequest): Response<PlanView> {
+        daysSent += request
+        return Response.success(samplePlan().copy(trainingDays = request.days, split = request.split ?: samplePlan().split))
+    }
     var rescheduleResponse: () -> Response<RescheduleResult> = { Response.success(RescheduleResult(1, 8, "2026-11-16", "2027-02-07")) }
     var rescheduleCalls = 0
     override suspend fun reschedule(): Response<RescheduleResult> { rescheduleCalls++; return rescheduleResponse() }

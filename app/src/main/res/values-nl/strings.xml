@@ -725,4 +725,17 @@
     <string name="undo_log_action">Deze training corrigeren</string>
     <string name="undo_log_text">De registratie wordt verwijderd en je invoer komt terug, zodat je die kunt aanpassen en opnieuw verzenden. Wijzigingen in je volgende trainingen worden teruggedraaid.</string>
     <string name="undo_log_confirm">Registratie ongedaan maken</string>
+    <string name="days_change_title">Trainingsdagen wijzigen</string>
+    <string name="days_change_note">Kies je dagen en indeling. De lopende week blijft zoals hij is en de wijziging begint volgende week.</string>
+    <string name="days_change_split_changed">De indeling verandert van %1$s in %2$s.</string>
+    <string name="days_change_from">Begint op %1$s (week %2$d)</string>
+    <string name="days_change_sessions">Sessies per week: %1$d → %2$d</string>
+    <string name="days_change_minutes">Gemiddelde sessie: %1$d → %2$d min</string>
+    <string name="days_change_sets">Wekelijkse sets per spier</string>
+    <string name="days_change_replaced">Openstaande sessies die opnieuw worden gemaakt: %1$d</string>
+    <string name="days_change_adjusted">Sessies waarvan aanpassingen of wijzigingen verloren gaan: %1$d</string>
+    <string name="days_change_lost">Je opgeslagen wijzigingen voor deze sessies gelden niet meer: %1$s</string>
+    <string name="days_change_none">Kies andere dagen of een andere indeling om te zien wat er verandert.</string>
+    <string name="days_change_apply">Toepassen vanaf %1$s</string>
+    <string name="days_change_saving">Bezig met toepassen…</string>
 </resources>

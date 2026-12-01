@@ -725,4 +725,17 @@
     <string name="undo_log_action">Corrixir este adestramento</string>
     <string name="undo_log_text">Bórrase o rexistro e o que anotaches volve para que o corrixas e o envíes de novo. Desfanse os cambios que provocou nas próximas sesións.</string>
     <string name="undo_log_confirm">Desfacer o rexistro</string>
+    <string name="days_change_title">Cambiar días de adestramento</string>
+    <string name="days_change_note">Escolle os teus días e a distribución. A semana en curso queda como está e o cambio comeza a semana que vén.</string>
+    <string name="days_change_split_changed">A distribución pasa de %1$s a %2$s.</string>
+    <string name="days_change_from">Comeza o %1$s (semana %2$d)</string>
+    <string name="days_change_sessions">Sesións por semana: %1$d → %2$d</string>
+    <string name="days_change_minutes">Duración media: %1$d → %2$d min</string>
+    <string name="days_change_sets">Series semanais por músculo</string>
+    <string name="days_change_replaced">Sesións pendentes que se xerarán de novo: %1$d</string>
+    <string name="days_change_adjusted">Sesións con axustes ou cambios que se perderán: %1$d</string>
+    <string name="days_change_lost">Os teus cambios gardados para estas sesións deixarán de aplicarse: %1$s</string>
+    <string name="days_change_none">Escolle outros días ou outra distribución para ver que cambia.</string>
+    <string name="days_change_apply">Aplicar desde o %1$s</string>
+    <string name="days_change_saving">Aplicando…</string>
 </resources>

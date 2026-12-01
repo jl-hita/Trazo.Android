@@ -75,6 +75,7 @@ object Routes {
     const val MANUAL_EDIT = "manual-plan/edit"
     const val PREMIUM = "premium?source={source}"
     const val OVERVIEW = "overview"
+    const val TRAINING_DAYS = "overview/days"
     const val HISTORY = "history"
     const val ADJUSTMENTS = "adjustments"
     const val BLOCK = "block"
@@ -305,7 +306,11 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 }
                 composable(Routes.OVERVIEW) {
                     val loadVm: LoadViewModel = containerViewModel { LoadViewModel(it.plans) }
-                    PlanOverviewScreen(planVm, loadVm, onBack = { nav.popBackStack() })
+                    PlanOverviewScreen(planVm, loadVm, onBack = { nav.popBackStack() }, onChangeDays = { nav.navigate(Routes.TRAINING_DAYS) })
+                }
+                composable(Routes.TRAINING_DAYS) {
+                    val vm: com.trazo.android.ui.plan.TrainingDaysViewModel = containerViewModel { com.trazo.android.ui.plan.TrainingDaysViewModel(it.plans) }
+                    com.trazo.android.ui.plan.TrainingDaysScreen(vm, onBack = { nav.popBackStack() }, onSaved = { planVm.load(); nav.popBackStack() })
                 }
                 composable(Routes.BLOCK) {
                     val vm: BlockViewModel = containerViewModel { BlockViewModel(it.plans) }

@@ -725,4 +725,17 @@
     <string name="undo_log_action">Ret dette pas</string>
     <string name="undo_log_text">Registreringen slettes, og det, du noterede, kommer tilbage, så du kan rette og sende det igen. Ændringerne i dine næste pas fortrydes.</string>
     <string name="undo_log_confirm">Fortryd registrering</string>
+    <string name="days_change_title">Skift træningsdage</string>
+    <string name="days_change_note">Vælg dine dage og opdeling. Den igangværende uge forbliver, som den er, og ændringen starter i næste uge.</string>
+    <string name="days_change_split_changed">Opdelingen skifter fra %1$s til %2$s.</string>
+    <string name="days_change_from">Starter %1$s (uge %2$d)</string>
+    <string name="days_change_sessions">Pas om ugen: %1$d → %2$d</string>
+    <string name="days_change_minutes">Gennemsnitligt pas: %1$d → %2$d min</string>
+    <string name="days_change_sets">Ugentlige sæt pr. muskel</string>
+    <string name="days_change_replaced">Resterende pas, der laves på ny: %1$d</string>
+    <string name="days_change_adjusted">Pas med justeringer eller ændringer, der går tabt: %1$d</string>
+    <string name="days_change_lost">Dine gemte ændringer til disse pas gælder ikke længere: %1$s</string>
+    <string name="days_change_none">Vælg andre dage eller en anden opdeling for at se, hvad der ændres.</string>
+    <string name="days_change_apply">Anvend fra %1$s</string>
+    <string name="days_change_saving">Anvender…</string>
 </resources>

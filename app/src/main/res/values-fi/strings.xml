@@ -725,4 +725,17 @@
     <string name="undo_log_action">Korjaa tämä treeni</string>
     <string name="undo_log_text">Kirjaus poistetaan ja merkintäsi palautuvat, jotta voit korjata ne ja lähettää uudelleen. Sen aiheuttamat muutokset tuleviin treeneihin perutaan.</string>
     <string name="undo_log_confirm">Peru kirjaus</string>
+    <string name="days_change_title">Muuta treenipäiviä</string>
+    <string name="days_change_note">Valitse päivät ja jako. Kuluva viikko pysyy ennallaan, ja muutos alkaa ensi viikolla.</string>
+    <string name="days_change_split_changed">Jako vaihtuu: %1$s → %2$s.</string>
+    <string name="days_change_from">Alkaa %1$s (viikko %2$d)</string>
+    <string name="days_change_sessions">Treenejä viikossa: %1$d → %2$d</string>
+    <string name="days_change_minutes">Keskimääräinen treeni: %1$d → %2$d min</string>
+    <string name="days_change_sets">Viikkosarjat lihasta kohti</string>
+    <string name="days_change_replaced">Uudelleen luotavat jäljellä olevat treenit: %1$d</string>
+    <string name="days_change_adjusted">Treenit, joiden säädöt tai muutokset häviävät: %1$d</string>
+    <string name="days_change_lost">Tallennetut muutoksesi näihin treeneihin eivät enää ole voimassa: %1$s</string>
+    <string name="days_change_none">Valitse toiset päivät tai toinen jako nähdäksesi, mikä muuttuu.</string>
+    <string name="days_change_apply">Ota käyttöön %1$s alkaen</string>
+    <string name="days_change_saving">Otetaan käyttöön…</string>
 </resources>

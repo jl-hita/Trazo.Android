@@ -746,4 +746,17 @@
     <string name="undo_log_action">Corregir este entreno</string>
     <string name="undo_log_text">Se borra el registro y lo que anotaste vuelve para que lo corrijas y lo envíes de nuevo. Los cambios que provocó en tus próximas sesiones se deshacen.</string>
     <string name="undo_log_confirm">Deshacer registro</string>
+    <string name="days_change_title">Cambiar días de entrenamiento</string>
+    <string name="days_change_note">Elige tus días y la distribución. La semana en curso se queda como está y el cambio empieza la semana que viene.</string>
+    <string name="days_change_split_changed">La distribución pasa de %1$s a %2$s.</string>
+    <string name="days_change_from">Empieza el %1$s (semana %2$d)</string>
+    <string name="days_change_sessions">Sesiones por semana: %1$d → %2$d</string>
+    <string name="days_change_minutes">Duración media: %1$d → %2$d min</string>
+    <string name="days_change_sets">Series semanales por músculo</string>
+    <string name="days_change_replaced">Sesiones pendientes que se generarán de nuevo: %1$d</string>
+    <string name="days_change_adjusted">Sesiones con ajustes o cambios que se perderán: %1$d</string>
+    <string name="days_change_lost">Tus cambios guardados para estas sesiones dejarán de aplicarse: %1$s</string>
+    <string name="days_change_none">Elige otros días u otra distribución para ver qué cambia.</string>
+    <string name="days_change_apply">Aplicar desde el %1$s</string>
+    <string name="days_change_saving">Aplicando…</string>
 </resources>

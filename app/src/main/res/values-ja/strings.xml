@@ -720,4 +720,17 @@
     <string name="undo_log_action">このトレーニングを修正</string>
     <string name="undo_log_text">記録を削除し、入力内容を戻すので、修正して再送信できます。この記録による今後のセッションの変更は元に戻ります。</string>
     <string name="undo_log_confirm">記録を取り消す</string>
+    <string name="days_change_title">トレーニング日を変更</string>
+    <string name="days_change_note">曜日と分割法を選んでください。今週はそのままで、変更は来週から始まります。</string>
+    <string name="days_change_split_changed">分割法が%1$sから%2$sに変わります。</string>
+    <string name="days_change_from">%1$sから開始（第%2$d週）</string>
+    <string name="days_change_sessions">週あたりのセッション：%1$d → %2$d</string>
+    <string name="days_change_minutes">平均時間：%1$d → %2$d分</string>
+    <string name="days_change_sets">筋肉ごとの週間セット数</string>
+    <string name="days_change_replaced">作り直される未実施セッション：%1$d</string>
+    <string name="days_change_adjusted">調整や変更が失われるセッション：%1$d</string>
+    <string name="days_change_lost">次のセッションに保存した変更は適用されなくなります：%1$s</string>
+    <string name="days_change_none">別の曜日や分割法を選ぶと、変わる内容が表示されます。</string>
+    <string name="days_change_apply">%1$sから適用</string>
+    <string name="days_change_saving">適用中…</string>
 </resources>

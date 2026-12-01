@@ -735,4 +735,17 @@
     <string name="undo_log_action">Opraviť tento tréning</string>
     <string name="undo_log_text">Záznam sa vymaže a zapísané údaje sa vrátia, aby sa dali opraviť a odoslať znova. Zmeny, ktoré spôsobil v ďalších tréningoch, sa vrátia späť.</string>
     <string name="undo_log_confirm">Zrušiť záznam</string>
+    <string name="days_change_title">Zmeniť tréningové dni</string>
+    <string name="days_change_note">Vyber si dni a rozdelenie. Prebiehajúci týždeň zostane, ako je, a zmena sa začne budúci týždeň.</string>
+    <string name="days_change_split_changed">Rozdelenie sa mení z %1$s na %2$s.</string>
+    <string name="days_change_from">Začína %1$s (%2$d. týždeň)</string>
+    <string name="days_change_sessions">Tréningov týždenne: %1$d → %2$d</string>
+    <string name="days_change_minutes">Priemerná dĺžka: %1$d → %2$d min</string>
+    <string name="days_change_sets">Týždenné série na sval</string>
+    <string name="days_change_replaced">Zostávajúce tréningy, ktoré sa vytvoria nanovo: %1$d</string>
+    <string name="days_change_adjusted">Tréningy, ktorých úpravy alebo zmeny sa stratia: %1$d</string>
+    <string name="days_change_lost">Tvoje uložené zmeny týchto tréningov sa prestanú používať: %1$s</string>
+    <string name="days_change_none">Vyber iné dni alebo rozdelenie a uvidíš, čo sa zmení.</string>
+    <string name="days_change_apply">Použiť od %1$s</string>
+    <string name="days_change_saving">Používa sa…</string>
 </resources>

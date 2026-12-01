@@ -48,6 +48,8 @@ interface PlansApi {
     @PUT("api/v1/plans/current/sessions/{sessionId}/exercises")
     suspend fun editSession(@Path("sessionId") sessionId: String, @Body request: SessionEditRequest): Response<SessionView>
     @PUT("api/v1/plans/current/session-minutes") suspend fun sessionMinutes(@Body request: SessionMinutesRequest): Response<PlanView>
+    @POST("api/v1/plans/current/training-days/preview") suspend fun previewTrainingDays(@Body request: TrainingDaysRequest): Response<TrainingDaysPreview>
+    @PUT("api/v1/plans/current/training-days") suspend fun updateTrainingDays(@Body request: TrainingDaysRequest): Response<PlanView>
     @DELETE("api/v1/plans/current/adjustments") suspend fun clearAdjustments(): Response<Unit>
     @POST("api/v1/plans/current/sessions/{sessionId}/exercises/{exerciseId}/swap")
     suspend fun swap(@Path("sessionId") sessionId: String, @Path("exerciseId") exerciseId: String, @Body request: SwapRequest): Response<SessionView>

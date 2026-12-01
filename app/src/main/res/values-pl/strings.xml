@@ -735,4 +735,17 @@
     <string name="undo_log_action">Popraw ten trening</string>
     <string name="undo_log_text">Zapis zostanie usunięty, a wpisane dane wrócą, aby je poprawić i wysłać ponownie. Zmiany wprowadzone przez niego w kolejnych sesjach zostaną cofnięte.</string>
     <string name="undo_log_confirm">Cofnij zapis</string>
+    <string name="days_change_title">Zmień dni treningowe</string>
+    <string name="days_change_note">Wybierz dni i podział. Bieżący tydzień zostaje bez zmian, a zmiana zaczyna się w przyszłym tygodniu.</string>
+    <string name="days_change_split_changed">Podział zmienia się z %1$s na %2$s.</string>
+    <string name="days_change_from">Początek: %1$s (tydzień %2$d)</string>
+    <string name="days_change_sessions">Treningi w tygodniu: %1$d → %2$d</string>
+    <string name="days_change_minutes">Średni trening: %1$d → %2$d min</string>
+    <string name="days_change_sets">Serie tygodniowo na mięsień</string>
+    <string name="days_change_replaced">Pozostałe treningi, które powstaną na nowo: %1$d</string>
+    <string name="days_change_adjusted">Treningi, których korekty lub zmiany przepadną: %1$d</string>
+    <string name="days_change_lost">Zapisane zmiany tych treningów przestaną obowiązywać: %1$s</string>
+    <string name="days_change_none">Wybierz inne dni lub inny podział, aby zobaczyć, co się zmieni.</string>
+    <string name="days_change_apply">Zastosuj od %1$s</string>
+    <string name="days_change_saving">Wprowadzanie…</string>
 </resources>

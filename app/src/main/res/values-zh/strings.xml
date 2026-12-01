@@ -720,4 +720,17 @@
     <string name="undo_log_action">更正本次训练</string>
     <string name="undo_log_text">记录将被删除，你填写的内容会恢复，方便修改后重新发送。它对后续训练造成的改动也会撤销。</string>
     <string name="undo_log_confirm">撤销记录</string>
+    <string name="days_change_title">更改训练日</string>
+    <string name="days_change_note">选择训练日和分化方式。本周保持不变，更改从下周开始。</string>
+    <string name="days_change_split_changed">分化方式由%1$s改为%2$s。</string>
+    <string name="days_change_from">%1$s开始（第%2$d周）</string>
+    <string name="days_change_sessions">每周训练次数：%1$d → %2$d</string>
+    <string name="days_change_minutes">平均时长：%1$d → %2$d 分钟</string>
+    <string name="days_change_sets">每个肌群的每周组数</string>
+    <string name="days_change_replaced">将重新生成的待完成训练：%1$d</string>
+    <string name="days_change_adjusted">调整或修改会丢失的训练：%1$d</string>
+    <string name="days_change_lost">你为这些训练保存的修改将不再生效：%1$s</string>
+    <string name="days_change_none">选择其他训练日或分化方式即可查看变化。</string>
+    <string name="days_change_apply">从%1$s起应用</string>
+    <string name="days_change_saving">正在应用…</string>
 </resources>

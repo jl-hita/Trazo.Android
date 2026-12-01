@@ -730,4 +730,17 @@
     <string name="undo_log_action">Correggi questo allenamento</string>
     <string name="undo_log_text">La registrazione viene eliminata e i dati inseriti tornano disponibili per correggerli e inviarli di nuovo. Le modifiche causate alle prossime sessioni vengono annullate.</string>
     <string name="undo_log_confirm">Annulla registrazione</string>
+    <string name="days_change_title">Cambia i giorni di allenamento</string>
+    <string name="days_change_note">Scegli i giorni e la suddivisione. La settimana in corso resta com\'è e la modifica parte la settimana prossima.</string>
+    <string name="days_change_split_changed">La suddivisione passa da %1$s a %2$s.</string>
+    <string name="days_change_from">Inizia il %1$s (settimana %2$d)</string>
+    <string name="days_change_sessions">Sessioni a settimana: %1$d → %2$d</string>
+    <string name="days_change_minutes">Durata media: %1$d → %2$d min</string>
+    <string name="days_change_sets">Serie settimanali per muscolo</string>
+    <string name="days_change_replaced">Sessioni in sospeso che saranno generate di nuovo: %1$d</string>
+    <string name="days_change_adjusted">Sessioni con regolazioni o modifiche che andranno perse: %1$d</string>
+    <string name="days_change_lost">Le modifiche salvate per queste sessioni non si applicheranno più: %1$s</string>
+    <string name="days_change_none">Scegli altri giorni o un\'altra suddivisione per vedere cosa cambia.</string>
+    <string name="days_change_apply">Applica dal %1$s</string>
+    <string name="days_change_saving">Applicazione…</string>
 </resources>
