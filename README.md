@@ -50,7 +50,7 @@ The application uses a versioned REST API. The backend owns the training rules a
 
 ### Requirements
 
-- Android Studio with a compatible Android Gradle Plugin (the project currently uses AGP 9.2.1).
+- Android Studio with a compatible Android Gradle Plugin (the project currently uses AGP 8.13.2).
 - JDK 17.
 - Android SDK 36.
 - The Gradle wrapper included in this repository.
@@ -117,7 +117,7 @@ Unexpected crashes and unreadable API failures can be reported to the backend's 
 
 ## Tests and delivery
 
-GitHub Actions runs the Android unit-test task and assembles the debug application. The project also has a separate release workflow for release artefacts and diagnostic mapping upload.
+GitHub Actions runs `:app:lintDebug`, `:app:testDebugUnitTest`, `:app:assembleDebug` and `:app:bundleRelease`, plus `:app:pixelApi34DebugAndroidTest` on a managed emulator using the mock API. The separate `Android Release` workflow runs on pushes to `main` (and manual dispatch on `main`): when its required signing, Play service-account and API/OAuth secrets are present, it waits for Android CI to pass for the exact commit, builds and signs the AAB, optionally uploads the R8 mapping, preserves release artifacts for 90 days and publishes to the configured Play track (`PLAY_STORE_TRACK`, default `alpha`). If required secrets are missing, publication is skipped. See [release process](docs/release.md) for the full contract.
 
 These checks are useful regression safeguards, but they are not a substitute for testing the complete experience on a physical device.
 
