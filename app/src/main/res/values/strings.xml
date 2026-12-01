@@ -769,4 +769,17 @@
     <string name="undo_log_action">Correct this workout</string>
     <string name="undo_log_text">The record is deleted and what you noted comes back so you can fix it and send it again. The changes it caused in your next sessions are undone.</string>
     <string name="undo_log_confirm">Undo record</string>
+    <string name="days_change_title">Change training days</string>
+    <string name="days_change_note">Choose your days and split. The week in progress stays as it is and the change starts next week.</string>
+    <string name="days_change_split_changed">The split changes from %1$s to %2$s.</string>
+    <string name="days_change_from">Starts on %1$s (week %2$d)</string>
+    <string name="days_change_sessions">Sessions per week: %1$d → %2$d</string>
+    <string name="days_change_minutes">Average session: %1$d → %2$d min</string>
+    <string name="days_change_sets">Weekly sets per muscle</string>
+    <string name="days_change_replaced">Pending sessions that will be generated again: %1$d</string>
+    <string name="days_change_adjusted">Sessions with adjustments or changes that will be lost: %1$d</string>
+    <string name="days_change_lost">Your saved changes for these sessions will no longer apply: %1$s</string>
+    <string name="days_change_none">Choose other days or another split to see what changes.</string>
+    <string name="days_change_apply">Apply from %1$s</string>
+    <string name="days_change_saving">Applying…</string>
 </resources>

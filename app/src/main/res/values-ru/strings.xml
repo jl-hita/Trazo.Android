@@ -735,4 +735,17 @@
     <string name="undo_log_action">Исправить тренировку</string>
     <string name="undo_log_text">Запись удаляется, а введённые данные возвращаются, чтобы их можно было исправить и отправить снова. Изменения в следующих тренировках, вызванные ею, отменяются.</string>
     <string name="undo_log_confirm">Отменить запись</string>
+    <string name="days_change_title">Изменить дни тренировок</string>
+    <string name="days_change_note">Выберите дни и сплит. Текущая неделя останется как есть, изменения начнутся со следующей.</string>
+    <string name="days_change_split_changed">Сплит меняется: %1$s → %2$s.</string>
+    <string name="days_change_from">Начало %1$s (неделя %2$d)</string>
+    <string name="days_change_sessions">Тренировок в неделю: %1$d → %2$d</string>
+    <string name="days_change_minutes">Средняя длительность: %1$d → %2$d мин</string>
+    <string name="days_change_sets">Подходы в неделю по мышцам</string>
+    <string name="days_change_replaced">Предстоящие тренировки, которые будут созданы заново: %1$d</string>
+    <string name="days_change_adjusted">Тренировки, чьи корректировки или изменения пропадут: %1$d</string>
+    <string name="days_change_lost">Ваши сохранённые изменения этих тренировок перестанут применяться: %1$s</string>
+    <string name="days_change_none">Выберите другие дни или сплит, чтобы увидеть, что изменится.</string>
+    <string name="days_change_apply">Применить с %1$s</string>
+    <string name="days_change_saving">Применяется…</string>
 </resources>

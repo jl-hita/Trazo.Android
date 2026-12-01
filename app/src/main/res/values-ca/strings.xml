@@ -730,4 +730,17 @@
     <string name="undo_log_action">Corregir aquest entrenament</string>
     <string name="undo_log_text">S’esborra el registre i el que vas anotar torna perquè ho corregeixis i ho enviïs de nou. Es desfan els canvis que va provocar en les properes sessions.</string>
     <string name="undo_log_confirm">Desfer el registre</string>
+    <string name="days_change_title">Canvia els dies d\'entrenament</string>
+    <string name="days_change_note">Tria els dies i la distribució. La setmana en curs es queda com està i el canvi comença la setmana vinent.</string>
+    <string name="days_change_split_changed">La distribució passa de %1$s a %2$s.</string>
+    <string name="days_change_from">Comença el %1$s (setmana %2$d)</string>
+    <string name="days_change_sessions">Sessions per setmana: %1$d → %2$d</string>
+    <string name="days_change_minutes">Durada mitjana: %1$d → %2$d min</string>
+    <string name="days_change_sets">Sèries setmanals per múscul</string>
+    <string name="days_change_replaced">Sessions pendents que es tornaran a generar: %1$d</string>
+    <string name="days_change_adjusted">Sessions amb ajustos o canvis que es perdran: %1$d</string>
+    <string name="days_change_lost">Els canvis desats per a aquestes sessions deixaran d\'aplicar-se: %1$s</string>
+    <string name="days_change_none">Tria altres dies o una altra distribució per veure què canvia.</string>
+    <string name="days_change_apply">Aplica a partir del %1$s</string>
+    <string name="days_change_saving">Aplicant…</string>
 </resources>

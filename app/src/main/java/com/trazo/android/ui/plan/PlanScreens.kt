@@ -266,7 +266,7 @@ private fun SessionCard(session: SessionView, queued: Boolean = false, onClick: 
 private val INJURY_AREAS = listOf("Knee", "Shoulder", "LowerBack", "Wrist", "Elbow")
 
 @Composable
-fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, onBack: () -> Unit) {
+fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, onBack: () -> Unit, onChangeDays: () -> Unit = {}) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val load by loadViewModel.state.collectAsStateWithLifecycle()
     var editPriorities by remember { mutableStateOf(false) }
@@ -394,6 +394,7 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                         Text(stringResource(R.string.overview_level, Labels.experience(plan.experience)))
                         if (plan.schedulingMode == "Sequence") Text(stringResource(R.string.overview_sessions_per_cycle, plan.sessionsPerPeriod))
                         else Text(stringResource(R.string.overview_days, Labels.inWeekOrder(plan.trainingDays).joinToString(", ") { Labels.day(it) }))
+                        if (plan.canChangeTrainingDays) TrazoLink(onClick = onChangeDays, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.days_change_title)) }
                         Text(
                             stringResource(
                                 R.string.overview_limitations,

@@ -730,4 +730,17 @@
     <string name="undo_log_action">Ispravi ovaj trening</string>
     <string name="undo_log_text">Zapis se briše, a ono što si unio vraća se da ga ispraviš i ponovno pošalješ. Poništavaju se izmjene koje je izazvao u sljedećim treninzima.</string>
     <string name="undo_log_confirm">Poništi zapis</string>
+    <string name="days_change_title">Promijeni dane treninga</string>
+    <string name="days_change_note">Odaberi dane i podjelu. Tekući tjedan ostaje kakav jest, a izmjena počinje sljedećeg tjedna.</string>
+    <string name="days_change_split_changed">Podjela se mijenja iz %1$s u %2$s.</string>
+    <string name="days_change_from">Počinje %1$s (%2$d. tjedan)</string>
+    <string name="days_change_sessions">Treninga tjedno: %1$d → %2$d</string>
+    <string name="days_change_minutes">Prosječno trajanje: %1$d → %2$d min</string>
+    <string name="days_change_sets">Tjedne serije po mišiću</string>
+    <string name="days_change_replaced">Preostali treninzi koji će se ponovno stvoriti: %1$d</string>
+    <string name="days_change_adjusted">Treninzi čije će se prilagodbe ili izmjene izgubiti: %1$d</string>
+    <string name="days_change_lost">Tvoje spremljene izmjene za ove treninge više neće vrijediti: %1$s</string>
+    <string name="days_change_none">Odaberi druge dane ili drugu podjelu da vidiš što se mijenja.</string>
+    <string name="days_change_apply">Primijeni od %1$s</string>
+    <string name="days_change_saving">Primjenjuje se…</string>
 </resources>

@@ -725,4 +725,17 @@
     <string name="undo_log_action">Rätta det här passet</string>
     <string name="undo_log_text">Loggen tas bort och det du antecknade kommer tillbaka så att du kan rätta och skicka igen. Ändringarna den orsakade i kommande pass ångras.</string>
     <string name="undo_log_confirm">Ångra loggen</string>
+    <string name="days_change_title">Ändra träningsdagar</string>
+    <string name="days_change_note">Välj dagar och uppdelning. Pågående vecka lämnas som den är och ändringen börjar nästa vecka.</string>
+    <string name="days_change_split_changed">Uppdelningen ändras från %1$s till %2$s.</string>
+    <string name="days_change_from">Börjar %1$s (vecka %2$d)</string>
+    <string name="days_change_sessions">Pass per vecka: %1$d → %2$d</string>
+    <string name="days_change_minutes">Genomsnittligt pass: %1$d → %2$d min</string>
+    <string name="days_change_sets">Set per muskel och vecka</string>
+    <string name="days_change_replaced">Återstående pass som skapas på nytt: %1$d</string>
+    <string name="days_change_adjusted">Pass vars justeringar eller ändringar går förlorade: %1$d</string>
+    <string name="days_change_lost">Dina sparade ändringar för dessa pass gäller inte längre: %1$s</string>
+    <string name="days_change_none">Välj andra dagar eller en annan uppdelning för att se vad som ändras.</string>
+    <string name="days_change_apply">Tillämpa från %1$s</string>
+    <string name="days_change_saving">Tillämpar…</string>
 </resources>

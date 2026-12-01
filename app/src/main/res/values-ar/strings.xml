@@ -745,4 +745,17 @@
     <string name="undo_log_action">تصحيح هذا التمرين</string>
     <string name="undo_log_text">يُحذف السجل ويعود ما دوّنته لتصححه وترسله من جديد. تُلغى التغييرات التي أحدثها في حصصك القادمة.</string>
     <string name="undo_log_confirm">إلغاء السجل</string>
+    <string name="days_change_title">تغيير أيام التمرين</string>
+    <string name="days_change_note">اختر أيامك والتقسيم. يبقى الأسبوع الجاري كما هو ويبدأ التغيير الأسبوع القادم.</string>
+    <string name="days_change_split_changed">يتغير التقسيم من %1$s إلى %2$s.</string>
+    <string name="days_change_from">يبدأ في %1$s (الأسبوع %2$d)</string>
+    <string name="days_change_sessions">الجلسات في الأسبوع: %1$d → %2$d</string>
+    <string name="days_change_minutes">متوسط مدة الجلسة: %1$d → %2$d دقيقة</string>
+    <string name="days_change_sets">المجموعات الأسبوعية لكل عضلة</string>
+    <string name="days_change_replaced">الجلسات المتبقية التي ستُنشأ من جديد: %1$d</string>
+    <string name="days_change_adjusted">جلسات ستُفقد تعديلاتها أو تغييراتها: %1$d</string>
+    <string name="days_change_lost">لن تُطبَّق تغييراتك المحفوظة لهذه الجلسات: %1$s</string>
+    <string name="days_change_none">اختر أيامًا أخرى أو تقسيمًا آخر لترى ما يتغير.</string>
+    <string name="days_change_apply">تطبيق ابتداءً من %1$s</string>
+    <string name="days_change_saving">جارٍ التطبيق…</string>
 </resources>

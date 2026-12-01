@@ -725,4 +725,17 @@
     <string name="undo_log_action">Διόρθωση προπόνησης</string>
     <string name="undo_log_text">Η καταγραφή διαγράφεται και όσα σημείωσες επιστρέφουν για να τα διορθώσεις και να τα στείλεις ξανά. Οι αλλαγές που προκάλεσε στις επόμενες προπονήσεις αναιρούνται.</string>
     <string name="undo_log_confirm">Αναίρεση καταγραφής</string>
+    <string name="days_change_title">Αλλαγή ημερών προπόνησης</string>
+    <string name="days_change_note">Διάλεξε ημέρες και διαχωρισμό. Η τρέχουσα εβδομάδα μένει όπως είναι και η αλλαγή ξεκινά την επόμενη.</string>
+    <string name="days_change_split_changed">Ο διαχωρισμός αλλάζει από %1$s σε %2$s.</string>
+    <string name="days_change_from">Ξεκινά στις %1$s (εβδομάδα %2$d)</string>
+    <string name="days_change_sessions">Προπονήσεις την εβδομάδα: %1$d → %2$d</string>
+    <string name="days_change_minutes">Μέση διάρκεια: %1$d → %2$d λεπτά</string>
+    <string name="days_change_sets">Εβδομαδιαία σετ ανά μυ</string>
+    <string name="days_change_replaced">Υπόλοιπες προπονήσεις που θα δημιουργηθούν ξανά: %1$d</string>
+    <string name="days_change_adjusted">Προπονήσεις των οποίων οι προσαρμογές ή αλλαγές θα χαθούν: %1$d</string>
+    <string name="days_change_lost">Οι αποθηκευμένες αλλαγές σου σε αυτές τις προπονήσεις δεν θα ισχύουν πια: %1$s</string>
+    <string name="days_change_none">Διάλεξε άλλες ημέρες ή άλλον διαχωρισμό για να δεις τι αλλάζει.</string>
+    <string name="days_change_apply">Εφαρμογή από %1$s</string>
+    <string name="days_change_saving">Γίνεται εφαρμογή…</string>
 </resources>

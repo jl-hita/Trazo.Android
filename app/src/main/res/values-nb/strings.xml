@@ -725,4 +725,17 @@
     <string name="undo_log_action">Rett denne økten</string>
     <string name="undo_log_text">Loggen slettes, og det du noterte kommer tilbake så du kan rette og sende på nytt. Endringene den førte til i de neste øktene angres.</string>
     <string name="undo_log_confirm">Angre loggen</string>
+    <string name="days_change_title">Endre treningsdager</string>
+    <string name="days_change_note">Velg dager og inndeling. Uken du er i blir som den er, og endringen starter neste uke.</string>
+    <string name="days_change_split_changed">Inndelingen endres fra %1$s til %2$s.</string>
+    <string name="days_change_from">Starter %1$s (uke %2$d)</string>
+    <string name="days_change_sessions">Økter per uke: %1$d → %2$d</string>
+    <string name="days_change_minutes">Gjennomsnittlig økt: %1$d → %2$d min</string>
+    <string name="days_change_sets">Ukentlige sett per muskel</string>
+    <string name="days_change_replaced">Gjenstående økter som lages på nytt: %1$d</string>
+    <string name="days_change_adjusted">Økter med justeringer eller endringer som går tapt: %1$d</string>
+    <string name="days_change_lost">De lagrede endringene dine for disse øktene gjelder ikke lenger: %1$s</string>
+    <string name="days_change_none">Velg andre dager eller en annen inndeling for å se hva som endres.</string>
+    <string name="days_change_apply">Bruk fra %1$s</string>
+    <string name="days_change_saving">Bruker endringen…</string>
 </resources>

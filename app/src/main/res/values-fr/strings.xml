@@ -730,4 +730,17 @@
     <string name="undo_log_action">Corriger cet entraînement</string>
     <string name="undo_log_text">L’enregistrement est supprimé et vos saisies reviennent pour que vous les corrigiez et les renvoyiez. Les changements apportés à vos prochaines séances sont annulés.</string>
     <string name="undo_log_confirm">Annuler l’enregistrement</string>
+    <string name="days_change_title">Changer les jours d\'entraînement</string>
+    <string name="days_change_note">Choisis tes jours et la répartition. La semaine en cours reste telle quelle et le changement commence la semaine prochaine.</string>
+    <string name="days_change_split_changed">La répartition passe de %1$s à %2$s.</string>
+    <string name="days_change_from">Commence le %1$s (semaine %2$d)</string>
+    <string name="days_change_sessions">Séances par semaine : %1$d → %2$d</string>
+    <string name="days_change_minutes">Durée moyenne : %1$d → %2$d min</string>
+    <string name="days_change_sets">Séries hebdomadaires par muscle</string>
+    <string name="days_change_replaced">Séances restantes qui seront générées à nouveau : %1$d</string>
+    <string name="days_change_adjusted">Séances dont les ajustements ou modifications seront perdus : %1$d</string>
+    <string name="days_change_lost">Tes modifications enregistrées pour ces séances ne s\'appliqueront plus : %1$s</string>
+    <string name="days_change_none">Choisis d\'autres jours ou une autre répartition pour voir ce qui change.</string>
+    <string name="days_change_apply">Appliquer à partir du %1$s</string>
+    <string name="days_change_saving">Application…</string>
 </resources>

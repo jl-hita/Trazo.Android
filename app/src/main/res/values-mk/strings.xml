@@ -725,4 +725,17 @@
     <string name="undo_log_action">Поправи го тренингот</string>
     <string name="undo_log_text">Записот се брише, а внесеното се враќа за да го поправиш и пратиш повторно. Се враќаат промените што ги предизвикал во следните тренинзи.</string>
     <string name="undo_log_confirm">Врати го записот</string>
+    <string name="days_change_title">Смени денови за тренинг</string>
+    <string name="days_change_note">Избери денови и поделба. Тековната недела останува како што е, а промената почнува следната недела.</string>
+    <string name="days_change_split_changed">Поделбата се менува од %1$s во %2$s.</string>
+    <string name="days_change_from">Почнува на %1$s (недела %2$d)</string>
+    <string name="days_change_sessions">Тренинзи неделно: %1$d → %2$d</string>
+    <string name="days_change_minutes">Просечно траење: %1$d → %2$d мин</string>
+    <string name="days_change_sets">Неделни серии по мускул</string>
+    <string name="days_change_replaced">Преостанати тренинзи што ќе се создадат одново: %1$d</string>
+    <string name="days_change_adjusted">Тренинзи чии прилагодувања или измени ќе се изгубат: %1$d</string>
+    <string name="days_change_lost">Твоите зачувани измени за овие тренинзи повеќе нема да важат: %1$s</string>
+    <string name="days_change_none">Избери други денови или друга поделба за да видиш што се менува.</string>
+    <string name="days_change_apply">Примени од %1$s</string>
+    <string name="days_change_saving">Се применува…</string>
 </resources>

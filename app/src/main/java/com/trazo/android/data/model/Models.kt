@@ -22,10 +22,35 @@ data class PlanView(
     /** Muscle to "Emphasize" or "Maintain"; a muscle that is absent is "Grow". Null when an older server does not send it (read it with [priorities]). */
     val musclePriorities: Map<String, String>? = null,
     /** The first day a workout of this plan can be dated; null when an older server does not send it. */
-    val earliestLogDate: String? = null
+    val earliestLogDate: String? = null,
+    /** Whether the training days and split can be changed; false when an older server does not say. */
+    val canChangeTrainingDays: Boolean = false
 ) {
     val priorities: Map<String, String> get() = musclePriorities.orEmpty()
 }
+
+/** A null [split] keeps the current one when the days allow it. */
+data class TrainingDaysRequest(val days: List<String>, val split: String? = null)
+
+data class MuscleComparison(
+    val muscle: String, val currentSets: Double, val proposedSets: Double, val currentFrequency: Int, val proposedFrequency: Int
+)
+
+/** One typical week with the current days against the same week with the new ones. */
+data class DaysComparison(
+    val currentSessionsPerWeek: Int, val proposedSessionsPerWeek: Int, val currentAverageSessionMinutes: Int,
+    val proposedAverageSessionMinutes: Int, val muscles: List<MuscleComparison>, val warnings: List<String>
+)
+
+/**
+ * What a change of training days would do. [changes] is false when days and split are already the plan's. [adjustedSessions] are
+ * replaced sessions with adjustments that are lost; [lostAdjustments] are sessions whose saved changes no longer apply.
+ */
+data class TrainingDaysPreview(
+    val fromWeek: Int, val fromDate: String, val days: List<String>, val split: String, val currentSplit: String,
+    val splits: List<String>, val recommendedSplit: String, val changes: Boolean, val comparison: DaysComparison?,
+    val replacedSessions: Int, val adjustedSessions: Int, val lostAdjustments: List<String>
+)
 
 data class ExerciseView(
     val exerciseId: String, val name: String, val order: Int, val sets: Int, val minRepetitions: Int, val maxRepetitions: Int,

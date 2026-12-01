@@ -725,4 +725,17 @@
     <string name="undo_log_action">Training korrigieren</string>
     <string name="undo_log_text">Der Eintrag wird gelöscht und deine Angaben stehen wieder bereit, damit du sie korrigieren und neu senden kannst. Änderungen an deinen nächsten Einheiten werden zurückgenommen.</string>
     <string name="undo_log_confirm">Eintrag zurücknehmen</string>
+    <string name="days_change_title">Trainingstage ändern</string>
+    <string name="days_change_note">Wähle deine Tage und die Aufteilung. Die laufende Woche bleibt, wie sie ist, die Änderung beginnt nächste Woche.</string>
+    <string name="days_change_split_changed">Die Aufteilung wechselt von %1$s zu %2$s.</string>
+    <string name="days_change_from">Beginnt am %1$s (Woche %2$d)</string>
+    <string name="days_change_sessions">Einheiten pro Woche: %1$d → %2$d</string>
+    <string name="days_change_minutes">Durchschnittliche Einheit: %1$d → %2$d Min.</string>
+    <string name="days_change_sets">Wöchentliche Sätze pro Muskel</string>
+    <string name="days_change_replaced">Offene Einheiten, die neu erstellt werden: %1$d</string>
+    <string name="days_change_adjusted">Einheiten, deren Anpassungen oder Änderungen verloren gehen: %1$d</string>
+    <string name="days_change_lost">Deine gespeicherten Änderungen an diesen Einheiten gelten nicht mehr: %1$s</string>
+    <string name="days_change_none">Wähle andere Tage oder eine andere Aufteilung, um die Änderungen zu sehen.</string>
+    <string name="days_change_apply">Ab %1$s anwenden</string>
+    <string name="days_change_saving">Wird angewendet…</string>
 </resources>

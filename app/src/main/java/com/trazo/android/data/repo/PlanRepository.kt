@@ -149,6 +149,16 @@ class PlanRepository(
         return result
     }
 
+    suspend fun previewTrainingDays(days: List<String>, split: String?): ApiResult<TrainingDaysPreview> =
+        apiCall { api.previewTrainingDays(TrainingDaysRequest(days, split)) }
+
+    /** Changes the training days and split from next week on. */
+    suspend fun updateTrainingDays(days: List<String>, split: String): ApiResult<PlanView> {
+        val result = apiCall { api.updateTrainingDays(TrainingDaysRequest(days, split)) }
+        if (result is ApiResult.Success) disk { cache.savePlan(result.value) }
+        return result
+    }
+
     /** Forgets the lasting changes: blocks generated from now on are the plan's own proposal again. */
     suspend fun clearAdjustments(): ApiResult<Unit> = apiCall { api.clearAdjustments() }
 

@@ -725,4 +725,17 @@
     <string name="undo_log_action">Bu antrenmanı düzelt</string>
     <string name="undo_log_text">Kayıt silinir ve girdiklerin, düzeltip yeniden gönderebilmen için geri gelir. Sonraki seanslarda yol açtığı değişiklikler geri alınır.</string>
     <string name="undo_log_confirm">Kaydı geri al</string>
+    <string name="days_change_title">Antrenman günlerini değiştir</string>
+    <string name="days_change_note">Günlerini ve bölünmeyi seç. İçinde bulunduğun hafta olduğu gibi kalır, değişiklik gelecek hafta başlar.</string>
+    <string name="days_change_split_changed">Bölünme %1$s yerine %2$s olacak.</string>
+    <string name="days_change_from">%1$s tarihinde başlar (%2$d. hafta)</string>
+    <string name="days_change_sessions">Haftalık antrenman: %1$d → %2$d</string>
+    <string name="days_change_minutes">Ortalama süre: %1$d → %2$d dk</string>
+    <string name="days_change_sets">Kas başına haftalık set</string>
+    <string name="days_change_replaced">Yeniden oluşturulacak bekleyen antrenman: %1$d</string>
+    <string name="days_change_adjusted">Ayarları veya değişiklikleri kaybolacak antrenman: %1$d</string>
+    <string name="days_change_lost">Şu antrenmanlar için kaydettiğin değişiklikler artık uygulanmayacak: %1$s</string>
+    <string name="days_change_none">Neyin değişeceğini görmek için başka günler veya bölünme seç.</string>
+    <string name="days_change_apply">%1$s tarihinden itibaren uygula</string>
+    <string name="days_change_saving">Uygulanıyor…</string>
 </resources>
