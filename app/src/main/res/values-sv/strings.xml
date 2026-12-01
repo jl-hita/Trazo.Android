@@ -124,6 +124,8 @@
     <string name="session_rest">Vila %1$s</string>
     <string name="session_target_load">Mål: %1$s kg</string>
     <string name="session_warmup">Uppvärmningsset: %1$d</string>
+    <string name="session_first_load">Ingen målvikt ännu: du väljer den själv i första setet.</string>
+    <string name="workout_first_load">Första gången med den här övningen: välj en vikt du klarar %1$d–%2$d repetitioner med och har ett par kvar i reserv.</string>
     <string name="session_swapped">Utbytt</string>
     <string name="session_view_exercise">Visa övningen</string>
     <string name="workout_title">Träningspass</string>

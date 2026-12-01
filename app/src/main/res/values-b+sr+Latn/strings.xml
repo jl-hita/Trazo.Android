@@ -131,6 +131,8 @@
     <string name="session_rest">Odmor %1$s</string>
     <string name="session_target_load">Cilj: %1$s kg</string>
     <string name="session_warmup">Serije zagrevanja: %1$d</string>
+    <string name="session_first_load">Još nema ciljne težine: biraš je sam u prvoj seriji.</string>
+    <string name="workout_first_load">Prvi put s ovom vežbom: izaberi težinu uz koju radiš %1$d–%2$d ponavljanja, a da ti ostanu dva u rezervi.</string>
     <string name="session_swapped">Zamenjeno</string>
     <string name="session_view_exercise">Prikaži vežbu</string>
     <string name="workout_title">Trening</string>

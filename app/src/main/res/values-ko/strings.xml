@@ -131,6 +131,8 @@
     <string name="session_rest">휴식 %1$s</string>
     <string name="session_target_load">목표: %1$s kg</string>
     <string name="session_warmup">워밍업 세트: %1$d</string>
+    <string name="session_first_load">아직 목표 중량이 없습니다. 첫 세트에서 직접 정하세요.</string>
+    <string name="workout_first_load">이 운동은 처음입니다. 2회 정도 여유를 남기고 %1$d–%2$d회 할 수 있는 무게를 고르세요.</string>
     <string name="session_swapped">교체됨</string>
     <string name="session_view_exercise">운동 보기</string>
     <string name="workout_title">운동</string>

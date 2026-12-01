@@ -131,6 +131,8 @@
     <string name="session_rest">Ξεκούραση %1$s</string>
     <string name="session_target_load">Στόχος: %1$s kg</string>
     <string name="session_warmup">Σετ προθέρμανσης: %1$d</string>
+    <string name="session_first_load">Δεν υπάρχει ακόμη στόχος βάρους: το επιλέγεις εσύ στο πρώτο σετ.</string>
+    <string name="workout_first_load">Πρώτη φορά με αυτή την άσκηση: διάλεξε βάρος που σου επιτρέπει %1$d–%2$d επαναλήψεις με δύο ακόμη στο απόθεμα.</string>
     <string name="session_swapped">Αντικαταστάθηκε</string>
     <string name="session_view_exercise">Προβολή άσκησης</string>
     <string name="workout_title">Προπόνηση</string>

@@ -131,6 +131,8 @@
     <string name="session_rest">Atsedena %1$s</string>
     <string name="session_target_load">Helburua: %1$s kg</string>
     <string name="session_warmup">Berotze-serieak: %1$d</string>
+    <string name="session_first_load">Oraindik ez dago helburuko pisurik: zuk aukeratzen duzu lehen seriean.</string>
+    <string name="workout_first_load">Ariketa honekin lehen aldia: aukeratu %1$d–%2$d errepikapen egiteko pisua, bi erreserban utzita.</string>
     <string name="session_swapped">Aldatuta</string>
     <string name="session_view_exercise">Ikusi ariketa</string>
     <string name="workout_title">Entrenamendua</string>
