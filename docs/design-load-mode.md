@@ -48,14 +48,14 @@ Campo nuevo `measure` (`Repetitions` | `Duration`), independiente de `loadMode`:
 
 ## 3. Clasificación de los 31 (editando el seed, no con el endpoint de administración)
 
-**`BodyweightLoadable` (9):** `glute-bridge` y `single-leg-glute-bridge` (decidido), `pull-up`, `chin-ups` (decidido: se cargan con
+**`BodyweightLoadable` (8):** `glute-bridge` y `single-leg-glute-bridge` (decidido), `pull-up`, `chin-ups` (decidido: se cargan con
 barra o mancuernas), `bodyweight-squat`, `bodyweight-reverse-lunge` (decidido), `bodyweight-calf-raise` (elevación de talones de pie),
-`step-ups` (subida a un cajón o banco con una pierna), `pistol-squat` (por confirmar: se carga con una mancuerna, pero es poco habitual).
+`step-ups` (subida a un cajón o banco con una pierna).
 
-**`Bodyweight` (22):**
+**`Bodyweight` (23):**
 - Flexiones y pino: `push-up` (decidido), `knee-push-ups`, `incline-push-ups`, `pike-push-up`, `elevated-pike-push-up`, `handstand-push-up`.
 - Tracción y fondos: `parallel-bar-dips` (decidido; variante siguiente `weighted-dip`), `negative-pull-up`, `bent-knee-inverted-row`.
-- Piernas: `nordic-hamstring-curl`, `reverse-nordic-curl`, `standing-hip-abduction`, `side-lying-hip-abduction`, `side-lying-hip-adduction`.
+- Piernas: `pistol-squat` (decidido), `nordic-hamstring-curl`, `reverse-nordic-curl`, `standing-hip-abduction`, `side-lying-hip-abduction`, `side-lying-hip-adduction`.
 - Core: `plank` y `side-plank` (además `measure = Duration`), `dead-bug`, `dragon-flag`, `lying-leg-raise` (elevación de piernas
   tumbado, en el suelo), `hanging-leg-raise` (elevación de piernas colgado de la barra, avanzado), `hanging-knee-raise`,
   `captains-chair-knee-raise`.
@@ -65,8 +65,15 @@ barra o mancuernas), `bodyweight-squat`, `bodyweight-reverse-lunge` (decidido), 
 Nota de nombres: «Elevación de Gemelos con Peso Corporal» nombra un músculo, no el movimiento. El ejercicio es la **elevación de
 talones** (de puntas); se propone renombrarlo así en el seed, y revisar el resto de «elevación de gemelos» por coherencia.
 
-Duplicados a revisar: con `pull-up` y `chin-ups` cargables, `weighted-pull-up` duplica el movimiento (el catálogo lo tiene como ejercicio
-de carga externa con mancuerna). Mantener uno solo evita que el buscador de alternativas ofrezca el mismo ejercicio dos veces.
+**`weighted-pull-up` (recomendación):** con `pull-up` y `chin-ups` cargables, `weighted-pull-up` (hoy `External`, avanzado, exige
+mancuerna) duplica el movimiento y haría que el buscador de alternativas ofreciera lo mismo dos veces. Marcarlo **inactivo** (`IsActive = false`,
+que ya lo oculta del catálogo y de la generación) en vez de borrarlo, para no perder referencias de planes que ya lo usen. `weighted-dip`
+se queda: es la variante siguiente de los fondos.
+
+**Cómo llega el cambio a la base de datos.** El sembrador (`ExerciseCatalogSeeder`) solo actualiza las filas con una versión de seed
+menor **y** que nadie ha editado en el panel (`UpdatedAt == CreatedAt`); las editadas se conservan. Por eso, editar el seed implica
+subir la versión de las entradas afectadas y comprobar en producción cuáles se han tocado desde el panel; esas habrá que corregirlas
+con una migración puntual.
 
 Datos a revisar en el seed: `bent-knee-inverted-row` figura como `isBodyweight` pero exige barra y rack; `nordic-hamstring-curl`
 exige glute-ham developer.
@@ -129,11 +136,38 @@ Para dominadas, fondos o flexiones, el peso del usuario es lo que hace comparabl
 ## 9. Decisiones y preguntas abiertas
 
 Decidido: `Assisted` entra en la primera entrega; los `Bodyweight` sin variante con carga suben el rango hasta ~30 repeticiones y luego
-migran a carga externa; los isométricos se prescriben con tiempo y volumen; sentadilla, zancada y dominadas son `BodyweightLoadable`,
-fondos son `Bodyweight` con variante lastrada; edición por seed.
+migran a carga externa; el tope se aplica según el **RIR del último registro** («cerca del fallo»); los isométricos se prescriben con
+tiempo y volumen; sentadilla, zancada y dominadas son `BodyweightLoadable`; fondos y `pistol-squat` son `Bodyweight`; edición por seed.
 
 Abiertas:
-- Confirmar `pistol-squat` (¿`BodyweightLoadable` o `Bodyweight`?).
-- Tope exacto del rango de repeticiones (propuesta: 30 si se llega cerca del fallo) y regla para decidir «cerca del fallo» (RIR del último registro).
-- Tope de tiempo de los isométricos y su cadena de variantes (plancha → plancha con elevación de brazo, etc.).
-- Qué hacer con `weighted-pull-up` (duplicado de `pull-up` cargable): conservarlo, o marcarlo inactivo.
+- Tope de tiempo de los isométricos y su cadena de variantes: ver la investigación de §10.
+- `weighted-pull-up`: recomendación en §3 (marcarlo inactivo); pendiente de que se confirme.
+
+## 10. Investigación: tope de tiempo de los isométricos
+
+Resultado honesto: **no hay una fuente primaria que fije un tope de tiempo para la plancha ni una cadena de variantes**. Lo que sí hay:
+
+- Lum y Barbosa (2019), revisión narrativa sobre entrenamiento isométrico de fuerza: para hipertrofia, contracciones de 3–30 s por
+  repetición al 70–75 % de la fuerza máxima voluntaria, con más de 80–150 s de contracción total por sesión durante más de 36 sesiones;
+  para fuerza máxima, 1–5 s al 80–100 % ([PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=10.1055%2Fa-0863-4539)). Está pensado para
+  contracciones de alta intensidad; una plancha es de baja intensidad relativa, así que estas cifras **no se aplican directamente**.
+- Revisión sistemática de Oranchuk et al. (2019): los isométricos a longitudes musculares mayores dan más hipertrofia a igual volumen,
+  y hay mejoras de hipertrofia y fuerza con distintas intensidades ([PubMed](https://pubmed.ncbi.nlm.nih.gov/30580468/)). No fija
+  duración de la tenida.
+- Normas de plancha hasta el fallo o pérdida de técnica en 168 universitarios: unos 106 s (mujeres) y 118 s (hombres)
+  ([Linfield](https://digitalcommons.linfield.edu/symposium/2014/all/8)). Es una referencia de condición física, no una prescripción.
+- Stuart McGill recomienda series repetidas de unos 10 s para el cuidado lumbar, pero solo he encontrado esa cifra en prensa y no en su
+  obra; es opinión de experto, no un ensayo.
+- No he encontrado una fuente fiable que ordene variantes de plancha por dificultad ni dé tiempos de progresión; la cadena de
+  variantes habrá que curarla nosotros.
+- Sobre el tope de ~30 repeticiones de los `Bodyweight` con repeticiones: la hipertrofia aparece con 5 a 30 o más repeticiones si las
+  series se llevan cerca del fallo ([Schoenfeld et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7927075/)). Un estudio de 2022,
+  «Progressive overload without progressing load?», compara progresar por carga con progresar por repeticiones
+  ([Plotkin et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903)); ambos respaldan la decisión de subir repeticiones antes de cambiar
+  de ejercicio.
+
+**Propuesta de producto** (marcada como decisión nuestra, no como guía de la literatura): prescribir el volumen como series × rango de
+segundos, p. ej. 3 × 20–40 s; subir el tiempo en pasos de unos 5 s hasta un tope de **60 s por serie** (más allá de lo que la plancha
+aporta como estímulo de fuerza, y cercano a las normas de 100–120 s hasta el fallo menos un margen de RIR); al tope, pasar a una
+variante más difícil, y si no existe, mantener. Para usuarios con molestias lumbares, un modo opcional de tenidas cortas (≈10 s, varias
+series) como en la propuesta de McGill. La cadena de variantes depende del catálogo y hay que curarla; hoy solo hay `plank` y `side-plank`.
