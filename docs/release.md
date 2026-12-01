@@ -1,6 +1,6 @@
 # Publicar TRAZO en la prueba cerrada de Google Play
 
-Guía paso a paso, en español. **Nada de esto se ha hecho todavía**: el repositorio solo deja la app lista para generar el AAB. No se sube nada a Play ni al servidor desde el código.
+Guía del proceso automático y de la publicación manual de respaldo. El workflow `Android Release` se ejecuta en cada push a `main` y mediante ejecución manual en esa rama. Si están configurados los secretos obligatorios, espera a que Android CI termine correctamente para el mismo commit, firma el AAB y lo publica en Google Play. No despliega el backend.
 
 ## 1. Firma de release (una sola vez)
 
@@ -25,25 +25,27 @@ Guía paso a paso, en español. **Nada de esto se ha hecho todavía**: el reposi
 
 ## 2. Versión
 
-`versionName` está en `app/build.gradle.kts` (`appVersionName`). El `versionCode` se calcula: `mayor*1.000.000 + menor*10.000 + parche*100 + buildNumber`. Para subir otra compilación de la misma versión, aumenta `buildNumber` (0–99):
+`versionName` está en `app/build.gradle.kts` (`appVersionName`; se puede sobrescribir con `-PversionName`). El `versionCode` efectivo se fija con `-PversionCode`; si no se proporciona, la compilación local usa el fallback `30002`. La propiedad `buildNumber` no se conecta al `versionCode` efectivo y no sirve para incrementar el número de Play.
+
+Antes de una publicación manual, consulta el último `versionCode` de Play Console y elige uno estrictamente mayor:
 
 ```bash
-./gradlew bundleRelease -PbuildNumber=1
+./gradlew :app:bundleRelease \\
+  -PversionCode=<NEXT_UNUSED_VERSION_CODE> \\
+  -PversionName=<MAJOR.MINOR.PATCH> \\
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \\
+  -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
-Play rechaza un `versionCode` ya usado, así que cada subida necesita uno mayor.
+El workflow automático genera un código único a partir del número de ejecución de GitHub Actions y calcula el nombre de versión para cada publicación. No reutilices códigos ya publicados.
 
 ## 3. Generar el AAB
 
-El host de la API se fija al compilar (la compilación release exige HTTPS). Si ya lo tienes en `~/.gradle/gradle.properties` (`apiScheme`, `apiHost`, `apiPort`, `googleWebClientId`) basta con:
-
-```bash
-./gradlew bundleRelease -PapiScheme=https -PapiHost=trazostrength.duckdns.org -PapiPort=443
-```
+El host de la API se fija al compilar (la compilación release exige HTTPS). Puedes definir `apiBaseUrl` y `googleWebClientId` en `~/.gradle/gradle.properties` o pasarlos como propiedades Gradle. Para una publicación manual, utiliza el comando completo de la sección anterior y configura también la firma release como se explica en la sección 1.
 
 Resultado: `app/build/outputs/bundle/release/app-release.aab`. R8 (minificación y reducción de recursos) está activo; las reglas están en `app/proguard-rules.pro`. Prueba siempre una compilación release firmada en un dispositivo antes de subirla.
 
-Ajustes opcionales: `-PbillingProductId=<id>` (producto de suscripción, por defecto `trazo_premium`, inactivo mientras el backend no exija pago).
+Ajustes opcionales: `-PbillingProductId=<id>` (producto de suscripción, por defecto `trazo_premium`). La pantalla de compra y el acceso de pago dependen de la configuración de enforcement del backend; actualmente está desactivada por defecto.
 
 ## 4. Crear la app en Play Console
 
