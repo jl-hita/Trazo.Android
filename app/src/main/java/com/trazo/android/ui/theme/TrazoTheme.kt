@@ -48,21 +48,48 @@ object TrazoPalette {
     val Teal = Color(0xFF00D4B4)
 }
 
-private val TrazoColorScheme = darkColorScheme(
-    primary = TrazoPalette.PrimaryButton,
-    onPrimary = Color.White,
+/**
+ * Every role is set: any left out would take Material's own greys and purples (dialogs, menus, sliders, switches).
+ * `primary` is the light blue because Material writes text with it (text and outlined buttons, focused fields) on dark
+ * surfaces; the darker [TrazoPalette.PrimaryButton] is the fill of the app's own buttons.
+ */
+internal val TrazoColorScheme = darkColorScheme(
+    primary = TrazoPalette.Link,
+    onPrimary = TrazoPalette.Background,
+    primaryContainer = Color(0xFF25456B),
+    onPrimaryContainer = TrazoPalette.SecondaryButtonText,
+    inversePrimary = TrazoPalette.PrimaryButton,
     secondary = TrazoPalette.SecondaryButton,
     onSecondary = TrazoPalette.SecondaryButtonText,
+    secondaryContainer = Color(0xFF2A3D57),
+    onSecondaryContainer = TrazoPalette.SecondaryButtonText,
+    tertiary = TrazoPalette.Ok,
+    onTertiary = TrazoPalette.Background,
+    tertiaryContainer = Color(0xFF1D4432),
+    onTertiaryContainer = Color(0xFFD3F3E0),
     background = TrazoPalette.Background,
     onBackground = TrazoPalette.Text,
     surface = TrazoPalette.Card,
     onSurface = TrazoPalette.Text,
     surfaceVariant = TrazoPalette.SecondaryButton,
     onSurfaceVariant = TrazoPalette.TextSecondary,
-    outline = TrazoPalette.InputBorder,
+    surfaceTint = TrazoPalette.Link,
+    surfaceDim = TrazoPalette.Background,
+    surfaceBright = Color(0xFF223249),
+    surfaceContainerLowest = TrazoPalette.Background,
+    surfaceContainerLow = TrazoPalette.Sidebar,
+    surfaceContainer = Color(0xFF162030),
+    surfaceContainerHigh = Color(0xFF172131),
+    surfaceContainerHighest = TrazoPalette.SecondaryButton,
+    inverseSurface = TrazoPalette.Text,
+    inverseOnSurface = TrazoPalette.Background,
+    // Also the thumb and border of an unchecked switch, so it has to stand out from the surfaces.
+    outline = TrazoPalette.Muted,
     outlineVariant = TrazoPalette.Border,
     error = TrazoPalette.Error,
-    onError = TrazoPalette.Background
+    onError = TrazoPalette.Background,
+    errorContainer = Color(0xFF4A2224),
+    onErrorContainer = Color(0xFFFFDADA)
 )
 
 @Composable

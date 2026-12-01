@@ -13,7 +13,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -36,6 +35,7 @@ import com.trazo.android.data.repo.AppVersionRepository
 import com.trazo.android.data.repo.UpdateNotice
 import com.trazo.android.diagnostics.Diagnostics
 import com.trazo.android.diagnostics.guarded
+import com.trazo.android.ui.theme.TrazoButton
 
 /**
  * Shows the app, or only the offer to update when this version is no longer supported. Nothing on the phone is touched: queued
@@ -76,7 +76,7 @@ fun UpdateRequiredScreen(onUpdate: () -> Unit) {
     ) {
         Text(stringResource(R.string.update_required_title), Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center)
         Text(stringResource(R.string.update_required_body), textAlign = TextAlign.Center)
-        Button(onClick = onUpdate, Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(stringResource(R.string.update_action)) }
+        TrazoButton(onClick = onUpdate, Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text(stringResource(R.string.update_action)) }
     }
 }
 
