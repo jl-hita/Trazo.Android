@@ -26,7 +26,7 @@ En Windows:
 
 ## 2. Propiedades de configuración de la API
 
-El módulo `app` admite estas propiedades Gradle. Se leen desde `~/.gradle/gradle.properties`, `local.properties` cuando corresponda, o mediante `-Pnombre=valor` en la línea de comandos; no se configuran en `gradle/wrapper/gradle-wrapper.properties`:
+El módulo `app` admite estas propiedades Gradle. Las propiedades de API y OAuth se leen desde `~/.gradle/gradle.properties` o mediante `-Pnombre=valor` en la línea de comandos; las credenciales de firma release también pueden estar en `local.properties` o en variables de entorno. No pongas propiedades de aplicación en `gradle/wrapper/gradle-wrapper.properties`:
 
 | Propiedad | Valor por defecto | Descripción |
 |---|---|---|
