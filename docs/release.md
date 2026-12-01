@@ -2,6 +2,25 @@
 
 Guía del proceso automático y de la publicación manual de respaldo. El workflow `Android Release` se ejecuta en cada push a `main` y mediante ejecución manual en esa rama. Si están configurados los secretos obligatorios, espera a que Android CI termine correctamente para el mismo commit, firma el AAB y lo publica en Google Play. No despliega el backend.
 
+### Publicación automática desde GitHub Actions
+
+El workflow requiere estos **secrets** del repositorio:
+
+- `TRAZO_SIGNING_KEYSTORE_BASE64`
+- `TRAZO_SIGNING_KEYSTORE_PASSWORD`
+- `TRAZO_SIGNING_KEY_ALIAS`
+- `TRAZO_SIGNING_KEY_PASSWORD`
+- `GOOGLE_PLAY_SERVICE_ACCOUNT_JSON`
+- `TRAZO_API_BASE_URL` (debe comenzar por `https://`)
+- `TRAZO_GOOGLE_WEB_CLIENT_ID`
+
+Opcionales:
+
+- `TRAZO_DIAGNOSTICS_UPLOAD_KEY`: si falta, la publicación continúa, pero no se envía el mapping R8.
+- Variable de repositorio `PLAY_STORE_TRACK`: pista de Play a la que publicar; por defecto, `alpha` (la pista cerrada de pruebas).
+
+El workflow espera hasta 45 minutos a que `Android CI` termine para el mismo commit y solo publica si concluye correctamente. El AAB y el mapping R8 se conservan como artefactos durante 90 días. Si falta algún secreto obligatorio, la publicación se omite; revisa el resumen de Actions y la configuración del repositorio.
+
 ## 1. Firma de release (una sola vez)
 
 1. Crea un keystore **fuera del repositorio** (y haz copia de seguridad: si lo pierdes tendrás que pedir a Google un restablecimiento de la clave de subida):
@@ -92,7 +111,7 @@ Google exige a las **cuentas de desarrollador personales creadas recientemente**
 
 Hoy TRAZO es gratis: la pantalla de planes **no aparece** mientras `GET /api/v1/subscription` devuelva `enforced: false`. La librería de facturación y el permiso `com.android.vending.BILLING` ya están, de modo que la subida a prueba cerrada ya los incluye y no habrá que cambiar el manifiesto después. Para activarlo:
 
-1. En Play Console → Monetizar → Suscripciones: crea el producto (ID igual a `BILLING_PRODUCT_ID`) con un plan base mensual/anual y una oferta de prueba gratuita de 14 días. Necesita un perfil de pagos.
+1. En Play Console → Monetizar → Suscripciones: crea el producto (ID igual a `BILLING_PRODUCT_ID`) con un plan base mensual/anual. Si quieres ofrecer una prueba gratuita de Google Play, configura su duración en la oferta del plan base según la estrategia comercial; no presupongas que son 14 días. Esta oferta es independiente del periodo promocional de bienvenida de TRAZO (30 días por defecto, configurable en el panel de administración). Necesita un perfil de pagos.
 2. Configura en el panel de administración de TRAZO (Ajustes → Google Play Billing) la cuenta de servicio y las notificaciones (ver `docs/subscriptions.md` del backend) y, después, activa «Exigir suscripción».
 3. Recompila con `-PbillingProductId=<id real>` si el ID no es `trazo_premium`.
 
