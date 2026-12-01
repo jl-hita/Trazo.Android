@@ -6,7 +6,7 @@ Esta guía cubre las propiedades de compilación disponibles actualmente, Google
 
 ## 1. Requisitos
 
-- Android Studio compatible con AGP 9.2.1.
+- Android Studio compatible con Android Gradle Plugin (AGP) 8.13.2.
 - JDK 17.
 - Android SDK 36.
 - Gradle Wrapper del proyecto (preferido) o Gradle compatible con el wrapper.
@@ -26,7 +26,7 @@ En Windows:
 
 ## 2. Propiedades de configuración de la API
 
-El módulo `app` admite estas propiedades Gradle:
+El módulo `app` admite estas propiedades Gradle. Se leen desde `~/.gradle/gradle.properties`, `local.properties` cuando corresponda, o mediante `-Pnombre=valor` en la línea de comandos; no se configuran en `gradle/wrapper/gradle-wrapper.properties`:
 
 | Propiedad | Valor por defecto | Descripción |
 |---|---|---|
@@ -43,10 +43,10 @@ La URL completa debe acabar en `/`. El endpoint release no tiene un valor real d
 
 Puedes guardar los valores de desarrollo en `~/.gradle/gradle.properties` (Windows: `%USERPROFILE%\.gradle\gradle.properties`). Ese archivo es local a tu equipo y no se versiona con el repositorio.
 
-Ejemplo para TRAZO una vez reservado y configurado `trazo.duckdns.org`:
+Ejemplo para el servidor actual de TRAZO (`trazostrength.duckdns.org`):
 
 ```properties
-apiBaseUrl=https://trazo.duckdns.org/
+apiBaseUrl=https://trazostrength.duckdns.org/
 googleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -56,7 +56,7 @@ Si prefieres configurar las partes por separado:
 
 ```properties
 apiScheme=https
-apiHost=trazo.duckdns.org
+apiHost=trazostrength.duckdns.org
 apiPort=443
 apiBasePath=/
 googleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
@@ -70,7 +70,7 @@ Las propiedades también se pueden pasar en cada compilación:
 
 ```bash
 ./gradlew --no-daemon :app:assembleDebug \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -79,7 +79,7 @@ O de forma separada:
 ```bash
 ./gradlew --no-daemon :app:assembleDebug \
   -PapiScheme=https \
-  -PapiHost=trazo.duckdns.org \
+  -PapiHost=trazostrength.duckdns.org \
   -PapiPort=443 \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
@@ -199,7 +199,7 @@ La firma de release debe configurarse de forma segura en el entorno de compilaci
 
 | Android | Backend |
 |---|---|
-| `apiBaseUrl=https://trazo.duckdns.org/` | Nginx host `trazo.duckdns.org` -> `127.0.0.1:5001` |
+| `apiBaseUrl=https://trazostrength.duckdns.org/` | Nginx host `trazostrength.duckdns.org` -> `127.0.0.1:5001` |
 | `googleWebClientId` | `Authentication__Google__ClientId` (mismo Web Client ID) |
 | App Links `https://<host>/account/...` | `Email__ActionBaseUrl=https://<host>` y `/.well-known/assetlinks.json` |
 | No aplica | `Authentication__Jwt__SigningKey`, SMTP password y DB password permanecen solo en el servidor |
