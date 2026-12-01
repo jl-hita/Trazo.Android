@@ -30,10 +30,10 @@ Guía del proceso automático y de la publicación manual de respaldo. El workfl
 Antes de una publicación manual, consulta el último `versionCode` de Play Console y elige uno estrictamente mayor:
 
 ```bash
-./gradlew :app:bundleRelease \\
-  -PversionCode=<NEXT_UNUSED_VERSION_CODE> \\
-  -PversionName=<MAJOR.MINOR.PATCH> \\
-  -PapiBaseUrl=https://trazostrength.duckdns.org/ \\
+./gradlew :app:bundleRelease \
+  -PversionCode=<NEXT_UNUSED_VERSION_CODE> \
+  -PversionName=<MAJOR.MINOR.PATCH> \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
