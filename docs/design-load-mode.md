@@ -70,10 +70,9 @@ mancuerna) duplica el movimiento y haría que el buscador de alternativas ofreci
 que ya lo oculta del catálogo y de la generación) en vez de borrarlo, para no perder referencias de planes que ya lo usen. `weighted-dip`
 se queda: es la variante siguiente de los fondos.
 
-**Cómo llega el cambio a la base de datos.** El sembrador (`ExerciseCatalogSeeder`) solo actualiza las filas con una versión de seed
-menor **y** que nadie ha editado en el panel (`UpdatedAt == CreatedAt`); las editadas se conservan. Por eso, editar el seed implica
-subir la versión de las entradas afectadas y comprobar en producción cuáles se han tocado desde el panel; esas habrá que corregirlas
-con una migración puntual.
+**Cómo llega el cambio a la base de datos.** En `main` el seed **gana sobre la base de datos**: en cada arranque reescribe los
+metadatos de los ejercicios que contiene (`docs/exercise-catalog-seeding.md`), así que basta editar el seed, subir la `version` de las
+entradas que cambian y desplegar. (Una primera versión de este documento decía lo contrario por leer un código antiguo.)
 
 Datos a revisar en el seed: `bent-knee-inverted-row` figura como `isBodyweight` pero exige barra y rack; `nordic-hamstring-curl`
 exige glute-ham developer.
@@ -81,8 +80,8 @@ exige glute-ham developer.
 ## 4. Payload y compatibilidad
 
 - Campo `loadMode` en `GET /exercises*` y en cada ejercicio de `plans/current/*`.
-- El servidor solo lo envía a las apps que declaran la capacidad (el mismo mecanismo que `technique`). Una app antigua sigue
-  viendo el campo de peso en todo.
+- `loadMode` se envía siempre, sin capacidad: es un campo nuevo que una app antigua ignora (Gson), y sigue mostrando el campo de
+  peso en todo. (Se descartó la capacidad del diseño inicial porque el campo por sí solo no cambia nada en una app antigua.)
 - Registro de series: `weightKg` sigue siendo opcional; para `Bodyweight` la app lo envía vacío.
 - Los datos actuales son de prueba: no hace falta migrar historiales (un peso tecleado en un ejercicio `Bodyweight` se ignora).
 
@@ -126,7 +125,7 @@ Para dominadas, fondos o flexiones, el peso del usuario es lo que hace comparabl
 
 ## 8. Orden de trabajo
 
-1. Backend A: `loadMode` en el seed, el catálogo y el payload del plan (con capacidad) + motor tolerante (`Bodyweight`,
+1. Backend A: `loadMode` en el seed, el catálogo y el payload del plan + motor tolerante (`Bodyweight`,
    `BodyweightLoadable`, `Assisted`) + corrección del fallo latente de `assisted-pull-ups`. Incluye el renombrado de la elevación de talones.
 2. App: ocultar el campo, textos, etiquetas, plan manual y progreso.
 3. Backend B y app: `measure` / `Duration` para isométricos (prescripción, registro, progresión y tabla de series).
