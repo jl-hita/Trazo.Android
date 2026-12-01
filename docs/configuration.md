@@ -115,7 +115,7 @@ Una vez que DuckDNS, Nginx y TLS estén configurados:
 
 ```bash
 ./gradlew --no-daemon :app:assembleRelease \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -170,7 +170,7 @@ Release APK:
 
 ```bash
 ./gradlew --no-daemon :app:assembleRelease \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -178,7 +178,7 @@ Bundle para Google Play:
 
 ```bash
 ./gradlew --no-daemon :app:bundleRelease \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -204,7 +204,7 @@ La firma de release debe configurarse de forma segura en el entorno de compilaci
 | App Links `https://<host>/account/...` | `Email__ActionBaseUrl=https://<host>` y `/.well-known/assetlinks.json` |
 | No aplica | `Authentication__Jwt__SigningKey`, SMTP password y DB password permanecen solo en el servidor |
 
-El hostname `trazo.duckdns.org` es el destino propuesto, pendiente de reserva DNS, certificado TLS y configuración del proxy. Esta guía no significa que el servicio público esté ya disponible.
+El hostname público actual es `trazostrength.duckdns.org`; Nginx termina TLS en el puerto 443 y reenvía internamente a `127.0.0.1:5001`. No uses el puerto 5001 en la URL pública.
 
 ## Propiedades de release y facturación
 
