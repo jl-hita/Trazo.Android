@@ -5,8 +5,13 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.ArrowDropDown
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -144,6 +149,31 @@ fun DayPicker(days: List<String>, selected: Set<String>, onToggle: (String) -> U
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
                     Text(Labels.dayShort(day), maxLines = 1, softWrap = false, style = MaterialTheme.typography.labelLarge)
                 }
+            }
+        }
+    }
+}
+
+/**
+ * One choice among a few options with long labels, as a dropdown: it takes one row whatever the labels are, where chips would wrap and leave one alone.
+ * Same look as the other dropdowns of the app (language, muscle priority).
+ */
+@Composable
+fun DropdownSelect(
+    options: List<String>, selected: String, label: (String) -> String, onSelect: (String) -> Unit, modifier: Modifier = Modifier
+) {
+    var expanded by remember { mutableStateOf(false) }
+    Box(modifier.fillMaxWidth()) {
+        OutlinedButton(
+            onClick = { expanded = true }, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch),
+            colors = ButtonDefaults.outlinedButtonColors(contentColor = TrazoPalette.Text)
+        ) {
+            Text(label(selected), Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+            Icon(Icons.Filled.ArrowDropDown, contentDescription = null)
+        }
+        DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+            options.forEach { option ->
+                DropdownMenuItem(text = { Text(label(option)) }, onClick = { expanded = false; onSelect(option) })
             }
         }
     }
