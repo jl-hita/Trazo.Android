@@ -6,7 +6,7 @@ Esta guía cubre las propiedades de compilación disponibles actualmente, Google
 
 ## 1. Requisitos
 
-- Android Studio compatible con AGP 9.2.1.
+- Android Studio compatible con Android Gradle Plugin (AGP) 8.13.2.
 - JDK 17.
 - Android SDK 36.
 - Gradle Wrapper del proyecto (preferido) o Gradle compatible con el wrapper.
@@ -26,7 +26,7 @@ En Windows:
 
 ## 2. Propiedades de configuración de la API
 
-El módulo `app` admite estas propiedades Gradle:
+El módulo `app` admite estas propiedades Gradle. Las propiedades de API y OAuth se leen desde `~/.gradle/gradle.properties` o mediante `-Pnombre=valor` en la línea de comandos; las credenciales de firma release también pueden estar en `local.properties` o en variables de entorno. No pongas propiedades de aplicación en `gradle/wrapper/gradle-wrapper.properties`:
 
 | Propiedad | Valor por defecto | Descripción |
 |---|---|---|
@@ -43,10 +43,10 @@ La URL completa debe acabar en `/`. El endpoint release no tiene un valor real d
 
 Puedes guardar los valores de desarrollo en `~/.gradle/gradle.properties` (Windows: `%USERPROFILE%\.gradle\gradle.properties`). Ese archivo es local a tu equipo y no se versiona con el repositorio.
 
-Ejemplo para TRAZO una vez reservado y configurado `trazo.duckdns.org`:
+Ejemplo para el servidor actual de TRAZO (`trazostrength.duckdns.org`):
 
 ```properties
-apiBaseUrl=https://trazo.duckdns.org/
+apiBaseUrl=https://trazostrength.duckdns.org/
 googleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -56,7 +56,7 @@ Si prefieres configurar las partes por separado:
 
 ```properties
 apiScheme=https
-apiHost=trazo.duckdns.org
+apiHost=trazostrength.duckdns.org
 apiPort=443
 apiBasePath=/
 googleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
@@ -70,7 +70,7 @@ Las propiedades también se pueden pasar en cada compilación:
 
 ```bash
 ./gradlew --no-daemon :app:assembleDebug \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -79,7 +79,7 @@ O de forma separada:
 ```bash
 ./gradlew --no-daemon :app:assembleDebug \
   -PapiScheme=https \
-  -PapiHost=trazo.duckdns.org \
+  -PapiHost=trazostrength.duckdns.org \
   -PapiPort=443 \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
@@ -115,7 +115,7 @@ Una vez que DuckDNS, Nginx y TLS estén configurados:
 
 ```bash
 ./gradlew --no-daemon :app:assembleRelease \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -170,7 +170,7 @@ Release APK:
 
 ```bash
 ./gradlew --no-daemon :app:assembleRelease \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
@@ -178,11 +178,11 @@ Bundle para Google Play:
 
 ```bash
 ./gradlew --no-daemon :app:bundleRelease \
-  -PapiBaseUrl=https://trazo.duckdns.org/ \
+  -PapiBaseUrl=https://trazostrength.duckdns.org/ \
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
-La firma de release debe configurarse de forma segura en el entorno de compilación/CI. No guardes contraseñas ni archivos keystore privados en Git. El proyecto actual no define credenciales de firma release dentro de `app/build.gradle.kts`; configura la firma antes de distribuir una build.
+La firma release está soportada por `app/build.gradle.kts` mediante las propiedades `trazoSigningKeystorePath`, `trazoSigningKeystorePassword`, `trazoSigningKeyAlias` y `trazoSigningKeyPassword`. Se pueden suministrar desde `local.properties`, propiedades Gradle o las variables de entorno `TRAZO_SIGNING_*`. No guardes contraseñas ni archivos keystore privados en Git. Sin las cuatro credenciales y un archivo keystore existente, Gradle genera un artefacto release sin firmar; Google Play no lo aceptará.
 
 ## 7. Diagnóstico rápido
 
@@ -199,19 +199,19 @@ La firma de release debe configurarse de forma segura en el entorno de compilaci
 
 | Android | Backend |
 |---|---|
-| `apiBaseUrl=https://trazo.duckdns.org/` | Nginx host `trazo.duckdns.org` -> `127.0.0.1:5001` |
+| `apiBaseUrl=https://trazostrength.duckdns.org/` | Nginx host `trazostrength.duckdns.org` -> `127.0.0.1:5001` |
 | `googleWebClientId` | `Authentication__Google__ClientId` (mismo Web Client ID) |
 | App Links `https://<host>/account/...` | `Email__ActionBaseUrl=https://<host>` y `/.well-known/assetlinks.json` |
 | No aplica | `Authentication__Jwt__SigningKey`, SMTP password y DB password permanecen solo en el servidor |
 
-El hostname `trazo.duckdns.org` es el destino propuesto, pendiente de reserva DNS, certificado TLS y configuración del proxy. Esta guía no significa que el servicio público esté ya disponible.
+El hostname público actual es `trazostrength.duckdns.org`; Nginx termina TLS en el puerto 443 y reenvía internamente a `127.0.0.1:5001`. No uses el puerto 5001 en la URL pública.
 
 ## Propiedades de release y facturación
 
 | Propiedad | Descripción |
 |---|---|
 | `trazoSigningKeystorePath`, `trazoSigningKeystorePassword`, `trazoSigningKeyAlias`, `trazoSigningKeyPassword` | Firma de release. Se leen de `local.properties`, propiedades Gradle o variables `TRAZO_SIGNING_*`. Nunca en el repositorio. Sin ellas, `bundleRelease` produce un AAB sin firmar. |
-| `buildNumber` (0–99) | Se suma al `versionCode` calculado a partir de `versionName`. |
+| `versionCode` | Código entero de Google Play. Pásalo como `-PversionCode=<número>`; debe ser mayor que el último código publicado. CI lo calcula automáticamente. Las compilaciones locales usan 30002 como fallback histórico, no como valor seguro para subir. |
 | `billingProductId` | ID del producto de suscripción de Google Play (por defecto `trazo_premium`; inactivo mientras el backend no exija pago). |
 
 Los pasos para publicar están en [release.md](release.md).
