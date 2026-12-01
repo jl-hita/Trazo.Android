@@ -549,6 +549,10 @@
     <string name="account_language">Language</string>
     <string name="account_language_hint">Used in the app and in the texts, emails and notifications TRAZO sends you.</string>
     <string name="language_auto">Automatic (device language)</string>
+    <string name="account_theme">Appearance</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_auto">Automatic</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="language_en" translatable="false">English</string>
     <string name="language_es" translatable="false">Español</string>

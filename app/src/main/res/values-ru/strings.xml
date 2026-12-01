@@ -535,6 +535,10 @@
     <string name="account_language">Язык</string>
     <string name="account_language_hint">Используется в приложении, а также в текстах, письмах и уведомлениях, которые TRAZO вам отправляет.</string>
     <string name="language_auto">Автоматически (язык устройства)</string>
+    <string name="account_theme">Оформление</string>
+    <string name="theme_dark">Тёмное</string>
+    <string name="theme_light">Светлое</string>
+    <string name="theme_auto">Автоматически</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Как организовать программы</string>
     <string name="manual_routines">Программы</string>

@@ -1,5 +1,7 @@
 package com.trazo.android.ui.account
 
+import com.trazo.android.data.local.ThemeSettings
+import com.trazo.android.data.local.ThemeChoice
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -31,6 +33,7 @@ fun AccountScreen(
     viewModel: AccountViewModel,
     auth: AuthRepository,
     language: com.trazo.android.data.repo.LanguageRepository,
+    theme: ThemeSettings,
     user: UserSummary?,
     hasPlan: Boolean,
     generatedPlan: Boolean = false,
@@ -135,6 +138,8 @@ fun AccountScreen(
             }
 
             LanguageSection(language, onLanguageChanged)
+
+            ThemeSection(theme)
 
             SectionTitle(stringResource(R.string.account_security))
             if (user != null) SecuritySection(auth, user, onLoggedOutEverywhere = onLogout)
@@ -358,6 +363,19 @@ private fun LanguageSection(language: com.trazo.android.data.repo.LanguageReposi
             }
         }
     }
+}
+
+/** The look of the app on this phone. It changes at once. */
+@Composable
+private fun ThemeSection(theme: ThemeSettings) {
+    val choice by theme.choice.collectAsStateWithLifecycle()
+    val labels = mapOf(
+        ThemeChoice.DARK to stringResource(R.string.theme_dark),
+        ThemeChoice.LIGHT to stringResource(R.string.theme_light),
+        ThemeChoice.AUTO to stringResource(R.string.theme_auto)
+    )
+    SectionTitle(stringResource(R.string.account_theme))
+    ChipGroup(ThemeChoice.ALL, setOf(choice), label = { labels.getValue(it) }, onToggle = theme::choose)
 }
 
 /** The name of a language in that language, so anyone finds theirs whatever the app is showing. */

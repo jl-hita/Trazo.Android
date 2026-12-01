@@ -535,6 +535,10 @@
     <string name="account_language">Јазик</string>
     <string name="account_language_hint">Се користи во апликацијата и во текстовите, е-пораките и известувањата што ти ги испраќа TRAZO.</string>
     <string name="language_auto">Автоматски (јазик на уредот)</string>
+    <string name="account_theme">Изглед</string>
+    <string name="theme_dark">Темен</string>
+    <string name="theme_light">Светол</string>
+    <string name="theme_auto">Автоматски</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Како да ги организираш рутините</string>
     <string name="manual_routines">Рутини</string>

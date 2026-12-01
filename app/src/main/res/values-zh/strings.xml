@@ -535,6 +535,10 @@
     <string name="account_language">语言</string>
     <string name="account_language_hint">用于应用，以及 TRAZO 发送给你的文字、邮件和通知。</string>
     <string name="language_auto">自动（设备语言）</string>
+    <string name="account_theme">外观</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_auto">自动</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">如何安排训练日</string>
     <string name="manual_routines">训练日</string>

@@ -93,6 +93,7 @@ class AppContainer(context: Context) {
     val auth = AuthRepository(network.create(AuthApi::class.java), tokens, pendingReferral, network.renewer)
     val referrals = com.trazo.android.data.referral.ReferralRepository(network.create(com.trazo.android.data.referral.ReferralApi::class.java))
     private val referralAnonymous = network.createAnonymous(com.trazo.android.data.referral.ReferralAnonymousApi::class.java)
+    val theme = com.trazo.android.data.local.ThemeSettings(com.trazo.android.data.local.SharedPreferencesThemeStore(appContext))
     val language = com.trazo.android.data.repo.LanguageRepository(network.create(com.trazo.android.data.api.AccountApi::class.java), com.trazo.android.data.local.SharedPreferencesLanguageStore(appContext))
     val account = com.trazo.android.data.repo.AccountRepository(network.create(com.trazo.android.data.api.AccountApi::class.java))
     val plans: PlanRepository = PlanRepository(network.create(PlansApi::class.java), PlanCache(cacheStore), PendingLogQueue(queueStore), clearDrafts = drafts::clear, sync = WorkManagerSyncScheduler(appContext),

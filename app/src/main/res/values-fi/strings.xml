@@ -535,6 +535,10 @@
     <string name="account_language">Kieli</string>
     <string name="account_language_hint">Käytetään sovelluksessa sekä TRAZON sinulle lähettämissä teksteissä, sähköposteissa ja ilmoituksissa.</string>
     <string name="language_auto">Automaattinen (laitteen kieli)</string>
+    <string name="account_theme">Ulkoasu</string>
+    <string name="theme_dark">Tumma</string>
+    <string name="theme_light">Vaalea</string>
+    <string name="theme_auto">Automaattinen</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Miten järjestät rutiinit</string>
     <string name="manual_routines">Rutiinit</string>

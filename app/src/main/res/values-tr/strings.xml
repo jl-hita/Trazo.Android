@@ -535,6 +535,10 @@
     <string name="account_language">Dil</string>
     <string name="account_language_hint">Uygulamada ve TRAZO\'nun sana gönderdiği metinlerde, e-postalarda ve bildirimlerde kullanılır.</string>
     <string name="language_auto">Otomatik (cihaz dili)</string>
+    <string name="account_theme">Görünüm</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_auto">Otomatik</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Rutinleri nasıl düzenlemek istersin</string>
     <string name="manual_routines">Rutinler</string>
