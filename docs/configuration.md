@@ -182,7 +182,7 @@ Bundle para Google Play:
   -PgoogleWebClientId=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
 ```
 
-La firma de release debe configurarse de forma segura en el entorno de compilación/CI. No guardes contraseñas ni archivos keystore privados en Git. El proyecto actual no define credenciales de firma release dentro de `app/build.gradle.kts`; configura la firma antes de distribuir una build.
+La firma release está soportada por `app/build.gradle.kts` mediante las propiedades `trazoSigningKeystorePath`, `trazoSigningKeystorePassword`, `trazoSigningKeyAlias` y `trazoSigningKeyPassword`. Se pueden suministrar desde `local.properties`, propiedades Gradle o las variables de entorno `TRAZO_SIGNING_*`. No guardes contraseñas ni archivos keystore privados en Git. Sin las cuatro credenciales y un archivo keystore existente, Gradle genera un artefacto release sin firmar; Google Play no lo aceptará.
 
 ## 7. Diagnóstico rápido
 
@@ -211,7 +211,7 @@ El hostname público actual es `trazostrength.duckdns.org`; Nginx termina TLS en
 | Propiedad | Descripción |
 |---|---|
 | `trazoSigningKeystorePath`, `trazoSigningKeystorePassword`, `trazoSigningKeyAlias`, `trazoSigningKeyPassword` | Firma de release. Se leen de `local.properties`, propiedades Gradle o variables `TRAZO_SIGNING_*`. Nunca en el repositorio. Sin ellas, `bundleRelease` produce un AAB sin firmar. |
-| `buildNumber` (0–99) | Se suma al `versionCode` calculado a partir de `versionName`. |
+| `versionCode` | Código entero de Google Play. Pásalo como `-PversionCode=<número>`; debe ser mayor que el último código publicado. CI lo calcula automáticamente. Las compilaciones locales usan 30002 como fallback histórico, no como valor seguro para subir. |
 | `billingProductId` | ID del producto de suscripción de Google Play (por defecto `trazo_premium`; inactivo mientras el backend no exija pago). |
 
 Los pasos para publicar están en [release.md](release.md).
