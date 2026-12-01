@@ -1,5 +1,6 @@
 package com.trazo.android.ui.plan
 
+import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.MaterialTheme
@@ -57,17 +58,18 @@ fun LoadChart(load: PlanLoadView, modifier: Modifier = Modifier) {
                 drawLine(grid, Offset(0f, h), Offset(w, h), strokeWidth = 2f)
                 drawLine(grid, Offset(0f, 0f), Offset(0f, h), strokeWidth = 2f)
 
-                fun line(color: Color, value: (Int) -> Int?) {
+                fun line(color: Color, effect: PathEffect?, value: (Int) -> Int?) {
                     // Consecutive weeks with a value are joined; a gap (week without data) breaks the line.
                     for (i in 0 until n) {
                         val a = value(i) ?: continue
                         val b = if (i + 1 < n) value(i + 1) else null
-                        if (b != null) drawLine(color, Offset(x(i), y(a)), Offset(x(i + 1), y(b)), strokeWidth = 5f, cap = StrokeCap.Round)
+                        if (b != null) drawLine(color, Offset(x(i), y(a)), Offset(x(i + 1), y(b)), strokeWidth = 5f, cap = StrokeCap.Round, pathEffect = effect)
                         drawCircle(color, radius = 7f, center = Offset(x(i), y(a)))
                     }
                 }
-                line(planned) { weeks[it].plannedSets }
-                line(actual) { weeks[it].completedSets }
+                // Planned is dashed: the two lines must be told apart without relying on their colours.
+                line(planned, PathEffect.dashPathEffect(floatArrayOf(14f, 14f))) { weeks[it].plannedSets }
+                line(actual, null) { weeks[it].completedSets }
             }
         }
         Row(Modifier.fillMaxWidth().padding(start = 28.dp), horizontalArrangement = Arrangement.SpaceBetween) {
@@ -76,8 +78,8 @@ fun LoadChart(load: PlanLoadView, modifier: Modifier = Modifier) {
             if (weeks.size > 1) Text(stringResource(periodLabel, weeks.size), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelSmall)
         }
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            Legend(planned, stringResource(R.string.overview_load_planned))
-            Legend(actual, stringResource(R.string.overview_load_actual))
+            Legend(planned, stringResource(R.string.overview_load_planned), dashed = true)
+            Legend(actual, stringResource(R.string.overview_load_actual), dashed = false)
         }
     }
 }
@@ -89,9 +91,13 @@ internal fun niceTop(max: Int): Int {
 }
 
 @Composable
-private fun Legend(color: Color, label: String) {
+private fun Legend(color: Color, label: String, dashed: Boolean) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Canvas(Modifier.size(10.dp)) { drawCircle(color) }
+        Canvas(Modifier.size(width = 22.dp, height = 10.dp)) {
+            val middle = size.height / 2
+            val effect = if (dashed) PathEffect.dashPathEffect(floatArrayOf(size.width * 0.3f, size.width * 0.2f)) else null
+            drawLine(color, Offset(0f, middle), Offset(size.width, middle), strokeWidth = 3.dp.toPx(), pathEffect = effect)
+        }
         Text(label, style = MaterialTheme.typography.bodySmall)
     }
 }

@@ -535,6 +535,10 @@
     <string name="account_language">Språk</string>
     <string name="account_language_hint">Brukes i appen og i tekstene, e-postene og varslene TRAZO sender deg.</string>
     <string name="language_auto">Automatisk (enhetens språk)</string>
+    <string name="account_theme">Utseende</string>
+    <string name="theme_dark">Mørkt</string>
+    <string name="theme_light">Lyst</string>
+    <string name="theme_auto">Automatisk</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Hvordan du legger opp rutinene</string>
     <string name="manual_routines">Rutiner</string>

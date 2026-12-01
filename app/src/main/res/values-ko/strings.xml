@@ -535,6 +535,10 @@
     <string name="account_language">언어</string>
     <string name="account_language_hint">앱과 TRAZO가 보내는 텍스트, 이메일, 알림에 사용됩니다.</string>
     <string name="language_auto">자동(기기 언어)</string>
+    <string name="account_theme">화면 테마</string>
+    <string name="theme_dark">어둡게</string>
+    <string name="theme_light">밝게</string>
+    <string name="theme_auto">자동</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">루틴 구성 방식</string>
     <string name="manual_routines">루틴</string>

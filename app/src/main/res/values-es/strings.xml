@@ -552,6 +552,10 @@
     <string name="account_language">Idioma</string>
     <string name="account_language_hint">Se usa en la app y en los textos, correos y avisos que te envía TRAZO.</string>
     <string name="language_auto">Automático (el del dispositivo)</string>
+    <string name="account_theme">Apariencia</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_auto">Automático</string>
     <string name="manual_mode">Cómo organizar tus rutinas</string>
     <string name="manual_routines">Rutinas</string>
     <string name="manual_routines_hint">Tus rutinas rotan en orden, sin días fijos: la app te dice cuál toca. Al terminar la última, vuelve a empezar la primera.</string>

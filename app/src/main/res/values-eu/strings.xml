@@ -535,6 +535,10 @@
     <string name="account_language">Hizkuntza</string>
     <string name="account_language_hint">Aplikazioan eta TRAZOk bidaltzen dizkizun testuetan, mezu elektronikoetan eta jakinarazpenetan erabiltzen da.</string>
     <string name="language_auto">Automatikoa (gailuaren hizkuntza)</string>
+    <string name="account_theme">Itxura</string>
+    <string name="theme_dark">Iluna</string>
+    <string name="theme_light">Argia</string>
+    <string name="theme_auto">Automatikoa</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Errutinak nola antolatu</string>
     <string name="manual_routines">Errutinak</string>

@@ -535,6 +535,10 @@
     <string name="account_language">اللغة</string>
     <string name="account_language_hint">تُستخدم في التطبيق وفي النصوص ورسائل البريد والإشعارات التي يرسلها TRAZO إليك.</string>
     <string name="language_auto">تلقائي (لغة الجهاز)</string>
+    <string name="account_theme">المظهر</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_auto">تلقائي</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">كيف تنظّم روتيناتك</string>
     <string name="manual_routines">الروتينات</string>

@@ -535,6 +535,10 @@
     <string name="account_language">Taal</string>
     <string name="account_language_hint">Gebruikt in de app en in de teksten, e-mails en meldingen die TRAZO je stuurt.</string>
     <string name="language_auto">Automatisch (taal van het apparaat)</string>
+    <string name="account_theme">Weergave</string>
+    <string name="theme_dark">Donker</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_auto">Automatisch</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Hoe je je routines indeelt</string>
     <string name="manual_routines">Routines</string>

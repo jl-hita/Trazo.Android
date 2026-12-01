@@ -1,18 +1,21 @@
 package com.trazo.android.ui
 
+import androidx.compose.material3.ColorScheme
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.luminance
-import com.trazo.android.ui.theme.TrazoColorScheme
-import com.trazo.android.ui.theme.TrazoPalette
+import com.trazo.android.ui.theme.TrazoDarkColors
+import com.trazo.android.ui.theme.TrazoDarkScheme
+import com.trazo.android.ui.theme.TrazoLightColors
+import com.trazo.android.ui.theme.TrazoLightScheme
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** WCAG contrast of the colour pairs the screens (and Material's defaults) put together. */
+/** WCAG contrast of the colour pairs the screens (and Material's defaults) put together, in both looks. */
 class ThemeContrastTest {
-    private val scheme = TrazoColorScheme
+    private val looks = listOf(TrazoDarkColors to TrazoDarkScheme, TrazoLightColors to TrazoLightScheme)
 
     /** Where content is drawn: screens, cards, bars, dialogs, menus and date pickers. */
-    private val surfaces = listOf(
+    private fun surfaces(scheme: ColorScheme) = listOf(
         scheme.background, scheme.surface, scheme.surfaceContainerLow, scheme.surfaceContainer, scheme.surfaceContainerHigh
     )
 
@@ -24,15 +27,15 @@ class ThemeContrastTest {
     private fun assertRatio(minimum: Float, foreground: Color, background: Color) =
         assertTrue("$foreground on $background is ${ratio(foreground, background)}, under $minimum", ratio(foreground, background) >= minimum)
 
-    @Test fun textIsReadableOnEverySurface() {
+    @Test fun textIsReadableOnEverySurface() = looks.forEach { (colors, scheme) ->
         val texts = listOf(
             scheme.primary, scheme.onSurface, scheme.onSurfaceVariant, scheme.error,
-            TrazoPalette.Link, TrazoPalette.Muted, TrazoPalette.Ok
+            colors.Text, colors.TextSecondary, colors.Link, colors.Muted, colors.Eyebrow, colors.Ok, colors.Error
         )
-        for (surface in surfaces) for (text in texts) assertRatio(4.5f, text, surface)
+        for (surface in surfaces(scheme)) for (text in texts) assertRatio(4.5f, text, surface)
     }
 
-    @Test fun textIsReadableOnItsContainer() {
+    @Test fun textIsReadableOnItsContainer() = looks.forEach { (colors, scheme) ->
         listOf(
             scheme.onPrimary to scheme.primary,
             scheme.onPrimaryContainer to scheme.primaryContainer,
@@ -43,14 +46,16 @@ class ThemeContrastTest {
             scheme.onError to scheme.error,
             scheme.onErrorContainer to scheme.errorContainer,
             scheme.inverseOnSurface to scheme.inverseSurface,
-            Color.White to TrazoPalette.PrimaryButton,
-            TrazoPalette.SecondaryButtonText to TrazoPalette.SecondaryButton,
-            TrazoPalette.WarningText to TrazoPalette.WarningBackground
+            Color.White to colors.PrimaryButton,
+            colors.SecondaryButtonText to colors.SecondaryButton,
+            colors.TextSecondary to colors.SecondaryButton,
+            colors.Background to colors.Ok,
+            colors.WarningText to colors.WarningBackground
         ).forEach { (text, container) -> assertRatio(4.5f, text, container) }
     }
 
-    @Test fun controlsStandOutFromTheirBackground() {
-        for (surface in surfaces) assertRatio(3f, scheme.outline, surface)
+    @Test fun controlsStandOutFromTheirBackground() = looks.forEach { (_, scheme) ->
+        for (surface in surfaces(scheme)) assertRatio(3f, scheme.outline, surface)
         // The unchecked switch: thumb and border over its own track.
         assertRatio(3f, scheme.outline, scheme.surfaceContainerHighest)
     }

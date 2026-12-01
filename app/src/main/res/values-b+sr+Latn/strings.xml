@@ -535,6 +535,10 @@
     <string name="account_language">Jezik</string>
     <string name="account_language_hint">Koristi se u aplikaciji i u tekstovima, imejlovima i obaveštenjima koje ti TRAZO šalje.</string>
     <string name="language_auto">Automatski (jezik uređaja)</string>
+    <string name="account_theme">Izgled</string>
+    <string name="theme_dark">Tamna</string>
+    <string name="theme_light">Svetla</string>
+    <string name="theme_auto">Automatski</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Kako rasporediti rutine</string>
     <string name="manual_routines">Rutine</string>

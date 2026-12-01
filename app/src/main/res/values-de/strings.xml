@@ -535,6 +535,10 @@
     <string name="account_language">Sprache</string>
     <string name="account_language_hint">Wird in der App sowie in den Texten, E-Mails und Benachrichtigungen verwendet, die TRAZO dir sendet.</string>
     <string name="language_auto">Automatisch (Gerätesprache)</string>
+    <string name="account_theme">Erscheinungsbild</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_auto">Automatisch</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Wie du deine Routinen organisierst</string>
     <string name="manual_routines">Routinen</string>

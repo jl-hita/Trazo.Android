@@ -535,6 +535,10 @@
     <string name="account_language">Γλώσσα</string>
     <string name="account_language_hint">Χρησιμοποιείται στην εφαρμογή και στα κείμενα, τα email και τις ειδοποιήσεις που σου στέλνει το TRAZO.</string>
     <string name="language_auto">Αυτόματα (γλώσσα συσκευής)</string>
+    <string name="account_theme">Εμφάνιση</string>
+    <string name="theme_dark">Σκούρο</string>
+    <string name="theme_light">Ανοιχτό</string>
+    <string name="theme_auto">Αυτόματο</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Πώς να οργανώσεις τις ρουτίνες</string>
     <string name="manual_routines">Ρουτίνες</string>

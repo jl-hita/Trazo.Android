@@ -535,6 +535,10 @@
     <string name="account_language">Jazyk</string>
     <string name="account_language_hint">Používa sa v aplikácii a v textoch, e-mailoch a oznámeniach, ktoré ti TRAZO posiela.</string>
     <string name="language_auto">Automaticky (jazyk zariadenia)</string>
+    <string name="account_theme">Vzhľad</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="theme_light">Svetlý</string>
+    <string name="theme_auto">Automaticky</string>
     <!-- Each language is named in itself, in every language of the app -->
     <string name="manual_mode">Ako usporiadať rutiny</string>
     <string name="manual_routines">Rutiny</string>
