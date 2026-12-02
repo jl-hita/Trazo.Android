@@ -653,13 +653,13 @@
     <string name="account_deleted">Hesabın silindi.</string>
     <!-- Consent for health data -->
     <string name="health_title">Sağlık verileri</string>
-    <string name="health_text">TRAZO sakatlık, ağrı, rahatsızlık ve hastalık hakkında söylediklerini yalnızca antrenmanını uyarlamak için kullanır; “TRAZO\'yu geliştirmeye yardım et” seçeneğini de açarsan ağrı ve rahatsızlıkları planların nasıl iyileştirileceğini incelemek için de kullanır. İsteğe bağlıdır: onsuz da diğer her şey aynı çalışır. İznini istediğin zaman Hesap bölümünden geri çekebilirsin; o zaman bu veriler silinir.</string>
+    <string name="health_text">TRAZO sakatlık, ağrı, rahatsızlık ve hastalık hakkında söylediklerini yalnızca antrenmanını uyarlamak için kullanır; “TRAZO\'yu geliştirmeye yardım et” seçeneğini de açarsan ağrı ve rahatsızlıkları planların nasıl iyileştirileceğini incelemek için de kullanır. İsteğe bağlıdır: onsuz da diğer her şey aynı çalışır. İznini istediğin zaman Hesap bölümünden geri çekebilirsin; o zaman bu veriler silinir. Verirseniz kilo, boy, cinsiyet ve doğum yılınızı da kapsar; yalnızca kalori tahmini için.</string>
     <string name="health_agree">Kabul ediyorum</string>
     <string name="health_decline">Hayır, teşekkürler</string>
     <string name="health_on">TRAZO\'nun sağlık verilerini kullanmasına izin veriyorsun.</string>
     <string name="health_off">TRAZO\'nun sağlık verilerini kullanmasına izin vermedin. Bir sakatlık, ağrı veya hastalık kaydetmek istediğinde sana soracak.</string>
     <string name="health_withdraw">İzni geri çek</string>
-    <string name="health_withdraw_text">Sakatlıkların, ağrı ve rahatsızlık işaretlerin ve hastalık nedenlerin silinecek. Antrenman geçmişin korunur. Planın artık işaretlediğin bölgelerden kaçınmayacak.</string>
+    <string name="health_withdraw_text">Sakatlıkların, ağrı ve rahatsızlık işaretlerin ve hastalık nedenlerin silinecek. Antrenman geçmişin korunur. Planın artık işaretlediğin bölgelerden kaçınmayacak. Kilo, boy, cinsiyet ve doğum yılınız da silinir.</string>
     <string name="health_withdraw_confirm">Geri çek ve sil</string>
     <string name="research_title">TRAZO\'yu geliştirmeye yardım et (isteğe bağlı)</string>
     <string name="research_text">Bunu açarsan TRAZO, motor sürümlerini karşılaştırmak ve planların nasıl iyileştirileceğini incelemek için antrenman verilerini (planlar, setler, yükler, tekrarlar, kaydettiğin efor, ağrı ve rahatsızlıklar ile belirtirsen bir planı arşivleme nedenin; adın, e-postan ve notların olmadan) kullanır. Veriler, her analizin dışında kimseyi tanımlamayan anahtarlarla değiştirilir ve sonuçlar toplu olarak incelenir. Satılmaz ve paylaşılmaz. Hesabını silersen, saklanan anonim kas bazlı rakamlar gruplanabilir. İstediğin zaman kapatabilirsin: sonraki analizlere dahil edilmezsin. Belirttiğin arşivleme nedenleri silinir. Kullanabildiklerinde hiçbir şey değişmez.</string>

@@ -658,13 +658,13 @@
     <string name="account_deleted">Tvoj je račun izbrisan.</string>
     <!-- Consent for health data -->
     <string name="health_title">Zdravstveni podaci</string>
-    <string name="health_text">TRAZO će ono što mu kažeš o povredama, bolu, nelagodi i bolesti koristiti samo za prilagođavanje treninga, a ako uključiš i „Pomozi da TRAZO bude bolji“, bol i nelagodu i za proučavanje kako da planovi budu bolji. To nije obavezno: bez toga sve ostalo radi isto. Pristanak možeš povući kad god želiš u Računu, a tada se ti podaci brišu.</string>
+    <string name="health_text">TRAZO će ono što mu kažeš o povredama, bolu, nelagodi i bolesti koristiti samo za prilagođavanje treninga, a ako uključiš i „Pomozi da TRAZO bude bolji“, bol i nelagodu i za proučavanje kako da planovi budu bolji. To nije obavezno: bez toga sve ostalo radi isto. Pristanak možeš povući kad god želiš u Računu, a tada se ti podaci brišu. Obuhvata i težinu, visinu, spol i godinu rođenja, ako ih navedete, samo za procjenu kalorija.</string>
     <string name="health_agree">Pristajem</string>
     <string name="health_decline">Ne, hvala</string>
     <string name="health_on">Dozvoljavaš da TRAZO koristi tvoje zdravstvene podatke.</string>
     <string name="health_off">Nisi dozvolio da TRAZO koristi zdravstvene podatke. Pitat će te kad budeš htio zabilježiti povredu, bol ili bolest.</string>
     <string name="health_withdraw">Povuci pristanak</string>
-    <string name="health_withdraw_text">Tvoje povrede, oznake bola i nelagode i razlozi zbog bolesti bit će izbrisani. Historija treninga ostaje. Tvoj plan više neće izbjegavati područja koja si označio.</string>
+    <string name="health_withdraw_text">Tvoje povrede, oznake bola i nelagode i razlozi zbog bolesti bit će izbrisani. Historija treninga ostaje. Tvoj plan više neće izbjegavati područja koja si označio. Obrisat će se i težina, visina, spol i godina rođenja.</string>
     <string name="health_withdraw_confirm">Povuci i izbriši</string>
     <string name="research_title">Pomozi da TRAZO bude bolji (opcionalno)</string>
     <string name="research_text">Ako ovo uključiš, TRAZO će koristiti tvoje podatke o treningu (planove, serije, opterećenja, ponavljanja, napor, bol i nelagodu koje bilježiš i, ako ga navedeš, razlog arhiviranja plana; bez tvog imena, e-pošte i bilješki) da uporedi verzije mehanizma i prouči kako da planovi budu bolji. Podaci se zamjenjuju ključevima koji nikoga ne identificiraju izvan svake analize, a rezultati se posmatraju grupno. Ne prodaju se i ne ustupaju. Ako obrišeš račun, anonimne brojke po mišiću koje se čuvaju mogu biti grupisane. Možeš ga isključiti kad god želiš: nećeš biti u kasnijim analizama. Razlozi arhiviranja koje si naveo/la brišu se. Ne mijenja ništa od onoga što možeš koristiti.</string>

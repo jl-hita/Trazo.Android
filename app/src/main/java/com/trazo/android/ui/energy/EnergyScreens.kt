@@ -71,7 +71,9 @@ fun BodyDataScreen(viewModel: BodyDataViewModel, onBack: () -> Unit, onActivitie
             ChipGroup(sexes.keys.toList(), setOf(state.sex.orEmpty()), { sexes.getValue(it) }, { viewModel.sex(it.ifEmpty { null }) })
             TrazoField(state.birthYear, viewModel::birthYear, Modifier.fillMaxWidth(), { Text(stringResource(R.string.energy_birth)) }, keyboardOptions = Number)
             Hint(stringResource(R.string.energy_why_rest))
-            if (!state.consented) Row(verticalAlignment = Alignment.CenterVertically) {
+            // The consent is one for all health data: whoever has not given it reads all it covers before ticking.
+            if (!state.consented) Hint(stringResource(R.string.health_text))
+            if (!state.stored) Row(verticalAlignment = Alignment.CenterVertically) {
                 Checkbox(state.agreed, viewModel::agree)
                 Text(stringResource(R.string.energy_consent), style = MaterialTheme.typography.bodyMedium)
             }

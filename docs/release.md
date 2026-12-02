@@ -81,6 +81,9 @@ Debe estar en una URL pública. Indica al menos: datos tratados (abajo), finalid
 | Correo y nombre (cuenta, o de Google) | Sí | Gestión de la cuenta, inicio de sesión | No |
 | ID de usuario | Sí | Cuenta y suscripción | No |
 | Salud y forma física: objetivo, nivel, lesiones/limitaciones declaradas, series, pesos, repeticiones, esfuerzo, dolor, notas | Sí | Funcionalidad de la app (planes y adaptación) | No |
+| Salud y forma física, **opcional** y con consentimiento: peso y altura | Sí, si el usuario los da | Funcionalidad de la app (estimar calorías) | No |
+| Información personal, **opcional** y con consentimiento: sexo y año de nacimiento (en Play, «Otra información») | Sí, si el usuario los da | Funcionalidad de la app (estimar calorías) | No |
+| Forma física: actividades que anota (carrera, caminata, bici, natación: fecha, duración, distancia, potencia) | Sí | Funcionalidad de la app | No |
 | Información de compra (token de Google Play) | Solo cuando se active el cobro | Verificar la suscripción | No |
 | Ubicación, contactos, fotos, audio, anuncios | No | — | — |
 

@@ -658,13 +658,13 @@
     <string name="account_deleted">Il tuo account è stato eliminato.</string>
     <!-- Consent for health data -->
     <string name="health_title">Dati sulla salute</string>
-    <string name="health_text">TRAZO userà ciò che gli dici su infortuni, dolore, fastidi e malattia solo per adattare il tuo allenamento e, se attivi anche «Aiuta a migliorare TRAZO», il dolore e i fastidi anche per studiare come migliorare i piani. È facoltativo: senza, tutto il resto funziona allo stesso modo. Puoi revocarlo quando vuoi in Account, e quei dati vengono cancellati.</string>
+    <string name="health_text">TRAZO userà ciò che gli dici su infortuni, dolore, fastidi e malattia solo per adattare il tuo allenamento e, se attivi anche «Aiuta a migliorare TRAZO», il dolore e i fastidi anche per studiare come migliorare i piani. È facoltativo: senza, tutto il resto funziona allo stesso modo. Puoi revocarlo quando vuoi in Account, e quei dati vengono cancellati. Comprende anche peso, altezza, sesso e anno di nascita, se li fornisci, solo per stimare le calorie.</string>
     <string name="health_agree">Accetto</string>
     <string name="health_decline">No, grazie</string>
     <string name="health_on">Consenti a TRAZO di usare i tuoi dati sulla salute.</string>
     <string name="health_off">Non hai consentito a TRAZO di usare dati sulla salute. Te lo chiederà quando vorrai annotare un infortunio, un dolore o una malattia.</string>
     <string name="health_withdraw">Revoca il consenso</string>
-    <string name="health_withdraw_text">I tuoi infortuni, le segnalazioni di dolore e fastidio e i motivi per malattia verranno cancellati. Lo storico degli allenamenti resta. Il tuo piano non eviterà più le zone che avevi indicato.</string>
+    <string name="health_withdraw_text">I tuoi infortuni, le segnalazioni di dolore e fastidio e i motivi per malattia verranno cancellati. Lo storico degli allenamenti resta. Il tuo piano non eviterà più le zone che avevi indicato. Verranno eliminati anche peso, altezza, sesso e anno di nascita.</string>
     <string name="health_withdraw_confirm">Revoca e cancella</string>
     <string name="research_title">Aiuta a migliorare TRAZO (facoltativo)</string>
     <string name="research_text">Se lo attivi, TRAZO userà i tuoi dati di allenamento (piani, serie, carichi, ripetizioni, sforzo, dolore e fastidi che registri e, se lo indichi, il motivo per cui archivi un piano; senza nome, e-mail né note) per confrontare le versioni del motore e studiare come migliorare i piani. I dati vengono sostituiti da chiavi che non identificano nessuno al di fuori di ogni analisi e i risultati si esaminano in forma aggregata. Non vengono venduti né ceduti. Se elimini l’account, le cifre anonime per muscolo che vengono conservate potranno essere raggruppate. Puoi disattivarlo quando vuoi: non sarai più incluso nelle analisi successive. I motivi di archiviazione che avevi indicato vengono cancellati. Non cambia nulla di ciò che puoi usare.</string>
