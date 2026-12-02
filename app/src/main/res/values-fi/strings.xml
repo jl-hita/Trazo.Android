@@ -131,6 +131,8 @@
     <string name="session_rest">Lepo %1$s</string>
     <string name="session_target_load">Tavoite: %1$s kg</string>
     <string name="session_warmup">Lämmittelysetit: %1$d</string>
+    <string name="session_first_load">Tavoitepainoa ei vielä ole: valitset sen itse ensimmäisessä sarjassa.</string>
+    <string name="workout_first_load">Ensimmäinen kerta tällä liikkeellä: valitse paino, jolla jaksat %1$d–%2$d toistoa ja jolla jää pari toistoa varaan.</string>
     <string name="session_swapped">Vaihdettu</string>
     <string name="session_view_exercise">Näytä liike</string>
     <string name="workout_title">Treeni</string>

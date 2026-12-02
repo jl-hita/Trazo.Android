@@ -131,6 +131,8 @@
     <string name="session_rest">Hvile %1$s</string>
     <string name="session_target_load">Mål: %1$s kg</string>
     <string name="session_warmup">Opvarmningssæt: %1$d</string>
+    <string name="session_first_load">Ingen målvægt endnu: du vælger den selv i første sæt.</string>
+    <string name="workout_first_load">Første gang med denne øvelse: vælg en vægt, du kan løfte %1$d–%2$d gange med et par gentagelser i reserve.</string>
     <string name="session_swapped">Byttet</string>
     <string name="session_view_exercise">Se øvelsen</string>
     <string name="workout_title">Træningspas</string>

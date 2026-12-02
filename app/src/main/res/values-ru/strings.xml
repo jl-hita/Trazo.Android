@@ -131,6 +131,8 @@
     <string name="session_rest">Отдых %1$s</string>
     <string name="session_target_load">Цель: %1$s кг</string>
     <string name="session_warmup">Разминочные подходы: %1$d</string>
+    <string name="session_first_load">Целевого веса пока нет: ты выбираешь его сам в первом подходе.</string>
+    <string name="workout_first_load">Первый раз с этим упражнением: выбери вес, с которым сделаешь %1$d–%2$d повторений, оставив два в запасе.</string>
     <string name="session_swapped">Заменено</string>
     <string name="session_view_exercise">Открыть упражнение</string>
     <string name="workout_title">Тренировка</string>

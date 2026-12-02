@@ -124,6 +124,8 @@
     <string name="session_rest">Pause %1$s</string>
     <string name="session_target_load">Ziel: %1$s kg</string>
     <string name="session_warmup">Aufwärmsätze: %1$d</string>
+    <string name="session_first_load">Noch kein Zielgewicht: Du wählst es im ersten Satz selbst.</string>
+    <string name="workout_first_load">Erstes Mal bei dieser Übung: Wähle ein Gewicht, mit dem du %1$d–%2$d Wiederholungen schaffst und noch zwei in Reserve hast.</string>
     <string name="session_swapped">Getauscht</string>
     <string name="session_view_exercise">Übung ansehen</string>
     <string name="workout_title">Training</string>

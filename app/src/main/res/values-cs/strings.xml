@@ -131,6 +131,8 @@
     <string name="session_rest">Pauza %1$s</string>
     <string name="session_target_load">Cíl: %1$s kg</string>
     <string name="session_warmup">Zahřívací série: %1$d</string>
+    <string name="session_first_load">Zatím bez cílové váhy: zvolíš si ji v první sérii.</string>
+    <string name="workout_first_load">Poprvé s tímto cvikem: zvol váhu, se kterou zvládneš %1$d–%2$d opakování a ještě ti zbudou dvě v rezervě.</string>
     <string name="session_swapped">Vyměněno</string>
     <string name="session_view_exercise">Zobrazit cvik</string>
     <string name="workout_title">Trénink</string>

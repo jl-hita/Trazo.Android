@@ -131,6 +131,8 @@
     <string name="session_rest">Descanso %1$s</string>
     <string name="session_target_load">Obxectivo: %1$s kg</string>
     <string name="session_warmup">Series de quecemento: %1$d</string>
+    <string name="session_first_load">Aínda sen peso obxectivo: escóllelo ti na primeira serie.</string>
+    <string name="workout_first_load">Primeira vez con este exercicio: escolle un peso co que fagas %1$d–%2$d repeticións deixando un par de reserva.</string>
     <string name="session_swapped">Cambiado</string>
     <string name="session_view_exercise">Ver o exercicio</string>
     <string name="workout_title">Adestramento</string>

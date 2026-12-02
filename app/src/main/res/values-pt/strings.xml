@@ -124,6 +124,8 @@
     <string name="session_rest">Descanso %1$s</string>
     <string name="session_target_load">Meta: %1$s kg</string>
     <string name="session_warmup">Séries de aquecimento: %1$d</string>
+    <string name="session_first_load">Ainda sem carga-alvo: você escolhe na primeira série.</string>
+    <string name="workout_first_load">Primeira vez neste exercício: escolha um peso com o qual você faça %1$d–%2$d repetições deixando duas de reserva.</string>
     <string name="session_swapped">Trocado</string>
     <string name="session_view_exercise">Ver exercício</string>
     <string name="workout_title">Treino</string>

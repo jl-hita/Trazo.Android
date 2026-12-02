@@ -124,6 +124,8 @@
     <string name="session_rest">Przerwa %1$s</string>
     <string name="session_target_load">Cel: %1$s kg</string>
     <string name="session_warmup">Serie rozgrzewkowe: %1$d</string>
+    <string name="session_first_load">Brak jeszcze docelowego ciężaru: wybierasz go sam w pierwszej serii.</string>
+    <string name="workout_first_load">Pierwszy raz z tym ćwiczeniem: wybierz ciężar, z którym zrobisz %1$d–%2$d powtórzeń, zostawiając dwa w zapasie.</string>
     <string name="session_swapped">Zamieniono</string>
     <string name="session_view_exercise">Zobacz ćwiczenie</string>
     <string name="workout_title">Trening</string>

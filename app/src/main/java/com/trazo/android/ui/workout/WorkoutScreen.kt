@@ -36,6 +36,7 @@ import com.trazo.android.data.model.LastPerformanceView
 import com.trazo.android.rest.ExactAlarmOffer
 import com.trazo.android.ui.plan.formatDate
 import com.trazo.android.ui.plan.supersetHint
+import com.trazo.android.ui.plan.warmupText
 import com.trazo.android.ui.catalog.ExerciseInfoDialog
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.theme.TrazoButton
@@ -117,6 +118,12 @@ fun WorkoutScreen(
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
                     ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null) }
+                    // First time with the exercise and no target: say how to choose the weight, since the fields start empty.
+                    if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(
+                        stringResource(R.string.workout_first_load, ex.minRepetitions, ex.maxRepetitions),
+                        color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
+                    )
+                    warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
                     val position = state.entries.indexOf(entry)
                     // Before anything was ever logged there is no "last time" to have recovered from.
                     if (askRecovery) WorkoutViewModel.recoveryQuestions(state.entries, position).forEach { muscle ->

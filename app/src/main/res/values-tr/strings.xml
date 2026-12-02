@@ -124,6 +124,8 @@
     <string name="session_rest">Dinlenme %1$s</string>
     <string name="session_target_load">Hedef: %1$s kg</string>
     <string name="session_warmup">Isınma setleri: %1$d</string>
+    <string name="session_first_load">Henüz hedef ağırlık yok: ilk sette kendin seçersin.</string>
+    <string name="workout_first_load">Bu hareketle ilk kez: %1$d–%2$d tekrar yapabileceğin, yedekte iki tekrar bırakacağın bir ağırlık seç.</string>
     <string name="session_swapped">Değiştirildi</string>
     <string name="session_view_exercise">Egzersizi gör</string>
     <string name="workout_title">Antrenman</string>

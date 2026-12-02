@@ -124,6 +124,8 @@
     <string name="session_rest">Recupero %1$s</string>
     <string name="session_target_load">Obiettivo: %1$s kg</string>
     <string name="session_warmup">Serie di riscaldamento: %1$d</string>
+    <string name="session_first_load">Ancora nessun peso obiettivo: lo scegli tu alla prima serie.</string>
+    <string name="workout_first_load">Prima volta con questo esercizio: scegli un peso con cui fai %1$d–%2$d ripetizioni lasciandone un paio di riserva.</string>
     <string name="session_swapped">Sostituito</string>
     <string name="session_view_exercise">Vedi l\'esercizio</string>
     <string name="workout_title">Allenamento</string>

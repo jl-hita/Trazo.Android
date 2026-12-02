@@ -131,6 +131,8 @@
     <string name="session_rest">Rust %1$s</string>
     <string name="session_target_load">Doel: %1$s kg</string>
     <string name="session_warmup">Opwarmsets: %1$d</string>
+    <string name="session_first_load">Nog geen streefgewicht: dat kies je zelf in je eerste set.</string>
+    <string name="workout_first_load">Eerste keer met deze oefening: kies een gewicht waarmee je %1$d–%2$d herhalingen haalt met er nog twee in reserve.</string>
     <string name="session_swapped">Vervangen</string>
     <string name="session_view_exercise">Oefening bekijken</string>
     <string name="workout_title">Training</string>

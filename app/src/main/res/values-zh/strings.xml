@@ -124,6 +124,8 @@
     <string name="session_rest">休息 %1$s</string>
     <string name="session_target_load">目标：%1$s kg</string>
     <string name="session_warmup">热身组：%1$d</string>
+    <string name="session_first_load">暂无目标重量：在第一组由你自己选择。</string>
+    <string name="workout_first_load">第一次做这个动作：选一个能完成%1$d–%2$d次、并留有约两次余力的重量。</string>
     <string name="session_swapped">已替换</string>
     <string name="session_view_exercise">查看动作</string>
     <string name="workout_title">训练</string>

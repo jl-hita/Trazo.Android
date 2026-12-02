@@ -119,6 +119,12 @@ fun supersetHint(group: String, nextGroup: String?, supersets: List<SupersetView
     group
 )
 
+/** "Series de calentamiento: 2 — nota", or null when the exercise has none. Shared by the session and the workout. */
+@Composable
+fun warmupText(ex: ExerciseView): String? = ex.warmupSets?.takeIf { it > 0 }?.let {
+    stringResource(R.string.session_warmup, it) + (ex.warmupNote?.takeIf(String::isNotBlank)?.let { n -> " — $n" } ?: "")
+}
+
 @Composable
 fun ExercisePrescription(
     ex: ExerciseView, onExercise: (String) -> Unit, onSwap: (() -> Unit)? = null, onInfo: (() -> Unit)? = null,
@@ -152,12 +158,9 @@ fun ExercisePrescription(
             techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
         }
         ex.targetLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Link) }
-        ex.warmupSets?.takeIf { it > 0 }?.let {
-            Text(
-                stringResource(R.string.session_warmup, it) + (ex.warmupNote?.takeIf(String::isNotBlank)?.let { n -> " — $n" } ?: ""),
-                color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
-            )
-        }
+        // Never done and no target: the weight is the person's to choose today.
+        if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+        warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
         if (ex.swappedFromExerciseId != null) Text(stringResource(R.string.session_swapped), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         if (!done.isNullOrEmpty()) {
             SectionTitle(stringResource(R.string.session_done_sets))
