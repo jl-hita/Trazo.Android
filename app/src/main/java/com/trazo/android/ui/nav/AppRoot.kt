@@ -72,6 +72,8 @@ object Routes {
     const val ACCOUNT = "account"
     const val ONBOARDING = "onboarding"
     const val MANUAL_PLAN = "manual-plan"
+    const val ENERGY = "energy"
+    const val ACTIVITIES = "activities"
     const val MANUAL_EDIT = "manual-plan/edit"
     const val PREMIUM = "premium?source={source}"
     const val OVERVIEW = "overview"
@@ -247,7 +249,8 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         onResumeWorkout = { nav.navigate(Routes.workout(it)) },
                         onPremium = { nav.navigate(Routes.premium("plan")) },
                         onSendPending = { planVm.sendPending() },
-                        autoNeedsPremium = access?.canUpgrade == true
+                        autoNeedsPremium = access?.canUpgrade == true,
+                        weekExtra = { week -> com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) }) }
                     )
                 }
                 composable(Routes.CATALOG) {
@@ -258,7 +261,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                     val vm: AccountViewModel = containerViewModel { AccountViewModel(it.subscription, it.plans, it.researchConsent::archiveQuestion) }
                     val planState by planVm.state.collectAsStateWithLifecycle()
                     LaunchedEffect(subscriptionVersion) { if (subscriptionVersion > 0) vm.load() }
-                    AccountScreen(vm, c.auth, c.language, c.theme, user, hasPlan = planState.week != null || planState.plan != null, generatedPlan = planState.plan?.origin == "Generated", planId = planState.week?.planId ?: planState.plan?.id, onLogout = onLogout, onPremium = { nav.navigate(Routes.premium("account")) }, onPlanArchived = { planVm.load(); nav.navigateTab(Routes.PLAN) }, onLanguageChanged = { planVm.load() }, onReferrals = { nav.navigate(Routes.REFERRALS) }, onFeedback = { nav.navigate(Routes.FEEDBACK) }, onDeleteAccount = { nav.navigate(Routes.DELETE_ACCOUNT) }, health = { com.trazo.android.ui.account.HealthSection(c.healthConsent, onWithdrawn = { planVm.load() }) }, research = { com.trazo.android.ui.account.ResearchSection(c.researchPrompt) }, dataExport = {
+                    AccountScreen(vm, c.auth, c.language, c.theme, user, hasPlan = planState.week != null || planState.plan != null, generatedPlan = planState.plan?.origin == "Generated", planId = planState.week?.planId ?: planState.plan?.id, onLogout = onLogout, onPremium = { nav.navigate(Routes.premium("account")) }, onPlanArchived = { planVm.load(); nav.navigateTab(Routes.PLAN) }, onLanguageChanged = { planVm.load() }, onReferrals = { nav.navigate(Routes.REFERRALS) }, onFeedback = { nav.navigate(Routes.FEEDBACK) }, onEnergy = { nav.navigate(Routes.ENERGY) }, onDeleteAccount = { nav.navigate(Routes.DELETE_ACCOUNT) }, health = { com.trazo.android.ui.account.HealthSection(c.healthConsent, onWithdrawn = { planVm.load() }) }, research = { com.trazo.android.ui.account.ResearchSection(c.researchPrompt) }, dataExport = {
                         val export: com.trazo.android.ui.account.DataExportViewModel = containerViewModel { com.trazo.android.ui.account.DataExportViewModel(it.dataExport) }
                         com.trazo.android.ui.account.DataExportSection(export)
                     })
@@ -320,7 +323,17 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 }
                 composable(Routes.PROGRESS) {
                     val vm: com.trazo.android.ui.progress.ProgressViewModel = containerViewModel { com.trazo.android.ui.progress.ProgressViewModel(it.plans) }
-                    com.trazo.android.ui.progress.ProgressScreen(vm, onOpenSession = { nav.navigate(Routes.session(it)) })
+                    com.trazo.android.ui.progress.ProgressScreen(vm, onOpenSession = { nav.navigate(Routes.session(it)) }, energy = {
+                        com.trazo.android.ui.energy.EnergyProgressCard(c.energy, onBodyData = { nav.navigate(Routes.ENERGY) }, onActivities = { nav.navigate(Routes.ACTIVITIES) })
+                    })
+                }
+                composable(Routes.ENERGY) {
+                    val vm: com.trazo.android.ui.energy.BodyDataViewModel = containerViewModel { com.trazo.android.ui.energy.BodyDataViewModel(it.energy, it.healthConsent) }
+                    com.trazo.android.ui.energy.BodyDataScreen(vm, onBack = { nav.popBackStack() }, onActivities = { nav.navigate(Routes.ACTIVITIES) })
+                }
+                composable(Routes.ACTIVITIES) {
+                    val vm: com.trazo.android.ui.energy.ActivitiesViewModel = containerViewModel { com.trazo.android.ui.energy.ActivitiesViewModel(it.energy) }
+                    com.trazo.android.ui.energy.ActivitiesScreen(vm, onBack = { nav.popBackStack() }, onBodyData = { nav.navigate(Routes.ENERGY) })
                 }
                 composable(Routes.ADJUSTMENTS) {
                     val vm: AdaptationsViewModel = containerViewModel { AdaptationsViewModel(it.plans) }
@@ -338,7 +351,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 composable(Routes.SESSION, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
                     val vm: SessionViewModel = containerViewModel(key = "session-$id") { SessionViewModel(it.plans, it.exercises, id, it.drafts) }
-                    SessionScreen(vm, c.plans.week, id, lookup = c.plans::session, onBack = { nav.popBackStack() }, onPremium = { nav.navigate(Routes.premium("session")) }, onStart = { nav.navigate(Routes.workout(id)) }, onExercise = { nav.navigate(Routes.exercise(it)) }, onEdit = { nav.navigate(Routes.sessionEdit(id)) })
+                    SessionScreen(vm, c.plans.week, id, lookup = c.plans::session, onBack = { nav.popBackStack() }, onPremium = { nav.navigate(Routes.premium("session")) }, onStart = { nav.navigate(Routes.workout(id)) }, onExercise = { nav.navigate(Routes.exercise(it)) }, onEdit = { nav.navigate(Routes.sessionEdit(id)) }, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, it.log) })
                 }
                 composable(Routes.WORKOUT, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
@@ -351,7 +364,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                             decline = { c.exactAlarmChoice.declined = true }
                         )
                     }
-                    WorkoutScreen(vm, onRestStarted = askRestNotifications, exactAlarm = exactAlarm, onExit = { planVm.load(); nav.popBackStack(Routes.PLAN, inclusive = false) }, onExercise = { nav.navigate(Routes.exercise(it)) })
+                    WorkoutScreen(vm, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, Unit) }, onRestStarted = askRestNotifications, exactAlarm = exactAlarm, onExit = { planVm.load(); nav.popBackStack(Routes.PLAN, inclusive = false) }, onExercise = { nav.navigate(Routes.exercise(it)) })
                 }
                 composable(Routes.EXERCISE, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
