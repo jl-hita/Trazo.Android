@@ -216,6 +216,8 @@ class FakeExercisesApi : ExercisesApi {
     ))
     override suspend fun search(q: String?, movementPattern: String?, difficulty: String?, experience: String?, equipment: String?, muscle: String?, page: Int, pageSize: Int): Response<ExercisePage> =
         Response.success(ExercisePage(listOf(item), page, pageSize, 1, 1))
+    var catalogResponse: (String?) -> Response<List<CatalogExercise>> = { httpError(404) }
+    override suspend fun catalog(etag: String?): Response<List<CatalogExercise>> = catalogResponse(etag)
     override suspend fun detail(id: String): Response<ExerciseDetail> = detailResponse
     override suspend fun localizedDetail(id: String): Response<LocalizedExerciseText> = localizedResponse
     var imagesResponse: Response<ExerciseImageSlots> = Response.success(ExerciseImageSlots(listOf(0), "RepDB"))

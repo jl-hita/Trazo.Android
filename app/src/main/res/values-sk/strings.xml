@@ -765,4 +765,10 @@
     <string name="days_change_none">Vyber iné dni alebo rozdelenie a uvidíš, čo sa zmení.</string>
     <string name="days_change_apply">Použiť od %1$s</string>
     <string name="days_change_saving">Používa sa…</string>
+    <string name="plan_offline_no_auto">Bez pripojenia na internet alebo server: automatický plán sa nedá vytvoriť. Môžete vytvoriť ručný plán; uloží sa do tohto telefónu a odošle sa po obnovení pripojenia.</string>
+    <string name="plan_waiting_desc">Tento plán je uložený v tomto telefóne. Odošle sa, keď bude pripojenie, a potom s ním môžete trénovať.</string>
+    <string name="plan_waiting_rejected">Server tento plán neprijal.</string>
+    <string name="plan_waiting_discard">Zahodiť plán</string>
+    <string name="plan_waiting_discard_confirm">Zahodiť tento plán? Existuje iba v tomto telefóne.</string>
+    <string name="plan_waiting_logout">Plán čakajúci na odoslanie sa vymaže.</string>
 </resources>

@@ -776,4 +776,10 @@
     <string name="days_change_none">Elige otros días u otra distribución para ver qué cambia.</string>
     <string name="days_change_apply">Aplicar desde el %1$s</string>
     <string name="days_change_saving">Aplicando…</string>
+    <string name="plan_offline_no_auto">Sin conexión a internet o al servidor: no se puede generar el plan automático. Puedes crear un plan manual; se guarda en este móvil y se envía cuando vuelva la conexión.</string>
+    <string name="plan_waiting_desc">Este plan está guardado en este móvil. Se enviará cuando haya conexión y entonces podrás entrenar con él.</string>
+    <string name="plan_waiting_rejected">El servidor no ha aceptado este plan.</string>
+    <string name="plan_waiting_discard">Descartar plan</string>
+    <string name="plan_waiting_discard_confirm">¿Descartar este plan? Solo existe en este móvil.</string>
+    <string name="plan_waiting_logout">Se borrará el plan pendiente de enviar.</string>
 </resources>

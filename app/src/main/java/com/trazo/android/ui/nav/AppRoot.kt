@@ -173,6 +173,8 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
             (context as? android.app.Activity)?.recreate()
         }
     }
+    // Each start: is the phone's copy of the exercise catalog still the server's? It is what a plan is built from without a connection.
+    LaunchedEffect(Unit) { guarded(R.string.feature_catalog) { c.exercises.syncCatalog() } }
     // The consent for health data may have been given or withdrawn on another phone, or still be waiting to be told to the server.
     LaunchedEffect(Unit) { guarded(R.string.feature_account) { c.healthConsent.refresh() } }
     val askNotifications = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }

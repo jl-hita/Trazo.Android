@@ -765,4 +765,10 @@
     <string name="days_change_none">Выберите другие дни или сплит, чтобы увидеть, что изменится.</string>
     <string name="days_change_apply">Применить с %1$s</string>
     <string name="days_change_saving">Применяется…</string>
+    <string name="plan_offline_no_auto">Нет подключения к интернету или серверу: автоматический план создать нельзя. Можно составить план вручную: он сохранится на этом телефоне и отправится, когда связь восстановится.</string>
+    <string name="plan_waiting_desc">Этот план сохранён на этом телефоне. Он будет отправлен, когда появится связь, и тогда по нему можно будет тренироваться.</string>
+    <string name="plan_waiting_rejected">Сервер не принял этот план.</string>
+    <string name="plan_waiting_discard">Удалить план</string>
+    <string name="plan_waiting_discard_confirm">Удалить этот план? Он есть только на этом телефоне.</string>
+    <string name="plan_waiting_logout">План, ожидающий отправки, будет удалён.</string>
 </resources>

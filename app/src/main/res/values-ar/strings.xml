@@ -775,4 +775,10 @@
     <string name="days_change_none">اختر أيامًا أخرى أو تقسيمًا آخر لترى ما يتغير.</string>
     <string name="days_change_apply">تطبيق ابتداءً من %1$s</string>
     <string name="days_change_saving">جارٍ التطبيق…</string>
+    <string name="plan_offline_no_auto">لا يوجد اتصال بالإنترنت أو بالخادم: لا يمكن إنشاء خطة تلقائية. يمكنك إنشاء خطة يدوية، فتُحفظ على هذا الهاتف وتُرسل عند عودة الاتصال.</string>
+    <string name="plan_waiting_desc">هذه الخطة محفوظة على هذا الهاتف. ستُرسل عند توفر الاتصال، وعندها يمكنك التمرن بها.</string>
+    <string name="plan_waiting_rejected">لم يقبل الخادم هذه الخطة.</string>
+    <string name="plan_waiting_discard">تجاهل الخطة</string>
+    <string name="plan_waiting_discard_confirm">هل تريد تجاهل هذه الخطة؟ إنها موجودة على هذا الهاتف فقط.</string>
+    <string name="plan_waiting_logout">ستُحذف الخطة التي تنتظر الإرسال.</string>
 </resources>

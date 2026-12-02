@@ -750,4 +750,10 @@
     <string name="days_change_none">选择其他训练日或分化方式即可查看变化。</string>
     <string name="days_change_apply">从%1$s起应用</string>
     <string name="days_change_saving">正在应用…</string>
+    <string name="plan_offline_no_auto">无法连接到互联网或服务器：无法生成自动计划。你可以创建手动计划，它会保存在本手机上，并在连接恢复后发送。</string>
+    <string name="plan_waiting_desc">此计划保存在本手机上。有网络连接时会发送，之后即可按它训练。</string>
+    <string name="plan_waiting_rejected">服务器未接受此计划。</string>
+    <string name="plan_waiting_discard">放弃计划</string>
+    <string name="plan_waiting_discard_confirm">要放弃此计划吗？它只存在于本手机上。</string>
+    <string name="plan_waiting_logout">等待发送的计划将被删除。</string>
 </resources>

@@ -765,4 +765,10 @@
     <string name="days_change_none">Izberi druge dneve ali razdelitev, da vidiš, kaj se spremeni.</string>
     <string name="days_change_apply">Uporabi od %1$s</string>
     <string name="days_change_saving">Uporabljanje…</string>
+    <string name="plan_offline_no_auto">Ni povezave z internetom ali strežnikom: samodejnega načrta ni mogoče ustvariti. Ustvarite lahko ročni načrt; shrani se v ta telefon in pošlje, ko se povezava vrne.</string>
+    <string name="plan_waiting_desc">Ta načrt je shranjen v tem telefonu. Poslan bo, ko bo povezava, in takrat lahko z njim vadite.</string>
+    <string name="plan_waiting_rejected">Strežnik tega načrta ni sprejel.</string>
+    <string name="plan_waiting_discard">Zavrzi načrt</string>
+    <string name="plan_waiting_discard_confirm">Zavržem ta načrt? Obstaja samo v tem telefonu.</string>
+    <string name="plan_waiting_logout">Načrt, ki čaka na pošiljanje, bo izbrisan.</string>
 </resources>

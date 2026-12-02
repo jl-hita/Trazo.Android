@@ -755,4 +755,10 @@
     <string name="days_change_none">Escolle outros días ou outra distribución para ver que cambia.</string>
     <string name="days_change_apply">Aplicar desde o %1$s</string>
     <string name="days_change_saving">Aplicando…</string>
+    <string name="plan_offline_no_auto">Sen conexión a internet ou ao servidor: non se pode xerar o plan automático. Podes crear un plan manual; gárdase neste móbil e envíase cando volva a conexión.</string>
+    <string name="plan_waiting_desc">Este plan está gardado neste móbil. Enviarase cando haxa conexión e entón poderás adestrar con el.</string>
+    <string name="plan_waiting_rejected">O servidor non aceptou este plan.</string>
+    <string name="plan_waiting_discard">Descartar o plan</string>
+    <string name="plan_waiting_discard_confirm">Descartar este plan? Só existe neste móbil.</string>
+    <string name="plan_waiting_logout">Borrarase o plan pendente de enviar.</string>
 </resources>

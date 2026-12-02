@@ -750,4 +750,10 @@
     <string name="days_change_none">別の曜日や分割法を選ぶと、変わる内容が表示されます。</string>
     <string name="days_change_apply">%1$sから適用</string>
     <string name="days_change_saving">適用中…</string>
+    <string name="plan_offline_no_auto">インターネットまたはサーバーに接続できないため、自動プランは作成できません。手動プランは作成できます。この端末に保存され、接続が回復すると送信されます。</string>
+    <string name="plan_waiting_desc">このプランはこの端末に保存されています。接続できるようになると送信され、その後このプランでトレーニングできます。</string>
+    <string name="plan_waiting_rejected">サーバーはこのプランを受け付けませんでした。</string>
+    <string name="plan_waiting_discard">プランを破棄</string>
+    <string name="plan_waiting_discard_confirm">このプランを破棄しますか？この端末にしかありません。</string>
+    <string name="plan_waiting_logout">送信待ちのプランは削除されます。</string>
 </resources>

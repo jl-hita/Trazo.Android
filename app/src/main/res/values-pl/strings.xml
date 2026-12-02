@@ -765,4 +765,10 @@
     <string name="days_change_none">Wybierz inne dni lub inny podział, aby zobaczyć, co się zmieni.</string>
     <string name="days_change_apply">Zastosuj od %1$s</string>
     <string name="days_change_saving">Wprowadzanie…</string>
+    <string name="plan_offline_no_auto">Brak połączenia z internetem lub serwerem: nie można wygenerować planu automatycznego. Możesz utworzyć plan ręczny; zostanie zapisany w tym telefonie i wysłany po odzyskaniu połączenia.</string>
+    <string name="plan_waiting_desc">Ten plan jest zapisany w tym telefonie. Zostanie wysłany, gdy będzie połączenie, i wtedy możesz z nim trenować.</string>
+    <string name="plan_waiting_rejected">Serwer nie przyjął tego planu.</string>
+    <string name="plan_waiting_discard">Odrzuć plan</string>
+    <string name="plan_waiting_discard_confirm">Odrzucić ten plan? Istnieje tylko w tym telefonie.</string>
+    <string name="plan_waiting_logout">Plan oczekujący na wysłanie zostanie usunięty.</string>
 </resources>

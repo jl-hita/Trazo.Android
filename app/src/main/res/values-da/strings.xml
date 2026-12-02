@@ -755,4 +755,10 @@
     <string name="days_change_none">Vælg andre dage eller en anden opdeling for at se, hvad der ændres.</string>
     <string name="days_change_apply">Anvend fra %1$s</string>
     <string name="days_change_saving">Anvender…</string>
+    <string name="plan_offline_no_auto">Ingen forbindelse til internettet eller serveren: der kan ikke laves en automatisk plan. Du kan oprette en manuel plan; den gemmes på denne telefon og sendes, når forbindelsen er tilbage.</string>
+    <string name="plan_waiting_desc">Denne plan er gemt på telefonen. Den sendes, når der er forbindelse, og så kan du træne med den.</string>
+    <string name="plan_waiting_rejected">Serveren accepterede ikke denne plan.</string>
+    <string name="plan_waiting_discard">Kassér plan</string>
+    <string name="plan_waiting_discard_confirm">Vil du kassere denne plan? Den findes kun på denne telefon.</string>
+    <string name="plan_waiting_logout">Planen, der venter på at blive sendt, slettes.</string>
 </resources>

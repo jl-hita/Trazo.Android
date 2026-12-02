@@ -760,4 +760,10 @@
     <string name="days_change_none">Odaberi druge dane ili drugu podjelu da vidiš šta se mijenja.</string>
     <string name="days_change_apply">Primijeni od %1$s</string>
     <string name="days_change_saving">Primjenjuje se…</string>
+    <string name="plan_offline_no_auto">Nema veze s internetom ili serverom: automatski plan se ne može napraviti. Možete napraviti ručni plan; sprema se na ovaj telefon i šalje kad se veza vrati.</string>
+    <string name="plan_waiting_desc">Ovaj plan je spremljen na ovom telefonu. Bit će poslan kad bude veze i tada možete trenirati po njemu.</string>
+    <string name="plan_waiting_rejected">Server nije prihvatio ovaj plan.</string>
+    <string name="plan_waiting_discard">Odbaci plan</string>
+    <string name="plan_waiting_discard_confirm">Odbaciti ovaj plan? Postoji samo na ovom telefonu.</string>
+    <string name="plan_waiting_logout">Plan koji čeka slanje bit će obrisan.</string>
 </resources>

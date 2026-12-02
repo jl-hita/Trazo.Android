@@ -799,4 +799,10 @@
     <string name="days_change_none">Choose other days or another split to see what changes.</string>
     <string name="days_change_apply">Apply from %1$s</string>
     <string name="days_change_saving">Applying…</string>
+    <string name="plan_offline_no_auto">No connection to the internet or to the server: an automatic plan cannot be generated. You can create a manual plan; it is saved on this phone and sent when the connection returns.</string>
+    <string name="plan_waiting_desc">This plan is saved on this phone. It will be sent when there is a connection, and then you can train with it.</string>
+    <string name="plan_waiting_rejected">The server did not accept this plan.</string>
+    <string name="plan_waiting_discard">Discard plan</string>
+    <string name="plan_waiting_discard_confirm">Discard this plan? It only exists on this phone.</string>
+    <string name="plan_waiting_logout">The plan waiting to be sent will be deleted.</string>
 </resources>

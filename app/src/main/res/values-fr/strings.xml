@@ -760,4 +760,10 @@
     <string name="days_change_none">Choisis d\'autres jours ou une autre répartition pour voir ce qui change.</string>
     <string name="days_change_apply">Appliquer à partir du %1$s</string>
     <string name="days_change_saving">Application…</string>
+    <string name="plan_offline_no_auto">Pas de connexion à internet ou au serveur : impossible de générer le programme automatique. Vous pouvez créer un programme manuel ; il est enregistré sur ce téléphone et envoyé au retour de la connexion.</string>
+    <string name="plan_waiting_desc">Ce programme est enregistré sur ce téléphone. Il sera envoyé dès qu\'il y aura une connexion, et vous pourrez alors vous entraîner avec.</string>
+    <string name="plan_waiting_rejected">Le serveur n\'a pas accepté ce programme.</string>
+    <string name="plan_waiting_discard">Abandonner le programme</string>
+    <string name="plan_waiting_discard_confirm">Abandonner ce programme ? Il n\'existe que sur ce téléphone.</string>
+    <string name="plan_waiting_logout">Le programme en attente d\'envoi sera supprimé.</string>
 </resources>

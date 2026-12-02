@@ -755,4 +755,10 @@
     <string name="days_change_none">Aukeratu beste egun edo banaketa bat zer aldatzen den ikusteko.</string>
     <string name="days_change_apply">Aplikatu %1$s datatik</string>
     <string name="days_change_saving">Aplikatzen…</string>
+    <string name="plan_offline_no_auto">Ez dago internetera edo zerbitzarira konexiorik: ezin da plan automatikoa sortu. Eskuzko plana sor dezakezu; mugikor honetan gordetzen da eta konexioa itzultzean bidaltzen da.</string>
+    <string name="plan_waiting_desc">Plan hau mugikor honetan gordeta dago. Konexioa dagoenean bidaliko da, eta orduan harekin entrenatu ahal izango duzu.</string>
+    <string name="plan_waiting_rejected">Zerbitzariak ez du plan hau onartu.</string>
+    <string name="plan_waiting_discard">Baztertu plana</string>
+    <string name="plan_waiting_discard_confirm">Plan hau baztertu? Mugikor honetan bakarrik dago.</string>
+    <string name="plan_waiting_logout">Bidaltzeko zain dagoen plana ezabatuko da.</string>
 </resources>

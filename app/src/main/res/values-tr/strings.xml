@@ -755,4 +755,10 @@
     <string name="days_change_none">Neyin değişeceğini görmek için başka günler veya bölünme seç.</string>
     <string name="days_change_apply">%1$s tarihinden itibaren uygula</string>
     <string name="days_change_saving">Uygulanıyor…</string>
+    <string name="plan_offline_no_auto">İnternete veya sunucuya bağlantı yok: otomatik plan oluşturulamaz. Manuel plan oluşturabilirsiniz; bu telefona kaydedilir ve bağlantı geri geldiğinde gönderilir.</string>
+    <string name="plan_waiting_desc">Bu plan bu telefonda kayıtlı. Bağlantı olduğunda gönderilecek ve ardından onunla antrenman yapabileceksiniz.</string>
+    <string name="plan_waiting_rejected">Sunucu bu planı kabul etmedi.</string>
+    <string name="plan_waiting_discard">Planı sil</string>
+    <string name="plan_waiting_discard_confirm">Bu plan silinsin mi? Yalnızca bu telefonda bulunuyor.</string>
+    <string name="plan_waiting_logout">Gönderilmeyi bekleyen plan silinecek.</string>
 </resources>

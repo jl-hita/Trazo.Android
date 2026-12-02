@@ -112,7 +112,10 @@ class AppContainer(context: Context) {
             )
         },
         forgetDraftHealthData = drafts::forgetHealthData,
-        deleteDraft = drafts::delete, beforeHealthData = { healthConsent.sync() })
+        deleteDraft = drafts::delete, beforeHealthData = { healthConsent.sync() },
+        pendingPlanStore = com.trazo.android.data.local.PendingPlanStore(
+            JsonFileStore(File(appContext.filesDir, "pending-plan"), network.gson, localCipher, keepUnreadable = true)
+        ))
     val researchConsent = com.trazo.android.data.repo.ResearchConsentRepository(
         network.create(com.trazo.android.data.api.AccountApi::class.java)
     )
@@ -145,7 +148,12 @@ class AppContainer(context: Context) {
     private val exerciseCache = com.trazo.android.data.local.ExerciseCache(
         com.trazo.android.data.local.JsonFileStore(java.io.File(appContext.filesDir, "exercise-cache"))
     )
-    val exercises = ExerciseRepository(network.create(ExercisesApi::class.java), BuildConfig.API_BASE_URL, exerciseCache)
+    val exercises = ExerciseRepository(
+        network.create(ExercisesApi::class.java), BuildConfig.API_BASE_URL, exerciseCache,
+        catalog = com.trazo.android.data.local.CatalogStore(
+            com.trazo.android.data.local.JsonFileStore(java.io.File(appContext.filesDir, "exercise-catalog"))
+        )
+    )
     val subscription = SubscriptionRepository(network.create(SubscriptionApi::class.java))
     val analytics = AnalyticsRepository(network.create(com.trazo.android.data.api.AnalyticsApi::class.java))
 

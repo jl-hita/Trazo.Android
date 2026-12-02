@@ -755,4 +755,10 @@
     <string name="days_change_none">Valitse toiset päivät tai toinen jako nähdäksesi, mikä muuttuu.</string>
     <string name="days_change_apply">Ota käyttöön %1$s alkaen</string>
     <string name="days_change_saving">Otetaan käyttöön…</string>
+    <string name="plan_offline_no_auto">Ei yhteyttä internetiin tai palvelimeen: automaattista ohjelmaa ei voi luoda. Voit tehdä ohjelman käsin; se tallennetaan tähän puhelimeen ja lähetetään, kun yhteys palaa.</string>
+    <string name="plan_waiting_desc">Tämä ohjelma on tallennettu tähän puhelimeen. Se lähetetään, kun yhteys on, ja sen jälkeen voit treenata sen mukaan.</string>
+    <string name="plan_waiting_rejected">Palvelin ei hyväksynyt tätä ohjelmaa.</string>
+    <string name="plan_waiting_discard">Hylkää ohjelma</string>
+    <string name="plan_waiting_discard_confirm">Hylätäänkö tämä ohjelma? Se on vain tässä puhelimessa.</string>
+    <string name="plan_waiting_logout">Lähetystä odottava ohjelma poistetaan.</string>
 </resources>

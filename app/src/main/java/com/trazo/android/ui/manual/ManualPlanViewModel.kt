@@ -14,7 +14,6 @@ import com.trazo.android.data.model.TechniqueView
 import com.trazo.android.data.model.Techniques
 import com.trazo.android.data.net.ApiError
 import com.trazo.android.data.net.ApiResult
-import com.trazo.android.data.repo.ExerciseFilters
 import com.trazo.android.data.repo.ExerciseRepository
 import com.trazo.android.data.repo.PlanRepository
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -228,12 +227,12 @@ class ManualPlanViewModel(
     fun search(query: String) {
         _state.update { it.copy(query = query, searching = true) }
         viewModelScope.launchGuarded(R.string.feature_manual_plan, onFailure = { _state.update { it.copy(results = emptyList(), searching = false) } }) {
-            val result = exercises.search(ExerciseFilters(query = query), page = 1, pageSize = 20)
+            val result = exercises.pickerSearch(query)
             _state.update {
                 // A newer query may have been typed meanwhile: ignore the stale answer.
                 if (it.query != query) it
                 else when (result) {
-                    is ApiResult.Success -> it.copy(results = result.value.items, searching = false)
+                    is ApiResult.Success -> it.copy(results = result.value, searching = false)
                     is ApiResult.Failure -> it.copy(results = emptyList(), searching = false)
                 }
             }
@@ -254,8 +253,13 @@ class ManualPlanViewModel(
         if (!s.canSubmit) return
         _state.update { it.copy(submitting = true, error = null) }
         viewModelScope.launchGuarded(R.string.feature_manual_plan, onFailure = { _state.update { it.copy(submitting = false, error = ApiError(ErrorKind.Unknown)) } }) {
+            val request = if (sessionId != null) null else buildRequest(s, weekOrder)
             val result: ApiResult<Any> = if (sessionId != null) plans.editSession(sessionId, buildSessionRequest(s))
-            else buildRequest(s, weekOrder).let { if (s.editing) plans.updateManualPlan(it) else plans.createManualPlan(it) }
+            else request!!.let { if (s.editing) plans.updateManualPlan(it) else plans.createManualPlan(it) }
+            // A new plan that could not be sent is kept on the phone; changes to an existing one still need the server.
+            if (result is ApiResult.Failure && result.error.retryable && !s.editing && plans.keepManualPlan(request!!)) {
+                return@launchGuarded _state.update { it.copy(submitting = false, created = true) }
+            }
             when (result) {
                 is ApiResult.Success -> _state.update { it.copy(submitting = false, created = true) }
                 is ApiResult.Failure -> _state.update { it.copy(submitting = false, error = result.error) }
@@ -288,12 +292,12 @@ class ManualPlanViewModel(
     fun openTechnique(day: String, id: String) {
         _state.update { it.copy(technique = TechniquePick(day, id)) }
         viewModelScope.launchGuarded(R.string.feature_manual_plan, onFailure = { _state.update { it.copy(technique = it.technique?.copy(loading = false, error = ApiError(ErrorKind.Unknown))) } }) {
-            val result = exercises.detail(id)
+            val result = exercises.allowedTechniques(id)
             _state.update { s ->
                 val open = s.technique
                 if (open == null || open.exerciseId != id || open.day != day) s
                 else s.copy(technique = when (result) {
-                    is ApiResult.Success -> open.copy(loading = false, allowed = result.value.allowedTechniques.orEmpty())
+                    is ApiResult.Success -> open.copy(loading = false, allowed = result.value)
                     is ApiResult.Failure -> open.copy(loading = false, error = result.error)
                 })
             }
