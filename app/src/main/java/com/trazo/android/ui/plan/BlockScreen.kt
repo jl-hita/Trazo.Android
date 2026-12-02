@@ -62,7 +62,7 @@ fun BlockScreen(viewModel: BlockViewModel, onBack: () -> Unit) {
             else -> LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 block.mesocycle?.let { m ->
                     item {
-                        val phase = Labels.phase(m.phaseType) + if (m.isDeload) " · ${stringResource(R.string.plan_deload)}" else ""
+                        val phase = blockPhase(m)
                         val sequence = block.weeks.firstOrNull()?.weekStart == null
                         Text(stringResource(if (sequence) R.string.plan_block_cycle else R.string.plan_block, m.sequence, phase, m.weekInBlock, m.weeks), color = TrazoPalette.TextSecondary)
                         Text(stringResource(R.string.block_note), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)

@@ -95,9 +95,9 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 options.preparation?.let { prep ->
                     SectionTitle(stringResource(R.string.onb_start))
                     val context = androidx.compose.ui.platform.LocalContext.current
-                    ChipGroup(
+                    DropdownSelect(
                         prep.readiness.filter { it in listOf(PreparationChoice.REGULAR, PreparationChoice.NEW, PreparationChoice.RETURNING) },
-                        setOf(state.readiness),
+                        state.readiness,
                         {
                             context.getString(when (it) {
                                 PreparationChoice.NEW -> R.string.onb_ready_new
@@ -163,7 +163,7 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 if (program == null) {
                     SectionTitle(stringResource(R.string.onb_split))
                     Text(stringResource(R.string.onb_split_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    ChipGroup((listOf("Automatic") + options.splits).distinct(), setOf(state.split), Labels::split, viewModel::setSplit)
+                    DropdownSelect((listOf("Automatic") + options.splits).distinct(), state.split, Labels::split, viewModel::setSplit)
                 }
 
                 Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {

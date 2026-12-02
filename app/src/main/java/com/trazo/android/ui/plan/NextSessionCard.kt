@@ -46,10 +46,10 @@ private fun positionLine(next: NextSessionView): String? {
     )
 }
 
-/** An ISO instant as a short date and time in the device zone ("16/11 20:30"): when the muscles are expected to be recovered. */
+/** An ISO instant as a date and time in the device zone ("3 dic 2026, 5:39"): when the muscles are expected to be recovered. Same date style as the rest of the app. */
 fun formatAvailableAt(iso: String): String = runCatching {
     OffsetDateTime.parse(iso).atZoneSameInstant(ZoneId.systemDefault())
-        .format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(appLocale()))
+        .format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM, FormatStyle.SHORT).withLocale(appLocale()))
 }.getOrDefault(iso.take(16).replace('T', ' '))
 
 /**

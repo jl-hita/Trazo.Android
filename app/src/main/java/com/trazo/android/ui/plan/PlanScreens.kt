@@ -29,10 +29,10 @@ fun formatDate(iso: String): String = runCatching {
     LocalDate.parse(iso).format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(appLocale()))
 }.getOrDefault(iso)
 
-/** An ISO instant ("2026-11-14T10:01:00Z") as a short date and time in the device time zone. */
+/** An ISO instant ("2026-11-14T10:01:00Z") as a date (same style as [formatDate]) and time in the device time zone. */
 fun formatDateTime(iso: String): String = runCatching {
     java.time.OffsetDateTime.parse(iso).atZoneSameInstant(java.time.ZoneId.systemDefault())
-        .format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.SHORT).withLocale(appLocale()))
+        .format(DateTimeFormatter.ofLocalizedDateTime(FormatStyle.MEDIUM, FormatStyle.SHORT).withLocale(appLocale()))
 }.getOrDefault(iso.take(16).replace('T', ' '))
 
 @Composable
@@ -100,7 +100,8 @@ fun PlanScreen(
                         }
                     }
                 }
-                state.next?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache) } }
+                // A finished plan has nothing "next": the way on is the button to create the following plan, below.
+                state.next?.takeIf { week.timeline != "Finished" }?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache) } }
                 if (state.fromCache) item { Notice(stringResource(R.string.offline_copy)) }
                 if (pending > 0) item {
                     Notice(stringResource(R.string.plan_pending_logs, pending))
@@ -226,6 +227,14 @@ private fun ChoiceText(text: String) =
 private fun ChoiceBullet(text: String) =
     Text("•  $text", color = TrazoPalette.Text, style = MaterialTheme.typography.bodyMedium)
 
+/** "Acumulación · descarga": the phase and, for a lighter week inside another phase, the word. A deload phase is not said twice. */
+@Composable
+fun blockPhase(m: com.trazo.android.data.model.MesocycleView): String {
+    val phase = Labels.phase(m.phaseType)
+    val deload = stringResource(R.string.plan_deload)
+    return if (m.isDeload && !phase.equals(deload, ignoreCase = true) && !m.phaseType.equals("deload", ignoreCase = true)) "$phase · $deload" else phase
+}
+
 @Composable
 private fun WeekHeader(plan: PlanView?, week: WeekView) {
     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -234,7 +243,7 @@ private fun WeekHeader(plan: PlanView?, week: WeekView) {
         // A sequence plan has no calendar: only its position in the program is shown.
         if (week.weekStart != null && week.weekEnd != null) Text("${formatDate(week.weekStart)} – ${formatDate(week.weekEnd)}", color = TrazoPalette.TextSecondary)
         week.mesocycle?.let {
-            val phase = Labels.phase(it.phaseType) + if (it.isDeload) " · ${stringResource(R.string.plan_deload)}" else ""
+            val phase = blockPhase(it)
             Text(stringResource(if (sequence) R.string.plan_block_cycle else R.string.plan_block, it.sequence, phase, it.weekInBlock, it.weeks), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
         }
     }
