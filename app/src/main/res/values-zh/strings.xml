@@ -33,6 +33,7 @@
     <string name="plan_title">你的一周</string>
     <string name="plan_week_of">第 %1$d 周，共 %2$d 周</string>
     <string name="plan_block">第 %1$d 阶段 · %2$s · 第 %3$d 周，共 %4$d 周</string>
+    <string name="plan_prep_note">适应期：组数更少，并在力竭前几次重复时停下。这一阶段结束后开始正常训练。</string>
     <string name="plan_deload">减负</string>
     <string name="plan_not_started">你的计划将于 %1$s 开始。这是第一周。</string>
     <string name="plan_finished">你已完成计划。创建下一个计划以继续训练。</string>
@@ -616,7 +617,7 @@
     <string name="onb_ready_regular">我经常训练</string>
     <string name="onb_ready_new">我是健身新手</string>
     <string name="onb_ready_returning">我休息一段时间后回归</string>
-    <string name="onb_ready_hint">如果你刚开始或重新回归，计划会先安排几周的准备期：组数少、远离力竭，并在训练之间留出恢复时间。这是 Trazo 的设计决定，不是医疗建议。</string>
+    <string name="onb_ready_hint">刚开始训练，还是休息后回归？计划会先安排一段简短的适应期：组数较少、远离力竭，并在训练之间留出恢复时间，让你以良好的状态进入完整计划。你可以调整适应期的长度。</string>
     <string name="onb_break_short">休息不到 %1$d 个月</string>
     <string name="onb_break_long">休息 %1$d 个月或更久</string>
     <plurals name="onb_prep_weeks">

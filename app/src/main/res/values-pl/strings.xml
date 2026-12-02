@@ -33,6 +33,7 @@
     <string name="plan_title">Twój tydzień</string>
     <string name="plan_week_of">Tydzień %1$d z %2$d</string>
     <string name="plan_block">Blok %1$d · %2$s · tydzień %3$d z %4$d</string>
+    <string name="plan_prep_note">Faza wprowadzenia: mniej serii i zatrzymanie się kilka powtórzeń przed upadkiem mięśniowym. Zwykły trening zaczyna się, gdy ta faza się skończy.</string>
     <string name="plan_deload">odciążenie</string>
     <string name="plan_not_started">Twój plan zaczyna się %1$s. To pierwszy tydzień.</string>
     <string name="plan_finished">Ukończyłeś swój plan. Utwórz następny, aby kontynuować.</string>
@@ -625,7 +626,7 @@
     <string name="onb_ready_regular">Trenuję regularnie</string>
     <string name="onb_ready_new">Jestem nowy na siłowni</string>
     <string name="onb_ready_returning">Wracam po przerwie</string>
-    <string name="onb_ready_hint">Jeśli zaczynasz lub wracasz, plan zaczyna się od kilku tygodni przygotowania: mało serii, daleko od upadku mięśniowego i z czasem na regenerację między sesjami. To decyzja projektowa Trazo, a nie porada medyczna.</string>
+    <string name="onb_ready_hint">Zaczynasz czy wracasz? Plan zaczyna się krótkim wprowadzeniem: mało serii, daleko od upadku mięśniowego i z czasem na regenerację między treningami, dzięki czemu do pełnego planu przejdziesz w dobrej formie. Możesz zmienić czas jego trwania.</string>
     <string name="onb_break_short">Przerwa krótsza niż %1$d mies.</string>
     <string name="onb_break_long">Przerwa co najmniej %1$d mies.</string>
     <plurals name="onb_prep_weeks">

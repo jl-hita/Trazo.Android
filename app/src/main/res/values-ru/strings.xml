@@ -33,6 +33,7 @@
     <string name="plan_title">Ваша неделя</string>
     <string name="plan_week_of">Неделя %1$d из %2$d</string>
     <string name="plan_block">Блок %1$d · %2$s · неделя %3$d из %4$d</string>
+    <string name="plan_prep_note">Фаза подготовки: меньше подходов, остановка за несколько повторений до отказа. Обычные тренировки начинаются, когда эта фаза закончится.</string>
     <string name="plan_deload">разгрузка</string>
     <string name="plan_not_started">Ваш план начнётся %1$s. Это первая неделя.</string>
     <string name="plan_finished">Вы завершили свой план. Создайте следующий, чтобы продолжить.</string>
@@ -625,7 +626,7 @@
     <string name="onb_ready_regular">Я тренируюсь регулярно</string>
     <string name="onb_ready_new">Я новичок в зале</string>
     <string name="onb_ready_returning">Я возвращаюсь после перерыва</string>
-    <string name="onb_ready_hint">Если вы начинаете или возвращаетесь, план стартует с нескольких недель подготовки: мало подходов, вдали от отказа и со временем на восстановление между тренировками. Это дизайнерское решение Trazo, а не медицинская рекомендация.</string>
+    <string name="onb_ready_hint">Вы начинаете или возвращаетесь? План стартует с короткой подготовки: мало подходов, вдали от отказа и со временем на восстановление между тренировками, чтобы вы пришли к полному плану в хорошей форме. Длительность можно изменить.</string>
     <string name="onb_break_short">Перерыв меньше %1$d мес.</string>
     <string name="onb_break_long">Перерыв %1$d мес. или больше</string>
     <plurals name="onb_prep_weeks">

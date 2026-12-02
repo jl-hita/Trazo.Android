@@ -33,6 +33,7 @@
     <string name="plan_title">Haftan</string>
     <string name="plan_week_of">Hafta %1$d / %2$d</string>
     <string name="plan_block">Blok %1$d · %2$s · hafta %3$d / %4$d</string>
+    <string name="plan_prep_note">Isınma dönemi: daha az set ve tükenmeden birkaç tekrar önce durma. Normal antrenman bu dönem bitince başlar.</string>
     <string name="plan_deload">hafifletme</string>
     <string name="plan_not_started">Planın %1$s tarihinde başlıyor. Bu ilk hafta.</string>
     <string name="plan_finished">Planını tamamladın. Devam etmek için bir sonrakini oluştur.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Düzenli antrenman yapıyorum</string>
     <string name="onb_ready_new">Spora yeni başlıyorum</string>
     <string name="onb_ready_returning">Ara verdikten sonra dönüyorum</string>
-    <string name="onb_ready_hint">Yeni başlıyor ya da geri dönüyorsan plan birkaç haftalık bir hazırlıkla başlar: az set, tükenmeden uzak ve seanslar arasında toparlanma zamanıyla. Bu, tıbbi tavsiye değil, Trazo\'nun bir tasarım kararıdır.</string>
+    <string name="onb_ready_hint">Yeni mi başlıyorsun, yoksa geri mi dönüyorsun? Plan kısa bir ısınma dönemiyle başlar: az set, tükenmeden uzak ve antrenmanlar arasında toparlanma zamanıyla; böylece tam plana iyi bir formda ulaşırsın. Süresini değiştirebilirsin.</string>
     <string name="onb_break_short">%1$d aydan kısa ara</string>
     <string name="onb_break_long">%1$d ay veya daha uzun</string>
     <plurals name="onb_prep_weeks">

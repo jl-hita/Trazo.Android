@@ -33,6 +33,7 @@
     <string name="plan_title">Tvoja nedelja</string>
     <string name="plan_week_of">Nedelja %1$d od %2$d</string>
     <string name="plan_block">Blok %1$d · %2$s · nedelja %3$d od %4$d</string>
+    <string name="plan_prep_note">Faza uhodavanja: manje serija i zaustavljanje nekoliko ponavljanja pre otkaza. Redovan trening počinje kada se ova faza završi.</string>
     <string name="plan_deload">rasterećenje</string>
     <string name="plan_not_started">Tvoj plan počinje %1$s. Ovo je prva nedelja.</string>
     <string name="plan_finished">Završio si svoj plan. Napravi sledeći da nastaviš.</string>
@@ -622,7 +623,7 @@
     <string name="onb_ready_regular">Treniram redovno</string>
     <string name="onb_ready_new">Nov sam u teretani</string>
     <string name="onb_ready_returning">Vraćam se nakon pauze</string>
-    <string name="onb_ready_hint">Ako počinješ ili se vraćaš, plan počinje sa nekoliko nedelja pripreme: malo serija, daleko od otkaza i uz vreme za oporavak između treninga. To je odluka Trazoa pri dizajnu plana, a ne lekarski savet.</string>
+    <string name="onb_ready_hint">Počinješ ili se vraćaš? Plan počinje kratkim uhodavanjem: malo serija, daleko od otkaza i uz vreme za oporavak između treninga, da bi u pun plan ušao u dobroj formi. Trajanje možeš da promeniš.</string>
     <string name="onb_break_short">Pauza kraća od %1$d meseci</string>
     <string name="onb_break_long">Pauza od %1$d meseci ili više</string>
     <plurals name="onb_prep_weeks">

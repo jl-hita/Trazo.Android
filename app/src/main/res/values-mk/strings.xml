@@ -33,6 +33,7 @@
     <string name="plan_title">Твојата недела</string>
     <string name="plan_week_of">Недела %1$d од %2$d</string>
     <string name="plan_block">Блок %1$d · %2$s · недела %3$d од %4$d</string>
+    <string name="plan_prep_note">Фаза на подготвување: помалку серии и запирање неколку повторувања пред отказ. Редовниот тренинг почнува кога ќе заврши оваа фаза.</string>
     <string name="plan_deload">растоварување</string>
     <string name="plan_not_started">Твојот план почнува на %1$s. Ова е првата недела.</string>
     <string name="plan_finished">Го заврши својот план. Создади го следниот за да продолжиш.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Тренирам редовно</string>
     <string name="onb_ready_new">Нов сум во теретана</string>
     <string name="onb_ready_returning">Се враќам по пауза</string>
-    <string name="onb_ready_hint">Ако почнуваш или се враќаш, планот започнува со неколку недели подготовка: малку серии, далеку од отказ и со време за одмор меѓу тренинзите. Тоа е дизајнерска одлука на Trazo, а не медицински совет.</string>
+    <string name="onb_ready_hint">Започнуваш или се враќаш? Планот почнува со кратко подготвување: малку серии, далеку од отказ и со време за закрепнување меѓу тренинзите, за да стигнеш до целосниот план во добра форма. Можеш да ја смениш должината.</string>
     <string name="onb_break_short">Пауза пократка од %1$d месеци</string>
     <string name="onb_break_long">Пауза од %1$d месеци или повеќе</string>
     <plurals name="onb_prep_weeks">

@@ -37,6 +37,7 @@
     <string name="plan_title">Your week</string>
     <string name="plan_week_of">Week %1$d of %2$d</string>
     <string name="plan_block">Block %1$d · %2$s · week %3$d of %4$d</string>
+    <string name="plan_prep_note">Tune-up phase: fewer sets and stopping a few reps short of failure. Regular training begins when this phase ends.</string>
     <string name="plan_deload">deload</string>
     <string name="plan_not_started">Your plan starts on %1$s. This is the first week.</string>
     <string name="plan_finished">You have completed your plan. Create the next one to keep going.</string>
@@ -663,7 +664,7 @@
     <string name="onb_ready_regular">I train regularly</string>
     <string name="onb_ready_new">I’m new to the gym</string>
     <string name="onb_ready_returning">I’m coming back after a break</string>
-    <string name="onb_ready_hint">If you are starting or coming back, the plan begins with a few weeks of preparation: few sets, far from failure and with time to recover between sessions. It is a Trazo design decision, not medical advice.</string>
+    <string name="onb_ready_hint">New to training, or coming back? The plan starts with a short tune-up: a few sets, far from failure and with time to recover between sessions, so you reach the full plan in good shape. You can change how long it lasts.</string>
     <string name="onb_break_short">Less than %1$d months off</string>
     <string name="onb_break_long">%1$d months or more</string>
     <plurals name="onb_prep_weeks">

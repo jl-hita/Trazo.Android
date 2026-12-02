@@ -33,6 +33,7 @@
     <string name="plan_title">Tvůj týden</string>
     <string name="plan_week_of">Týden %1$d z %2$d</string>
     <string name="plan_block">Blok %1$d · %2$s · týden %3$d z %4$d</string>
+    <string name="plan_prep_note">Fáze rozběhu: méně sérií a zastavení několik opakování před selháním. Běžný trénink začíná po skončení této fáze.</string>
     <string name="plan_deload">odlehčení</string>
     <string name="plan_not_started">Tvůj plán začíná %1$s. Tohle je první týden.</string>
     <string name="plan_finished">Dokončil(a) jsi svůj plán. Vytvoř další a pokračuj.</string>
@@ -625,7 +626,7 @@
     <string name="onb_ready_regular">Trénuji pravidelně</string>
     <string name="onb_ready_new">Jsem ve fitku nový(á)</string>
     <string name="onb_ready_returning">Vracím se po pauze</string>
-    <string name="onb_ready_hint">Pokud začínáš nebo se vracíš, plán začne několika týdny přípravy: málo sérií, daleko od selhání a s časem na zotavení mezi tréninky. Je to designové rozhodnutí Trazo, ne lékařská rada.</string>
+    <string name="onb_ready_hint">Začínáš, nebo se vracíš? Plán začíná krátkým rozběhem: málo sérií, daleko od selhání a s časem na zotavení mezi tréninky, a do plného plánu tak vstoupíš v dobré kondici. Délku můžeš změnit.</string>
     <string name="onb_break_short">Pauza kratší než %1$d měsíců</string>
     <string name="onb_break_long">Pauza %1$d měsíců nebo více</string>
     <plurals name="onb_prep_weeks">

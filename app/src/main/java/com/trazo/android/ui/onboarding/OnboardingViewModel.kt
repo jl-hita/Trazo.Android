@@ -159,7 +159,11 @@ class OnboardingViewModel(
         val min = if (o != null && prep != null) PreparationChoice.minimumTotalWeeks(o.minimumTotalWeeks, s.preparationWeeks, prep) else 0
         s.copy(totalWeeks = maxOf(value, min))
     }
-    fun setReadiness(value: String) = _state.update { applyPreparation(it, value, it.longBreak, null) }
+    fun setReadiness(value: String) = _state.update { s ->
+        val next = applyPreparation(s, value, s.longBreak, null)
+        // Somebody new to the gym is a beginner whatever the level was left at; a ready-made program keeps the levels it allows.
+        if (value == PreparationChoice.NEW && s.program == null && next.experience != "Beginner") next.copy(experience = "Beginner") else next
+    }
     fun setLongBreak(value: Boolean) = _state.update { applyPreparation(it, it.readiness, value, null) }
     fun setPreparationWeeks(value: Int) = _state.update { applyPreparation(it, it.readiness, it.longBreak, value) }
     fun setSchedulingMode(value: String) = _state.update { it.copy(schedulingMode = value) }
@@ -253,6 +257,7 @@ class OnboardingViewModel(
             // Only a server that offers the preparation understands it; a regular plan sends nothing.
             readiness = s.readiness.takeIf { options.preparation != null && s.preparationWeeks > 0 },
             preparationWeeks = s.preparationWeeks.takeIf { options.preparation != null && it > 0 },
+            longBreak = true.takeIf { options.preparation != null && s.preparationWeeks > 0 && s.readiness == PreparationChoice.RETURNING && s.longBreak },
             split = when {
                 s.split != "Automatic" -> s.split
                 (if (s.isSequence) s.sessionsPerPeriod else s.days.size) == 5 -> "Hybrid"

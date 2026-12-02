@@ -36,6 +36,7 @@
     <string name="plan_title">Tu semana</string>
     <string name="plan_week_of">Semana %1$d de %2$d</string>
     <string name="plan_block">Bloque %1$d · %2$s · semana %3$d de %4$d</string>
+    <string name="plan_prep_note">Fase de puesta a punto: menos series y parando con unas repeticiones de margen. El entrenamiento normal empieza cuando termina esta fase.</string>
     <string name="plan_deload">descarga</string>
     <string name="plan_not_started">Tu plan empieza el %1$s. Esta es la primera semana.</string>
     <string name="plan_finished">Has completado tu plan. Crea el siguiente para seguir progresando.</string>
@@ -638,7 +639,7 @@
     <string name="onb_ready_regular">Entreno con regularidad</string>
     <string name="onb_ready_new">Soy nuevo en el gimnasio</string>
     <string name="onb_ready_returning">Vuelvo tras una pausa</string>
-    <string name="onb_ready_hint">Si empiezas o vuelves, el plan arranca con unas semanas de preparación: pocas series, lejos del fallo y con tiempo para recuperar entre sesiones. Es una decisión de diseño de Trazo, no una pauta médica.</string>
+    <string name="onb_ready_hint">¿Empiezas o vuelves? El plan arranca con una puesta a punto corta: pocas series, lejos del fallo y con tiempo para recuperar entre sesiones, para llegar al plan completo en buena forma. Puedes cambiar cuánto dura.</string>
     <string name="onb_break_short">Menos de %1$d meses parado</string>
     <string name="onb_break_long">%1$d meses o más</string>
     <plurals name="onb_prep_weeks">

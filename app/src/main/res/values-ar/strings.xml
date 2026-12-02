@@ -33,6 +33,7 @@
     <string name="plan_title">أسبوعك</string>
     <string name="plan_week_of">الأسبوع %1$d من %2$d</string>
     <string name="plan_block">الكتلة %1$d · %2$s · الأسبوع %3$d من %4$d</string>
+    <string name="plan_prep_note">مرحلة التهيئة: مجموعات أقل والتوقف قبل الفشل ببضع تكرارات. يبدأ التدريب المعتاد عند انتهاء هذه المرحلة.</string>
     <string name="plan_deload">تخفيف</string>
     <string name="plan_not_started">تبدأ خطتك في %1$s. هذا هو الأسبوع الأول.</string>
     <string name="plan_finished">أكملت خطتك. أنشئ الخطة التالية لتواصل.</string>
@@ -631,7 +632,7 @@
     <string name="onb_ready_regular">أتدرّب بانتظام</string>
     <string name="onb_ready_new">أنا جديد في النادي</string>
     <string name="onb_ready_returning">أعود بعد انقطاع</string>
-    <string name="onb_ready_hint">إذا كنت تبدأ أو تعود، تبدأ الخطة بعدة أسابيع تحضير: مجموعات قليلة بعيدًا عن الفشل ومع وقت للتعافي بين التمارين. هذا قرار تصميمي من Trazo وليس نصيحة طبية.</string>
+    <string name="onb_ready_hint">هل أنت جديد على التدريب أم تعود إليه؟ تبدأ الخطة بمرحلة تهيئة قصيرة: عدد قليل من المجموعات بعيدًا عن الفشل العضلي ومع وقت للتعافي بين الحصص، لتصل إلى الخطة الكاملة في حالة جيدة. يمكنك تغيير مدتها.</string>
     <string name="onb_break_short">انقطاع أقل من %1$d أشهر</string>
     <string name="onb_break_long">انقطاع %1$d أشهر أو أكثر</string>
     <plurals name="onb_prep_weeks">

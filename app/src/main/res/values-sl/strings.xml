@@ -33,6 +33,7 @@
     <string name="plan_title">Tvoj teden</string>
     <string name="plan_week_of">Teden %1$d od %2$d</string>
     <string name="plan_block">Blok %1$d · %2$s · teden %3$d od %4$d</string>
+    <string name="plan_prep_note">Faza uvajanja: manj serij, ustaviš pa se nekaj ponovitev pred odpovedjo. Običajni trening se začne, ko se ta faza konča.</string>
     <string name="plan_deload">razbremenitev</string>
     <string name="plan_not_started">Tvoj načrt se začne %1$s. To je prvi teden.</string>
     <string name="plan_finished">Svoj načrt si zaključil. Ustvari naslednjega in nadaljuj.</string>
@@ -625,7 +626,7 @@
     <string name="onb_ready_regular">Treniram redno</string>
     <string name="onb_ready_new">V telovadnici sem nov</string>
     <string name="onb_ready_returning">Vračam se po premoru</string>
-    <string name="onb_ready_hint">Če začenjaš ali se vračaš, se načrt začne z nekaj tedni priprave: malo serij, daleč od odpovedi in s časom za okrevanje med treningi. To je oblikovalska odločitev Trazo, ne zdravniški nasvet.</string>
+    <string name="onb_ready_hint">Začenjaš ali se vračaš? Načrt se začne s kratkim uvajanjem: malo serij, daleč od odpovedi mišic in s časom za okrevanje med treningi, da v celoten načrt vstopiš v dobri formi. Trajanje lahko spremeniš.</string>
     <string name="onb_break_short">Premor krajši od %1$d mesecev</string>
     <string name="onb_break_long">Premor %1$d mesecev ali več</string>
     <plurals name="onb_prep_weeks">

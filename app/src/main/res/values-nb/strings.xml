@@ -33,6 +33,7 @@
     <string name="plan_title">Uken din</string>
     <string name="plan_week_of">Uke %1$d av %2$d</string>
     <string name="plan_block">Blokk %1$d · %2$s · uke %3$d av %4$d</string>
+    <string name="plan_prep_note">Oppstartsfase: færre sett, og du stopper noen repetisjoner før utmattelse. Vanlig trening begynner når denne fasen er over.</string>
     <string name="plan_deload">avlastning</string>
     <string name="plan_not_started">Planen din starter %1$s. Dette er den første uken.</string>
     <string name="plan_finished">Du har fullført planen din. Lag den neste for å fortsette.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Jeg trener jevnlig</string>
     <string name="onb_ready_new">Jeg er ny på treningssenteret</string>
     <string name="onb_ready_returning">Jeg kommer tilbake etter en pause</string>
-    <string name="onb_ready_hint">Hvis du begynner eller kommer tilbake, starter planen med noen ukers forberedelse: få sett, langt fra utmattelse og med tid til å restituere mellom øktene. Det er en designbeslutning hos Trazo, ikke medisinsk veiledning.</string>
+    <string name="onb_ready_hint">Er du ny, eller er du tilbake? Planen starter med en kort oppstart: få sett, langt fra utmattelse og med tid til å hvile mellom øktene, slik at du kommer i god form til den fulle planen. Du kan endre hvor lenge den varer.</string>
     <string name="onb_break_short">Mindre enn %1$d måneders pause</string>
     <string name="onb_break_long">%1$d måneder eller mer</string>
     <plurals name="onb_prep_weeks">

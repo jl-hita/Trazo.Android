@@ -33,6 +33,7 @@
     <string name="plan_title">La teva setmana</string>
     <string name="plan_week_of">Setmana %1$d de %2$d</string>
     <string name="plan_block">Bloc %1$d · %2$s · setmana %3$d de %4$d</string>
+    <string name="plan_prep_note">Fase de posada a punt: menys sèries i aturant-te amb unes quantes repeticions de marge. L\'entrenament normal comença quan acaba aquesta fase.</string>
     <string name="plan_deload">descàrrega</string>
     <string name="plan_not_started">El teu pla comença el %1$s. Aquesta és la primera setmana.</string>
     <string name="plan_finished">Has completat el teu pla. Crea el següent per continuar.</string>
@@ -622,7 +623,7 @@
     <string name="onb_ready_regular">Entreno amb regularitat</string>
     <string name="onb_ready_new">Sóc nou al gimnàs</string>
     <string name="onb_ready_returning">Torno després d\'una pausa</string>
-    <string name="onb_ready_hint">Si comences o tornes, el pla arrenca amb unes quantes setmanes de preparació: poques sèries, lluny de la fallada muscular i amb temps per recuperar-te entre sessions. És una decisió de disseny de Trazo, no un consell mèdic.</string>
+    <string name="onb_ready_hint">Comences o tornes? El pla arrenca amb una posada a punt curta: poques sèries, lluny de la fallada muscular i amb temps per recuperar-te entre sessions, per arribar al pla complet en bona forma. Pots canviar-ne la durada.</string>
     <string name="onb_break_short">Menys de %1$d mesos de pausa</string>
     <string name="onb_break_long">%1$d mesos o més</string>
     <plurals name="onb_prep_weeks">

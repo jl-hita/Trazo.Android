@@ -65,6 +65,7 @@ fun BlockScreen(viewModel: BlockViewModel, onBack: () -> Unit) {
                         val phase = blockPhase(m)
                         val sequence = block.weeks.firstOrNull()?.weekStart == null
                         Text(stringResource(if (sequence) R.string.plan_block_cycle else R.string.plan_block, m.sequence, phase, m.weekInBlock, m.weeks), color = TrazoPalette.TextSecondary)
+                        if (m.phaseType == "preparation") Text(stringResource(R.string.plan_prep_note), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                         Text(stringResource(R.string.block_note), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     }
                 }

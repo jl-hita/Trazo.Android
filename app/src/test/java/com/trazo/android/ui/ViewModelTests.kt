@@ -316,6 +316,31 @@ class OnboardingViewModelTest : ViewModelTestBase() {
         assertNull(OnboardingViewModel.buildRequest(vm.state.value, vm.state.value.options!!).readiness)
     }
 
+    @Test fun `the length of the break is sent only for somebody coming back after a long one`() = runTest(dispatcher) {
+        val vm = OnboardingViewModel(plansRepo(withPreparation()))
+        advanceUntilIdle()
+        fun request() = OnboardingViewModel.buildRequest(vm.state.value, vm.state.value.options!!)
+        vm.setReadiness("Returning")
+        assertNull(request().longBreak)                       // a short break sends nothing, exactly as before
+        vm.setLongBreak(true)
+        assertEquals(true, request().longBreak)
+        vm.setReadiness("New")
+        assertNull(request().longBreak)                       // the break of a newcomer means nothing
+        vm.setReadiness("Regular")
+        assertNull(request().longBreak)
+        assertNull(request().readiness)
+    }
+
+    @Test fun `somebody new to the gym is set to beginner and somebody coming back keeps their level`() = runTest(dispatcher) {
+        val vm = OnboardingViewModel(plansRepo(withPreparation()))
+        advanceUntilIdle()
+        vm.setExperience("Intermediate")
+        vm.setReadiness("Returning")
+        assertEquals("Intermediate", vm.state.value.experience)
+        vm.setReadiness("New")
+        assertEquals("Beginner", vm.state.value.experience)
+    }
+
     @Test fun `the plan keeps its own weeks after the preparation`() = runTest(dispatcher) {
         val vm = OnboardingViewModel(plansRepo(withPreparation()))
         advanceUntilIdle()

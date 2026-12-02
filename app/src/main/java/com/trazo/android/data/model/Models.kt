@@ -232,7 +232,9 @@ data class PlanProfileRequest(
     /** Hypertrophy only. Muscle to "Emphasize" / "Maintain"; leave a muscle out for the default dose. Null when nothing is chosen. */
     val musclePriorities: Map<String, String>? = null,
     /** "New" or "Returning" start the plan with a few weeks of preparation, counted inside [totalWeeks]; null for a regular plan. */
-    val readiness: String? = null, val preparationWeeks: Int? = null
+    val readiness: String? = null, val preparationWeeks: Int? = null,
+    /** Only for "Returning", and only sent when true: the break lasted months. For somebody with experience it also makes the preparation lighter or heavier. */
+    val longBreak: Boolean? = null
 )
 
 /** A ready-made program; [locked] says Premium is needed to start it. */
