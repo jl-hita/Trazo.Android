@@ -192,6 +192,12 @@ class WorkoutViewModel(
     }
 
     /** Marks a set done (it needs repetitions, as the API requires) and starts the rest timer of that exercise. */
+    /** Writes the proposed load in the sets still to do. */
+    fun useLoad(exerciseId: String, weightKg: Double) {
+        val entry = _state.value.entries.firstOrNull { it.exercise.exerciseId == exerciseId } ?: return
+        entry.sets.forEachIndexed { index, set -> if (!set.done) updateSet(exerciseId, index) { it.copy(weight = formatKg(weightKg)) } }
+    }
+
     fun toggleDone(exerciseId: String, index: Int) {
         val entry = _state.value.entries.firstOrNull { it.exercise.exerciseId == exerciseId } ?: return
         val set = entry.sets.getOrNull(index) ?: return

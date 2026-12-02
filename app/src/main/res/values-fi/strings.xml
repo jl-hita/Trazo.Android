@@ -134,6 +134,9 @@
     <string name="session_warmup">Lämmittelysetit: %1$d</string>
     <string name="session_first_load">Tavoitepainoa ei vielä ole: valitset sen itse ensimmäisessä sarjassa.</string>
     <string name="workout_first_load">Ensimmäinen kerta tällä liikkeellä: valitse paino, jolla jaksat %1$d–%2$d toistoa ja jolla jää pari toistoa varaan.</string>
+    <string name="workout_next_lighter">Ensimmäinen sarja oli suunniteltua raskaampi: kokeile lopuissa %1$s kg.</string>
+    <string name="workout_next_heavier">Ensimmäinen sarja oli suunniteltua paljon kevyempi: kokeile lopuissa %1$s kg.</string>
+    <string name="workout_use_load">Käytä %1$s kg</string>
     <string name="workout_weight_added">Lisäpaino (kg)</string>
     <string name="workout_weight_assist">Apu (kg)</string>
     <string name="exercise_mode_bodyweight">Kehonpaino</string>

@@ -127,6 +127,9 @@
     <string name="session_warmup">Sèries d\'escalfament: %1$d</string>
     <string name="session_first_load">Encara sense pes objectiu: el tries tu a la primera sèrie.</string>
     <string name="workout_first_load">Primera vegada amb aquest exercici: tria un pes amb què facis %1$d–%2$d repeticions deixant-ne un parell de reserva.</string>
+    <string name="workout_next_lighter">La primera sèrie ha costat més del previst: prova %1$s kg a la resta.</string>
+    <string name="workout_next_heavier">La primera sèrie ha estat molt més fàcil del previst: prova %1$s kg a la resta.</string>
+    <string name="workout_use_load">Fer servir %1$s kg</string>
     <string name="workout_weight_added">Llast (kg)</string>
     <string name="workout_weight_assist">Ajuda (kg)</string>
     <string name="exercise_mode_bodyweight">Pes corporal</string>

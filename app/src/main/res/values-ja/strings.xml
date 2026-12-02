@@ -134,6 +134,9 @@
     <string name="session_warmup">ウォームアップセット：%1$d</string>
     <string name="session_first_load">目標重量はまだありません。最初のセットで自分で決めましょう。</string>
     <string name="workout_first_load">この種目は初めてです。余力を2回ほど残して%1$d〜%2$d回できる重さを選んでください。</string>
+    <string name="workout_next_lighter">1セット目が想定よりきつめでした。残りは%1$s kgを試してください。</string>
+    <string name="workout_next_heavier">1セット目が想定よりかなり楽でした。残りは%1$s kgを試してください。</string>
+    <string name="workout_use_load">%1$s kgにする</string>
     <string name="workout_weight_added">追加重量 (kg)</string>
     <string name="workout_weight_assist">補助 (kg)</string>
     <string name="exercise_mode_bodyweight">自重</string>

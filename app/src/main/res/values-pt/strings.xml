@@ -127,6 +127,9 @@
     <string name="session_warmup">Séries de aquecimento: %1$d</string>
     <string name="session_first_load">Ainda sem carga-alvo: você escolhe na primeira série.</string>
     <string name="workout_first_load">Primeira vez neste exercício: escolha um peso com o qual você faça %1$d–%2$d repetições deixando duas de reserva.</string>
+    <string name="workout_next_lighter">A primeira série foi mais difícil do que o previsto: tente %1$s kg nas restantes.</string>
+    <string name="workout_next_heavier">A primeira série foi muito mais fácil do que o previsto: tente %1$s kg nas restantes.</string>
+    <string name="workout_use_load">Usar %1$s kg</string>
     <string name="workout_weight_added">Carga extra (kg)</string>
     <string name="workout_weight_assist">Ajuda (kg)</string>
     <string name="exercise_mode_bodyweight">Peso corporal</string>

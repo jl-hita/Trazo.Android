@@ -127,6 +127,9 @@
     <string name="session_warmup">Serie di riscaldamento: %1$d</string>
     <string name="session_first_load">Ancora nessun peso obiettivo: lo scegli tu alla prima serie.</string>
     <string name="workout_first_load">Prima volta con questo esercizio: scegli un peso con cui fai %1$d–%2$d ripetizioni lasciandone un paio di riserva.</string>
+    <string name="workout_next_lighter">La prima serie è stata più dura del previsto: prova %1$s kg nelle altre.</string>
+    <string name="workout_next_heavier">La prima serie è stata molto più facile del previsto: prova %1$s kg nelle altre.</string>
+    <string name="workout_use_load">Usa %1$s kg</string>
     <string name="workout_weight_added">Zavorra (kg)</string>
     <string name="workout_weight_assist">Assistenza (kg)</string>
     <string name="exercise_mode_bodyweight">Corpo libero</string>

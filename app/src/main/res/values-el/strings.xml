@@ -134,6 +134,9 @@
     <string name="session_warmup">Σετ προθέρμανσης: %1$d</string>
     <string name="session_first_load">Δεν υπάρχει ακόμη στόχος βάρους: το επιλέγεις εσύ στο πρώτο σετ.</string>
     <string name="workout_first_load">Πρώτη φορά με αυτή την άσκηση: διάλεξε βάρος που σου επιτρέπει %1$d–%2$d επαναλήψεις με δύο ακόμη στο απόθεμα.</string>
+    <string name="workout_next_lighter">Το πρώτο σετ ήταν πιο δύσκολο από το αναμενόμενο: δοκίμασε %1$s kg στα υπόλοιπα.</string>
+    <string name="workout_next_heavier">Το πρώτο σετ ήταν πολύ πιο εύκολο από το αναμενόμενο: δοκίμασε %1$s kg στα υπόλοιπα.</string>
+    <string name="workout_use_load">Χρήση %1$s kg</string>
     <string name="workout_weight_added">Πρόσθετο βάρος (kg)</string>
     <string name="workout_weight_assist">Βοήθεια (kg)</string>
     <string name="exercise_mode_bodyweight">Σωματικό βάρος</string>

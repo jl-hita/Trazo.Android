@@ -127,6 +127,9 @@
     <string name="session_warmup">Serie rozgrzewkowe: %1$d</string>
     <string name="session_first_load">Brak jeszcze docelowego ciężaru: wybierasz go sam w pierwszej serii.</string>
     <string name="workout_first_load">Pierwszy raz z tym ćwiczeniem: wybierz ciężar, z którym zrobisz %1$d–%2$d powtórzeń, zostawiając dwa w zapasie.</string>
+    <string name="workout_next_lighter">Pierwsza seria była cięższa niż planowano: w kolejnych spróbuj %1$s kg.</string>
+    <string name="workout_next_heavier">Pierwsza seria była dużo lżejsza niż planowano: w kolejnych spróbuj %1$s kg.</string>
+    <string name="workout_use_load">Użyj %1$s kg</string>
     <string name="workout_weight_added">Dodatkowy ciężar (kg)</string>
     <string name="workout_weight_assist">Pomoc (kg)</string>
     <string name="exercise_mode_bodyweight">Masa ciała</string>

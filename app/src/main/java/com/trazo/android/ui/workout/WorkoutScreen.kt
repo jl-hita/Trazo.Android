@@ -176,6 +176,16 @@ fun WorkoutScreen(
                             }
                         }
                     }
+                    FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null)?.let { hint ->
+                        val kg = WorkoutViewModel.formatKg(hint.weightKg)
+                        Text(
+                            stringResource(if (hint.heavier) R.string.workout_next_heavier else R.string.workout_next_lighter, kg),
+                            color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
+                        )
+                        TrazoLink(onClick = { viewModel.useLoad(ex.exerciseId, hint.weightKg) }, modifier = Modifier.heightIn(min = MinTouch)) {
+                            Text(stringResource(R.string.workout_use_load, kg))
+                        }
+                    }
                     WorkoutViewModel.workloadQuestions(state.entries, position).forEach { muscle ->
                         MuscleQuestion(
                             stringResource(R.string.mq_workload, Labels.muscle(muscle)), WORKLOAD_ANSWERS,

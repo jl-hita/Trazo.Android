@@ -134,6 +134,9 @@
     <string name="session_warmup">Opwarmsets: %1$d</string>
     <string name="session_first_load">Nog geen streefgewicht: dat kies je zelf in je eerste set.</string>
     <string name="workout_first_load">Eerste keer met deze oefening: kies een gewicht waarmee je %1$d–%2$d herhalingen haalt met er nog twee in reserve.</string>
+    <string name="workout_next_lighter">De eerste set was zwaarder dan gepland: probeer %1$s kg voor de rest.</string>
+    <string name="workout_next_heavier">De eerste set was veel lichter dan gepland: probeer %1$s kg voor de rest.</string>
+    <string name="workout_use_load">%1$s kg gebruiken</string>
     <string name="workout_weight_added">Extra gewicht (kg)</string>
     <string name="workout_weight_assist">Hulp (kg)</string>
     <string name="exercise_mode_bodyweight">Lichaamsgewicht</string>

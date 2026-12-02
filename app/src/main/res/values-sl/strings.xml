@@ -134,6 +134,9 @@
     <string name="session_warmup">Ogrevalne serije: %1$d</string>
     <string name="session_first_load">Ciljne teže še ni: izbereš jo sam v prvi seriji.</string>
     <string name="workout_first_load">Prvič s to vajo: izberi težo, s katero narediš %1$d–%2$d ponovitev in ti še dve ostaneta v rezervi.</string>
+    <string name="workout_next_lighter">Prva serija je bila težja od načrtovane: pri ostalih poskusi %1$s kg.</string>
+    <string name="workout_next_heavier">Prva serija je bila veliko lažja od načrtovane: pri ostalih poskusi %1$s kg.</string>
+    <string name="workout_use_load">Uporabi %1$s kg</string>
     <string name="workout_weight_added">Dodatna teža (kg)</string>
     <string name="workout_weight_assist">Pomoč (kg)</string>
     <string name="exercise_mode_bodyweight">Lastna teža</string>
