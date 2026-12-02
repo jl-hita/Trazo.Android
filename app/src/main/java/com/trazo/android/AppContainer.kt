@@ -154,6 +154,7 @@ class AppContainer(context: Context) {
             com.trazo.android.data.local.JsonFileStore(java.io.File(appContext.filesDir, "exercise-catalog"))
         )
     )
+    val energy: com.trazo.android.data.api.EnergyApi = network.create(com.trazo.android.data.api.EnergyApi::class.java)
     val subscription = SubscriptionRepository(network.create(SubscriptionApi::class.java))
     val analytics = AnalyticsRepository(network.create(com.trazo.android.data.api.AnalyticsApi::class.java))
 

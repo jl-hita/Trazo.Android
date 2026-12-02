@@ -38,7 +38,9 @@ fun SessionScreen(
     onPremium: () -> Unit,
     onStart: () -> Unit,
     onExercise: (String) -> Unit,
-    onEdit: () -> Unit = {}
+    onEdit: () -> Unit = {},
+    /** The calories of the session, when the user asked for them. */
+    energy: @Composable (SessionView) -> Unit = {}
 ) {
     val current by week.collectAsStateWithLifecycle()
     val ui by viewModel.state.collectAsStateWithLifecycle()
@@ -60,6 +62,7 @@ fun SessionScreen(
                     sessionWhen(session) + " · " + stringResource(R.string.plan_session_minutes, session.estimatedDurationMinutes),
                     color = TrazoPalette.TextSecondary
                 )
+                energy(session)
             }
             if (ui.generated && !logged && session.status == "Planned" && current?.locked != true) item {
                 if (session.customised) Text(stringResource(R.string.session_customised), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)

@@ -71,7 +71,7 @@ internal fun formatKgText(value: Double?): String =
     if (value == null) "–" else com.trazo.android.ui.common.Labels.decimal(value, maxDecimals = 1)
 
 @Composable
-fun ProgressScreen(viewModel: ProgressViewModel, onOpenSession: (String) -> Unit = {}) {
+fun ProgressScreen(viewModel: ProgressViewModel, onOpenSession: (String) -> Unit = {}, energy: @Composable () -> Unit = {}) {
     LaunchedEffect(Unit) { viewModel.load() }
     val state by viewModel.state.collectAsStateWithLifecycle()
     Column(Modifier.fillMaxSize()) {
@@ -80,14 +80,20 @@ fun ProgressScreen(viewModel: ProgressViewModel, onOpenSession: (String) -> Unit
         when {
             state.loading && progress == null -> LoadingBox()
             progress == null -> ErrorBox(state.error ?: ApiError(ErrorKind.Unknown), viewModel::load)
-            progress.summary.totalSessions == 0 -> EmptyBox(stringResource(R.string.progress_empty))
-            else -> ProgressContent(progress, state.blocks, state.advice, onOpenSession)
+            progress.summary.totalSessions == 0 -> Column(Modifier.padding(16.dp)) {
+                energy()
+                EmptyBox(stringResource(R.string.progress_empty))
+            }
+            else -> ProgressContent(progress, state.blocks, state.advice, onOpenSession, energy)
         }
     }
 }
 
 @Composable
-private fun ProgressContent(progress: ProgressView, blocks: List<BlockSummary>, advice: List<Recommendation>, onOpenSession: (String) -> Unit) {
+private fun ProgressContent(
+    progress: ProgressView, blocks: List<BlockSummary>, advice: List<Recommendation>, onOpenSession: (String) -> Unit,
+    energy: @Composable () -> Unit
+) {
     val s = progress.summary
     val records = progress.exercises.filter { it.newRecord }
     var open by rememberSaveable { mutableStateOf<String?>(null) }
@@ -107,6 +113,7 @@ private fun ProgressContent(progress: ProgressView, blocks: List<BlockSummary>, 
                 StatCard(Modifier.weight(1f), stringResource(R.string.progress_volume), stringResource(R.string.progress_tons, s.totalVolumeKg / 1000.0))
             }
         }
+        item(key = "energy") { energy() }
         if (advice.isNotEmpty()) {
             item { SectionTitle(stringResource(R.string.advice_title)) }
             items(advice, key = { "advice-" + it.kind + (it.exerciseId ?: "") }) { AdviceCard(it, onOpenSession) }

@@ -57,6 +57,8 @@ fun PlanScreen(
     onPremium: () -> Unit,
     onSendPending: () -> Unit,
     autoNeedsPremium: Boolean = false,
+    /** What goes under the sessions of the week: runs, rides and swims. */
+    weekExtra: @Composable (WeekView) -> Unit = {},
     onPrograms: () -> Unit = {},
     onResumeWorkout: (String) -> Unit = {}
 ) {
@@ -129,6 +131,7 @@ fun PlanScreen(
                 }
                 if (week.sessions.isEmpty() && week.timeline != "Finished" && !week.locked) item { EmptyBox(stringResource(R.string.plan_no_sessions), Modifier.height(120.dp)) }
                 items(week.sessions, key = { it.id }) { SessionCard(it, queued = it.log == null && it.id in queued) { onOpenSession(it.id) } }
+                item(key = "week-extra") { weekExtra(week) }
                 // Editing rewrites the routines: by weekday in a calendar plan, in rotation order in a sequence plan.
                 if (state.plan?.origin == "Manual") item {
                     TrazoButton(onClick = onEditPlan, secondary = true, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_edit_button)) }

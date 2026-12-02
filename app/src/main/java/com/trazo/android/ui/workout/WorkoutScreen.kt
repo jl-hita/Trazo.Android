@@ -53,7 +53,9 @@ private val HeaderHeight = 32.dp
 @Composable
 fun WorkoutScreen(
     viewModel: WorkoutViewModel, onExit: () -> Unit, onExercise: (String) -> Unit, onRestStarted: () -> Unit = {},
-    exactAlarm: ExactAlarmOffer? = null
+    exactAlarm: ExactAlarmOffer? = null,
+    /** The calories of the workout just sent, when the user asked for them. */
+    energy: @Composable () -> Unit = {}
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val resting = state.rest != null
@@ -77,7 +79,7 @@ fun WorkoutScreen(
     BackHandler(enabled = done == null) { confirmLeave = true }
     val health = com.trazo.android.ui.common.LocalHealthGate.current
 
-    if (done != null) { FinishedScreen(done, onExit); return }
+    if (done != null) { FinishedScreen(done, onExit, energy); return }
 
     Column(Modifier.fillMaxSize().imePadding()) {
         TrazoTopBar(state.session?.title ?: stringResource(R.string.workout_title), onBack = { confirmLeave = true })
@@ -570,11 +572,11 @@ private fun FinishDialog(state: WorkoutState, onDismiss: () -> Unit, onSend: (Fi
 }
 
 @Composable
-private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit) {
+private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @Composable () -> Unit) {
     Column(Modifier.fillMaxSize()) {
         TrazoTopBar(stringResource(R.string.finish_sent))
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            if (done.queued) Notice(stringResource(R.string.finish_queued))
+            if (done.queued) Notice(stringResource(R.string.finish_queued)) else energy()
             val report = done.result?.adaptation
             if (report != null) {
                 SectionTitle(stringResource(R.string.finish_adaptation))
