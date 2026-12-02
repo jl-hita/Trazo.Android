@@ -29,7 +29,8 @@ data class BodyState(
     val agreed: Boolean = false,
     val stored: Boolean = false, val busy: Boolean = false, val saved: Boolean = false, val error: ApiError? = null
 ) {
-    val canSave: Boolean get() = !busy && !loading && weight.replace(',', '.').toDoubleOrNull() != null && (consented || agreed)
+    // Storing body data for the first time always asks, also somebody who gave the health consent before it covered it.
+    val canSave: Boolean get() = !busy && !loading && weight.replace(',', '.').toDoubleOrNull() != null && (stored || agreed)
 }
 
 class BodyDataViewModel(private val api: EnergyApi, private val consent: HealthConsentRepository) : ViewModel() {

@@ -697,13 +697,13 @@
     <string name="account_deleted">Your account has been deleted.</string>
     <!-- Consent for health data -->
     <string name="health_title">Health data</string>
-    <string name="health_text">TRAZO will use what you tell it about injuries, pain, discomfort and illness only to adapt your training and, if you also turn on “Help improve TRAZO”, pain and discomfort too to study how to make plans better. It is optional: without it, everything else works the same. You can withdraw it at any time in Account, which erases that data.</string>
+    <string name="health_text">TRAZO will use what you tell it about injuries, pain, discomfort and illness only to adapt your training and, if you also turn on “Help improve TRAZO”, pain and discomfort too to study how to make plans better. It is optional: without it, everything else works the same. You can withdraw it at any time in Account, which erases that data. It also covers your weight, height, sex and year of birth, if you give them, only to estimate calories.</string>
     <string name="health_agree">I agree</string>
     <string name="health_decline">No, thanks</string>
     <string name="health_on">You allow TRAZO to use your health data.</string>
     <string name="health_off">You have not allowed TRAZO to use health data. It will ask you when you want to note an injury, pain or an illness.</string>
     <string name="health_withdraw">Withdraw consent</string>
-    <string name="health_withdraw_text">Your injuries, pain and discomfort marks and illness reasons will be erased. Your training history stays. Your plan will no longer avoid the areas you had marked.</string>
+    <string name="health_withdraw_text">Your injuries, pain and discomfort marks and illness reasons will be erased. Your training history stays. Your plan will no longer avoid the areas you had marked. Your weight, height, sex and year of birth will also be erased.</string>
     <string name="health_withdraw_confirm">Withdraw and erase</string>
     <string name="research_title">Help improve TRAZO (optional)</string>
     <string name="research_text">If you turn this on, TRAZO will use your training data (plans, sets, loads, repetitions, effort, pain and discomfort you log and, if you say it, why you archive a plan; without your name, email or notes) to compare engine versions and study how to make plans better. The data is replaced with keys that identify nobody outside each analysis, and results are read in groups. It is not sold or shared. If you delete your account, the anonymous per-muscle figures that are kept may be grouped. You can turn it off at any time: you will be left out of later analyses. Any reasons you gave for archiving plans are erased. It changes nothing you can use.</string>

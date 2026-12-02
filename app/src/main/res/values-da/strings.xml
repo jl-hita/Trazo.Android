@@ -653,13 +653,13 @@
     <string name="account_deleted">Din konto er slettet.</string>
     <!-- Consent for health data -->
     <string name="health_title">Helbredsoplysninger</string>
-    <string name="health_text">TRAZO bruger kun det, du fortæller om skader, smerter, ubehag og sygdom, til at tilpasse din træning og, hvis du også slår “Hjælp med at gøre TRAZO bedre” til, også smerter og ubehag til at undersøge, hvordan planerne kan blive bedre. Det er valgfrit: uden det virker alt andet på samme måde. Du kan altid trække det tilbage under Konto, og så slettes oplysningerne.</string>
+    <string name="health_text">TRAZO bruger kun det, du fortæller om skader, smerter, ubehag og sygdom, til at tilpasse din træning og, hvis du også slår “Hjælp med at gøre TRAZO bedre” til, også smerter og ubehag til at undersøge, hvordan planerne kan blive bedre. Det er valgfrit: uden det virker alt andet på samme måde. Du kan altid trække det tilbage under Konto, og så slettes oplysningerne. Det omfatter også vægt, højde, køn og fødselsår, hvis du oplyser dem, kun til at anslå kalorier.</string>
     <string name="health_agree">Jeg accepterer</string>
     <string name="health_decline">Nej tak</string>
     <string name="health_on">Du tillader, at TRAZO bruger dine helbredsoplysninger.</string>
     <string name="health_off">Du har ikke tilladt, at TRAZO bruger helbredsoplysninger. Appen spørger dig, når du vil notere en skade, smerte eller sygdom.</string>
     <string name="health_withdraw">Træk samtykket tilbage</string>
-    <string name="health_withdraw_text">Dine skader, markeringer af smerte og ubehag og sygdomsårsager slettes. Din træningshistorik bevares. Din plan undgår ikke længere de områder, du havde markeret.</string>
+    <string name="health_withdraw_text">Dine skader, markeringer af smerte og ubehag og sygdomsårsager slettes. Din træningshistorik bevares. Din plan undgår ikke længere de områder, du havde markeret. Din vægt, højde, køn og fødselsår slettes også.</string>
     <string name="health_withdraw_confirm">Træk tilbage og slet</string>
     <string name="research_title">Hjælp med at gøre TRAZO bedre (valgfrit)</string>
     <string name="research_text">Hvis du slår dette til, bruger TRAZO dine træningsdata (planer, sæt, belastninger, gentagelser, anstrengelse, smerter og ubehag, du registrerer, og, hvis du oplyser det, hvorfor du arkiverer en plan; uden dit navn, din e-mail eller dine noter) til at sammenligne versioner af motoren og undersøge, hvordan planerne kan blive bedre. Dataene erstattes af nøgler, der ikke identificerer nogen uden for den enkelte analyse, og resultaterne ses samlet. De sælges eller videregives ikke. Sletter du din konto, kan de anonyme tal pr. muskel, der gemmes, blive samlet i grupper. Du kan slå det fra når som helst: du indgår ikke i senere analyser. De årsager til arkivering, du har oplyst, slettes. Det ændrer intet ved, hvad du kan bruge.</string>
