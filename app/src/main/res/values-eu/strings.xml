@@ -33,6 +33,7 @@
     <string name="plan_title">Zure astea</string>
     <string name="plan_week_of">%1$d. astea, %2$d-tik</string>
     <string name="plan_block">%1$d. blokea · %2$s · %3$d. astea, %4$d-tik</string>
+    <string name="plan_prep_note">Prestakuntza-fasea: serie gutxiago eta hutsegitea baino errepikapen batzuk lehenago geldituz. Ohiko entrenamendua fase hau amaitzean hasten da.</string>
     <string name="plan_deload">arintzea</string>
     <string name="plan_not_started">Zure plana %1$s egunean hasiko da. Hau lehen astea da.</string>
     <string name="plan_finished">Zure plana osatu duzu. Sortu hurrengoa jarraitzeko.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Erregulartasunez entrenatzen dut</string>
     <string name="onb_ready_new">Berria naiz gimnasioan</string>
     <string name="onb_ready_returning">Etenaldi baten ondoren itzultzen naiz</string>
-    <string name="onb_ready_hint">Hasten edo itzultzen bazara, plana prestaketa-aste batzuekin hasten da: serie gutxi, hutsetik urrun eta saioen artean errekuperatzeko denborarekin. Trazoren diseinu-erabaki bat da, ez aholku medikoa.</string>
+    <string name="onb_ready_hint">Hasten ari zara, edo itzultzen? Plana prestakuntza labur batekin hasten da: serie gutxi, hutsegitetik urrun eta saioen artean berreskuratzeko denborarekin, plan osora forma onean iristeko. Zenbat irauten duen alda dezakezu.</string>
     <string name="onb_break_short">%1$d hilabete baino gutxiagoko etenaldia</string>
     <string name="onb_break_long">%1$d hilabete edo gehiago</string>
     <plurals name="onb_prep_weeks">

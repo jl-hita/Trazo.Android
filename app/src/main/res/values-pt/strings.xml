@@ -33,6 +33,7 @@
     <string name="plan_title">Sua semana</string>
     <string name="plan_week_of">Semana %1$d de %2$d</string>
     <string name="plan_block">Bloco %1$d · %2$s · semana %3$d de %4$d</string>
+    <string name="plan_prep_note">Fase de preparação: menos séries, parando algumas repetições antes da falha. O treino normal começa quando esta fase terminar.</string>
     <string name="plan_deload">descarga</string>
     <string name="plan_not_started">Seu plano começa em %1$s. Esta é a primeira semana.</string>
     <string name="plan_finished">Você concluiu seu plano. Crie o próximo para continuar.</string>
@@ -622,7 +623,7 @@
     <string name="onb_ready_regular">Treino com regularidade</string>
     <string name="onb_ready_new">Sou novo na academia</string>
     <string name="onb_ready_returning">Estou voltando depois de uma pausa</string>
-    <string name="onb_ready_hint">Se você está começando ou voltando, o plano começa com algumas semanas de preparação: poucas séries, longe da falha e com tempo para recuperar entre as sessões. É uma decisão de design do Trazo, não orientação médica.</string>
+    <string name="onb_ready_hint">Você está começando ou voltando? O plano começa com uma preparação curta: poucas séries, longe da falha e com tempo para recuperar entre as sessões, para você chegar ao plano completo em boa forma. Você pode alterar a duração.</string>
     <string name="onb_break_short">Menos de %1$d meses parado</string>
     <string name="onb_break_long">%1$d meses ou mais</string>
     <plurals name="onb_prep_weeks">

@@ -33,6 +33,7 @@
     <string name="plan_title">이번 주</string>
     <string name="plan_week_of">%2$d주 중 %1$d주차</string>
     <string name="plan_block">블록 %1$d · %2$s · %4$d주 중 %3$d주차</string>
+    <string name="plan_prep_note">준비 기간: 세트를 줄이고 한계보다 몇 회 앞에서 멈춥니다. 이 기간이 끝나면 일반 훈련이 시작됩니다.</string>
     <string name="plan_deload">디로드</string>
     <string name="plan_not_started">플랜은 %1$s에 시작됩니다. 이번 주가 첫 주입니다.</string>
     <string name="plan_finished">플랜을 완료했습니다. 계속하려면 다음 플랜을 만드세요.</string>
@@ -616,7 +617,7 @@
     <string name="onb_ready_regular">꾸준히 운동하고 있어요</string>
     <string name="onb_ready_new">헬스장은 처음이에요</string>
     <string name="onb_ready_returning">쉬다가 돌아왔어요</string>
-    <string name="onb_ready_hint">시작하거나 복귀하는 경우, 플랜은 몇 주의 준비 기간으로 시작합니다. 세트는 적게, 한계에서 멀게, 운동 사이에 회복할 시간을 두고 진행합니다. 이는 Trazo의 설계상 결정이며 의학적 조언이 아닙니다.</string>
+    <string name="onb_ready_hint">운동을 처음 시작하거나 다시 시작하나요? 플랜은 짧은 준비 기간으로 시작합니다. 세트 수는 적게, 한계까지 가지 않고, 세션 사이에 회복할 시간을 두어 본 플랜을 좋은 컨디션으로 맞이할 수 있게 합니다. 기간은 바꿀 수 있습니다.</string>
     <string name="onb_break_short">휴식 %1$d개월 미만</string>
     <string name="onb_break_long">휴식 %1$d개월 이상</string>
     <plurals name="onb_prep_weeks">

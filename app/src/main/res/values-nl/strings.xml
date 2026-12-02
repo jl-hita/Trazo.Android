@@ -33,6 +33,7 @@
     <string name="plan_title">Jouw week</string>
     <string name="plan_week_of">Week %1$d van %2$d</string>
     <string name="plan_block">Blok %1$d · %2$s · week %3$d van %4$d</string>
+    <string name="plan_prep_note">Opstartfase: minder sets, en je stopt een paar herhalingen voor falen. De gewone training begint als deze fase voorbij is.</string>
     <string name="plan_deload">deload</string>
     <string name="plan_not_started">Je plan begint op %1$s. Dit is de eerste week.</string>
     <string name="plan_finished">Je hebt je plan afgerond. Maak het volgende om door te gaan.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Ik train regelmatig</string>
     <string name="onb_ready_new">Ik ben nieuw in de sportschool</string>
     <string name="onb_ready_returning">Ik begin weer na een pauze</string>
-    <string name="onb_ready_hint">Als je begint of terugkomt, start het plan met enkele weken voorbereiding: weinig sets, ver van falen en met tijd om tussen trainingen te herstellen. Dat is een ontwerpkeuze van Trazo, geen medisch advies.</string>
+    <string name="onb_ready_hint">Begin je net, of pak je het weer op? Het plan start met een korte opstart: weinig sets, ver van falen en met tijd om te herstellen tussen de trainingen, zodat je in goede vorm aan het volledige plan begint. Je kunt de duur aanpassen.</string>
     <string name="onb_break_short">Minder dan %1$d maanden pauze</string>
     <string name="onb_break_long">%1$d maanden of meer</string>
     <plurals name="onb_prep_weeks">

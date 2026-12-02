@@ -33,6 +33,7 @@
     <string name="plan_title">Ta semaine</string>
     <string name="plan_week_of">Semaine %1$d sur %2$d</string>
     <string name="plan_block">Bloc %1$d · %2$s · semaine %3$d sur %4$d</string>
+    <string name="plan_prep_note">Phase de remise en route : moins de séries, et tu t\'arrêtes quelques répétitions avant l\'échec. L\'entraînement normal commence à la fin de cette phase.</string>
     <string name="plan_deload">décharge</string>
     <string name="plan_not_started">Ton plan commence le %1$s. C\'est la première semaine.</string>
     <string name="plan_finished">Tu as terminé ton plan. Crée le suivant pour continuer.</string>
@@ -622,7 +623,7 @@
     <string name="onb_ready_regular">Je m\'entraîne régulièrement</string>
     <string name="onb_ready_new">Je débute en salle</string>
     <string name="onb_ready_returning">Je reprends après une pause</string>
-    <string name="onb_ready_hint">Si tu débutes ou reprends, le plan commence par quelques semaines de préparation : peu de séries, loin de l\'échec et avec le temps de récupérer entre les séances. C\'est un choix de conception de Trazo, pas un conseil médical.</string>
+    <string name="onb_ready_hint">Tu débutes ou tu reprends ? Le plan commence par une courte remise en route : peu de séries, loin de l\'échec et avec du temps pour récupérer entre les séances, pour arriver au plan complet en bonne forme. Tu peux changer sa durée.</string>
     <string name="onb_break_short">Moins de %1$d mois d\'arrêt</string>
     <string name="onb_break_long">%1$d mois ou plus</string>
     <plurals name="onb_prep_weeks">

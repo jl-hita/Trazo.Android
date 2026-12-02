@@ -33,6 +33,7 @@
     <string name="plan_title">Din vecka</string>
     <string name="plan_week_of">Vecka %1$d av %2$d</string>
     <string name="plan_block">Block %1$d · %2$s · vecka %3$d av %4$d</string>
+    <string name="plan_prep_note">Uppstartsfas: färre set, och du slutar några repetitioner före utmattning. Vanlig träning börjar när den här fasen är slut.</string>
     <string name="plan_deload">avlastning</string>
     <string name="plan_not_started">Din plan börjar %1$s. Det här är den första veckan.</string>
     <string name="plan_finished">Du har slutfört din plan. Skapa nästa för att fortsätta.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Jag tränar regelbundet</string>
     <string name="onb_ready_new">Jag är ny på gymmet</string>
     <string name="onb_ready_returning">Jag kommer tillbaka efter ett uppehåll</string>
-    <string name="onb_ready_hint">Om du börjar eller kommer tillbaka inleds planen med några veckors förberedelse: få set, långt från utmattning och med tid att återhämta dig mellan passen. Det är ett designbeslut av Trazo, inte ett medicinskt råd.</string>
+    <string name="onb_ready_hint">Är du ny, eller kommer du tillbaka? Planen börjar med en kort uppstart: få set, långt från utmattning och med tid att återhämta sig mellan passen, så att du är i god form när hela planen börjar. Du kan ändra hur länge den varar.</string>
     <string name="onb_break_short">Mindre än %1$d månaders uppehåll</string>
     <string name="onb_break_long">%1$d månader eller mer</string>
     <plurals name="onb_prep_weeks">

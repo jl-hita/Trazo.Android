@@ -33,6 +33,7 @@
     <string name="plan_title">Deine Woche</string>
     <string name="plan_week_of">Woche %1$d von %2$d</string>
     <string name="plan_block">Block %1$d · %2$s · Woche %3$d von %4$d</string>
+    <string name="plan_prep_note">Eingewöhnungsphase: weniger Sätze, und du hörst einige Wiederholungen vor dem Muskelversagen auf. Das normale Training beginnt, wenn diese Phase endet.</string>
     <string name="plan_deload">Entlastung</string>
     <string name="plan_not_started">Dein Plan beginnt am %1$s. Das ist die erste Woche.</string>
     <string name="plan_finished">Du hast deinen Plan abgeschlossen. Erstelle den nächsten, um weiterzumachen.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Ich trainiere regelmäßig</string>
     <string name="onb_ready_new">Ich bin neu im Fitnessstudio</string>
     <string name="onb_ready_returning">Ich komme nach einer Pause zurück</string>
-    <string name="onb_ready_hint">Wenn du anfängst oder zurückkehrst, beginnt der Plan mit einigen Wochen Vorbereitung: wenig Sätze, weit vom Muskelversagen entfernt und mit Zeit zur Erholung zwischen den Einheiten. Das ist eine Designentscheidung von Trazo, keine medizinische Beratung.</string>
+    <string name="onb_ready_hint">Neu im Training oder zurück nach einer Pause? Der Plan beginnt mit einer kurzen Eingewöhnung: wenige Sätze, weit vom Muskelversagen entfernt und mit Zeit zur Erholung zwischen den Einheiten, damit du in guter Verfassung im vollen Plan ankommst. Die Dauer kannst du ändern.</string>
     <string name="onb_break_short">Weniger als %1$d Monate Pause</string>
     <string name="onb_break_long">%1$d Monate oder mehr</string>
     <plurals name="onb_prep_weeks">

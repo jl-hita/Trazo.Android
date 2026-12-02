@@ -245,6 +245,8 @@ private fun WeekHeader(plan: PlanView?, week: WeekView) {
         week.mesocycle?.let {
             val phase = blockPhase(it)
             Text(stringResource(if (sequence) R.string.plan_block_cycle else R.string.plan_block, it.sequence, phase, it.weekInBlock, it.weeks), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            // What changes in these weeks; the block line above says how many are left before the plan proper.
+            if (it.phaseType == "preparation") Text(stringResource(R.string.plan_prep_note), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         }
     }
 }

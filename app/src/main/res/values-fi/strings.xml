@@ -33,6 +33,7 @@
     <string name="plan_title">Viikkosi</string>
     <string name="plan_week_of">Viikko %1$d / %2$d</string>
     <string name="plan_block">Jakso %1$d · %2$s · viikko %3$d / %4$d</string>
+    <string name="plan_prep_note">Pehmeän startin vaihe: vähemmän sarjoja, ja lopetat muutaman toiston ennen pettämistä. Tavallinen harjoittelu alkaa, kun tämä vaihe päättyy.</string>
     <string name="plan_deload">kevennys</string>
     <string name="plan_not_started">Ohjelmasi alkaa %1$s. Tämä on ensimmäinen viikko.</string>
     <string name="plan_finished">Olet suorittanut ohjelmasi. Luo seuraava jatkaaksesi.</string>
@@ -619,7 +620,7 @@
     <string name="onb_ready_regular">Treenaan säännöllisesti</string>
     <string name="onb_ready_new">Olen uusi kuntosalilla</string>
     <string name="onb_ready_returning">Palaan tauon jälkeen</string>
-    <string name="onb_ready_hint">Jos aloitat tai palaat, ohjelma alkaa muutaman viikon valmistelulla: vähän settejä, kaukana uupumuksesta ja aikaa palautua treenien välillä. Se on Trazon suunnittelupäätös, ei lääketieteellinen neuvo.</string>
+    <string name="onb_ready_hint">Aloitatko vai palaatko? Suunnitelma alkaa lyhyellä pehmeällä startilla: vähän sarjoja, kaukana pettämisestä ja aikaa palautua treenien välillä, jotta pääset täyteen suunnitelmaan hyvässä kunnossa. Voit muuttaa sen kestoa.</string>
     <string name="onb_break_short">Alle %1$d kuukauden tauko</string>
     <string name="onb_break_long">%1$d kuukautta tai enemmän</string>
     <plurals name="onb_prep_weeks">

@@ -33,6 +33,7 @@
     <string name="plan_title">今週</string>
     <string name="plan_week_of">第%1$d週／全%2$d週</string>
     <string name="plan_block">ブロック%1$d · %2$s · 第%3$d週／全%4$d週</string>
+    <string name="plan_prep_note">準備期間：セット数を減らし、限界の数回手前で止めます。通常のトレーニングはこの期間が終わると始まります。</string>
     <string name="plan_deload">ディロード</string>
     <string name="plan_not_started">プランは%1$sに始まります。今週は最初の週です。</string>
     <string name="plan_finished">プランを完了しました。続けるには次のプランを作成してください。</string>
@@ -616,7 +617,7 @@
     <string name="onb_ready_regular">定期的にトレーニングしている</string>
     <string name="onb_ready_new">ジムは初めて</string>
     <string name="onb_ready_returning">ブランクからの復帰</string>
-    <string name="onb_ready_hint">始めたばかり、または復帰の場合、プランは数週間の準備期間から始まります。セット数は少なめで、限界から遠く、トレーニングの間に回復する時間があります。これはTrazoの設計上の判断であり、医学的助言ではありません。</string>
+    <string name="onb_ready_hint">トレーニングを始めたばかり、または再開ですか？プランは短い準備期間から始まります。セット数は少なめで限界まで追い込まず、セッション間に回復する時間をとり、良いコンディションで本編に入れるようにします。期間は変更できます。</string>
     <string name="onb_break_short">ブランク%1$dか月未満</string>
     <string name="onb_break_long">ブランク%1$dか月以上</string>
     <plurals name="onb_prep_weeks">
