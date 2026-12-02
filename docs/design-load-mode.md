@@ -1,6 +1,9 @@
 # Diseño: modo de carga por ejercicio (`loadMode`) y peso corporal del usuario
 
-Estado: propuesta para revisar. Afecta al backend (`Trazo`) y a la app. Origen: auditoría UI/UX del 2026-12-01.
+Estado (2026-12-02): primera entrega fusionada. Hecho: `loadMode` en seed, catálogo, plan y admin, motor por modo (incluido `Assisted`) y
+campo de peso por modo en la app (Trazo#306, Trazo.Android#149). Pendiente: subida del rango de repeticiones hasta ~30, cadena de
+variantes (`progressesTo`), isométricos (`measure`), peso corporal del usuario y renombrar la elevación de talones.
+Afecta al backend (`Trazo`) y a la app. Origen: auditoría UI/UX del 2026-12-01.
 
 ## 1. Problema (verificado leyendo el código, no probado de extremo a extremo)
 
