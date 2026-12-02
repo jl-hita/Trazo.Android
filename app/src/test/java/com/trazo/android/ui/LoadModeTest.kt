@@ -1,0 +1,36 @@
+package com.trazo.android.ui
+
+import com.trazo.android.data.model.LoadMode
+import com.trazo.android.testing.sampleSession
+import com.trazo.android.ui.workout.WorkoutViewModel
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/** What the weight of a set means: which exercises ask for it, and that a bodyweight one never starts with, or sends, one. */
+class LoadModeTest {
+    private val exercise = sampleSession().exercises.first().copy(targetLoadKg = 20.0)
+
+    @Test fun `a server that says nothing, or something new, reads as an external load`() {
+        assertEquals(LoadMode.External, LoadMode.of(null))
+        assertEquals(LoadMode.External, LoadMode.of("Something"))
+        assertEquals(LoadMode.External, exercise.copy(loadMode = null).mode)
+        assertEquals(LoadMode.BodyweightLoadable, LoadMode.of("BodyweightLoadable"))
+        assertEquals(LoadMode.Assisted, exercise.copy(loadMode = "Assisted").mode)
+    }
+
+    @Test fun `only a bodyweight exercise has no weight field`() {
+        assertFalse(LoadMode.Bodyweight.asksForWeight)
+        listOf(LoadMode.External, LoadMode.BodyweightLoadable, LoadMode.Assisted).forEach { assertTrue(it.name, it.asksForWeight) }
+    }
+
+    @Test fun `a bodyweight exercise starts with no weight in its sets`() {
+        val bodyweight = exercise.copy(loadMode = "Bodyweight")
+
+        assertNull(WorkoutViewModel.proposedLoad(bodyweight))
+        assertTrue(WorkoutViewModel.freshEntry(bodyweight).sets.all { it.weight.isEmpty() })
+        assertEquals(20.0, WorkoutViewModel.proposedLoad(exercise)!!, 0.0)
+    }
+}

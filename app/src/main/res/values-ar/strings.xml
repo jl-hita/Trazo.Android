@@ -133,6 +133,13 @@
     <string name="session_warmup">مجموعات الإحماء: %1$d</string>
     <string name="session_first_load">لا يوجد وزن مستهدف بعد: تختاره بنفسك في المجموعة الأولى.</string>
     <string name="workout_first_load">أول مرة لهذا التمرين: اختر وزنًا يتيح لك %1$d–%2$d تكرارًا مع إبقاء تكرارين تقريبًا في الاحتياط.</string>
+    <string name="workout_weight_added">الوزن الإضافي (كغ)</string>
+    <string name="workout_weight_assist">المساعدة (كغ)</string>
+    <string name="exercise_mode_bodyweight">وزن الجسم</string>
+    <string name="exercise_mode_loadable">وزن الجسم + وزن إضافي اختياري</string>
+    <string name="exercise_mode_assisted">بمساعدة الجهاز</string>
+    <string name="workout_first_bodyweight">أول مرة لهذا التمرين: أنجز %1$d–%2$d تكرارًا في كل مجموعة مع إبقاء تكرارين تقريبًا في الاحتياط.</string>
+    <string name="workout_first_assisted">أول مرة لهذا التمرين: اختر المساعدة التي تتيح لك %1$d–%2$d تكرارًا مع إبقاء تكرارين تقريبًا في الاحتياط.</string>
     <string name="session_swapped">تم الاستبدال</string>
     <string name="session_view_exercise">عرض التمرين</string>
     <string name="workout_title">التمرين</string>

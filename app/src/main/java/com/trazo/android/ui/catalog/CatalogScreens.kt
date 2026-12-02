@@ -137,6 +137,7 @@ private fun ExerciseDetailBody(state: ExerciseDetailState, onRetry: () -> Unit, 
             Text(d.requiredEquipment.takeIf { it.isNotEmpty() }?.joinToString(", ") { Labels.equipment(it) } ?: stringResource(R.string.exercise_no_equipment))
             SectionTitle(stringResource(R.string.exercise_level))
             Text(Labels.difficulty(d.difficulty) + " · " + Labels.pattern(d.movementPattern))
+            com.trazo.android.ui.plan.LoadModeTag(com.trazo.android.data.model.LoadMode.of(d.loadMode))
             val instructions = d.localizedInstructions ?: d.instructionsEs
             if (instructions.isNotEmpty()) {
                 SectionTitle(stringResource(R.string.exercise_instructions))

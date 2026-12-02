@@ -33,8 +33,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.data.model.AlternativeView
 import com.trazo.android.data.model.LastPerformanceView
+import com.trazo.android.data.model.LoadMode
 import com.trazo.android.rest.ExactAlarmOffer
 import com.trazo.android.ui.plan.formatDate
+import com.trazo.android.ui.plan.LoadModeTag
 import com.trazo.android.ui.plan.supersetHint
 import com.trazo.android.ui.plan.warmupText
 import com.trazo.android.ui.catalog.ExerciseInfoDialog
@@ -99,6 +101,7 @@ fun WorkoutScreen(
                         )
                         Column {
                             Text(entry.exercise.name, style = MaterialTheme.typography.titleMedium)
+                            LoadModeTag(entry.exercise.mode)
                             if (entry.exercise.isExtra) Text(stringResource(R.string.workout_extra_tag), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
                             entry.exercise.supersetGroup?.let { group ->
                                 val next = state.entries.getOrNull(state.entries.indexOf(entry) + 1)?.exercise?.supersetGroup
@@ -117,10 +120,17 @@ fun WorkoutScreen(
                             (ex.targetLoadKg?.let { " · " + stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)) } ?: ""),
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
-                    ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null) }
-                    // First time with the exercise and no target: say how to choose the weight, since the fields start empty.
+                    ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode) }
+                    // First time with the exercise and no target: say what to do, since the fields start empty.
                     if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(
-                        stringResource(R.string.workout_first_load, ex.minRepetitions, ex.maxRepetitions),
+                        stringResource(
+                            when (ex.mode) {
+                                LoadMode.External -> R.string.workout_first_load
+                                LoadMode.Assisted -> R.string.workout_first_assisted
+                                else -> R.string.workout_first_bodyweight
+                            },
+                            ex.minRepetitions, ex.maxRepetitions
+                        ),
                         color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
                     )
                     warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
@@ -139,10 +149,10 @@ fun WorkoutScreen(
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                         techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
                     }
-                    SetHeader(onRirHelp = { rirHelp = true })
+                    SetHeader(ex.mode, onRirHelp = { rirHelp = true })
                     entry.sets.forEachIndexed { index, set ->
                         SetRow(
-                            stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
+                            ex.mode, stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
                             stringResource(R.string.workout_set_done, index + 1), set,
                             onChange = { t -> viewModel.updateSet(ex.exerciseId, index, t) },
                             onToggle = { viewModel.toggleDone(ex.exerciseId, index) }
@@ -153,7 +163,7 @@ fun WorkoutScreen(
                             set.segments.forEachIndexed { k, segment ->
                                 val label = stringResource(R.string.workout_segment, k + 1)
                                 SetRow(
-                                    label, label, stringResource(R.string.workout_segment_done, label), segment,
+                                    ex.mode, label, label, stringResource(R.string.workout_segment_done, label), segment,
                                     onChange = { t -> viewModel.updateSegment(ex.exerciseId, index, k, t) },
                                     onToggle = { viewModel.toggleSegment(ex.exerciseId, index, k) }
                                 )
@@ -212,9 +222,13 @@ fun WorkoutScreen(
 
 /** What the user did last time and, when the engine gave no target, the load proposed for today. */
 @Composable
-private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean) {
+private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode: LoadMode = LoadMode.External) {
     val sets = last.sets.filter { it.repetitions != null }.joinToString(" · ") { set ->
-        (set.weightKg?.let { WorkoutViewModel.formatKg(it) + " kg" } ?: "–") + " × " + set.repetitions
+        when {
+            // No weight to say: only the repetitions. An added load of zero is "just my body".
+            !mode.asksForWeight || (mode == LoadMode.BodyweightLoadable && (set.weightKg ?: 0.0) <= 0.0) -> set.repetitions.toString()
+            else -> (set.weightKg?.let { WorkoutViewModel.formatKg(it) + " kg" } ?: "–") + " × " + set.repetitions
+        }
     }
     if (sets.isNotEmpty()) Text(
         stringResource(R.string.workout_last_time, formatDate(last.date), sets),
@@ -236,10 +250,10 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean) {
  * The repetitions heading is given more room than its field, and every heading shrinks before it would be cut.
  */
 @Composable
-private fun SetHeader(onRirHelp: () -> Unit) {
+private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         Spacer(Modifier.width(SetTitleWidth))
-        ColumnName(stringResource(R.string.workout_weight), Modifier.weight(0.95f))
+        if (mode.asksForWeight) ColumnName(weightName(mode), Modifier.weight(0.95f))
         ColumnName(stringResource(R.string.workout_reps), Modifier.weight(1.2f))
         val help = stringResource(R.string.rir_help_title)
         Row(
@@ -252,6 +266,16 @@ private fun SetHeader(onRirHelp: () -> Unit) {
         Spacer(Modifier.width(MinTouch))
     }
 }
+
+/** The name of the weight column: the load, the weight added to the body, or the help of the machine. */
+@Composable
+private fun weightName(mode: LoadMode): String = stringResource(
+    when (mode) {
+        LoadMode.BodyweightLoadable -> R.string.workout_weight_added
+        LoadMode.Assisted -> R.string.workout_weight_assist
+        else -> R.string.workout_weight
+    }
+)
 
 @Composable
 private fun ColumnName(text: String, modifier: Modifier) {
@@ -292,15 +316,16 @@ private fun RirRow(value: String, meaning: String, style: TextStyle) {
 }
 
 @Composable
-private fun SetRow(title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
+private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(title, Modifier.width(SetTitleWidth), style = MaterialTheme.typography.bodySmall)
         // The column names are above the first set; each field still says its own to a screen reader.
-        val weight = "$title, ${stringResource(R.string.workout_weight)}"
+        val weight = "$title, ${weightName(mode)}"
         val reps = "$title, ${stringResource(R.string.workout_reps)}"
         val rir = "$title, ${stringResource(R.string.workout_rir)}"
         // A value out of range is not sent: it is shown as wrong instead of being dropped without a word.
-        TrazoField(set.weight, { v -> onChange { it.copy(weight = v) } }, Modifier.weight(1.2f).semantics { contentDescription = weight },
+        // An exercise with no weight to say has no field for it.
+        if (mode.asksForWeight) TrazoField(set.weight, { v -> onChange { it.copy(weight = v) } }, Modifier.weight(1.2f).semantics { contentDescription = weight },
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
             isError = set.weight.isNotBlank() && WorkoutViewModel.parseWeight(set.weight) == null)
         TrazoField(set.reps, { v -> onChange { it.copy(reps = v.filter(Char::isDigit).take(3)) } }, Modifier.weight(0.9f).semantics { contentDescription = reps },

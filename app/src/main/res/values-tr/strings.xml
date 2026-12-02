@@ -126,6 +126,13 @@
     <string name="session_warmup">Isınma setleri: %1$d</string>
     <string name="session_first_load">Henüz hedef ağırlık yok: ilk sette kendin seçersin.</string>
     <string name="workout_first_load">Bu hareketle ilk kez: %1$d–%2$d tekrar yapabileceğin, yedekte iki tekrar bırakacağın bir ağırlık seç.</string>
+    <string name="workout_weight_added">Ek ağırlık (kg)</string>
+    <string name="workout_weight_assist">Yardım (kg)</string>
+    <string name="exercise_mode_bodyweight">Vücut ağırlığı</string>
+    <string name="exercise_mode_loadable">Vücut ağırlığı + isteğe bağlı ağırlık</string>
+    <string name="exercise_mode_assisted">Makine yardımıyla</string>
+    <string name="workout_first_bodyweight">Bu hareketle ilk kez: sette %1$d–%2$d tekrar yap, yedekte iki tekrar bırak.</string>
+    <string name="workout_first_assisted">Bu hareketle ilk kez: %1$d–%2$d tekrar yapabileceğin, yedekte iki tekrar bırakacağın bir yardım miktarı seç.</string>
     <string name="session_swapped">Değiştirildi</string>
     <string name="session_view_exercise">Egzersizi gör</string>
     <string name="workout_title">Antrenman</string>

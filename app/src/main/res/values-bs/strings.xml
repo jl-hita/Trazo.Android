@@ -133,6 +133,13 @@
     <string name="session_warmup">Serije zagrijavanja: %1$d</string>
     <string name="session_first_load">Još nema ciljne težine: sam je biraš u prvoj seriji.</string>
     <string name="workout_first_load">Prvi put s ovom vježbom: odaberi težinu uz koju radiš %1$d–%2$d ponavljanja, a da ti ostanu dva u rezervi.</string>
+    <string name="workout_weight_added">Dodatna težina (kg)</string>
+    <string name="workout_weight_assist">Pomoć (kg)</string>
+    <string name="exercise_mode_bodyweight">Tjelesna težina</string>
+    <string name="exercise_mode_loadable">Tjelesna težina + opcionalni teret</string>
+    <string name="exercise_mode_assisted">Uz pomoć sprave</string>
+    <string name="workout_first_bodyweight">Prvi put s ovom vježbom: radi %1$d–%2$d ponavljanja po seriji, a da ti ostanu dva u rezervi.</string>
+    <string name="workout_first_assisted">Prvi put s ovom vježbom: odaberi pomoć uz koju radiš %1$d–%2$d ponavljanja, a da ti ostanu dva u rezervi.</string>
     <string name="session_swapped">Zamijenjeno</string>
     <string name="session_view_exercise">Prikaži vježbu</string>
     <string name="workout_title">Trening</string>

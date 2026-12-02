@@ -133,6 +133,13 @@
     <string name="session_warmup">Серии за загревање: %1$d</string>
     <string name="session_first_load">Сè уште нема целна тежина: ја избираш сам во првата серија.</string>
     <string name="workout_first_load">Прв пат со оваа вежба: избери тежина со која правиш %1$d–%2$d повторувања, а ти остануваат две во резерва.</string>
+    <string name="workout_weight_added">Додатна тежина (кг)</string>
+    <string name="workout_weight_assist">Помош (кг)</string>
+    <string name="exercise_mode_bodyweight">Телесна тежина</string>
+    <string name="exercise_mode_loadable">Телесна тежина + опционална тежина</string>
+    <string name="exercise_mode_assisted">Со помош на машина</string>
+    <string name="workout_first_bodyweight">Прв пат со оваа вежба: направи %1$d–%2$d повторувања по серија, а да ти останат две во резерва.</string>
+    <string name="workout_first_assisted">Прв пат со оваа вежба: избери помош со која правиш %1$d–%2$d повторувања, а ти остануваат две во резерва.</string>
     <string name="session_swapped">Заменето</string>
     <string name="session_view_exercise">Прикажи ја вежбата</string>
     <string name="workout_title">Тренинг</string>

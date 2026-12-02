@@ -126,6 +126,13 @@
     <string name="session_warmup">热身组：%1$d</string>
     <string name="session_first_load">暂无目标重量：在第一组由你自己选择。</string>
     <string name="workout_first_load">第一次做这个动作：选一个能完成%1$d–%2$d次、并留有约两次余力的重量。</string>
+    <string name="workout_weight_added">附加重量 (kg)</string>
+    <string name="workout_weight_assist">辅助 (kg)</string>
+    <string name="exercise_mode_bodyweight">自重</string>
+    <string name="exercise_mode_loadable">自重 + 可选负重</string>
+    <string name="exercise_mode_assisted">器械辅助</string>
+    <string name="workout_first_bodyweight">第一次做这个动作：每组做%1$d–%2$d次，并留有约两次余力。</string>
+    <string name="workout_first_assisted">第一次做这个动作：选一个能完成%1$d–%2$d次、并留有约两次余力的辅助重量。</string>
     <string name="session_swapped">已替换</string>
     <string name="session_view_exercise">查看动作</string>
     <string name="workout_title">训练</string>

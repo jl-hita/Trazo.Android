@@ -52,6 +52,27 @@ data class TrainingDaysPreview(
     val replacedSessions: Int, val adjustedSessions: Int, val lostAdjustments: List<String>
 )
 
+/**
+ * What the weight of a set means for an exercise (the API's loadMode). A server that does not send it, or sends a mode this app does
+ * not know, reads as [External]: the app keeps asking for a weight, as it always did.
+ */
+enum class LoadMode {
+    /** The load that is moved: the weight is required. */
+    External,
+    /** No load: the body is moved. The app does not ask for a weight. */
+    Bodyweight,
+    /** The body plus an optional added load; empty means "just my body". */
+    BodyweightLoadable,
+    /** The weight is the help of a machine: less help is progress. */
+    Assisted;
+
+    val asksForWeight: Boolean get() = this != Bodyweight
+
+    companion object {
+        fun of(value: String?): LoadMode = entries.firstOrNull { it.name == value } ?: External
+    }
+}
+
 data class ExerciseView(
     val exerciseId: String, val name: String, val order: Int, val sets: Int, val minRepetitions: Int, val maxRepetitions: Int,
     val targetRir: Double?, val restSeconds: Int, val progressionRule: String, val targetLoadKg: Double?, val loadBasis: String?,
@@ -64,8 +85,12 @@ data class ExerciseView(
     /** True when the user added it to this session on top of the program (it is not repeated in other sessions). */
     val isExtra: Boolean = false,
     /** Null for straight sets. */
-    val technique: TechniqueView? = null
-)
+    val technique: TechniqueView? = null,
+    /** What the weight of a set means (see [LoadMode]); null from an older server. */
+    val loadMode: String? = null
+) {
+    val mode: LoadMode get() = LoadMode.of(loadMode)
+}
 
 data class LastSetView(val setNumber: Int, val weightKg: Double?, val repetitions: Int?, val rir: Double?)
 
@@ -324,7 +349,9 @@ data class ExerciseDetail(
     val localizedName: String? = null, val localizedNameLanguage: String? = null, val localizedDescription: String? = null,
     val localizedInstructions: List<String>? = null, val localizedTips: List<String>? = null,
     /** The techniques a manual plan may use on it; null from an older server. */
-    val allowedTechniques: List<String>? = null
+    val allowedTechniques: List<String>? = null,
+    /** What the weight of a set means (see [LoadMode]); null from an older server. */
+    val loadMode: String? = null
 )
 
 /** Text resolved by GET /api/v1/exercises/{id}/localized for the request language. */
