@@ -174,16 +174,16 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                     Switch(checked = state.includeDeload, onCheckedChange = viewModel::setIncludeDeload)
                 }
                 if (state.includeDeload) {
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        listOf(null, 4, 5, 6).forEach { every ->
-                            FilterChip(
-                                selected = state.deloadEvery == every, onClick = { viewModel.setDeloadEvery(every) },
-                                label = { Text(if (every == null) stringResource(R.string.onb_deload_auto) else stringResource(R.string.onb_deload_every, every)) },
-                                modifier = Modifier.heightIn(min = MinTouch),
-                                colors = FilterChipDefaults.filterChipColors(selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = androidx.compose.ui.graphics.Color.White)
-                            )
-                        }
-                    }
+                    val context = androidx.compose.ui.platform.LocalContext.current
+                    DropdownSelect(
+                        listOf("automatic", "3", "4", "5", "6", "7", "8"),
+                        state.deloadEvery?.toString() ?: "automatic",
+                        { value ->
+                            if (value == "automatic") context.getString(R.string.onb_deload_auto)
+                            else context.getString(R.string.onb_deload_every, value.toInt())
+                        },
+                        { value -> viewModel.setDeloadEvery(value.toIntOrNull()) }
+                    )
                 }
 
                 Text(stringResource(R.string.onb_minutes,state.sessionMinutes), modifier = Modifier.padding(top = 12.dp))
