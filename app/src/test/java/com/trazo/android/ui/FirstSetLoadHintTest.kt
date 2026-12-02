@@ -1,0 +1,44 @@
+package com.trazo.android.ui
+
+import com.trazo.android.data.model.ExerciseView
+import com.trazo.android.ui.workout.ExerciseEntry
+import com.trazo.android.ui.workout.FirstSetLoadHint
+import com.trazo.android.ui.workout.LoadHint
+import com.trazo.android.ui.workout.SetEntry
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class FirstSetLoadHintTest {
+    private val squat = ExerciseView(
+        "squat", "Squat", 1, 3, 3, 6, 2.0, 240, "DoubleProgression", 100.0, null, null, null, emptyList(), emptyList(), null
+    )
+
+    private fun entry(weight: String, reps: String, rir: String, done: Boolean = true) =
+        ExerciseEntry(squat, listOf(SetEntry(weight, reps, rir, done), SetEntry(weight), SetEntry(weight)))
+
+    @Test
+    fun aHardFirstSetProposesLessLoad() {
+        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(entry("100", "4", "0"), false))
+        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(entry("100", "2", ""), false))
+    }
+
+    @Test
+    fun aVeryEasyFirstSetProposesMore_unlessSomethingHurts() {
+        assertEquals(LoadHint(105.0, true), FirstSetLoadHint.of(entry("100", "6", "4"), false))
+        assertNull(FirstSetLoadHint.of(entry("100", "6", "4"), true))
+    }
+
+    @Test
+    fun nothingIsProposedWhenAsPlanned_notDone_orTheStepIsTooBig() {
+        assertNull(FirstSetLoadHint.of(entry("100", "5", "2"), false))
+        assertNull(FirstSetLoadHint.of(entry("100", "2", "0", done = false), false))
+        assertNull(FirstSetLoadHint.of(entry("6", "2", "0"), false))
+    }
+
+    @Test
+    fun onlyTheFirstSetIsRead() {
+        val second = entry("100", "2", "0").let { it.copy(sets = listOf(it.sets[0], it.sets[0], it.sets[2])) }
+        assertNull(FirstSetLoadHint.of(second, false))
+    }
+}

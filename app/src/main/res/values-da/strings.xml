@@ -134,6 +134,9 @@
     <string name="session_warmup">Opvarmningssæt: %1$d</string>
     <string name="session_first_load">Ingen målvægt endnu: du vælger den selv i første sæt.</string>
     <string name="workout_first_load">Første gang med denne øvelse: vælg en vægt, du kan løfte %1$d–%2$d gange med et par gentagelser i reserve.</string>
+    <string name="workout_next_lighter">Første sæt var hårdere end planlagt: prøv %1$s kg i resten.</string>
+    <string name="workout_next_heavier">Første sæt var meget lettere end planlagt: prøv %1$s kg i resten.</string>
+    <string name="workout_use_load">Brug %1$s kg</string>
     <string name="workout_weight_added">Ekstra vægt (kg)</string>
     <string name="workout_weight_assist">Hjælp (kg)</string>
     <string name="exercise_mode_bodyweight">Kropsvægt</string>

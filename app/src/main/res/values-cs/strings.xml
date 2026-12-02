@@ -134,6 +134,9 @@
     <string name="session_warmup">Zahřívací série: %1$d</string>
     <string name="session_first_load">Zatím bez cílové váhy: zvolíš si ji v první sérii.</string>
     <string name="workout_first_load">Poprvé s tímto cvikem: zvol váhu, se kterou zvládneš %1$d–%2$d opakování a ještě ti zbudou dvě v rezervě.</string>
+    <string name="workout_next_lighter">První série byla těžší, než se plánovalo: u dalších zkus %1$s kg.</string>
+    <string name="workout_next_heavier">První série byla mnohem lehčí, než se plánovalo: u dalších zkus %1$s kg.</string>
+    <string name="workout_use_load">Použít %1$s kg</string>
     <string name="workout_weight_added">Přídavná zátěž (kg)</string>
     <string name="workout_weight_assist">Pomoc (kg)</string>
     <string name="exercise_mode_bodyweight">Vlastní váha</string>
