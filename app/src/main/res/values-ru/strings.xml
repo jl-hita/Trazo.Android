@@ -133,6 +133,13 @@
     <string name="session_warmup">Разминочные подходы: %1$d</string>
     <string name="session_first_load">Целевого веса пока нет: ты выбираешь его сам в первом подходе.</string>
     <string name="workout_first_load">Первый раз с этим упражнением: выбери вес, с которым сделаешь %1$d–%2$d повторений, оставив два в запасе.</string>
+    <string name="workout_weight_added">Доп. вес (кг)</string>
+    <string name="workout_weight_assist">Помощь (кг)</string>
+    <string name="exercise_mode_bodyweight">Собственный вес</string>
+    <string name="exercise_mode_loadable">Собственный вес + доп. отягощение</string>
+    <string name="exercise_mode_assisted">С помощью тренажёра</string>
+    <string name="workout_first_bodyweight">Первый раз с этим упражнением: делай %1$d–%2$d повторений в подходе, оставляя два в запасе.</string>
+    <string name="workout_first_assisted">Первый раз с этим упражнением: выбери помощь, с которой сделаешь %1$d–%2$d повторений, оставив два в запасе.</string>
     <string name="session_swapped">Заменено</string>
     <string name="session_view_exercise">Открыть упражнение</string>
     <string name="workout_title">Тренировка</string>

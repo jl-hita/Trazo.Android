@@ -126,6 +126,13 @@
     <string name="session_warmup">Uppvärmningsset: %1$d</string>
     <string name="session_first_load">Ingen målvikt ännu: du väljer den själv i första setet.</string>
     <string name="workout_first_load">Första gången med den här övningen: välj en vikt du klarar %1$d–%2$d repetitioner med och har ett par kvar i reserv.</string>
+    <string name="workout_weight_added">Extra vikt (kg)</string>
+    <string name="workout_weight_assist">Hjälp (kg)</string>
+    <string name="exercise_mode_bodyweight">Kroppsvikt</string>
+    <string name="exercise_mode_loadable">Kroppsvikt + valfri vikt</string>
+    <string name="exercise_mode_assisted">Med maskinhjälp</string>
+    <string name="workout_first_bodyweight">Första gången med den här övningen: gör %1$d–%2$d repetitioner per set med ett par kvar i reserv.</string>
+    <string name="workout_first_assisted">Första gången med den här övningen: välj den hjälp du klarar %1$d–%2$d repetitioner med och har ett par kvar i reserv.</string>
     <string name="session_swapped">Utbytt</string>
     <string name="session_view_exercise">Visa övningen</string>
     <string name="workout_title">Träningspass</string>

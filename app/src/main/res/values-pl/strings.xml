@@ -126,6 +126,13 @@
     <string name="session_warmup">Serie rozgrzewkowe: %1$d</string>
     <string name="session_first_load">Brak jeszcze docelowego ciężaru: wybierasz go sam w pierwszej serii.</string>
     <string name="workout_first_load">Pierwszy raz z tym ćwiczeniem: wybierz ciężar, z którym zrobisz %1$d–%2$d powtórzeń, zostawiając dwa w zapasie.</string>
+    <string name="workout_weight_added">Dodatkowy ciężar (kg)</string>
+    <string name="workout_weight_assist">Pomoc (kg)</string>
+    <string name="exercise_mode_bodyweight">Masa ciała</string>
+    <string name="exercise_mode_loadable">Masa ciała + opcjonalny ciężar</string>
+    <string name="exercise_mode_assisted">Z pomocą maszyny</string>
+    <string name="workout_first_bodyweight">Pierwszy raz z tym ćwiczeniem: zrób %1$d–%2$d powtórzeń w serii, zostawiając dwa w zapasie.</string>
+    <string name="workout_first_assisted">Pierwszy raz z tym ćwiczeniem: wybierz pomoc, z którą zrobisz %1$d–%2$d powtórzeń, zostawiając dwa w zapasie.</string>
     <string name="session_swapped">Zamieniono</string>
     <string name="session_view_exercise">Zobacz ćwiczenie</string>
     <string name="workout_title">Trening</string>

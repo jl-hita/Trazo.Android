@@ -133,6 +133,13 @@
     <string name="session_warmup">Warm-up sets: %1$d</string>
     <string name="session_first_load">No weight target yet: you choose it on your first set.</string>
     <string name="workout_first_load">First time with this exercise: choose a weight that lets you do %1$d–%2$d repetitions with a couple left in reserve.</string>
+    <string name="workout_weight_added">Added weight (kg)</string>
+    <string name="workout_weight_assist">Assistance (kg)</string>
+    <string name="exercise_mode_bodyweight">Bodyweight</string>
+    <string name="exercise_mode_loadable">Bodyweight + optional weight</string>
+    <string name="exercise_mode_assisted">Machine assisted</string>
+    <string name="workout_first_bodyweight">First time with this exercise: do %1$d–%2$d repetitions per set, leaving a couple in reserve.</string>
+    <string name="workout_first_assisted">First time with this exercise: choose the assistance that lets you do %1$d–%2$d repetitions with a couple left in reserve.</string>
     <string name="session_swapped">Swapped</string>
     <string name="session_view_exercise">View exercise</string>
     <string name="workout_title">Workout</string>

@@ -428,7 +428,8 @@ class WorkoutViewModel(
          * heaviest load, or one increment more when every set reached the top of the range), else the last load used.
          */
         fun proposedLoad(ex: ExerciseView): Double? =
-            ex.targetLoadKg ?: ex.lastPerformance?.let { last ->
+            if (!ex.mode.asksForWeight) null
+            else ex.targetLoadKg ?: ex.lastPerformance?.let { last ->
                 last.suggestedLoadKg ?: last.sets.mapNotNull { it.weightKg }.maxOrNull()
             }
 
@@ -542,12 +543,14 @@ class WorkoutViewModel(
             val sets = entries.flatMap { e ->
                 e.sets.flatMapIndexed { i, set ->
                     val reps = parseReps(set.reps)
-                    val weight = parseWeight(set.weight)
+                    // An exercise with no weight to say never sends one, whatever the field held.
+                    val sendsWeight = e.exercise.mode.asksForWeight
+                    val weight = if (sendsWeight) parseWeight(set.weight) else null
                     val rir = parseRir(set.rir)
                     if (set.done && reps != null) {
                         // Only the segments that were done are sent, numbered without gaps; one not done is not a skipped set.
                         val segments = set.segments.filter { it.done && parseReps(it.reps) != null }.mapIndexed { k, s ->
-                            LogSetRequest(e.exercise.exerciseId, i + 1, parseWeight(s.weight), parseReps(s.reps), parseRir(s.rir), true, segment = k + 1)
+                            LogSetRequest(e.exercise.exerciseId, i + 1, if (sendsWeight) parseWeight(s.weight) else null, parseReps(s.reps), parseRir(s.rir), true, segment = k + 1)
                         }
                         listOf(LogSetRequest(e.exercise.exerciseId, i + 1, weight, reps, rir, true)) + segments
                     }

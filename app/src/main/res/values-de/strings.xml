@@ -126,6 +126,13 @@
     <string name="session_warmup">Aufwärmsätze: %1$d</string>
     <string name="session_first_load">Noch kein Zielgewicht: Du wählst es im ersten Satz selbst.</string>
     <string name="workout_first_load">Erstes Mal bei dieser Übung: Wähle ein Gewicht, mit dem du %1$d–%2$d Wiederholungen schaffst und noch zwei in Reserve hast.</string>
+    <string name="workout_weight_added">Zusatzgewicht (kg)</string>
+    <string name="workout_weight_assist">Unterstützung (kg)</string>
+    <string name="exercise_mode_bodyweight">Körpergewicht</string>
+    <string name="exercise_mode_loadable">Körpergewicht + optionales Zusatzgewicht</string>
+    <string name="exercise_mode_assisted">Mit Maschinenunterstützung</string>
+    <string name="workout_first_bodyweight">Erstes Mal bei dieser Übung: Mach %1$d–%2$d Wiederholungen pro Satz und lass noch zwei in Reserve.</string>
+    <string name="workout_first_assisted">Erstes Mal bei dieser Übung: Wähle die Unterstützung, mit der du %1$d–%2$d Wiederholungen schaffst und noch zwei in Reserve hast.</string>
     <string name="session_swapped">Getauscht</string>
     <string name="session_view_exercise">Übung ansehen</string>
     <string name="workout_title">Training</string>

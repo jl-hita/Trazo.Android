@@ -12,6 +12,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.data.model.ExerciseView
+import com.trazo.android.data.model.LoadMode
 import com.trazo.android.data.model.LoggedSetView
 import com.trazo.android.data.model.SessionView
 import com.trazo.android.data.model.SupersetView
@@ -119,6 +120,18 @@ fun supersetHint(group: String, nextGroup: String?, supersets: List<SupersetView
     group
 )
 
+/** Says what the weight means when it is not the load that is moved: "Peso corporal", "Peso corporal + lastre opcional", "Con ayuda de máquina". */
+@Composable
+fun LoadModeTag(mode: LoadMode) {
+    val text = when (mode) {
+        LoadMode.External -> return
+        LoadMode.Bodyweight -> R.string.exercise_mode_bodyweight
+        LoadMode.BodyweightLoadable -> R.string.exercise_mode_loadable
+        LoadMode.Assisted -> R.string.exercise_mode_assisted
+    }
+    Text(stringResource(text), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
+}
+
 /** "Series de calentamiento: 2 — nota", or null when the exercise has none. Shared by the session and the workout. */
 @Composable
 fun warmupText(ex: ExerciseView): String? = ex.warmupSets?.takeIf { it > 0 }?.let {
@@ -143,6 +156,7 @@ fun ExercisePrescription(
             Column {
                 Text(ex.name, style = MaterialTheme.typography.titleMedium)
                 Text(Labels.muscles(ex.primaryMuscles), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                LoadModeTag(ex.mode)
             }
         }
         val parts = buildList {
@@ -158,8 +172,8 @@ fun ExercisePrescription(
             techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
         }
         ex.targetLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Link) }
-        // Never done and no target: the weight is the person's to choose today.
-        if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+        // Never done and no target: the weight is the person's to choose today (only for a load that is moved).
+        if (ex.targetLoadKg == null && ex.lastPerformance == null && ex.mode == LoadMode.External) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
         if (ex.swappedFromExerciseId != null) Text(stringResource(R.string.session_swapped), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         if (!done.isNullOrEmpty()) {

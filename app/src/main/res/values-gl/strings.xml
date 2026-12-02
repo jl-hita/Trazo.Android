@@ -133,6 +133,13 @@
     <string name="session_warmup">Series de quecemento: %1$d</string>
     <string name="session_first_load">Aínda sen peso obxectivo: escóllelo ti na primeira serie.</string>
     <string name="workout_first_load">Primeira vez con este exercicio: escolle un peso co que fagas %1$d–%2$d repeticións deixando un par de reserva.</string>
+    <string name="workout_weight_added">Lastre (kg)</string>
+    <string name="workout_weight_assist">Axuda (kg)</string>
+    <string name="exercise_mode_bodyweight">Peso corporal</string>
+    <string name="exercise_mode_loadable">Peso corporal + lastre opcional</string>
+    <string name="exercise_mode_assisted">Con axuda de máquina</string>
+    <string name="workout_first_bodyweight">Primeira vez con este exercicio: fai %1$d–%2$d repeticións por serie deixando un par de reserva.</string>
+    <string name="workout_first_assisted">Primeira vez con este exercicio: escolle a axuda coa que fagas %1$d–%2$d repeticións deixando un par de reserva.</string>
     <string name="session_swapped">Cambiado</string>
     <string name="session_view_exercise">Ver o exercicio</string>
     <string name="workout_title">Adestramento</string>
