@@ -75,6 +75,23 @@ class PlanViewModel(
         }
     }
 
+    val pendingPlan: StateFlow<com.trazo.android.data.model.PendingManualPlan?> = plans.pendingPlan
+
+    /** Sends again a waiting plan the server had refused, then reads the plan. */
+    fun retryPendingPlan() {
+        viewModelScope.launchGuarded(R.string.feature_plan) {
+            plans.sendPendingPlan(retryRejected = true)
+            load()
+        }
+    }
+
+    fun discardPendingPlan() {
+        viewModelScope.launchGuarded(R.string.feature_plan) {
+            plans.discardPendingPlan()
+            load()
+        }
+    }
+
     /** Reads again which workouts are started and not finished: called each time the screen comes into view. */
     fun refreshUnfinished() {
         viewModelScope.launchGuarded(R.string.feature_plan) {

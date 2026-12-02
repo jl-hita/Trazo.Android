@@ -760,4 +760,10 @@
     <string name="days_change_none">Tria altres dies o una altra distribució per veure què canvia.</string>
     <string name="days_change_apply">Aplica a partir del %1$s</string>
     <string name="days_change_saving">Aplicant…</string>
+    <string name="plan_offline_no_auto">Sense connexió a internet o al servidor: no es pot generar el pla automàtic. Pots crear un pla manual; es desa en aquest mòbil i s\'envia quan torni la connexió.</string>
+    <string name="plan_waiting_desc">Aquest pla està desat en aquest mòbil. S\'enviarà quan hi hagi connexió i llavors podràs entrenar-hi.</string>
+    <string name="plan_waiting_rejected">El servidor no ha acceptat aquest pla.</string>
+    <string name="plan_waiting_discard">Descartar el pla</string>
+    <string name="plan_waiting_discard_confirm">Vols descartar aquest pla? Només existeix en aquest mòbil.</string>
+    <string name="plan_waiting_logout">S\'esborrarà el pla pendent d\'enviar.</string>
 </resources>

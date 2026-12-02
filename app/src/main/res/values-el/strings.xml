@@ -755,4 +755,10 @@
     <string name="days_change_none">Διάλεξε άλλες ημέρες ή άλλον διαχωρισμό για να δεις τι αλλάζει.</string>
     <string name="days_change_apply">Εφαρμογή από %1$s</string>
     <string name="days_change_saving">Γίνεται εφαρμογή…</string>
+    <string name="plan_offline_no_auto">Δεν υπάρχει σύνδεση στο διαδίκτυο ή στον διακομιστή: δεν μπορεί να δημιουργηθεί αυτόματο πρόγραμμα. Μπορείτε να φτιάξετε χειροκίνητο πρόγραμμα· αποθηκεύεται σε αυτό το τηλέφωνο και στέλνεται όταν επανέλθει η σύνδεση.</string>
+    <string name="plan_waiting_desc">Αυτό το πρόγραμμα είναι αποθηκευμένο σε αυτό το τηλέφωνο. Θα σταλεί όταν υπάρξει σύνδεση και τότε θα μπορείτε να προπονηθείτε με αυτό.</string>
+    <string name="plan_waiting_rejected">Ο διακομιστής δεν δέχτηκε αυτό το πρόγραμμα.</string>
+    <string name="plan_waiting_discard">Απόρριψη προγράμματος</string>
+    <string name="plan_waiting_discard_confirm">Να απορριφθεί αυτό το πρόγραμμα; Υπάρχει μόνο σε αυτό το τηλέφωνο.</string>
+    <string name="plan_waiting_logout">Το πρόγραμμα που περιμένει αποστολή θα διαγραφεί.</string>
 </resources>

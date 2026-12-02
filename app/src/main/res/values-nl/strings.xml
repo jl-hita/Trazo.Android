@@ -755,4 +755,10 @@
     <string name="days_change_none">Kies andere dagen of een andere indeling om te zien wat er verandert.</string>
     <string name="days_change_apply">Toepassen vanaf %1$s</string>
     <string name="days_change_saving">Bezig met toepassen…</string>
+    <string name="plan_offline_no_auto">Geen verbinding met internet of de server: er kan geen automatisch schema worden gemaakt. Je kunt een handmatig schema maken; het wordt op deze telefoon bewaard en verzonden zodra er weer verbinding is.</string>
+    <string name="plan_waiting_desc">Dit schema staat op deze telefoon. Het wordt verzonden zodra er verbinding is en dan kun je ermee trainen.</string>
+    <string name="plan_waiting_rejected">De server heeft dit schema niet geaccepteerd.</string>
+    <string name="plan_waiting_discard">Schema verwijderen</string>
+    <string name="plan_waiting_discard_confirm">Dit schema verwijderen? Het bestaat alleen op deze telefoon.</string>
+    <string name="plan_waiting_logout">Het nog niet verzonden schema wordt verwijderd.</string>
 </resources>

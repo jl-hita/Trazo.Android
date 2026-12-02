@@ -341,6 +341,22 @@ data class ExerciseListItem(
     /** The name in the request language, sent for every language other than Spanish and English. */
     val localizedName: String? = null
 )
+/** One exercise of the catalog kept on the phone to build a plan without a connection. */
+data class CatalogExercise(
+    val id: String, val nameEs: String, val nameEn: String, val difficulty: String, val equipment: String?,
+    val requiredEquipment: List<String>?, val movementPattern: String, val primaryMuscles: List<String>?,
+    val secondaryMuscles: List<String>?, val minimumExperience: String, val isUnilateral: Boolean, val isBodyweight: Boolean,
+    val selectionPriority: Int, val allowedTechniques: List<String>?, val loadMode: String?, val localizedName: String? = null
+)
+
+/** The catalog as last received, with the tag that tells the server which copy this is. */
+data class SavedCatalog(val etag: String?, val items: List<CatalogExercise>)
+
+/** A manual plan written without a connection, waiting to be sent. [rejected] means the server refused it: [error] says why. */
+data class PendingManualPlan(
+    val request: ManualPlanRequest, val createdAtMillis: Long, val rejected: Boolean = false, val error: String? = null
+)
+
 data class ExercisePage(val items: List<ExerciseListItem>, val page: Int, val pageSize: Int, val totalCount: Int, val totalPages: Int)
 
 /** Only the fields the app shows; the server may send more. */

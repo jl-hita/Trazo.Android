@@ -755,4 +755,10 @@
     <string name="days_change_none">Избери други денови или друга поделба за да видиш што се менува.</string>
     <string name="days_change_apply">Примени од %1$s</string>
     <string name="days_change_saving">Се применува…</string>
+    <string name="plan_offline_no_auto">Нема врска со интернет или со серверот: не може да се создаде автоматски план. Можете да направите рачен план; се зачувува на овој телефон и се праќа кога врската ќе се врати.</string>
+    <string name="plan_waiting_desc">Овој план е зачуван на овој телефон. Ќе се испрати кога ќе има врска и тогаш можете да тренирате со него.</string>
+    <string name="plan_waiting_rejected">Серверот не го прифати овој план.</string>
+    <string name="plan_waiting_discard">Отфрли план</string>
+    <string name="plan_waiting_discard_confirm">Да се отфрли овој план? Постои само на овој телефон.</string>
+    <string name="plan_waiting_logout">Планот што чека испраќање ќе се избрише.</string>
 </resources>

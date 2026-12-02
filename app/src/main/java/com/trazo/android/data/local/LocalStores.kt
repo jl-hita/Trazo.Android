@@ -92,6 +92,40 @@ class JsonFileStore(
     fun clear() { dir.listFiles()?.forEach { it.delete() } }
 }
 
+/** The public exercise catalog: not tied to an account and not secret, so signing out keeps it. */
+class CatalogStore(private val store: JsonFileStore) {
+    private var loaded: com.trazo.android.data.model.SavedCatalog? = null
+
+    @Synchronized
+    fun read(): com.trazo.android.data.model.SavedCatalog? {
+        loaded?.let { return it }
+        val saved = store.read<com.trazo.android.data.model.SavedCatalog>(FILE, com.trazo.android.data.model.SavedCatalog::class.java)
+        // Gson leaves a missing field null whatever its type says.
+        return saved?.takeIf { (it.items as Any?) != null && it.items.isNotEmpty() }.also { loaded = it }
+    }
+
+    @Synchronized
+    fun save(catalog: com.trazo.android.data.model.SavedCatalog) {
+        store.write(FILE, catalog)
+        loaded = catalog
+    }
+
+    private companion object { const val FILE = "catalog.json" }
+}
+
+/** The one manual plan waiting for a connection. It exists nowhere else, so an unreadable file is never deleted. */
+class PendingPlanStore(private val store: JsonFileStore) {
+    fun read(): com.trazo.android.data.model.PendingManualPlan? =
+        store.read<com.trazo.android.data.model.PendingManualPlan>(FILE, com.trazo.android.data.model.PendingManualPlan::class.java)
+            ?.takeIf { (it.request as Any?) != null }
+
+    fun save(plan: com.trazo.android.data.model.PendingManualPlan) = store.write(FILE, plan)
+    fun delete() = store.delete(FILE)
+    fun clear() = store.clear()
+
+    private companion object { const val FILE = "plan.json" }
+}
+
 class CachedWeek(val savedAtMillis: Long, val week: WeekView)
 class CachedPlan(val savedAtMillis: Long, val plan: PlanView)
 class CachedNext(val savedAtMillis: Long, val next: NextSessionView)

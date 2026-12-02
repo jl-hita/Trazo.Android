@@ -85,6 +85,8 @@ interface ExercisesApi {
         @Query("pageSize") pageSize: Int = 30
     ): Response<ExercisePage>
 
+    /** The whole catalog, or 304 without a body when [etag] still names it. */
+    @GET("api/v1/exercises/catalog") suspend fun catalog(@retrofit2.http.Header("If-None-Match") etag: String?): Response<List<CatalogExercise>>
     @GET("api/v1/exercises/{id}") suspend fun detail(@Path("id") id: String): Response<ExerciseDetail>
     @GET("api/v1/exercises/{id}/localized") suspend fun localizedDetail(@Path("id") id: String): Response<LocalizedExerciseText>
     @GET("api/v1/exercises/{id}/images") suspend fun images(@Path("id") id: String): Response<ExerciseImageSlots>

@@ -750,4 +750,10 @@
     <string name="days_change_none">다른 요일이나 분할을 선택하면 바뀌는 내용이 보여요.</string>
     <string name="days_change_apply">%1$s부터 적용</string>
     <string name="days_change_saving">적용 중…</string>
+    <string name="plan_offline_no_auto">인터넷 또는 서버에 연결할 수 없어 자동 플랜을 만들 수 없습니다. 수동 플랜은 만들 수 있으며, 이 휴대전화에 저장되었다가 연결이 복구되면 전송됩니다.</string>
+    <string name="plan_waiting_desc">이 플랜은 이 휴대전화에 저장되어 있습니다. 연결되면 전송되며, 그 후에 이 플랜으로 운동할 수 있습니다.</string>
+    <string name="plan_waiting_rejected">서버가 이 플랜을 받아들이지 않았습니다.</string>
+    <string name="plan_waiting_discard">플랜 삭제</string>
+    <string name="plan_waiting_discard_confirm">이 플랜을 삭제할까요? 이 휴대전화에만 있습니다.</string>
+    <string name="plan_waiting_logout">전송 대기 중인 플랜이 삭제됩니다.</string>
 </resources>

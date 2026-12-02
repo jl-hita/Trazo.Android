@@ -64,13 +64,21 @@ fun PlanScreen(
     val pending by viewModel.pendingLogs.collectAsStateWithLifecycle()
     val queued by viewModel.queuedSessions.collectAsStateWithLifecycle()
     val rejected by viewModel.rejectedLogs.collectAsStateWithLifecycle()
+    val waitingPlan by viewModel.pendingPlan.collectAsStateWithLifecycle()
+    // No answer from the server and no copy: whether there is a plan is unknown, but writing one is still possible.
+    val offlineStart = state.week == null && state.error?.retryable == true
     state.archiveQuestion?.let { ArchiveReasonDialog(it, onAnswer = viewModel::archiveBecause, onCancel = viewModel::cancelArchive) }
     LaunchedEffect(Unit) { viewModel.refreshUnfinished() }
     Column(Modifier.fillMaxSize().statusBarsPadding()) {
         val week = state.week
         when {
             state.loading && week == null -> LoadingBox()
+            waitingPlan != null && week == null -> Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp)) {
+                PendingPlanCard(waitingPlan!!, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan)
+            }
             state.needsOnboarding -> OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms)
+            offlineStart && state.unfinished.isEmpty() ->
+                OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms, offline = true, onRetry = viewModel::load)
             state.error != null && week == null -> Column {
                 state.unfinished.forEach { session ->
                     TrazoCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
@@ -85,6 +93,7 @@ fun PlanScreen(
             week != null -> LazyColumn(
                 Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
+                waitingPlan?.let { waiting -> item { PendingPlanCard(waiting, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan) } }
                 item { WeekHeader(state.plan, week) }
                 // Only what is still to be logged: not what the server already has, nor what waits to be sent.
                 val halfDone = state.unfinished.filter { draft ->
@@ -186,12 +195,19 @@ fun PlanScreen(
  * [autoNeedsPremium] is true when the account has no Premium access: the automatic card then carries a Premium tag and its button offers Premium.
  */
 @Composable
-private fun OnboardingPrompt(autoNeedsPremium: Boolean, onCreatePlan: () -> Unit, onCreateManualPlan: () -> Unit, onPrograms: () -> Unit) {
+private fun OnboardingPrompt(
+    autoNeedsPremium: Boolean, onCreatePlan: () -> Unit, onCreateManualPlan: () -> Unit, onPrograms: () -> Unit,
+    offline: Boolean = false, onRetry: () -> Unit = {}
+) {
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 24.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
         Text(stringResource(R.string.plan_empty_intro), style = MaterialTheme.typography.headlineSmall, color = TrazoPalette.Text, modifier = Modifier.padding(top = 24.dp, bottom = 8.dp))
+        if (offline) {
+            Notice(stringResource(R.string.plan_offline_no_auto))
+            TrazoLink(onClick = onRetry, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.retry)) }
+        }
         TrazoCard {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
                 Text(stringResource(R.string.plan_choice_auto_title), style = MaterialTheme.typography.titleMedium, color = TrazoPalette.Text)
@@ -203,7 +219,7 @@ private fun OnboardingPrompt(autoNeedsPremium: Boolean, onCreatePlan: () -> Unit
             ChoiceText(stringResource(R.string.plan_choice_auto_desc))
             ChoiceBullet(stringResource(R.string.plan_choice_auto_b1))
             ChoiceBullet(stringResource(R.string.plan_choice_auto_b2))
-            TrazoButton(onClick = onCreatePlan, modifier = Modifier.fillMaxWidth().padding(top = 10.dp).heightIn(min = MinTouch)) {
+            TrazoButton(onClick = onCreatePlan, enabled = !offline, modifier = Modifier.fillMaxWidth().padding(top = 10.dp).heightIn(min = MinTouch)) {
                 Text(stringResource(if (autoNeedsPremium) R.string.premium_get else R.string.onb_title_auto))
             }
         }
@@ -214,8 +230,33 @@ private fun OnboardingPrompt(autoNeedsPremium: Boolean, onCreatePlan: () -> Unit
             ChoiceBullet(stringResource(R.string.plan_choice_manual_b2))
             TrazoButton(onClick = onCreateManualPlan, secondary = true, modifier = Modifier.fillMaxWidth().padding(top = 10.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.manual_start)) }
         }
-        TrazoLink(onClick = onPrograms, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.programs_link)) }
-        Text(stringResource(R.string.plan_choice_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        // Ready-made programs and the advice to use the automatic plan only make sense with the server there.
+        if (!offline) {
+            TrazoLink(onClick = onPrograms, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.programs_link)) }
+            Text(stringResource(R.string.plan_choice_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+/** A manual plan written without a connection: where it is and, if the server refused it, why. */
+@Composable
+private fun PendingPlanCard(plan: com.trazo.android.data.model.PendingManualPlan, onRetry: () -> Unit, onDiscard: () -> Unit) {
+    var confirming by remember { mutableStateOf(false) }
+    if (confirming) AlertDialog(
+        onDismissRequest = { confirming = false },
+        text = { Text(stringResource(R.string.plan_waiting_discard_confirm)) },
+        confirmButton = { TextButton(onClick = { confirming = false; onDiscard() }) { Text(stringResource(R.string.plan_waiting_discard)) } },
+        dismissButton = { TextButton(onClick = { confirming = false }) { Text(stringResource(R.string.cancel)) } }
+    )
+    TrazoCard {
+        Text(plan.request.name, style = MaterialTheme.typography.titleMedium, color = TrazoPalette.Text)
+        Notice(
+            if (plan.rejected) listOfNotNull(stringResource(R.string.plan_waiting_rejected), plan.error).joinToString(" ")
+            else stringResource(R.string.plan_waiting_desc),
+            Modifier.padding(vertical = 8.dp)
+        )
+        TrazoButton(onClick = onRetry, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_send_now)) }
+        TrazoLink(onClick = { confirming = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_waiting_discard)) }
     }
 }
 

@@ -755,4 +755,10 @@
     <string name="days_change_none">Wähle andere Tage oder eine andere Aufteilung, um die Änderungen zu sehen.</string>
     <string name="days_change_apply">Ab %1$s anwenden</string>
     <string name="days_change_saving">Wird angewendet…</string>
+    <string name="plan_offline_no_auto">Keine Verbindung zum Internet oder zum Server: Ein automatischer Plan kann nicht erstellt werden. Du kannst einen manuellen Plan anlegen; er wird auf diesem Telefon gespeichert und gesendet, sobald wieder eine Verbindung besteht.</string>
+    <string name="plan_waiting_desc">Dieser Plan ist auf diesem Telefon gespeichert. Er wird gesendet, sobald eine Verbindung besteht, und dann kannst du mit ihm trainieren.</string>
+    <string name="plan_waiting_rejected">Der Server hat diesen Plan nicht angenommen.</string>
+    <string name="plan_waiting_discard">Plan verwerfen</string>
+    <string name="plan_waiting_discard_confirm">Diesen Plan verwerfen? Er existiert nur auf diesem Telefon.</string>
+    <string name="plan_waiting_logout">Der noch nicht gesendete Plan wird gelöscht.</string>
 </resources>

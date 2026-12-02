@@ -201,7 +201,8 @@ fun AccountScreen(
         text = {
             Text(
                 stringResource(R.string.account_logout_text) +
-                    (state.pendingLogs + state.rejectedLogs.size).let { unsent -> if (unsent > 0) "\n\n" + stringResource(R.string.account_logout_pending, unsent) else "" }
+                    (state.pendingLogs + state.rejectedLogs.size).let { unsent -> if (unsent > 0) "\n\n" + stringResource(R.string.account_logout_pending, unsent) else "" } +
+                    if (state.planWaiting) "\n\n" + stringResource(R.string.plan_waiting_logout) else ""
             )
         },
         confirmButton = { TextButton(onClick = { confirmLogout = false; onLogout() }) { Text(stringResource(R.string.account_logout)) } },

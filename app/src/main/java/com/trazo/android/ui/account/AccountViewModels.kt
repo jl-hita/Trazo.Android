@@ -33,6 +33,8 @@ data class AccountState(
     val archived: Boolean = false,
     val archiveError: ApiError? = null,
     val pendingLogs: Int = 0,
+    /** A manual plan written without a connection and not sent yet: signing out deletes it. */
+    val planWaiting: Boolean = false,
     val rejectedLogs: List<com.trazo.android.data.local.PendingLog> = emptyList(),
     val review: ReviewRequestView? = null,
     val requestingReview: Boolean = false,
@@ -53,6 +55,7 @@ class AccountViewModel(
 
     init {
         load()
+        viewModelScope.launchGuarded(R.string.feature_account) { plans.pendingPlan.collect { p -> _state.update { it.copy(planWaiting = p != null) } } }
         viewModelScope.launchGuarded(R.string.feature_account) { plans.pendingCount.collect { n -> _state.update { it.copy(pendingLogs = n) } } }
         viewModelScope.launchGuarded(R.string.feature_account) { plans.rejected.collect { logs -> _state.update { it.copy(rejectedLogs = logs) } } }
     }

@@ -760,4 +760,10 @@
     <string name="days_change_none">Escolhe outros dias ou outra divisão para ver o que muda.</string>
     <string name="days_change_apply">Aplicar a partir de %1$s</string>
     <string name="days_change_saving">A aplicar…</string>
+    <string name="plan_offline_no_auto">Sem ligação à internet ou ao servidor: não é possível gerar o plano automático. Pode criar um plano manual; fica guardado neste telemóvel e é enviado quando a ligação voltar.</string>
+    <string name="plan_waiting_desc">Este plano está guardado neste telemóvel. Será enviado quando houver ligação e então poderá treinar com ele.</string>
+    <string name="plan_waiting_rejected">O servidor não aceitou este plano.</string>
+    <string name="plan_waiting_discard">Descartar plano</string>
+    <string name="plan_waiting_discard_confirm">Descartar este plano? Só existe neste telemóvel.</string>
+    <string name="plan_waiting_logout">O plano por enviar será apagado.</string>
 </resources>

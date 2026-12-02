@@ -19,9 +19,66 @@ data class ExerciseFilters(
 class ExerciseRepository(
     private val api: ExercisesApi, private val baseUrl: String = "",
     private val offline: com.trazo.android.data.local.ExerciseCache? = null,
-    private val io: kotlinx.coroutines.CoroutineDispatcher = kotlinx.coroutines.Dispatchers.IO
+    private val io: kotlinx.coroutines.CoroutineDispatcher = kotlinx.coroutines.Dispatchers.IO,
+    private val catalog: com.trazo.android.data.local.CatalogStore? = null
 ) {
     private suspend fun <T> disk(block: () -> T): T = kotlinx.coroutines.withContext(io) { block() }
+
+    /**
+     * Brings the copy of the catalog up to date. Called when the app starts: unchanged, the server answers 304 with no body.
+     * Best effort: without a connection the copy there is stays.
+     */
+    suspend fun syncCatalog() {
+        val store = catalog ?: return
+        val etag = disk { store.read() }?.etag
+        val response = try {
+            api.catalog(etag)
+        } catch (_: java.io.IOException) {
+            return
+        }
+        val items = response.body()
+        if (response.isSuccessful && !items.isNullOrEmpty()) {
+            disk { store.save(SavedCatalog(response.headers()["ETag"], items)) }
+        }
+    }
+
+    /** The search of the manual plan editor: on the phone's copy when there is one, so it also works without a connection. */
+    suspend fun pickerSearch(query: String, limit: Int = 20): ApiResult<List<ExerciseListItem>> {
+        val saved = catalog?.let { disk { it.read() } }
+            ?: return when (val r = search(ExerciseFilters(query = query), page = 1, pageSize = limit)) {
+                is ApiResult.Success -> ApiResult.Success(r.value.items)
+                is ApiResult.Failure -> r
+            }
+        val wanted = plain(query.trim())
+        return ApiResult.Success(
+            saved.items.asSequence()
+                .filter { e -> wanted.isEmpty() || listOfNotNull(e.nameEs, e.nameEn, e.localizedName).any { wanted in plain(it) } }
+                .sortedWith(compareByDescending<CatalogExercise> { it.selectionPriority }.thenBy { it.nameEs })
+                .take(limit)
+                .map {
+                    ExerciseListItem(
+                        it.id, it.nameEs, it.nameEn, "", it.difficulty, it.equipment, it.requiredEquipment.orEmpty(), it.movementPattern,
+                        it.primaryMuscles.orEmpty(), it.secondaryMuscles.orEmpty(), it.minimumExperience, it.isUnilateral, it.isBodyweight,
+                        it.selectionPriority, it.localizedName
+                    )
+                }
+                .toList()
+        )
+    }
+
+    /** The set techniques a manual plan may use on an exercise. */
+    suspend fun allowedTechniques(id: String): ApiResult<List<String>> {
+        val saved = catalog?.let { disk { it.read() } }?.items?.firstOrNull { it.id == id }
+        if (saved != null) return ApiResult.Success(saved.allowedTechniques.orEmpty())
+        return when (val r = detail(id)) {
+            is ApiResult.Success -> ApiResult.Success(r.value.allowedTechniques.orEmpty())
+            is ApiResult.Failure -> r
+        }
+    }
+
+    /** Lower case without accents, so "biceps" finds "Bíceps". */
+    private fun plain(text: String): String =
+        java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").lowercase()
 
     suspend fun images(id: String): ApiResult<ExerciseImageSlots> {
         val result = apiCall { api.images(id) }

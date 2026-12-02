@@ -52,7 +52,9 @@ class PlanRepository(
      * Runs before anything that may carry health data is sent: a consent given without a connection must reach the server first,
      * or the server leaves that data out.
      */
-    private val beforeHealthData: suspend () -> Unit = {}
+    private val beforeHealthData: suspend () -> Unit = {},
+    /** Keeps a manual plan written without a connection until it can be sent. */
+    private val pendingPlanStore: com.trazo.android.data.local.PendingPlanStore? = null
 ) {
     /** Cache and queue are JSON files: reading or writing them must never happen on the main thread. */
     private suspend fun <T> disk(block: () -> T): T = withContext(io) { block() }
@@ -179,6 +181,56 @@ class PlanRepository(
         return result
     }
 
+    private val _pendingPlan = MutableStateFlow<PendingManualPlan?>(null)
+
+    /** The manual plan waiting on the phone, if any. */
+    val pendingPlan: StateFlow<PendingManualPlan?> = _pendingPlan.asStateFlow()
+
+    private val planLock = Mutex()
+
+    /** Saves a manual plan that could not be sent; false when there is nowhere to save it. */
+    suspend fun keepManualPlan(request: ManualPlanRequest, now: Long = System.currentTimeMillis()): Boolean {
+        val store = pendingPlanStore ?: return false
+        val plan = PendingManualPlan(request, now)
+        planLock.withLock { disk { store.save(plan) }; _pendingPlan.value = plan }
+        return true
+    }
+
+    /**
+     * Sends the waiting plan. Without a connection it stays; if the server refuses it, it stays marked with the reason until the
+     * user retries or discards it. An answer lost on the way is recognised by finding that same manual plan already active.
+     */
+    suspend fun sendPendingPlan(retryRejected: Boolean = false) = planLock.withLock {
+        val store = pendingPlanStore ?: return@withLock
+        val pending = disk { store.read() }
+        _pendingPlan.value = pending
+        if (pending == null || (pending.rejected && !retryRejected)) return@withLock
+        val result = apiCall { api.createManual(pending.request) }
+        var sent = result is ApiResult.Success
+        if (result is ApiResult.Success) {
+            _week.value = null; disk { cache.clear(); cache.savePlan(result.value) }
+        } else if (result is ApiResult.Failure) {
+            if (result.error.retryable || result.error.kind == ErrorKind.Unauthorized) return@withLock
+            if (result.error.code == ACTIVE_PLAN_EXISTS) {
+                val active = (apiCall { api.current() } as? ApiResult.Success)?.value
+                sent = active?.origin == "Manual" && active.macrocycle?.name == pending.request.name
+            }
+            if (!sent) {
+                val refused = pending.copy(rejected = true, error = result.error.serverMessage)
+                disk { store.save(refused) }
+                _pendingPlan.value = refused
+                return@withLock
+            }
+        }
+        disk { store.delete() }
+        _pendingPlan.value = null
+    }
+
+    suspend fun discardPendingPlan() = planLock.withLock {
+        disk { pendingPlanStore?.delete() }
+        _pendingPlan.value = null
+    }
+
     suspend fun currentPlan(): ApiResult<Fetched<PlanView>> {
         val result = apiCall { api.current() }
         return when {
@@ -190,6 +242,7 @@ class PlanRepository(
     }
 
     suspend fun currentWeek(): ApiResult<Fetched<WeekView>> {
+        sendPendingPlan()
         flushPending()
         val result = apiCall { api.week() }
         return when (result) {
@@ -469,6 +522,8 @@ class PlanRepository(
         _week.value = null
         cache.clear()
         queue.clear()
+        pendingPlanStore?.clear()
+        _pendingPlan.value = null
         sync.cancel()
         clearDrafts()
         publish(emptyList())
@@ -496,6 +551,7 @@ class PlanRepository(
         }
 
         const val NO_ACTIVE_PLAN = "no_active_plan"
+        const val ACTIVE_PLAN_EXISTS = "active_plan_exists"
         const val SESSION_ALREADY_LOGGED = "session_already_logged"
         const val PLAN_MODIFIED_CONCURRENTLY = "plan_modified_concurrently"
     }
