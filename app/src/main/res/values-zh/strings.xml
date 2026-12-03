@@ -805,4 +805,5 @@
     <string name="activity_save_changes">保存更改</string>
     <string name="activity_history">活动记录</string>
     <string name="activity_history_empty">你还没有记录任何活动。</string>
+    <string name="activity_average_speed_input">平均速度（km/h）</string>
 </resources>
