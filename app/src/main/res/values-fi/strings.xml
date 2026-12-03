@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Tallenna muutokset</string>
     <string name="activity_history">Liikuntahistoria</string>
     <string name="activity_history_empty">Et ole vielä kirjannut liikuntaa.</string>
+    <string name="activity_average_speed_input">Keskinopeus (km/h)</string>
 </resources>
