@@ -804,4 +804,15 @@
     <string name="activity_backstroke">Leđno</string>
     <string name="activity_butterfly">Leptir</string>
     <string name="activity_delete">Izbriši aktivnost</string>
+    <string name="activity_bike_type">Vrsta bicikla</string>
+    <string name="activity_bike_road">Cestovni</string>
+    <string name="activity_bike_mountain">Brdski (MTB)</string>
+    <string name="activity_bike_urban">Gradski / hibridni</string>
+    <string name="activity_bike_electric">Električni</string>
+    <string name="activity_bike_stationary">Sobni / stacionarni</string>
+    <string name="activity_average_speed">Izračunata prosječna brzina: %1$.1f km/h</string>
+    <string name="activity_edit">Uredi</string>
+    <string name="activity_save_changes">Spremi promjene</string>
+    <string name="activity_history">Povijest aktivnosti</string>
+    <string name="activity_history_empty">Još niste zabilježili nijednu aktivnost.</string>
 </resources>
