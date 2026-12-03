@@ -799,4 +799,15 @@
     <string name="activity_backstroke">Грбно</string>
     <string name="activity_butterfly">Делфин</string>
     <string name="activity_delete">Избриши активност</string>
+    <string name="activity_bike_type">Тип велосипед</string>
+    <string name="activity_bike_road">Друмски</string>
+    <string name="activity_bike_mountain">Планински (MTB)</string>
+    <string name="activity_bike_urban">Градски / хибриден</string>
+    <string name="activity_bike_electric">Електричен</string>
+    <string name="activity_bike_stationary">Стационарен / внатрешен</string>
+    <string name="activity_average_speed">Пресметана просечна брзина: %1$.1f km/h</string>
+    <string name="activity_edit">Уреди</string>
+    <string name="activity_save_changes">Зачувај промени</string>
+    <string name="activity_history">Историја на активности</string>
+    <string name="activity_history_empty">Сè уште немате внесено активност.</string>
 </resources>
