@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Wijzigingen opslaan</string>
     <string name="activity_history">Activiteitengeschiedenis</string>
     <string name="activity_history_empty">Je hebt nog geen activiteit geregistreerd.</string>
+    <string name="activity_average_speed_input">Gemiddelde snelheid (km/u)</string>
 </resources>
