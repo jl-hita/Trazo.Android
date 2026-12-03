@@ -853,4 +853,7 @@
     <string name="activity_average_speed">Calculated average speed: %.1f km/h</string>
     <string name="activity_edit">Edit</string>
     <string name="activity_save_changes">Save changes</string>
+ 
+    <string name="activity_history">Activity history</string>
+    <string name="activity_history_empty">You have not recorded any activity yet.</string>
 </resources>
