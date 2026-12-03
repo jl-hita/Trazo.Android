@@ -820,4 +820,5 @@
     <string name="activity_save_changes">Uložiť zmeny</string>
     <string name="activity_history">História aktivít</string>
     <string name="activity_history_empty">Zatiaľ nemáte zaznamenanú žiadnu aktivitu.</string>
+    <string name="activity_average_speed_input">Priemerná rýchlosť (km/h)</string>
 </resources>
