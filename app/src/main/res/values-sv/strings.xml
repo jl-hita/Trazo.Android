@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Spara ändringar</string>
     <string name="activity_history">Aktivitetshistorik</string>
     <string name="activity_history_empty">Du har inte registrerat någon aktivitet ännu.</string>
+    <string name="activity_average_speed_input">Medelhastighet (km/h)</string>
 </resources>
