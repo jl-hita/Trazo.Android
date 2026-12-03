@@ -111,9 +111,9 @@ private fun kindLabel(kind: String) = stringResource(
 )
 
 @Composable
-fun ActivityCard(item: CardioActivity, onEdit: (() -> Unit)? = null, onDelete: (() -> Unit)? = null) {
+fun ActivityCard(item: CardioActivity, showDate: Boolean = true, onEdit: (() -> Unit)? = null, onDelete: (() -> Unit)? = null) {
     TrazoCard {
-        Text(kindLabel(item.kind) + " · " + formatDate(item.date), style = MaterialTheme.typography.titleMedium)
+        Text(kindLabel(item.kind) + if (showDate) " · " + formatDate(item.date) else "", style = MaterialTheme.typography.titleMedium)
         Hint(
             listOfNotNull("${item.minutes} min", item.distanceMeters?.let { "$it m" }, item.averageWatts?.let { "$it W" }, item.bikeType?.let { bikeTypeLabel(it) }).joinToString(" · ")
         )
@@ -195,7 +195,12 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
             if (state.items.any { it.energy == null }) TrazoLink(onClick = onBodyData, modifier = Modifier.heightIn(min = MinTouch)) {
                 Text(stringResource(R.string.energy_offer))
             }
-            state.items.forEach { item -> ActivityCard(item, onEdit = { viewModel.edit(item) }, onDelete = { viewModel.delete(item.id) }) }
+            state.items.groupBy { it.date }.forEach { (day, activities) ->
+                Text(formatDate(day), style = MaterialTheme.typography.titleSmall, color = TrazoPalette.TextSecondary)
+                activities.forEach { item ->
+                    ActivityCard(item, showDate = false, onEdit = { viewModel.edit(item) }, onDelete = { viewModel.delete(item.id) })
+                }
+            }
         }
     }
 }
