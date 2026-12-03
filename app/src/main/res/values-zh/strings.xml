@@ -794,4 +794,15 @@
     <string name="activity_backstroke">仰泳</string>
     <string name="activity_butterfly">蝶泳</string>
     <string name="activity_delete">删除活动</string>
+    <string name="activity_bike_type">自行车类型</string>
+    <string name="activity_bike_road">公路车</string>
+    <string name="activity_bike_mountain">山地车（MTB）</string>
+    <string name="activity_bike_urban">城市 / 混合型</string>
+    <string name="activity_bike_electric">电动自行车</string>
+    <string name="activity_bike_stationary">室内健身车</string>
+    <string name="activity_average_speed">计算的平均速度：%1$.1f km/h</string>
+    <string name="activity_edit">编辑</string>
+    <string name="activity_save_changes">保存更改</string>
+    <string name="activity_history">活动记录</string>
+    <string name="activity_history_empty">你还没有记录任何活动。</string>
 </resources>
