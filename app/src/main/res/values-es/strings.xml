@@ -833,4 +833,5 @@
 
     <string name="activity_history">Historial de actividad</string>
     <string name="activity_history_empty">Todavía no has registrado ninguna actividad.</string>
+    <string name="activity_average_speed_input">Velocidad media (km/h)</string>
 </resources>
