@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Rücken</string>
     <string name="activity_butterfly">Schmetterling</string>
     <string name="activity_delete">Aktivität löschen</string>
+    <string name="activity_bike_type">Fahrradtyp</string>
+    <string name="activity_bike_road">Rennrad</string>
+    <string name="activity_bike_mountain">Mountainbike (MTB)</string>
+    <string name="activity_bike_urban">Citybike / Hybrid</string>
+    <string name="activity_bike_electric">E-Bike</string>
+    <string name="activity_bike_stationary">Ergometer / Indoor</string>
+    <string name="activity_average_speed">Berechnete Durchschnittsgeschwindigkeit: %1$.1f km/h</string>
+    <string name="activity_edit">Bearbeiten</string>
+    <string name="activity_save_changes">Änderungen speichern</string>
+    <string name="activity_history">Aktivitätsverlauf</string>
+    <string name="activity_history_empty">Du hast noch keine Aktivität erfasst.</string>
+    <string name="activity_average_speed_input">Durchschnittsgeschwindigkeit (km/h)</string>
 </resources>

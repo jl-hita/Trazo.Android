@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Rygsvømning</string>
     <string name="activity_butterfly">Butterfly</string>
     <string name="activity_delete">Slet aktivitet</string>
+    <string name="activity_bike_type">Cykeltype</string>
+    <string name="activity_bike_road">Racer</string>
+    <string name="activity_bike_mountain">Mountainbike (MTB)</string>
+    <string name="activity_bike_urban">Bycykel / hybrid</string>
+    <string name="activity_bike_electric">Elcykel</string>
+    <string name="activity_bike_stationary">Motionscykel / indendørs</string>
+    <string name="activity_average_speed">Beregnet gennemsnitshastighed: %1$.1f km/t</string>
+    <string name="activity_edit">Rediger</string>
+    <string name="activity_save_changes">Gem ændringer</string>
+    <string name="activity_history">Aktivitetshistorik</string>
+    <string name="activity_history_empty">Du har ikke registreret nogen aktivitet endnu.</string>
+    <string name="activity_average_speed_input">Gennemsnitshastighed (km/t)</string>
 </resources>

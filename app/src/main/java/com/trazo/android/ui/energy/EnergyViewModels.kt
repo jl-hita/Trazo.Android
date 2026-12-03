@@ -91,7 +91,7 @@ class BodyDataViewModel(private val api: EnergyApi, private val consent: HealthC
 
 data class ActivitiesState(
     val date: LocalDate = LocalDate.now(), val kind: String = "run", val minutes: String = "", val distance: String = "",
-    val watts: String = "", val stroke: String = "crawl", val hard: Boolean = false,
+    val watts: String = "", val stroke: String = "crawl", val hard: Boolean = false, val bikeType: String = "road", val editingId: String? = null,
     val items: List<CardioActivity> = emptyList(), val busy: Boolean = false, val error: ApiError? = null,
     /** The id the activity being written is sent with: the same one if it has to be sent again. */
     val requestId: String = UUID.randomUUID().toString()
@@ -108,7 +108,7 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
     fun change(transform: (ActivitiesState) -> ActivitiesState) = _state.update(transform)
 
     private suspend fun reload() {
-        when (val r = apiCall { api.activities(LocalDate.now().minusDays(28).toString()) }) {
+        when (val r = apiCall { api.activities("2000-01-01", LocalDate.now().toString()) }) {
             is ApiResult.Success -> _state.update { it.copy(items = r.value, busy = false) }
             is ApiResult.Failure -> _state.update { it.copy(busy = false, error = r.error) }
         }
@@ -120,17 +120,38 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
         _state.update { it.copy(busy = true, error = null) }
         run {
             val request = ActivityRequest(
-                s.date.toString(), s.kind, s.minutes.toInt(), s.distance.toIntOrNull(), s.watts.toIntOrNull().takeIf { s.kind == "bike" },
-                s.stroke.takeIf { s.kind == "swim" }, s.hard, s.requestId
+                date = s.date.toString(),
+                kind = s.kind,
+                minutes = s.minutes.toInt(),
+                distanceMeters = s.distance.toIntOrNull().takeIf { s.kind != "bike" },
+                averageWatts = s.watts.toIntOrNull().takeIf { s.kind == "bike" },
+                stroke = s.stroke.takeIf { s.kind == "swim" },
+                hard = s.hard,
+                clientRequestId = s.requestId,
+                bikeType = s.bikeType.takeIf { s.kind == "bike" },
+                averageSpeedKmh = s.distance.replace(',', '.').toDoubleOrNull().takeIf { s.kind == "bike" && s.bikeType != "stationary" }
             )
-            when (val r = apiCall { api.addActivity(request) }) {
+            val result = if (s.editingId == null) apiCall { api.addActivity(request) } else apiCall { api.updateActivity(s.editingId, request) }
+            when (val r = result) {
                 is ApiResult.Success -> {
-                    _state.update { it.copy(minutes = "", distance = "", watts = "", requestId = UUID.randomUUID().toString()) }
+                    _state.update { it.copy(date = LocalDate.now(), minutes = "", distance = "", watts = "", editingId = null, requestId = UUID.randomUUID().toString()) }
                     reload()
                 }
                 is ApiResult.Failure -> _state.update { it.copy(busy = false, error = r.error) }
             }
         }
+    }
+
+    fun edit(item: CardioActivity) {
+        _state.update { it.copy(
+            date = LocalDate.parse(item.date), kind = item.kind, minutes = item.minutes.toString(),
+            distance = if (item.kind == "bike") item.averageSpeedKmh?.toString().orEmpty() else item.distanceMeters?.toString().orEmpty(), watts = item.averageWatts?.toString().orEmpty(),
+            stroke = item.stroke ?: "crawl", hard = item.hard, bikeType = item.bikeType ?: "road", editingId = item.id, error = null
+        ) }
+    }
+
+    fun cancelEdit() {
+        _state.update { it.copy(date = LocalDate.now(), minutes = "", distance = "", watts = "", editingId = null, requestId = UUID.randomUUID().toString()) }
     }
 
     fun delete(id: String) {

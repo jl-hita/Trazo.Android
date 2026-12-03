@@ -809,4 +809,16 @@
     <string name="activity_backstroke">Styl grzbietowy</string>
     <string name="activity_butterfly">Motylkowy</string>
     <string name="activity_delete">Usuń aktywność</string>
+    <string name="activity_bike_type">Typ roweru</string>
+    <string name="activity_bike_road">Szosowy</string>
+    <string name="activity_bike_mountain">Górski (MTB)</string>
+    <string name="activity_bike_urban">Miejski / hybrydowy</string>
+    <string name="activity_bike_electric">Elektryczny</string>
+    <string name="activity_bike_stationary">Stacjonarny / indoor</string>
+    <string name="activity_average_speed">Obliczona średnia prędkość: %1$.1f km/h</string>
+    <string name="activity_edit">Edytuj</string>
+    <string name="activity_save_changes">Zapisz zmiany</string>
+    <string name="activity_history">Historia aktywności</string>
+    <string name="activity_history_empty">Nie zapisano jeszcze żadnej aktywności.</string>
+    <string name="activity_average_speed_input">Średnia prędkość (km/h)</string>
 </resources>

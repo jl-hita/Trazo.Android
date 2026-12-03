@@ -804,4 +804,16 @@
     <string name="activity_backstroke">Leđno</string>
     <string name="activity_butterfly">Delfin</string>
     <string name="activity_delete">Obriši aktivnost</string>
+    <string name="activity_bike_type">Vrsta bicikla</string>
+    <string name="activity_bike_road">Cestovni</string>
+    <string name="activity_bike_mountain">Brdski (MTB)</string>
+    <string name="activity_bike_urban">Gradski / hibridni</string>
+    <string name="activity_bike_electric">Električni</string>
+    <string name="activity_bike_stationary">Sobni / stacionarni</string>
+    <string name="activity_average_speed">Izračunata prosječna brzina: %1$.1f km/h</string>
+    <string name="activity_edit">Uredi</string>
+    <string name="activity_save_changes">Sačuvaj izmjene</string>
+    <string name="activity_history">Historija aktivnosti</string>
+    <string name="activity_history_empty">Još niste zabilježili aktivnost.</string>
+    <string name="activity_average_speed_input">Prosječna brzina (km/h)</string>
 </resources>

@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Sırtüstü</string>
     <string name="activity_butterfly">Kelebek</string>
     <string name="activity_delete">Aktiviteyi sil</string>
+    <string name="activity_bike_type">Bisiklet türü</string>
+    <string name="activity_bike_road">Yol</string>
+    <string name="activity_bike_mountain">Dağ bisikleti (MTB)</string>
+    <string name="activity_bike_urban">Şehir / hibrit</string>
+    <string name="activity_bike_electric">Elektrikli</string>
+    <string name="activity_bike_stationary">Sabit / salon bisikleti</string>
+    <string name="activity_average_speed">Hesaplanan ortalama hız: %1$.1f km/sa</string>
+    <string name="activity_edit">Düzenle</string>
+    <string name="activity_save_changes">Değişiklikleri kaydet</string>
+    <string name="activity_history">Etkinlik geçmişi</string>
+    <string name="activity_history_empty">Henüz etkinlik kaydetmedin.</string>
+    <string name="activity_average_speed_input">Ortalama hız (km/sa)</string>
 </resources>

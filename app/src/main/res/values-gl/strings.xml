@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Costas</string>
     <string name="activity_butterfly">Bolboreta</string>
     <string name="activity_delete">Borrar actividade</string>
+    <string name="activity_bike_type">Tipo de bicicleta</string>
+    <string name="activity_bike_road">Estrada</string>
+    <string name="activity_bike_mountain">Montaña (MTB)</string>
+    <string name="activity_bike_urban">Urbana / híbrida</string>
+    <string name="activity_bike_electric">Eléctrica</string>
+    <string name="activity_bike_stationary">Estática / interior</string>
+    <string name="activity_average_speed">Velocidade media calculada: %1$.1f km/h</string>
+    <string name="activity_edit">Editar</string>
+    <string name="activity_save_changes">Gardar cambios</string>
+    <string name="activity_history">Historial de actividade</string>
+    <string name="activity_history_empty">Aínda non rexistraches ningunha actividade.</string>
+    <string name="activity_average_speed_input">Velocidade media (km/h)</string>
 </resources>

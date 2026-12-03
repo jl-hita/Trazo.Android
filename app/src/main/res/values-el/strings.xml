@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Ύπτιο</string>
     <string name="activity_butterfly">Πεταλούδα</string>
     <string name="activity_delete">Διαγραφή δραστηριότητας</string>
+    <string name="activity_bike_type">Τύπος ποδηλάτου</string>
+    <string name="activity_bike_road">Δρόμου</string>
+    <string name="activity_bike_mountain">Βουνού (MTB)</string>
+    <string name="activity_bike_urban">Πόλης / υβριδικό</string>
+    <string name="activity_bike_electric">Ηλεκτρικό</string>
+    <string name="activity_bike_stationary">Στατικό / εσωτερικού χώρου</string>
+    <string name="activity_average_speed">Υπολογισμένη μέση ταχύτητα: %1$.1f χλμ./ώρα</string>
+    <string name="activity_edit">Επεξεργασία</string>
+    <string name="activity_save_changes">Αποθήκευση αλλαγών</string>
+    <string name="activity_history">Ιστορικό δραστηριοτήτων</string>
+    <string name="activity_history_empty">Δεν έχεις καταγράψει ακόμη δραστηριότητα.</string>
+    <string name="activity_average_speed_input">Μέση ταχύτητα (χλμ./ώρα)</string>
 </resources>

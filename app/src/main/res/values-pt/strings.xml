@@ -804,4 +804,16 @@
     <string name="activity_backstroke">Costas</string>
     <string name="activity_butterfly">Mariposa</string>
     <string name="activity_delete">Apagar atividade</string>
+    <string name="activity_bike_type">Tipo de bicicleta</string>
+    <string name="activity_bike_road">Estrada</string>
+    <string name="activity_bike_mountain">Montanha (MTB)</string>
+    <string name="activity_bike_urban">Urbana / híbrida</string>
+    <string name="activity_bike_electric">Elétrica</string>
+    <string name="activity_bike_stationary">Estacionária / indoor</string>
+    <string name="activity_average_speed">Velocidade média calculada: %1$.1f km/h</string>
+    <string name="activity_edit">Editar</string>
+    <string name="activity_save_changes">Guardar alterações</string>
+    <string name="activity_history">Histórico de atividades</string>
+    <string name="activity_history_empty">Ainda não registaste nenhuma atividade.</string>
+    <string name="activity_average_speed_input">Velocidade média (km/h)</string>
 </resources>

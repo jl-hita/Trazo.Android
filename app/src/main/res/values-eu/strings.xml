@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Bizkarrez</string>
     <string name="activity_butterfly">Tximeleta</string>
     <string name="activity_delete">Ezabatu jarduera</string>
+    <string name="activity_bike_type">Bizikleta mota</string>
+    <string name="activity_bike_road">Errepidekoa</string>
+    <string name="activity_bike_mountain">Mendikoa (MTB)</string>
+    <string name="activity_bike_urban">Hirikoa / hibridoa</string>
+    <string name="activity_bike_electric">Elektrikoa</string>
+    <string name="activity_bike_stationary">Estatikoa / barrukoa</string>
+    <string name="activity_average_speed">Kalkulatutako batez besteko abiadura: %1$.1f km/h</string>
+    <string name="activity_edit">Editatu</string>
+    <string name="activity_save_changes">Gorde aldaketak</string>
+    <string name="activity_history">Jarduera-historiala</string>
+    <string name="activity_history_empty">Oraindik ez duzu jarduerarik erregistratu.</string>
+    <string name="activity_average_speed_input">Batez besteko abiadura (km/h)</string>
 </resources>

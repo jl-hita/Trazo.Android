@@ -799,4 +799,16 @@
     <string name="activity_backstroke">Ryggsim</string>
     <string name="activity_butterfly">Fjärilsim</string>
     <string name="activity_delete">Radera aktivitet</string>
+    <string name="activity_bike_type">Cykeltyp</string>
+    <string name="activity_bike_road">Landsväg</string>
+    <string name="activity_bike_mountain">Mountainbike (MTB)</string>
+    <string name="activity_bike_urban">Stad / hybrid</string>
+    <string name="activity_bike_electric">Elcykel</string>
+    <string name="activity_bike_stationary">Motionscykel / inomhus</string>
+    <string name="activity_average_speed">Beräknad medelhastighet: %1$.1f km/h</string>
+    <string name="activity_edit">Redigera</string>
+    <string name="activity_save_changes">Spara ändringar</string>
+    <string name="activity_history">Aktivitetshistorik</string>
+    <string name="activity_history_empty">Du har inte registrerat någon aktivitet ännu.</string>
+    <string name="activity_average_speed_input">Medelhastighet (km/h)</string>
 </resources>

@@ -20,6 +20,7 @@ interface EnergyApi {
     @DELETE("api/v1/energy/body") suspend fun deleteBody(): Response<Unit>
     @GET("api/v1/energy/activities") suspend fun activities(@Query("from") from: String?, @Query("to") to: String? = null): Response<List<CardioActivity>>
     @POST("api/v1/energy/activities") suspend fun addActivity(@Body activity: ActivityRequest): Response<CardioActivity>
+    @PUT("api/v1/energy/activities/{id}") suspend fun updateActivity(@Path("id") id: String, @Body activity: ActivityRequest): Response<CardioActivity>
     @DELETE("api/v1/energy/activities/{id}") suspend fun deleteActivity(@Path("id") id: String): Response<Unit>
     @GET("api/v1/energy/sessions/{id}") suspend fun session(@Path("id") sessionId: String): Response<SessionEnergy>
     @GET("api/v1/energy/summary") suspend fun summary(): Response<EnergySummary>
