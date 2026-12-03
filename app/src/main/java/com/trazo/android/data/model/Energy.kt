@@ -16,10 +16,10 @@ data class EnergySummary(val hasBodyData: Boolean, val weeks: List<EnergyWeek>?)
 /** Kind: "run", "walk", "bike" or "swim". */
 data class ActivityRequest(
     val date: String, val kind: String, val minutes: Int, val distanceMeters: Int?, val averageWatts: Int?,
-    val stroke: String?, val hard: Boolean, val clientRequestId: String
+    val stroke: String?, val hard: Boolean, val clientRequestId: String, val bikeType: String? = null
 )
 
 data class CardioActivity(
     val id: String, val date: String, val kind: String, val minutes: Int, val distanceMeters: Int?, val averageWatts: Int?,
-    val stroke: String?, val hard: Boolean, val energy: EnergyEstimate?
+    val stroke: String?, val hard: Boolean, val energy: EnergyEstimate?, val bikeType: String? = null
 )
