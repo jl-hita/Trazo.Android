@@ -799,4 +799,15 @@
     <string name="activity_backstroke">Selkäuinti</string>
     <string name="activity_butterfly">Perhosuinti</string>
     <string name="activity_delete">Poista suoritus</string>
+    <string name="activity_bike_type">Pyörän tyyppi</string>
+    <string name="activity_bike_road">Maantiepyörä</string>
+    <string name="activity_bike_mountain">Maastopyörä (MTB)</string>
+    <string name="activity_bike_urban">Kaupunki- / hybridipyörä</string>
+    <string name="activity_bike_electric">Sähköpyörä</string>
+    <string name="activity_bike_stationary">Kuntopyörä / sisäpyöräily</string>
+    <string name="activity_average_speed">Laskettu keskinopeus: %1$.1f km/h</string>
+    <string name="activity_edit">Muokkaa</string>
+    <string name="activity_save_changes">Tallenna muutokset</string>
+    <string name="activity_history">Liikuntahistoria</string>
+    <string name="activity_history_empty">Et ole vielä kirjannut liikuntaa.</string>
 </resources>
