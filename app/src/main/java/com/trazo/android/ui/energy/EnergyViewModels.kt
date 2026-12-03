@@ -120,8 +120,16 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
         _state.update { it.copy(busy = true, error = null) }
         run {
             val request = ActivityRequest(
-                s.date.toString(), s.kind, s.minutes.toInt(), s.distance.toIntOrNull(), s.watts.toIntOrNull().takeIf { s.kind == "bike" },
-                s.stroke.takeIf { s.kind == "swim" }, s.hard, s.requestId, s.bikeType.takeIf { s.kind == "bike" }
+                date = s.date.toString(),
+                kind = s.kind,
+                minutes = s.minutes.toInt(),
+                distanceMeters = s.distance.toIntOrNull().takeIf { s.kind != "bike" },
+                averageWatts = s.watts.toIntOrNull().takeIf { s.kind == "bike" },
+                stroke = s.stroke.takeIf { s.kind == "swim" },
+                hard = s.hard,
+                clientRequestId = s.requestId,
+                bikeType = s.bikeType.takeIf { s.kind == "bike" },
+                averageSpeedKmh = s.distance.replace(',', '.').toDoubleOrNull().takeIf { s.kind == "bike" && s.bikeType != "stationary" }
             )
             val result = if (s.editingId == null) apiCall { api.addActivity(request) } else apiCall { api.updateActivity(s.editingId, request) }
             when (val r = result) {
@@ -137,7 +145,7 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
     fun edit(item: CardioActivity) {
         _state.update { it.copy(
             date = LocalDate.parse(item.date), kind = item.kind, minutes = item.minutes.toString(),
-            distance = item.distanceMeters?.toString().orEmpty(), watts = item.averageWatts?.toString().orEmpty(),
+            distance = if (item.kind == "bike") item.averageSpeedKmh?.toString().orEmpty() else item.distanceMeters?.toString().orEmpty(), watts = item.averageWatts?.toString().orEmpty(),
             stroke = item.stroke ?: "crawl", hard = item.hard, bikeType = item.bikeType ?: "road", editingId = item.id, error = null
         ) }
     }
