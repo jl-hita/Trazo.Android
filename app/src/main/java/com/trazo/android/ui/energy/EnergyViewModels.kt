@@ -109,7 +109,7 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
     fun change(transform: (ActivitiesState) -> ActivitiesState) = _state.update(transform)
 
     private suspend fun reload() {
-        when (val r = apiCall { api.activities(LocalDate.now().minusDays(365).toString(), LocalDate.now().toString(), ZoneId.systemDefault().id) }) {
+        when (val r = apiCall { api.activities("2000-01-01", LocalDate.now().toString(), ZoneId.systemDefault().id) }) {
             is ApiResult.Success -> _state.update { it.copy(items = r.value, busy = false) }
             is ApiResult.Failure -> _state.update { it.copy(busy = false, error = r.error) }
         }
