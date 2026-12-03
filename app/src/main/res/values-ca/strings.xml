@@ -804,4 +804,15 @@
     <string name="activity_backstroke">Esquena</string>
     <string name="activity_butterfly">Papallona</string>
     <string name="activity_delete">Esborra l\'activitat</string>
+    <string name="activity_bike_type">Tipus de bicicleta</string>
+    <string name="activity_bike_road">Carretera</string>
+    <string name="activity_bike_mountain">Muntanya (MTB)</string>
+    <string name="activity_bike_urban">Urbana / híbrida</string>
+    <string name="activity_bike_electric">Elèctrica</string>
+    <string name="activity_bike_stationary">Estàtica / interior</string>
+    <string name="activity_average_speed">Velocitat mitjana calculada: %1$.1f km/h</string>
+    <string name="activity_edit">Edita</string>
+    <string name="activity_save_changes">Desa els canvis</string>
+    <string name="activity_history">Historial d’activitat</string>
+    <string name="activity_history_empty">Encara no has registrat cap activitat.</string>
 </resources>
