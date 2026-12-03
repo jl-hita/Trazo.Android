@@ -799,4 +799,15 @@
     <string name="activity_backstroke">Ryggsvømming</string>
     <string name="activity_butterfly">Butterfly</string>
     <string name="activity_delete">Slett aktivitet</string>
+    <string name="activity_bike_type">Sykkeltype</string>
+    <string name="activity_bike_road">Landevei</string>
+    <string name="activity_bike_mountain">Terrengsykkel (MTB)</string>
+    <string name="activity_bike_urban">By / hybrid</string>
+    <string name="activity_bike_electric">Elsykkel</string>
+    <string name="activity_bike_stationary">Spinningsykkel / innendørs</string>
+    <string name="activity_average_speed">Beregnet gjennomsnittsfart: %1$.1f km/t</string>
+    <string name="activity_edit">Rediger</string>
+    <string name="activity_save_changes">Lagre endringer</string>
+    <string name="activity_history">Aktivitetshistorikk</string>
+    <string name="activity_history_empty">Du har ikke registrert noen aktivitet ennå.</string>
 </resources>
