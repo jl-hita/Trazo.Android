@@ -43,8 +43,18 @@ import com.trazo.android.ui.theme.TrazoPalette
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneOffset
+import java.time.ZoneId
 
 private val Number = KeyboardOptions(keyboardType = KeyboardType.Number)
+
+@Composable
+private fun bikeTypeLabel(type: String) = stringResource(when (type) {
+    "mountain" -> R.string.activity_bike_mountain
+    "urban" -> R.string.activity_bike_urban
+    "electric" -> R.string.activity_bike_electric
+    "stationary" -> R.string.activity_bike_stationary
+    else -> R.string.activity_bike_road
+})
 
 @Composable
 private fun Hint(text: String) = Text(text, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
@@ -101,14 +111,17 @@ private fun kindLabel(kind: String) = stringResource(
 )
 
 @Composable
-fun ActivityCard(item: CardioActivity, onDelete: (() -> Unit)? = null) {
+fun ActivityCard(item: CardioActivity, onEdit: (() -> Unit)? = null, onDelete: (() -> Unit)? = null) {
     TrazoCard {
         Text(kindLabel(item.kind) + " · " + formatDate(item.date), style = MaterialTheme.typography.titleMedium)
         Hint(
-            listOfNotNull("${item.minutes} min", item.distanceMeters?.let { "$it m" }, item.averageWatts?.let { "$it W" }).joinToString(" · ")
+            listOfNotNull("${item.minutes} min", item.distanceMeters?.let { "$it m" }, item.averageWatts?.let { "$it W" }, item.bikeType?.let { bikeTypeLabel(it) }).joinToString(" · ")
         )
         item.energy?.let { Text(stringResource(R.string.energy_burned, it.kcal, it.lowKcal, it.highKcal)) }
-        if (onDelete != null) TrazoLink(onClick = onDelete, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.activity_delete)) }
+        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            if (onEdit != null) TrazoLink(onClick = onEdit, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.activity_edit)) }
+            if (onDelete != null) TrazoLink(onClick = onDelete, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.activity_delete)) }
+        }
     }
 }
 
@@ -149,10 +162,18 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
                 state.distance, { v -> viewModel.change { it.copy(distance = v.filter(Char::isDigit).take(7)) } }, Modifier.fillMaxWidth(),
                 { Text(stringResource(R.string.activity_distance)) }, keyboardOptions = Number
             )
-            if (state.kind == "bike") TrazoField(
-                state.watts, { v -> viewModel.change { it.copy(watts = v.filter(Char::isDigit).take(4)) } }, Modifier.fillMaxWidth(),
-                { Text(stringResource(R.string.activity_watts)) }, keyboardOptions = Number
-            )
+            if (state.kind == "bike") {
+                Text(stringResource(R.string.activity_bike_type))
+                val bikeTypes = listOf("road", "mountain", "urban", "electric", "stationary")
+                ChipGroup(bikeTypes, setOf(state.bikeType), { bikeTypeLabel(it) }, { type -> viewModel.change { it.copy(bikeType = type) } })
+                TrazoField(
+                    state.watts, { v -> viewModel.change { it.copy(watts = v.filter(Char::isDigit).take(4)) } }, Modifier.fillMaxWidth(),
+                    { Text(stringResource(R.string.activity_watts)) }, keyboardOptions = Number
+                )
+                val distance = state.distance.toDoubleOrNull()
+                val minutes = state.minutes.toDoubleOrNull()
+                if (distance != null && minutes != null && minutes > 0) Hint(stringResource(R.string.activity_average_speed, distance / 1000.0 / (minutes / 60.0)))
+            }
             if (state.kind == "swim") {
                 val strokes = mapOf(
                     "crawl" to stringResource(R.string.activity_crawl), "breaststroke" to stringResource(R.string.activity_breaststroke),
@@ -166,12 +187,15 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
             }
             state.error?.let { InlineError(it) }
             TrazoButton(onClick = viewModel::add, enabled = state.canAdd, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
-                Text(stringResource(R.string.activity_add))
+                Text(stringResource(if (state.editingId == null) R.string.activity_add else R.string.activity_save_changes))
+            }
+            if (state.editingId != null) TrazoLink(onClick = viewModel::cancelEdit, modifier = Modifier.heightIn(min = MinTouch)) {
+                Text(stringResource(R.string.cancel))
             }
             if (state.items.any { it.energy == null }) TrazoLink(onClick = onBodyData, modifier = Modifier.heightIn(min = MinTouch)) {
                 Text(stringResource(R.string.energy_offer))
             }
-            state.items.forEach { item -> ActivityCard(item, onDelete = { viewModel.delete(item.id) }) }
+            state.items.forEach { item -> ActivityCard(item, onEdit = { viewModel.edit(item) }, onDelete = { viewModel.delete(item.id) }) }
         }
     }
 }
@@ -192,7 +216,7 @@ fun SessionEnergyLine(api: EnergyApi, sessionId: String, version: Any?) {
 @Composable
 fun EnergyProgressCard(api: EnergyApi, onBodyData: () -> Unit, onActivities: () -> Unit) {
     var summary by remember { mutableStateOf<EnergySummary?>(null) }
-    LaunchedEffect(Unit) { guarded(R.string.feature_energy) { summary = (apiCall { api.summary() } as? ApiResult.Success)?.value } }
+    LaunchedEffect(Unit) { guarded(R.string.feature_energy) { summary = (apiCall { api.summary(ZoneId.systemDefault().id) } as? ApiResult.Success)?.value } }
     val s = summary ?: return
     TrazoCard {
         SectionTitle(stringResource(R.string.energy_title))
@@ -214,7 +238,7 @@ fun WeekActivities(api: EnergyApi, from: String?, to: String?, onActivities: () 
         guarded(R.string.feature_energy) {
             // A sequence plan has no calendar week: the last seven days are shown.
             val start = from ?: LocalDate.now().minusDays(6).toString()
-            items = (apiCall { api.activities(start, to ?: LocalDate.now().toString()) } as? ApiResult.Success)?.value.orEmpty()
+            items = (apiCall { api.activities(start, to ?: LocalDate.now().toString(), ZoneId.systemDefault().id) } as? ApiResult.Success)?.value.orEmpty()
         }
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
