@@ -804,4 +804,15 @@
     <string name="activity_backstroke">Dorso</string>
     <string name="activity_butterfly">Farfalla</string>
     <string name="activity_delete">Elimina attività</string>
+    <string name="activity_bike_type">Tipo di bicicletta</string>
+    <string name="activity_bike_road">Da strada</string>
+    <string name="activity_bike_mountain">Mountain bike (MTB)</string>
+    <string name="activity_bike_urban">Urbana / ibrida</string>
+    <string name="activity_bike_electric">Elettrica</string>
+    <string name="activity_bike_stationary">Da indoor / cyclette</string>
+    <string name="activity_average_speed">Velocità media calcolata: %1$.1f km/h</string>
+    <string name="activity_edit">Modifica</string>
+    <string name="activity_save_changes">Salva modifiche</string>
+    <string name="activity_history">Cronologia attività</string>
+    <string name="activity_history_empty">Non hai ancora registrato alcuna attività.</string>
 </resources>
