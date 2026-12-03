@@ -804,4 +804,15 @@
     <string name="activity_backstroke">Dos</string>
     <string name="activity_butterfly">Papillon</string>
     <string name="activity_delete">Supprimer l\'activité</string>
+    <string name="activity_bike_type">Type de vélo</string>
+    <string name="activity_bike_road">Route</string>
+    <string name="activity_bike_mountain">VTT</string>
+    <string name="activity_bike_urban">Ville / hybride</string>
+    <string name="activity_bike_electric">Électrique</string>
+    <string name="activity_bike_stationary">Vélo d’intérieur</string>
+    <string name="activity_average_speed">Vitesse moyenne calculée : %1$.1f km/h</string>
+    <string name="activity_edit">Modifier</string>
+    <string name="activity_save_changes">Enregistrer les modifications</string>
+    <string name="activity_history">Historique des activités</string>
+    <string name="activity_history_empty">Aucune activité enregistrée pour le moment.</string>
 </resources>
