@@ -18,7 +18,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import java.time.LocalDate
-import java.time.ZoneId
 import java.util.UUID
 
 data class BodyState(
@@ -109,7 +108,7 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
     fun change(transform: (ActivitiesState) -> ActivitiesState) = _state.update(transform)
 
     private suspend fun reload() {
-        when (val r = apiCall { api.activities("2000-01-01", LocalDate.now().toString(), ZoneId.systemDefault().id) }) {
+        when (val r = apiCall { api.activities("2000-01-01", LocalDate.now().toString()) }) {
             is ApiResult.Success -> _state.update { it.copy(items = r.value, busy = false) }
             is ApiResult.Failure -> _state.update { it.copy(busy = false, error = r.error) }
         }
