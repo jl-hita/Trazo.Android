@@ -156,7 +156,7 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             val kinds = listOf("run", "walk", "bike", "swim")
             val kindNames = kinds.associateWith { kindLabel(it) }
-            ChipGroup(kinds, setOf(state.kind), { kindNames.getValue(it) }, { kind -> viewModel.change { it.copy(kind = kind) } })
+            ChipGroup(kinds, setOf(state.kind), { kindNames.getValue(it) }, { kind -> viewModel.change { it.copy(kind = kind, distance = "", watts = "") } })
             OutlinedButton(onClick = { picking = true }, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
                 Text(stringResource(R.string.activity_date, formatDate(state.date.toString())))
             }
