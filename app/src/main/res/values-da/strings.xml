@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Gem ændringer</string>
     <string name="activity_history">Aktivitetshistorik</string>
     <string name="activity_history_empty">Du har ikke registreret nogen aktivitet endnu.</string>
+    <string name="activity_average_speed_input">Gennemsnitshastighed (km/t)</string>
 </resources>
