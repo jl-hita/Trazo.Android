@@ -799,4 +799,15 @@
     <string name="activity_backstroke">Rugslag</string>
     <string name="activity_butterfly">Vlinderslag</string>
     <string name="activity_delete">Activiteit verwijderen</string>
+    <string name="activity_bike_type">Fietstype</string>
+    <string name="activity_bike_road">Racefiets</string>
+    <string name="activity_bike_mountain">Mountainbike (MTB)</string>
+    <string name="activity_bike_urban">Stadsfiets / hybride</string>
+    <string name="activity_bike_electric">Elektrisch</string>
+    <string name="activity_bike_stationary">Hometrainer / indoor</string>
+    <string name="activity_average_speed">Berekende gemiddelde snelheid: %1$.1f km/u</string>
+    <string name="activity_edit">Bewerken</string>
+    <string name="activity_save_changes">Wijzigingen opslaan</string>
+    <string name="activity_history">Activiteitengeschiedenis</string>
+    <string name="activity_history_empty">Je hebt nog geen activiteit geregistreerd.</string>
 </resources>
