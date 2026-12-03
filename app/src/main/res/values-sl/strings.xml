@@ -809,4 +809,15 @@
     <string name="activity_backstroke">Hrbtno</string>
     <string name="activity_butterfly">Delfin</string>
     <string name="activity_delete">Izbriši aktivnost</string>
+    <string name="activity_bike_type">Vrsta kolesa</string>
+    <string name="activity_bike_road">Cestno</string>
+    <string name="activity_bike_mountain">Gorsko (MTB)</string>
+    <string name="activity_bike_urban">Mestno / hibridno</string>
+    <string name="activity_bike_electric">Električno</string>
+    <string name="activity_bike_stationary">Sobno / stacionarno</string>
+    <string name="activity_average_speed">Izračunana povprečna hitrost: %1$.1f km/h</string>
+    <string name="activity_edit">Uredi</string>
+    <string name="activity_save_changes">Shrani spremembe</string>
+    <string name="activity_history">Zgodovina dejavnosti</string>
+    <string name="activity_history_empty">Dejavnosti še niste zabeležili.</string>
 </resources>
