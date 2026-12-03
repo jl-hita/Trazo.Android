@@ -815,4 +815,5 @@
     <string name="activity_save_changes">Desa els canvis</string>
     <string name="activity_history">Historial d’activitat</string>
     <string name="activity_history_empty">Encara no has registrat cap activitat.</string>
+    <string name="activity_average_speed_input">Velocitat mitjana (km/h)</string>
 </resources>
