@@ -830,4 +830,5 @@
     <string name="activity_save_changes">حفظ التغييرات</string>
     <string name="activity_history">سجل النشاط</string>
     <string name="activity_history_empty">لم تسجل أي نشاط بعد.</string>
+    <string name="activity_average_speed_input">متوسط السرعة (كم/س)</string>
 </resources>
