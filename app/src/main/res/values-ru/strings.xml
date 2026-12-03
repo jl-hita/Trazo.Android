@@ -820,4 +820,5 @@
     <string name="activity_save_changes">Сохранить изменения</string>
     <string name="activity_history">История активности</string>
     <string name="activity_history_empty">Вы ещё не добавили ни одной активности.</string>
+    <string name="activity_average_speed_input">Средняя скорость (км/ч)</string>
 </resources>
