@@ -127,7 +127,7 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
             val result = if (s.editingId == null) apiCall { api.addActivity(request) } else apiCall { api.updateActivity(s.editingId, request) }
             when (val r = result) {
                 is ApiResult.Success -> {
-                    _state.update { it.copy(minutes = "", distance = "", watts = "", editingId = null, requestId = UUID.randomUUID().toString()) }
+                    _state.update { it.copy(date = LocalDate.now(), minutes = "", distance = "", watts = "", editingId = null, requestId = UUID.randomUUID().toString()) }
                     reload()
                 }
                 is ApiResult.Failure -> _state.update { it.copy(busy = false, error = r.error) }
