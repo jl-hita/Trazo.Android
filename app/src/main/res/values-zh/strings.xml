@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">自动</string>
     <string name="onb_deload_every">每 %1$d 周</string>
     <string name="onb_goal">目标</string>
+    <string name="onb_goal_help_title">各目标的含义</string>
+    <string name="onb_goal_help_hypertrophy">以增肌为目标。每个肌群安排的每周组数最多，通常每组 6 至 15 次（部分小动作更多），在力竭前稍早停下。只有此目标可以选择肌群优先级。</string>
+    <string name="onb_goal_help_strength">以举起更大重量为目标。在器械允许时，每次训练以一个主项开始，采用大重量、低次数和长休息；其他动作作为辅助。</string>
+    <string name="onb_goal_help_general">以养成习惯、掌握动作和打好力量基础为目标。中等重量，通常 8 至 15 次，休息较短，距力竭留有更多余量，每周组数较少。</string>
     <string name="onb_level">水平</string>
     <string name="onb_days">训练日</string>
     <string name="onb_days_hint">请选择 %1$d 到 %2$d 天。</string>

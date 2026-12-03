@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatski</string>
     <string name="onb_deload_every">Svakih %1$d nedelja</string>
     <string name="onb_goal">Cilj</string>
+    <string name="onb_goal_help_title">Šta znači svaki cilj</string>
+    <string name="onb_goal_help_hypertrophy">Usmeren na izgradnju mišića. Planira najviše nedeljnih serija po mišiću, obično sa 6 do 15 ponavljanja (neke male vežbe i više), uz zaustavljanje malo pre otkaza. Samo uz ovaj cilj možeš da biraš prioritete mišića.</string>
+    <string name="onb_goal_help_strength">Usmeren na dizanje veće težine. Ako oprema dozvoljava, svaki trening počinje glavnom vežbom s velikim opterećenjem, malo ponavljanja i dugim pauzama; ostale vežbe je dopunjuju.</string>
+    <string name="onb_goal_help_general">Usmeren na sticanje navike, tehnike i osnove snage. Umerena opterećenja, obično 8 do 15 ponavljanja, kraće pauze, više rezerve do otkaza i manje nedeljnih serija.</string>
     <string name="onb_level">Nivo</string>
     <string name="onb_days">Dani treninga</string>
     <string name="onb_days_hint">Izaberi od %1$d do %2$d dana.</string>

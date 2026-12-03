@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatisch</string>
     <string name="onb_deload_every">Alle %1$d Wochen</string>
     <string name="onb_goal">Ziel</string>
+    <string name="onb_goal_help_title">Was die Ziele bedeuten</string>
+    <string name="onb_goal_help_hypertrophy">Auf Muskelaufbau ausgerichtet. Plant die meisten Wochensätze pro Muskel, meist mit 6 bis 15 Wiederholungen (bei manchen kleinen Übungen mehr), und hört kurz vor dem Muskelversagen auf. Nur bei diesem Ziel kannst du Muskelprioritäten wählen.</string>
+    <string name="onb_goal_help_strength">Darauf ausgerichtet, mehr Gewicht zu bewegen. Wenn deine Ausrüstung es zulässt, beginnt jede Einheit mit einer Hauptübung mit schweren Lasten, wenigen Wiederholungen und langen Pausen; die anderen Übungen ergänzen sie.</string>
+    <string name="onb_goal_help_general">Darauf ausgerichtet, eine Gewohnheit, Technik und eine Kraftbasis aufzubauen. Moderate Lasten, meist 8 bis 15 Wiederholungen, kürzere Pausen, mehr Reserve bis zum Muskelversagen und weniger Wochensätze.</string>
     <string name="onb_level">Niveau</string>
     <string name="onb_days">Trainingstage</string>
     <string name="onb_days_hint">Wähle zwischen %1$d und %2$d Tagen.</string>

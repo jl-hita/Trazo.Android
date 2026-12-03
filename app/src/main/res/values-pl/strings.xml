@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatyczny</string>
     <string name="onb_deload_every">Co %1$d tyg.</string>
     <string name="onb_goal">Cel</string>
+    <string name="onb_goal_help_title">Co oznacza każdy cel</string>
+    <string name="onb_goal_help_hypertrophy">Nastawiony na budowanie mięśni. Planuje najwięcej serii tygodniowo na mięsień, zwykle po 6–15 powtórzeń (w niektórych małych ćwiczeniach więcej), z przerwaniem serii trochę przed upadkiem mięśniowym. Tylko przy tym celu możesz wybrać priorytety mięśniowe.</string>
+    <string name="onb_goal_help_strength">Nastawiony na podnoszenie większych ciężarów. Jeśli sprzęt na to pozwala, każdy trening zaczyna się głównym ćwiczeniem z dużym obciążeniem, małą liczbą powtórzeń i długimi przerwami; pozostałe ćwiczenia je uzupełniają.</string>
+    <string name="onb_goal_help_general">Nastawiony na wyrobienie nawyku, technikę i podstawy siły. Umiarkowane obciążenia, zwykle 8–15 powtórzeń, krótsze przerwy, większy zapas do upadku mięśniowego i mniej serii tygodniowo.</string>
     <string name="onb_level">Poziom</string>
     <string name="onb_days">Dni treningowe</string>
     <string name="onb_days_hint">Wybierz od %1$d do %2$d dni.</string>

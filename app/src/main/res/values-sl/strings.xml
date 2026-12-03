@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Samodejno</string>
     <string name="onb_deload_every">Vsake %1$d tedne</string>
     <string name="onb_goal">Cilj</string>
+    <string name="onb_goal_help_title">Kaj pomeni posamezni cilj</string>
+    <string name="onb_goal_help_hypertrophy">Usmerjen v rast mišic. Načrtuje največ tedenskih serij na mišico, običajno s 6 do 15 ponovitvami (pri nekaterih majhnih vajah več), z ustavitvijo malo pred odpovedjo. Samo pri tem cilju lahko izbereš mišične prioritete.</string>
+    <string name="onb_goal_help_strength">Usmerjen v dvigovanje večje teže. Če oprema to omogoča, se vsaka vadba začne z glavno vajo z velikimi bremeni, malo ponovitvami in dolgimi odmori; druge vaje jo dopolnjujejo.</string>
+    <string name="onb_goal_help_general">Usmerjen v navado, tehniko in osnovo moči. Zmerna bremena, običajno 8 do 15 ponovitev, krajši odmori, več rezerve do odpovedi in manj tedenskih serij.</string>
     <string name="onb_level">Raven</string>
     <string name="onb_days">Dnevi treninga</string>
     <string name="onb_days_hint">Izberi od %1$d do %2$d dni.</string>

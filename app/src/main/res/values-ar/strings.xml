@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">تلقائي</string>
     <string name="onb_deload_every">كل %1$d أسابيع</string>
     <string name="onb_goal">الهدف</string>
+    <string name="onb_goal_help_title">ماذا يعني كل هدف</string>
+    <string name="onb_goal_help_hypertrophy">يركّز على بناء العضلات. يخطط لأكبر عدد من المجموعات الأسبوعية لكل عضلة، عادةً من 6 إلى 15 تكرارًا (وأكثر في بعض التمارين الصغيرة)، مع التوقف قبل الفشل العضلي بقليل. هذا الهدف وحده يتيح لك اختيار أولويات العضلات.</string>
+    <string name="onb_goal_help_strength">يركّز على رفع وزن أكبر. إذا سمحت معداتك، تبدأ كل حصة بتمرين رئيسي بأوزان ثقيلة وتكرارات قليلة وراحة طويلة، وتدعمه التمارين الأخرى.</string>
+    <string name="onb_goal_help_general">يركّز على ترسيخ العادة وتعلّم الأداء الصحيح وبناء أساس من القوة. أوزان متوسطة، عادةً من 8 إلى 15 تكرارًا، وراحة أقصر، وهامش أكبر قبل الفشل العضلي، ومجموعات أسبوعية أقل.</string>
     <string name="onb_level">المستوى</string>
     <string name="onb_days">أيام التدريب</string>
     <string name="onb_days_hint">اختر بين %1$d و%2$d أيام.</string>

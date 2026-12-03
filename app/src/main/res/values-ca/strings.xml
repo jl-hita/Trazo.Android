@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automàtic</string>
     <string name="onb_deload_every">Cada %1$d setmanes</string>
     <string name="onb_goal">Objectiu</string>
+    <string name="onb_goal_help_title">Què vol dir cada objectiu</string>
+    <string name="onb_goal_help_hypertrophy">Orientat a guanyar múscul. És el que planifica més sèries setmanals per múscul, normalment de 6 a 15 repeticions (algun exercici petit, més), aturant-se una mica abans de la fallada. Només amb aquest objectiu pots triar prioritats musculars.</string>
+    <string name="onb_goal_help_strength">Orientat a aixecar més pes. Si el teu material ho permet, cada sessió comença amb un exercici principal amb càrregues altes, poques repeticions i descansos llargs; els altres el complementen.</string>
+    <string name="onb_goal_help_general">Orientat a crear l\'hàbit, aprendre la tècnica i guanyar una base de força. Càrregues moderades, normalment de 8 a 15 repeticions, descansos més curts, més marge abans de la fallada i menys sèries setmanals.</string>
     <string name="onb_level">Nivell</string>
     <string name="onb_days">Dies d\'entrenament</string>
     <string name="onb_days_hint">Tria entre %1$d i %2$d dies.</string>

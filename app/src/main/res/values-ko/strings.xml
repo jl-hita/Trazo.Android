@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">자동</string>
     <string name="onb_deload_every">%1$d주마다</string>
     <string name="onb_goal">목표</string>
+    <string name="onb_goal_help_title">각 목표의 의미</string>
+    <string name="onb_goal_help_hypertrophy">근육을 키우는 것이 목적입니다. 근육별 주간 세트 수가 가장 많고, 보통 6~15회(일부 작은 운동은 그 이상)이며 실패 지점 조금 전에 멈춥니다. 이 목표에서만 근육 우선순위를 선택할 수 있습니다.</string>
+    <string name="onb_goal_help_strength">더 무거운 무게를 드는 것이 목적입니다. 장비가 허용하면 매 운동은 고중량, 적은 반복, 긴 휴식의 주 운동으로 시작하고 나머지 운동이 이를 보조합니다.</string>
+    <string name="onb_goal_help_general">운동 습관과 자세, 기초 근력을 만드는 것이 목적입니다. 중간 무게로 보통 8~15회, 더 짧은 휴식, 실패 지점까지 더 많은 여유, 더 적은 주간 세트로 진행합니다.</string>
     <string name="onb_level">수준</string>
     <string name="onb_days">운동 요일</string>
     <string name="onb_days_hint">%1$d일에서 %2$d일 사이로 선택하세요.</string>

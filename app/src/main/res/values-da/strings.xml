@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatisk</string>
     <string name="onb_deload_every">Hver %1$d. uge</string>
     <string name="onb_goal">Mål</string>
+    <string name="onb_goal_help_title">Hvad hvert mål betyder</string>
+    <string name="onb_goal_help_hypertrophy">Sigter mod at bygge muskler. Planlægger flest ugentlige sæt pr. muskel, typisk med 6 til 15 gentagelser (flere i nogle små øvelser), og stopper lidt før udmattelse. Kun med dette mål kan du vælge muskelprioriteter.</string>
+    <string name="onb_goal_help_strength">Sigter mod at løfte tungere. Hvis dit udstyr tillader det, starter hver træning med et hovedløft med tung vægt, få gentagelser og lange pauser; de øvrige øvelser støtter det.</string>
+    <string name="onb_goal_help_general">Sigter mod at skabe vanen, lære teknikken og få en grundstyrke. Moderat vægt, typisk 8 til 15 gentagelser, kortere pauser, mere tilbage før udmattelse og færre ugentlige sæt.</string>
     <string name="onb_level">Niveau</string>
     <string name="onb_days">Træningsdage</string>
     <string name="onb_days_hint">Vælg mellem %1$d og %2$d dage.</string>

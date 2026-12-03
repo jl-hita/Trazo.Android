@@ -3,8 +3,11 @@ package com.trazo.android.ui.onboarding
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -83,7 +86,7 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 } else {
                     Text(stringResource(R.string.onb_intro), color = TrazoPalette.TextSecondary)
 
-                    SectionTitle(stringResource(R.string.onb_goal))
+                    GoalHeader(options.goals)
                     ChipGroup(options.goals, setOf(state.goal), Labels::goal, viewModel::setGoal)
                 }
 
@@ -248,6 +251,40 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)
             ) { Text(stringResource(if (state.submitting) R.string.onb_creating else if (state.program != null) R.string.program_start else R.string.onb_create)) }
         }
+    }
+}
+
+/** The goal title with an "i" that explains each goal offered. */
+@Composable
+private fun GoalHeader(goals: List<String>) {
+    var explaining by rememberSaveable { mutableStateOf(false) }
+    val help = stringResource(R.string.onb_goal_help_title)
+    Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+        SectionTitle(stringResource(R.string.onb_goal))
+        IconButton(onClick = { explaining = true }, modifier = Modifier.padding(top = 8.dp).size(MinTouch)) {
+            Icon(Icons.Filled.Info, contentDescription = help, tint = TrazoPalette.Link)
+        }
+    }
+    if (explaining) {
+        AlertDialog(
+            onDismissRequest = { explaining = false },
+            title = { Text(help) },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                    goals.forEach { goal ->
+                        GoalHelp.textFor(goal)?.let { text ->
+                            Column {
+                                Text(Labels.goal(goal), style = MaterialTheme.typography.titleSmall)
+                                Text(stringResource(text))
+                            }
+                        }
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = { explaining = false }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.close)) }
+            }
+        )
     }
 }
 

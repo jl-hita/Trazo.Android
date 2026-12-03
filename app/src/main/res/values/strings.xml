@@ -93,6 +93,10 @@
     <string name="onb_deload_auto">Automatic</string>
     <string name="onb_deload_every">Every %1$d weeks</string>
     <string name="onb_goal">Goal</string>
+    <string name="onb_goal_help_title">What each goal means</string>
+    <string name="onb_goal_help_hypertrophy">Aimed at building muscle. It plans the most weekly sets per muscle, usually with 6 to 15 repetitions (some small exercises more), stopping a little short of failure. Only this goal lets you choose muscle priorities.</string>
+    <string name="onb_goal_help_strength">Aimed at lifting more weight. When your equipment allows it, each session opens with a main lift with heavy loads, few repetitions and long rests; the other exercises support it.</string>
+    <string name="onb_goal_help_general">Aimed at building the habit, technique and a base of strength. Moderate loads, usually 8 to 15 repetitions, shorter rests, more room before failure and fewer weekly sets.</string>
     <string name="onb_level">Level</string>
     <string name="onb_days">Training days</string>
     <string name="onb_days_hint">Choose between %1$d and %2$d days.</string>

@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatisk</string>
     <string name="onb_deload_every">Med %1$d veckors mellanrum</string>
     <string name="onb_goal">Mål</string>
+    <string name="onb_goal_help_title">Vad varje mål betyder</string>
+    <string name="onb_goal_help_hypertrophy">Inriktat på att bygga muskler. Planerar flest set per muskel och vecka, oftast med 6 till 15 repetitioner (fler i vissa små övningar), och slutar lite före utmattning. Bara med det här målet kan du välja muskelprioriteringar.</string>
+    <string name="onb_goal_help_strength">Inriktat på att lyfta tyngre. Om din utrustning tillåter det börjar varje pass med ett huvudlyft med tung belastning, få repetitioner och långa vilor; övriga övningar stödjer det.</string>
+    <string name="onb_goal_help_general">Inriktat på vanan, tekniken och en grundstyrka. Måttlig belastning, oftast 8 till 15 repetitioner, kortare vila, mer kvar före utmattning och färre set per vecka.</string>
     <string name="onb_level">Nivå</string>
     <string name="onb_days">Träningsdagar</string>
     <string name="onb_days_hint">Välj mellan %1$d och %2$d dagar.</string>

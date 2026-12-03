@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Otomatik</string>
     <string name="onb_deload_every">Her %1$d haftada bir</string>
     <string name="onb_goal">Hedef</string>
+    <string name="onb_goal_help_title">Her hedef ne anlama geliyor</string>
+    <string name="onb_goal_help_hypertrophy">Kas geliştirmeye yöneliktir. Kas başına haftalık en çok seti planlar; genellikle 6 ila 15 tekrar (bazı küçük hareketlerde daha fazla) yapılır ve tükenişten biraz önce durulur. Kas önceliklerini yalnızca bu hedefte seçebilirsin.</string>
+    <string name="onb_goal_help_strength">Daha ağır kaldırmaya yöneliktir. Ekipmanın elveriyorsa her antrenman ağır yük, az tekrar ve uzun dinlenmeli bir ana hareketle başlar; diğer hareketler onu destekler.</string>
+    <string name="onb_goal_help_general">Alışkanlık, teknik ve temel kuvvet kazanmaya yöneliktir. Orta yükler, genellikle 8 ila 15 tekrar, daha kısa dinlenme, tükenişe daha fazla pay ve haftada daha az set.</string>
     <string name="onb_level">Seviye</string>
     <string name="onb_days">Antrenman günleri</string>
     <string name="onb_days_hint">%1$d ile %2$d gün arasında seç.</string>

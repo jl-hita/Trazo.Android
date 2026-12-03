@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">自動</string>
     <string name="onb_deload_every">%1$d週ごと</string>
     <string name="onb_goal">目標</string>
+    <string name="onb_goal_help_title">各目標の意味</string>
+    <string name="onb_goal_help_hypertrophy">筋肉を増やすことを目指します。筋肉ごとの週あたりセット数が最も多く、通常は6〜15回（小さな種目の一部はそれ以上）で、限界の少し手前で止めます。筋肉の優先度を選べるのはこの目標だけです。</string>
+    <string name="onb_goal_help_strength">より重い重量を挙げることを目指します。器具が対応していれば、毎回のトレーニングは高重量・低回数・長い休憩のメイン種目から始まり、他の種目がそれを補います。</string>
+    <string name="onb_goal_help_general">運動の習慣づけ、フォームの習得、基礎的な筋力づくりを目指します。中程度の重量で通常8〜15回、休憩は短め、限界まで余裕を多く残し、週のセット数は少なめです。</string>
     <string name="onb_level">レベル</string>
     <string name="onb_days">トレーニング日</string>
     <string name="onb_days_hint">%1$d～%2$d日を選んでください。</string>

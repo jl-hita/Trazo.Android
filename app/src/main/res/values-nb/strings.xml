@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatisk</string>
     <string name="onb_deload_every">Hver %1$d. uke</string>
     <string name="onb_goal">Mål</string>
+    <string name="onb_goal_help_title">Hva hvert mål betyr</string>
+    <string name="onb_goal_help_hypertrophy">Rettet mot å bygge muskler. Planlegger flest ukentlige sett per muskel, vanligvis med 6 til 15 repetisjoner (flere i noen små øvelser), og stopper litt før utmattelse. Bare med dette målet kan du velge muskelprioriteringer.</string>
+    <string name="onb_goal_help_strength">Rettet mot å løfte tyngre. Hvis utstyret ditt tillater det, starter hver økt med et hovedløft med tung belastning, få repetisjoner og lange pauser; de andre øvelsene støtter det.</string>
+    <string name="onb_goal_help_general">Rettet mot å skape vanen, lære teknikken og få en grunnstyrke. Moderat belastning, vanligvis 8 til 15 repetisjoner, kortere pauser, mer å gå på før utmattelse og færre ukentlige sett.</string>
     <string name="onb_level">Nivå</string>
     <string name="onb_days">Treningsdager</string>
     <string name="onb_days_hint">Velg mellom %1$d og %2$d dager.</string>

@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatisch</string>
     <string name="onb_deload_every">Elke %1$d weken</string>
     <string name="onb_goal">Doel</string>
+    <string name="onb_goal_help_title">Wat elk doel betekent</string>
+    <string name="onb_goal_help_hypertrophy">Gericht op spieropbouw. Plant de meeste sets per spier per week, meestal met 6 tot 15 herhalingen (bij sommige kleine oefeningen meer), en stopt iets vóór spierfalen. Alleen bij dit doel kun je spierprioriteiten kiezen.</string>
+    <string name="onb_goal_help_strength">Gericht op zwaarder tillen. Als je materiaal het toelaat, begint elke training met een hoofdoefening met zware gewichten, weinig herhalingen en lange rustpauzes; de andere oefeningen ondersteunen die.</string>
+    <string name="onb_goal_help_general">Gericht op de gewoonte, techniek en een basis van kracht. Gematigde gewichten, meestal 8 tot 15 herhalingen, kortere rust, meer marge tot spierfalen en minder sets per week.</string>
     <string name="onb_level">Niveau</string>
     <string name="onb_days">Trainingsdagen</string>
     <string name="onb_days_hint">Kies tussen %1$d en %2$d dagen.</string>
