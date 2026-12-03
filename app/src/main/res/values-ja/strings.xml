@@ -794,4 +794,15 @@
     <string name="activity_backstroke">背泳ぎ</string>
     <string name="activity_butterfly">バタフライ</string>
     <string name="activity_delete">アクティビティを削除</string>
+    <string name="activity_bike_type">自転車の種類</string>
+    <string name="activity_bike_road">ロード</string>
+    <string name="activity_bike_mountain">マウンテンバイク（MTB）</string>
+    <string name="activity_bike_urban">シティ / ハイブリッド</string>
+    <string name="activity_bike_electric">電動アシスト</string>
+    <string name="activity_bike_stationary">固定式 / インドア</string>
+    <string name="activity_average_speed">計算された平均速度：%1$.1f km/h</string>
+    <string name="activity_edit">編集</string>
+    <string name="activity_save_changes">変更を保存</string>
+    <string name="activity_history">アクティビティ履歴</string>
+    <string name="activity_history_empty">まだアクティビティは記録されていません。</string>
 </resources>
