@@ -809,4 +809,15 @@
     <string name="activity_backstroke">На спине</string>
     <string name="activity_butterfly">Баттерфляй</string>
     <string name="activity_delete">Удалить активность</string>
+    <string name="activity_bike_type">Тип велосипеда</string>
+    <string name="activity_bike_road">Шоссейный</string>
+    <string name="activity_bike_mountain">Горный (MTB)</string>
+    <string name="activity_bike_urban">Городской / гибридный</string>
+    <string name="activity_bike_electric">Электрический</string>
+    <string name="activity_bike_stationary">Стационарный / домашний</string>
+    <string name="activity_average_speed">Расчётная средняя скорость: %1$.1f км/ч</string>
+    <string name="activity_edit">Изменить</string>
+    <string name="activity_save_changes">Сохранить изменения</string>
+    <string name="activity_history">История активности</string>
+    <string name="activity_history_empty">Вы ещё не добавили ни одной активности.</string>
 </resources>
