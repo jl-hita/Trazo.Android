@@ -43,6 +43,7 @@ import com.trazo.android.ui.theme.TrazoPalette
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneOffset
+import java.util.Locale
 
 private val Number = KeyboardOptions(keyboardType = KeyboardType.Number)
 
@@ -114,7 +115,13 @@ fun ActivityCard(item: CardioActivity, showDate: Boolean = true, onEdit: (() -> 
     TrazoCard {
         Text(kindLabel(item.kind) + if (showDate) " · " + formatDate(item.date) else "", style = MaterialTheme.typography.titleMedium)
         Hint(
-            listOfNotNull("${item.minutes} min", item.distanceMeters?.let { "$it m" }, item.averageWatts?.let { "$it W" }, item.bikeType?.let { bikeTypeLabel(it) }).joinToString(" · ")
+            listOfNotNull(
+                "${item.minutes} min",
+                item.distanceMeters?.let { if (item.kind == "bike") String.format(Locale.getDefault(), "%.1f km", it / 1000.0) else "$it m" },
+                item.averageSpeedKmh?.let { stringResource(R.string.activity_average_speed, it) },
+                item.averageWatts?.let { "$it W" },
+                item.bikeType?.let { bikeTypeLabel(it) }
+            ).joinToString(" · ")
         )
         item.energy?.let { Text(stringResource(R.string.energy_burned, it.kcal, it.lowKcal, it.highKcal)) }
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -157,7 +164,7 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
                 state.minutes, { v -> viewModel.change { it.copy(minutes = v.filter(Char::isDigit).take(4)) } }, Modifier.fillMaxWidth(),
                 { Text(stringResource(R.string.activity_minutes)) }, keyboardOptions = Number
             )
-            TrazoField(
+            if (state.kind != "bike") TrazoField(
                 state.distance, { v -> viewModel.change { it.copy(distance = v.filter(Char::isDigit).take(7)) } }, Modifier.fillMaxWidth(),
                 { Text(stringResource(R.string.activity_distance)) }, keyboardOptions = Number
             )
@@ -171,14 +178,16 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
                     "stationary" to stringResource(R.string.activity_bike_stationary)
                 )
                 val bikeTypes = bikeTypeNames.keys.toList()
-                ChipGroup(bikeTypes, setOf(state.bikeType), { bikeTypeNames.getValue(it) }, { type -> viewModel.change { it.copy(bikeType = type) } })
+                ChipGroup(bikeTypes, setOf(state.bikeType), { bikeTypeNames.getValue(it) }, { type -> viewModel.change { it.copy(bikeType = type, distance = if (type == "stationary") "" else it.distance) } })
+                if (state.bikeType != "stationary") TrazoField(
+                    state.distance, { v -> viewModel.change { it.copy(distance = v.filter { ch -> ch.isDigit() || ch == '.' || ch == ',' }.take(6)) } },
+                    Modifier.fillMaxWidth(), { Text(stringResource(R.string.activity_average_speed_input)) },
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal)
+                )
                 TrazoField(
                     state.watts, { v -> viewModel.change { it.copy(watts = v.filter(Char::isDigit).take(4)) } }, Modifier.fillMaxWidth(),
                     { Text(stringResource(R.string.activity_watts)) }, keyboardOptions = Number
                 )
-                val distance = state.distance.toDoubleOrNull()
-                val minutes = state.minutes.toDoubleOrNull()
-                if (distance != null && minutes != null && minutes > 0) Hint(stringResource(R.string.activity_average_speed, distance / 1000.0 / (minutes / 60.0)))
             }
             if (state.kind == "swim") {
                 val strokes = mapOf(
