@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Gorde aldaketak</string>
     <string name="activity_history">Jarduera-historiala</string>
     <string name="activity_history_empty">Oraindik ez duzu jarduerarik erregistratu.</string>
+    <string name="activity_average_speed_input">Batez besteko abiadura (km/h)</string>
 </resources>
