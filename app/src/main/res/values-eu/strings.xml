@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automatikoa</string>
     <string name="onb_deload_every">%1$d astean behin</string>
     <string name="onb_goal">Helburua</string>
+    <string name="onb_goal_help_title">Zer esan nahi du helburu bakoitzak</string>
+    <string name="onb_goal_help_hypertrophy">Muskulua irabaztera bideratua. Muskulu bakoitzeko asteko serie gehien planifikatzen ditu, normalean 6 eta 15 errepikapen artean (ariketa txiki batzuetan gehiago), hutsegitera iritsi baino pixka bat lehenago geldituz. Helburu honekin soilik aukeratu ditzakezu muskulu-lehentasunak.</string>
+    <string name="onb_goal_help_strength">Pisu gehiago altxatzera bideratua. Zure materialak aukera ematen badu, saio bakoitza ariketa nagusi batekin hasten da, karga handiekin, errepikapen gutxirekin eta atseden luzeekin; gainerakoek osatzen dute.</string>
+    <string name="onb_goal_help_general">Ohitura sortzera, teknika ikastera eta indar-oinarri bat lortzera bideratua. Karga ertainak, normalean 8 eta 15 errepikapen artean, atseden laburragoak, tarte handiagoa hutsegitera arte eta asteko serie gutxiago.</string>
     <string name="onb_level">Maila</string>
     <string name="onb_days">Entrenamendu-egunak</string>
     <string name="onb_days_hint">Aukeratu %1$d eta %2$d egun artean.</string>

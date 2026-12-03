@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automaticky</string>
     <string name="onb_deload_every">Každé %1$d. týden</string>
     <string name="onb_goal">Cíl</string>
+    <string name="onb_goal_help_title">Co znamená který cíl</string>
+    <string name="onb_goal_help_hypertrophy">Zaměřený na nárůst svalů. Plánuje nejvíce týdenních sérií na sval, obvykle po 6 až 15 opakováních (u některých malých cviků více), s koncem kousek před selháním. Jen u tohoto cíle si můžeš zvolit svalové priority.</string>
+    <string name="onb_goal_help_strength">Zaměřený na zvedání větší váhy. Pokud to tvé vybavení dovolí, každý trénink začíná hlavním cvikem s velkou zátěží, málo opakováními a dlouhými pauzami; ostatní cviky ho doplňují.</string>
+    <string name="onb_goal_help_general">Zaměřený na vytvoření návyku, techniku a základ síly. Střední zátěž, obvykle 8 až 15 opakování, kratší pauzy, větší rezerva před selháním a méně týdenních sérií.</string>
     <string name="onb_level">Úroveň</string>
     <string name="onb_days">Tréninkové dny</string>
     <string name="onb_days_hint">Vyber %1$d až %2$d dní.</string>

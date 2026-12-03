@@ -91,6 +91,10 @@
     <string name="onb_deload_auto">Automática</string>
     <string name="onb_deload_every">Cada %1$d semanas</string>
     <string name="onb_goal">Objetivo</string>
+    <string name="onb_goal_help_title">Qué significa cada objetivo</string>
+    <string name="onb_goal_help_hypertrophy">Orientado a ganar músculo. Es el que planifica más series semanales por músculo, normalmente de 6 a 15 repeticiones (algún ejercicio pequeño, más), parando un poco antes del fallo. Solo con este objetivo puedes elegir prioridades musculares.</string>
+    <string name="onb_goal_help_strength">Orientado a levantar más peso. Si tu material lo permite, cada sesión empieza con un ejercicio principal con cargas altas, pocas repeticiones y descansos largos; los demás lo complementan.</string>
+    <string name="onb_goal_help_general">Orientado a crear el hábito, aprender la técnica y ganar una base de fuerza. Cargas moderadas, normalmente de 8 a 15 repeticiones, descansos más cortos, más margen antes del fallo y menos series semanales.</string>
     <string name="onb_level">Nivel</string>
     <string name="onb_days">Días de entrenamiento</string>
     <string name="onb_days_hint">Elige entre %1$d y %2$d días.</string>

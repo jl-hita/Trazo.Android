@@ -87,6 +87,10 @@
     <string name="onb_deload_auto">Automaattinen</string>
     <string name="onb_deload_every">Joka %1$d. viikko</string>
     <string name="onb_goal">Tavoite</string>
+    <string name="onb_goal_help_title">Mitä tavoitteet tarkoittavat</string>
+    <string name="onb_goal_help_hypertrophy">Tähtää lihasmassan kasvuun. Suunnittelee eniten viikkosarjoja lihasta kohden, yleensä 6–15 toistolla (joissakin pienissä liikkeissä enemmän), ja sarjat lopetetaan hieman ennen uupumusta. Vain tässä tavoitteessa voit valita lihaspainotukset.</string>
+    <string name="onb_goal_help_strength">Tähtää suurempien painojen nostamiseen. Jos välineesi sallivat, jokainen harjoitus alkaa pääliikkeellä, jossa on raskaat kuormat, vähän toistoja ja pitkät tauot; muut liikkeet tukevat sitä.</string>
+    <string name="onb_goal_help_general">Tähtää tavan luomiseen, tekniikkaan ja perusvoimaan. Kohtuulliset kuormat, yleensä 8–15 toistoa, lyhyemmät tauot, enemmän varaa ennen uupumusta ja vähemmän viikkosarjoja.</string>
     <string name="onb_level">Taso</string>
     <string name="onb_days">Treenipäivät</string>
     <string name="onb_days_hint">Valitse %1$d–%2$d päivää.</string>
