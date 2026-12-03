@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Änderungen speichern</string>
     <string name="activity_history">Aktivitätsverlauf</string>
     <string name="activity_history_empty">Du hast noch keine Aktivität erfasst.</string>
+    <string name="activity_average_speed_input">Durchschnittsgeschwindigkeit (km/h)</string>
 </resources>
