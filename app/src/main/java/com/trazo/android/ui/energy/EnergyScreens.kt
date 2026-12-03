@@ -163,8 +163,14 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
             )
             if (state.kind == "bike") {
                 Text(stringResource(R.string.activity_bike_type))
-                val bikeTypes = listOf("road", "mountain", "urban", "electric", "stationary")
-                val bikeTypeNames = bikeTypes.associateWith { bikeTypeLabel(it) }
+                val bikeTypeNames = mapOf(
+                    "road" to stringResource(R.string.activity_bike_road),
+                    "mountain" to stringResource(R.string.activity_bike_mountain),
+                    "urban" to stringResource(R.string.activity_bike_urban),
+                    "electric" to stringResource(R.string.activity_bike_electric),
+                    "stationary" to stringResource(R.string.activity_bike_stationary)
+                )
+                val bikeTypes = bikeTypeNames.keys.toList()
                 ChipGroup(bikeTypes, setOf(state.bikeType), { bikeTypeNames.getValue(it) }, { type -> viewModel.change { it.copy(bikeType = type) } })
                 TrazoField(
                     state.watts, { v -> viewModel.change { it.copy(watts = v.filter(Char::isDigit).take(4)) } }, Modifier.fillMaxWidth(),
