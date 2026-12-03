@@ -805,4 +805,5 @@
     <string name="activity_save_changes">변경 사항 저장</string>
     <string name="activity_history">활동 기록</string>
     <string name="activity_history_empty">아직 기록된 활동이 없습니다.</string>
+    <string name="activity_average_speed_input">평균 속도 (km/h)</string>
 </resources>
