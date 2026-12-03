@@ -43,7 +43,6 @@ import com.trazo.android.ui.theme.TrazoPalette
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneOffset
-import java.time.ZoneId
 
 private val Number = KeyboardOptions(keyboardType = KeyboardType.Number)
 
@@ -224,7 +223,7 @@ fun SessionEnergyLine(api: EnergyApi, sessionId: String, version: Any?) {
 @Composable
 fun EnergyProgressCard(api: EnergyApi, onBodyData: () -> Unit, onActivities: () -> Unit) {
     var summary by remember { mutableStateOf<EnergySummary?>(null) }
-    LaunchedEffect(Unit) { guarded(R.string.feature_energy) { summary = (apiCall { api.summary(ZoneId.systemDefault().id) } as? ApiResult.Success)?.value } }
+    LaunchedEffect(Unit) { guarded(R.string.feature_energy) { summary = (apiCall { api.summary() } as? ApiResult.Success)?.value } }
     val s = summary ?: return
     TrazoCard {
         SectionTitle(stringResource(R.string.energy_title))
@@ -246,7 +245,7 @@ fun WeekActivities(api: EnergyApi, from: String?, to: String?, onActivities: () 
         guarded(R.string.feature_energy) {
             // A sequence plan has no calendar week: the last seven days are shown.
             val start = from ?: LocalDate.now().minusDays(6).toString()
-            items = (apiCall { api.activities(start, to ?: LocalDate.now().toString(), ZoneId.systemDefault().id) } as? ApiResult.Success)?.value.orEmpty()
+            items = (apiCall { api.activities(start, to ?: LocalDate.now().toString()) } as? ApiResult.Success)?.value.orEmpty()
         }
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
