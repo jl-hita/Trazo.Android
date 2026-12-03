@@ -437,6 +437,7 @@
     <string name="workout_last_time">L\'última vegada (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Càrrega proposada: %1$s kg (has arribat al límit del rang: puja una mica el pes)</string>
     <string name="workout_proposal_repeat">Càrrega proposada: %1$s kg (repeteix la càrrega i intenta fer més repeticions)</string>
+    <string name="workout_proposal_recalibrate">Fa temps que no el fas: comença lleuger i busca la càrrega d\'avui segons les repeticions que et quedin</string>
     <string name="plan_block_button">Veure el bloc</string>
     <string name="block_title">El teu bloc</string>
     <string name="block_empty">El bloc es genera quan comença; torna d\'aquí a un moment.</string>

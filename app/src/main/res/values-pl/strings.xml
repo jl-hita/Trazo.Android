@@ -437,6 +437,7 @@
     <string name="workout_last_time">Ostatnio (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Proponowane obciążenie: %1$s kg (osiągnąłeś górną granicę zakresu: dodaj trochę ciężaru)</string>
     <string name="workout_proposal_repeat">Proponowane obciążenie: %1$s kg (powtórz obciążenie i celuj w więcej powtórzeń)</string>
+    <string name="workout_proposal_recalibrate">Minęło sporo czasu: zacznij lekko i dobierz dzisiejsze obciążenie według powtórzeń w zapasie</string>
     <string name="plan_block_button">Zobacz blok</string>
     <string name="block_title">Twój blok</string>
     <string name="block_empty">Blok jest tworzony, gdy się zaczyna; zajrzyj za chwilę.</string>

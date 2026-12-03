@@ -437,6 +437,7 @@
     <string name="workout_last_time">Την τελευταία φορά (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Προτεινόμενο βάρος: %1$s kg (έφτασες στο ανώτατο όριο του εύρους: ανέβα λίγο σε βάρος)</string>
     <string name="workout_proposal_repeat">Προτεινόμενο βάρος: %1$s kg (επανάλαβε το βάρος και στόχευσε σε περισσότερες επαναλήψεις)</string>
+    <string name="workout_proposal_recalibrate">Πέρασε καιρός: ξεκίνα ελαφριά και βρες το σημερινό βάρος από τις επαναλήψεις που σου μένουν</string>
     <string name="plan_block_button">Προβολή μπλοκ</string>
     <string name="block_title">Το μπλοκ σου</string>
     <string name="block_empty">Το μπλοκ δημιουργείται όταν ξεκινά· ξαναπέρασε σε λίγο.</string>

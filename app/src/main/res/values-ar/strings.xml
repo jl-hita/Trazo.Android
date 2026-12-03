@@ -437,6 +437,7 @@
     <string name="workout_last_time">المرة الماضية (%1$s): %2$s</string>
     <string name="workout_proposal_increase">الوزن المقترح: %1$s كغ (وصلت إلى الحد الأعلى للنطاق: ارفع الوزن قليلًا)</string>
     <string name="workout_proposal_repeat">الوزن المقترح: %1$s كغ (كرّر الوزن واستهدف تكرارات أكثر)</string>
+    <string name="workout_proposal_recalibrate">مرّ وقت طويل: ابدأ بوزن خفيف وحدّد وزن اليوم حسب التكرارات المتبقية لديك</string>
     <string name="plan_block_button">عرض الكتلة</string>
     <string name="block_title">كتلتك</string>
     <string name="block_empty">تُنشأ الكتلة عند بدئها؛ عُد بعد قليل.</string>

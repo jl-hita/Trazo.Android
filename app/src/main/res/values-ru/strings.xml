@@ -437,6 +437,7 @@
     <string name="workout_last_time">В прошлый раз (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Предлагаемый вес: %1$s кг (вы достигли верхней границы диапазона: добавьте немного веса)</string>
     <string name="workout_proposal_repeat">Предлагаемый вес: %1$s кг (повторите вес и постарайтесь сделать больше повторений)</string>
+    <string name="workout_proposal_recalibrate">Прошло много времени: начните с лёгкого веса и подберите сегодняшний по запасу повторений</string>
     <string name="plan_block_button">Открыть блок</string>
     <string name="block_title">Ваш блок</string>
     <string name="block_empty">Блок создаётся, когда начинается; загляните чуть позже.</string>

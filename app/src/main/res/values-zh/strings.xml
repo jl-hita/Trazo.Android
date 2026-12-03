@@ -437,6 +437,7 @@
     <string name="workout_last_time">上次（%1$s）：%2$s</string>
     <string name="workout_proposal_increase">建议重量：%1$s kg（你已达到次数范围上限：可以稍微加重）</string>
     <string name="workout_proposal_repeat">建议重量：%1$s kg（保持重量，争取做更多次数）</string>
+    <string name="workout_proposal_recalibrate">已经有一段时间没练了：从轻重量开始，按还能做的次数找到今天的重量</string>
     <string name="plan_block_button">查看阶段</string>
     <string name="block_title">你的阶段</string>
     <string name="block_empty">阶段会在开始时生成；请稍后再来看看。</string>

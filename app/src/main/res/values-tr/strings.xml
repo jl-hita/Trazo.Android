@@ -437,6 +437,7 @@
     <string name="workout_last_time">Geçen sefer (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Önerilen yük: %1$s kg (aralığın üst sınırına ulaştın: biraz daha ağır git)</string>
     <string name="workout_proposal_repeat">Önerilen yük: %1$s kg (yükü tekrarla ve daha fazla tekrar hedefle)</string>
+    <string name="workout_proposal_recalibrate">Uzun zaman oldu: hafif başla ve bugünün yükünü yedekte kalan tekrarlara göre bul</string>
     <string name="plan_block_button">Bloğu gör</string>
     <string name="block_title">Bloğun</string>
     <string name="block_empty">Blok başladığında oluşturulur; birazdan tekrar bak.</string>

@@ -437,6 +437,7 @@
     <string name="workout_last_time">Минатиот пат (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Предложена тежина: %1$s kg (стигна до горната граница на опсегот: зголеми малку)</string>
     <string name="workout_proposal_repeat">Предложена тежина: %1$s kg (повтори ја тежината и цели кон повеќе повторувања)</string>
+    <string name="workout_proposal_recalibrate">Помина доста време: почни лесно и најди ја денешната тежина според повторувањата во резерва</string>
     <string name="plan_block_button">Прикажи го блокот</string>
     <string name="block_title">Твојот блок</string>
     <string name="block_empty">Блокот се создава кога ќе започне; врати се за момент.</string>

@@ -437,6 +437,7 @@
     <string name="workout_last_time">Viime kerralla (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Ehdotettu paino: %1$s kg (saavutit vaihteluvälin ylärajan: nosta painoa hieman)</string>
     <string name="workout_proposal_repeat">Ehdotettu paino: %1$s kg (toista paino ja tavoittele enemmän toistoja)</string>
+    <string name="workout_proposal_recalibrate">Edellisestä on aikaa: aloita kevyesti ja etsi päivän paino varalle jäävien toistojen mukaan</string>
     <string name="plan_block_button">Näytä jakso</string>
     <string name="block_title">Jaksosi</string>
     <string name="block_empty">Jakso luodaan sen alkaessa; palaa hetken päästä.</string>

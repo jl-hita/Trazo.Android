@@ -1,5 +1,7 @@
 package com.trazo.android.ui
 
+import com.trazo.android.data.model.LastPerformanceView
+import com.trazo.android.data.model.LastSetView
 import com.trazo.android.data.model.LoadMode
 import com.trazo.android.testing.sampleSession
 import com.trazo.android.ui.workout.WorkoutViewModel
@@ -32,5 +34,12 @@ class LoadModeTest {
         assertNull(WorkoutViewModel.proposedLoad(bodyweight))
         assertTrue(WorkoutViewModel.freshEntry(bodyweight).sets.all { it.weight.isEmpty() })
         assertEquals(20.0, WorkoutViewModel.proposedLoad(exercise)!!, 0.0)
+    }
+
+    @Test fun `after a long break the old weight is not put in the fields`() {
+        val old = LastPerformanceView("2026-01-10", listOf(LastSetView(1, 80.0, 8, 2.0)), null, "recalibrate")
+
+        assertNull(WorkoutViewModel.proposedLoad(exercise.copy(targetLoadKg = null, lastPerformance = old)))
+        assertEquals(80.0, WorkoutViewModel.proposedLoad(exercise.copy(targetLoadKg = null, lastPerformance = old.copy(suggestionBasis = "repeat")))!!, 0.0)
     }
 }

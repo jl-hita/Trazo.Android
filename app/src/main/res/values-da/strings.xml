@@ -437,6 +437,7 @@
     <string name="workout_last_time">Sidste gang (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Foreslået vægt: %1$s kg (du nåede toppen af intervallet: gå lidt tungere)</string>
     <string name="workout_proposal_repeat">Foreslået vægt: %1$s kg (gentag vægten, og sigt efter flere gentagelser)</string>
+    <string name="workout_proposal_recalibrate">Det er længe siden: start let, og find dagens vægt ud fra, hvor mange gentagelser du har tilbage</string>
     <string name="plan_block_button">Se blokken</string>
     <string name="block_title">Din blok</string>
     <string name="block_empty">Blokken oprettes, når den starter; kig forbi om lidt.</string>

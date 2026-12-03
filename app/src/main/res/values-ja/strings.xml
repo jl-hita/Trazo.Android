@@ -437,6 +437,7 @@
     <string name="workout_last_time">前回（%1$s）：%2$s</string>
     <string name="workout_proposal_increase">提案重量：%1$s kg（回数の上限に達しました。少し重くしましょう）</string>
     <string name="workout_proposal_repeat">提案重量：%1$s kg（同じ重量で、より多くの回数を目指しましょう）</string>
+    <string name="workout_proposal_recalibrate">久しぶりの種目です。軽めから始め、余力の回数を目安に今日の重量を探しましょう</string>
     <string name="plan_block_button">ブロックを見る</string>
     <string name="block_title">ブロック</string>
     <string name="block_empty">ブロックは開始時に作成されます。少し待ってからもう一度ご確認ください。</string>
