@@ -809,4 +809,15 @@
     <string name="activity_backstroke">Znak</string>
     <string name="activity_butterfly">Motýlik</string>
     <string name="activity_delete">Vymazať aktivitu</string>
+    <string name="activity_bike_type">Typ bicykla</string>
+    <string name="activity_bike_road">Cestný</string>
+    <string name="activity_bike_mountain">Horský (MTB)</string>
+    <string name="activity_bike_urban">Mestský / hybridný</string>
+    <string name="activity_bike_electric">Elektrický</string>
+    <string name="activity_bike_stationary">Stacionárny / indoor</string>
+    <string name="activity_average_speed">Vypočítaná priemerná rýchlosť: %1$.1f km/h</string>
+    <string name="activity_edit">Upraviť</string>
+    <string name="activity_save_changes">Uložiť zmeny</string>
+    <string name="activity_history">História aktivít</string>
+    <string name="activity_history_empty">Zatiaľ nemáte zaznamenanú žiadnu aktivitu.</string>
 </resources>
