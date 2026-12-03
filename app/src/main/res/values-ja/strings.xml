@@ -805,4 +805,5 @@
     <string name="activity_save_changes">変更を保存</string>
     <string name="activity_history">アクティビティ履歴</string>
     <string name="activity_history_empty">まだアクティビティは記録されていません。</string>
+    <string name="activity_average_speed_input">平均速度（km/h）</string>
 </resources>
