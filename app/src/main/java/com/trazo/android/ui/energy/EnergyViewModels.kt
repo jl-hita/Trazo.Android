@@ -151,7 +151,7 @@ class ActivitiesViewModel(private val api: EnergyApi) : ViewModel() {
     }
 
     fun cancelEdit() {
-        _state.update { it.copy(minutes = "", distance = "", watts = "", editingId = null, requestId = UUID.randomUUID().toString()) }
+        _state.update { it.copy(date = LocalDate.now(), minutes = "", distance = "", watts = "", editingId = null, requestId = UUID.randomUUID().toString()) }
     }
 
     fun delete(id: String) {
