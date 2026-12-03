@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Αποθήκευση αλλαγών</string>
     <string name="activity_history">Ιστορικό δραστηριοτήτων</string>
     <string name="activity_history_empty">Δεν έχεις καταγράψει ακόμη δραστηριότητα.</string>
+    <string name="activity_average_speed_input">Μέση ταχύτητα (χλμ./ώρα)</string>
 </resources>
