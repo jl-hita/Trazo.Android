@@ -843,4 +843,14 @@
     <string name="activity_backstroke">Backstroke</string>
     <string name="activity_butterfly">Butterfly</string>
     <string name="activity_delete">Delete activity</string>
+ 
+    <string name="activity_bike_type">Bicycle type</string>
+    <string name="activity_bike_road">Road</string>
+    <string name="activity_bike_mountain">Mountain (MTB)</string>
+    <string name="activity_bike_urban">Urban / hybrid</string>
+    <string name="activity_bike_electric">Electric</string>
+    <string name="activity_bike_stationary">Stationary / indoor</string>
+    <string name="activity_average_speed">Calculated average speed: %.1f km/h</string>
+    <string name="activity_edit">Edit</string>
+    <string name="activity_save_changes">Save changes</string>
 </resources>
