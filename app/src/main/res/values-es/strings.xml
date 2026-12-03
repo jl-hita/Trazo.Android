@@ -827,7 +827,7 @@
     <string name="activity_bike_urban">Urbana / híbrida</string>
     <string name="activity_bike_electric">Eléctrica</string>
     <string name="activity_bike_stationary">Estática / spinning</string>
-    <string name="activity_average_speed">Velocidad media calculada: %.1f km/h</string>
+    <string name="activity_average_speed">Velocidad media calculada: %1$.1f km/h</string>
     <string name="activity_edit">Editar</string>
     <string name="activity_save_changes">Guardar cambios</string>
 
