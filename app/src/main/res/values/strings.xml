@@ -850,7 +850,7 @@
     <string name="activity_bike_urban">Urban / hybrid</string>
     <string name="activity_bike_electric">Electric</string>
     <string name="activity_bike_stationary">Stationary / indoor</string>
-    <string name="activity_average_speed">Calculated average speed: %.1f km/h</string>
+    <string name="activity_average_speed">Calculated average speed: %1$.1f km/h</string>
     <string name="activity_edit">Edit</string>
     <string name="activity_save_changes">Save changes</string>
  
