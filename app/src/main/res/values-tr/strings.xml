@@ -810,4 +810,5 @@
     <string name="activity_save_changes">Değişiklikleri kaydet</string>
     <string name="activity_history">Etkinlik geçmişi</string>
     <string name="activity_history_empty">Henüz etkinlik kaydetmedin.</string>
+    <string name="activity_average_speed_input">Ortalama hız (km/sa)</string>
 </resources>
