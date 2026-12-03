@@ -819,4 +819,15 @@
     <string name="activity_backstroke">الظهر</string>
     <string name="activity_butterfly">الفراشة</string>
     <string name="activity_delete">حذف النشاط</string>
+    <string name="activity_bike_type">نوع الدراجة</string>
+    <string name="activity_bike_road">طريق</string>
+    <string name="activity_bike_mountain">جبلية (MTB)</string>
+    <string name="activity_bike_urban">مدينة / هجينة</string>
+    <string name="activity_bike_electric">كهربائية</string>
+    <string name="activity_bike_stationary">ثابتة / داخلية</string>
+    <string name="activity_average_speed">متوسط السرعة المحسوب: %1$.1f كم/س</string>
+    <string name="activity_edit">تعديل</string>
+    <string name="activity_save_changes">حفظ التغييرات</string>
+    <string name="activity_history">سجل النشاط</string>
+    <string name="activity_history_empty">لم تسجل أي نشاط بعد.</string>
 </resources>
