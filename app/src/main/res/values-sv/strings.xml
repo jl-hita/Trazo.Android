@@ -437,6 +437,7 @@
     <string name="workout_last_time">Förra gången (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Föreslagen vikt: %1$s kg (du nådde toppen av intervallet: gå upp lite i vikt)</string>
     <string name="workout_proposal_repeat">Föreslagen vikt: %1$s kg (upprepa vikten och sikta på fler reps)</string>
+    <string name="workout_proposal_recalibrate">Det var ett tag sedan: börja lätt och hitta dagens vikt utifrån hur många reps du har kvar</string>
     <string name="plan_block_button">Visa blocket</string>
     <string name="block_title">Ditt block</string>
     <string name="block_empty">Blocket skapas när det börjar; titta förbi om en stund.</string>

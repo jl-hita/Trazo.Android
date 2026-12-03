@@ -437,6 +437,7 @@
     <string name="workout_last_time">Ultima volta (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Carico proposto: %1$s kg (hai raggiunto il massimo dell\'intervallo: sali un po\' di peso)</string>
     <string name="workout_proposal_repeat">Carico proposto: %1$s kg (ripeti il carico e punta a più ripetizioni)</string>
+    <string name="workout_proposal_recalibrate">È passato un po\' di tempo: inizia leggero e trova il carico di oggi in base alle ripetizioni di riserva</string>
     <string name="plan_block_button">Vedi il blocco</string>
     <string name="block_title">Il tuo blocco</string>
     <string name="block_empty">Il blocco viene generato quando inizia; ripassa tra un momento.</string>

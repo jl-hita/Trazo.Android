@@ -437,6 +437,7 @@
     <string name="workout_last_time">Minule (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Navržená zátěž: %1$s kg (dosáhl(a) jsi horní hranice rozsahu: přidej trochu váhy)</string>
     <string name="workout_proposal_repeat">Navržená zátěž: %1$s kg (zopakuj zátěž a zkus víc opakování)</string>
+    <string name="workout_proposal_recalibrate">Už je to dlouho: začni zlehka a najdi dnešní zátěž podle opakování v zásobě</string>
     <string name="plan_block_button">Zobrazit blok</string>
     <string name="block_title">Tvůj blok</string>
     <string name="block_empty">Blok se vytvoří, až začne; zkus to za chvíli.</string>

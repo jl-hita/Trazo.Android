@@ -246,6 +246,10 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
         stringResource(R.string.workout_last_time, formatDate(last.date), sets),
         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
     )
+    if (showProposal && last.suggestionBasis == "recalibrate") Text(
+        stringResource(R.string.workout_proposal_recalibrate),
+        color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
+    )
     val proposed = last.suggestedLoadKg
     if (showProposal && proposed != null) Text(
         when (last.suggestionBasis) {

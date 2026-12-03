@@ -437,6 +437,7 @@
     <string name="workout_last_time">Letztes Mal (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Vorgeschlagenes Gewicht: %1$s kg (du hast das obere Ende des Bereichs erreicht: geh etwas schwerer)</string>
     <string name="workout_proposal_repeat">Vorgeschlagenes Gewicht: %1$s kg (wiederhole das Gewicht und versuche mehr Wiederholungen)</string>
+    <string name="workout_proposal_recalibrate">Das ist länger her: Starte leicht und finde das heutige Gewicht über die Wiederholungen in Reserve</string>
     <string name="plan_block_button">Block ansehen</string>
     <string name="block_title">Dein Block</string>
     <string name="block_empty">Der Block wird erstellt, wenn er beginnt; schau gleich noch einmal vorbei.</string>

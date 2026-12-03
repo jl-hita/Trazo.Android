@@ -435,7 +435,8 @@ class WorkoutViewModel(
          */
         fun proposedLoad(ex: ExerciseView): Double? =
             if (!ex.mode.asksForWeight) null
-            else ex.targetLoadKg ?: ex.lastPerformance?.let { last ->
+            // After a long break the old load is not put in the fields: the user finds it again.
+            else ex.targetLoadKg ?: ex.lastPerformance?.takeIf { it.suggestionBasis != "recalibrate" }?.let { last ->
                 last.suggestedLoadKg ?: last.sets.mapNotNull { it.weightKg }.maxOrNull()
             }
 

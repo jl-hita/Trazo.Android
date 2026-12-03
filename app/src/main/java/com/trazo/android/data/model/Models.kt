@@ -95,7 +95,8 @@ data class ExerciseView(
 data class LastSetView(val setNumber: Int, val weightKg: Double?, val repetitions: Int?, val rir: Double?)
 
 /**
- * [suggestionBasis] is "repeat" (same load), "increase" (every set reached the top of the range) or "estimate" (Premium: estimated from
+ * [suggestionBasis] is "repeat" (same load), "increase" (every set reached the top of the range), "recalibrate" (last done too long ago: no load is proposed or prefilled)
+ * or "estimate" (Premium: estimated from
  * the best of the last [basedOnSessions] sessions of the exercise).
  */
 data class LastPerformanceView(

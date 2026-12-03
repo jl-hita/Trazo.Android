@@ -437,6 +437,7 @@
     <string name="workout_last_time">Dernière fois (%1$s) : %2$s</string>
     <string name="workout_proposal_increase">Charge proposée : %1$s kg (tu as atteint le haut de la fourchette : monte un peu en charge)</string>
     <string name="workout_proposal_repeat">Charge proposée : %1$s kg (garde la même charge et vise plus de répétitions)</string>
+    <string name="workout_proposal_recalibrate">Cela fait un moment : commence léger et retrouve la charge du jour selon les répétitions en réserve</string>
     <string name="plan_block_button">Voir le bloc</string>
     <string name="block_title">Ton bloc</string>
     <string name="block_empty">Le bloc est généré quand il commence ; repasse dans un instant.</string>

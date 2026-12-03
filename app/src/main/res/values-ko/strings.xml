@@ -437,6 +437,7 @@
     <string name="workout_last_time">지난번(%1$s): %2$s</string>
     <string name="workout_proposal_increase">제안 중량: %1$s kg (횟수 범위의 상한에 도달했습니다. 중량을 조금 올려 보세요)</string>
     <string name="workout_proposal_repeat">제안 중량: %1$s kg (같은 중량으로 더 많은 횟수를 목표로 하세요)</string>
+    <string name="workout_proposal_recalibrate">오랜만입니다. 가볍게 시작해 남은 반복 여유로 오늘의 중량을 찾으세요</string>
     <string name="plan_block_button">블록 보기</string>
     <string name="block_title">내 블록</string>
     <string name="block_empty">블록은 시작될 때 생성됩니다. 잠시 후 다시 확인해 보세요.</string>

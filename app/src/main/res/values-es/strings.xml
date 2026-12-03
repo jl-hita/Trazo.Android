@@ -454,6 +454,7 @@
     <string name="workout_last_time">Última vez (%1$s): %2$s</string>
     <string name="workout_proposal_increase">Propuesta de hoy: %1$s kg (llegaste al máximo de repeticiones: sube un poco)</string>
     <string name="workout_proposal_repeat">Propuesta de hoy: %1$s kg (repite la carga y busca más repeticiones)</string>
+    <string name="workout_proposal_recalibrate">Hace tiempo que no lo haces: empieza ligero y busca la carga de hoy por las repeticiones que te queden en reserva</string>
     <string name="plan_block_button">Ver el bloque</string>
     <string name="block_title">Tu bloque</string>
     <string name="block_empty">El bloque se genera cuando empieza; vuelve en un momento.</string>
