@@ -856,4 +856,5 @@
  
     <string name="activity_history">Activity history</string>
     <string name="activity_history_empty">You have not recorded any activity yet.</string>
+    <string name="activity_average_speed_input">Average speed (km/h)</string>
 </resources>
