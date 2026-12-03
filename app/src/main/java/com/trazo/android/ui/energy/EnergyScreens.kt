@@ -151,7 +151,7 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
             val kinds = listOf("run", "walk", "bike", "swim")
             val kindNames = kinds.associateWith { kindLabel(it) }
             ChipGroup(kinds, setOf(state.kind), { kindNames.getValue(it) }, { kind -> viewModel.change { it.copy(kind = kind) } })
-            TrazoLink(onClick = { picking = true }, modifier = Modifier.heightIn(min = MinTouch)) {
+            OutlinedButton(onClick = { picking = true }, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
                 Text(stringResource(R.string.activity_date, formatDate(state.date.toString())))
             }
             TrazoField(
@@ -195,6 +195,8 @@ fun ActivitiesScreen(viewModel: ActivitiesViewModel, onBack: () -> Unit, onBodyD
             if (state.items.any { it.energy == null }) TrazoLink(onClick = onBodyData, modifier = Modifier.heightIn(min = MinTouch)) {
                 Text(stringResource(R.string.energy_offer))
             }
+            SectionTitle(stringResource(R.string.activity_history))
+            if (state.items.isEmpty()) Hint(stringResource(R.string.activity_history_empty))
             state.items.groupBy { it.date }.forEach { (day, activities) ->
                 Text(formatDate(day), style = MaterialTheme.typography.titleSmall, color = TrazoPalette.TextSecondary)
                 activities.forEach { item ->
