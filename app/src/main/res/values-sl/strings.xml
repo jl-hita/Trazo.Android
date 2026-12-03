@@ -820,4 +820,5 @@
     <string name="activity_save_changes">Shrani spremembe</string>
     <string name="activity_history">Zgodovina dejavnosti</string>
     <string name="activity_history_empty">Dejavnosti še niste zabeležili.</string>
+    <string name="activity_average_speed_input">Povprečna hitrost (km/h)</string>
 </resources>
