@@ -820,10 +820,16 @@
     <string name="activity_history">Cronologia attività</string>
     <string name="activity_history_empty">Non hai ancora registrato alcuna attività.</string>
     <string name="activity_average_speed_input">Velocità media (km/h)</string>
-    <string name="session_needs_review">Da rivedere</string>
+    <string name="session_needs_review">Nessun esercizio</string>
     <string name="session_needs_review_text">Questa sessione è rimasta senza esercizi, per esempio a causa delle limitazioni che hai indicato. Aggiungine qualcuno o saltala dal tuo piano.</string>
     <string name="session_needs_review_add">Aggiungi esercizi</string>
     <string name="fb_pain">Dolore</string>
     <string name="mq_mark_discomfort_or_pain">Segnala fastidio o dolore</string>
     <string name="finish_pain_hint">Per la sessione in generale. Se ti ha fatto male un esercizio preciso, segnalo su quell\'esercizio.</string>
+    <string name="pain_hold_title">In pausa per dolore</string>
+    <string name="pain_hold_text">Carico, ripetizioni e serie non aumentano finché non confermi che non fa più male. Se continua, sostituisci l\'esercizio o consulta un professionista sanitario.</string>
+    <string name="pain_hold_whole">tutto il piano</string>
+    <string name="pain_hold_question">Fa ancora male? (%1$s)</string>
+    <string name="pain_hold_gone">Non mi fa più male</string>
+    <string name="pain_hold_still">Fa ancora male</string>
 </resources>

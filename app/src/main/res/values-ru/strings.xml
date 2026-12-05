@@ -825,10 +825,16 @@
     <string name="activity_history">История активности</string>
     <string name="activity_history_empty">Вы ещё не добавили ни одной активности.</string>
     <string name="activity_average_speed_input">Средняя скорость (км/ч)</string>
-    <string name="session_needs_review">Требует проверки</string>
+    <string name="session_needs_review">Нет упражнений</string>
     <string name="session_needs_review_text">В этой тренировке не осталось упражнений, например из-за указанных тобой ограничений. Добавь упражнения или пропусти её в плане.</string>
     <string name="session_needs_review_add">Добавить упражнения</string>
     <string name="fb_pain">Боль</string>
     <string name="mq_mark_discomfort_or_pain">Отметить дискомфорт или боль</string>
     <string name="finish_pain_hint">Для тренировки в целом. Если болело в конкретном упражнении, отметь это в нём.</string>
+    <string name="pain_hold_title">Пауза из-за боли</string>
+    <string name="pain_hold_text">Вес, повторения и подходы не увеличиваются, пока вы не подтвердите, что боли больше нет. Если она не проходит, замените упражнение или обратитесь к медицинскому специалисту.</string>
+    <string name="pain_hold_whole">весь план</string>
+    <string name="pain_hold_question">Всё ещё болит? (%1$s)</string>
+    <string name="pain_hold_gone">Больше не болит</string>
+    <string name="pain_hold_still">Всё ещё болит</string>
 </resources>

@@ -815,10 +815,16 @@
     <string name="activity_history">Jarduera-historiala</string>
     <string name="activity_history_empty">Oraindik ez duzu jarduerarik erregistratu.</string>
     <string name="activity_average_speed_input">Batez besteko abiadura (km/h)</string>
-    <string name="session_needs_review">Berrikusteko</string>
+    <string name="session_needs_review">Ariketarik gabe</string>
     <string name="session_needs_review_text">Saio hau ariketarik gabe geratu da, adibidez adierazi zenituen mugengatik. Gehitu batzuk edo saltatu saioa zure planetik.</string>
     <string name="session_needs_review_add">Gehitu ariketak</string>
     <string name="fb_pain">Mina</string>
     <string name="mq_mark_discomfort_or_pain">Adierazi eragozpena edo mina</string>
     <string name="finish_pain_hint">Saio osorako. Ariketa jakin batek min eman badizu, markatu ariketa horretan.</string>
+    <string name="pain_hold_title">Minagatik geldituta</string>
+    <string name="pain_hold_text">Karga, errepikapenak eta serieak ez dira igoko jada minik ematen ez duela baieztatu arte. Jarraitzen badu, ordeztu ariketa edo galdetu osasun-profesional bati.</string>
+    <string name="pain_hold_whole">plan osoa</string>
+    <string name="pain_hold_question">Oraindik min ematen du? (%1$s)</string>
+    <string name="pain_hold_gone">Jada ez dit minik ematen</string>
+    <string name="pain_hold_still">Oraindik min ematen du</string>
 </resources>

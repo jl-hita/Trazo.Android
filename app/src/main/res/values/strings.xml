@@ -861,10 +861,16 @@
     <string name="activity_history">Activity history</string>
     <string name="activity_history_empty">You have not recorded any activity yet.</string>
     <string name="activity_average_speed_input">Average speed (km/h)</string>
-    <string name="session_needs_review">Needs review</string>
+    <string name="session_needs_review">No exercises left</string>
     <string name="session_needs_review_text">This session has no exercises left, for example because of the limitations you declared. Add some, or skip it from your plan.</string>
     <string name="session_needs_review_add">Add exercises</string>
     <string name="fb_pain">Pain</string>
     <string name="mq_mark_discomfort_or_pain">Report discomfort or pain</string>
     <string name="finish_pain_hint">For the session as a whole. If one exercise hurt, mark it on that exercise.</string>
+    <string name="pain_hold_title">Paused because of pain</string>
+    <string name="pain_hold_text">No load, repetitions or sets go up until you confirm it no longer hurts. If it goes on, replace the exercise or see a health professional.</string>
+    <string name="pain_hold_whole">your whole plan</string>
+    <string name="pain_hold_question">Does it still hurt? (%1$s)</string>
+    <string name="pain_hold_gone">It no longer hurts</string>
+    <string name="pain_hold_still">It still hurts</string>
 </resources>

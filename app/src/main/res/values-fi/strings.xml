@@ -815,10 +815,16 @@
     <string name="activity_history">Liikuntahistoria</string>
     <string name="activity_history_empty">Et ole vielä kirjannut liikuntaa.</string>
     <string name="activity_average_speed_input">Keskinopeus (km/h)</string>
-    <string name="session_needs_review">Tarkistettava</string>
+    <string name="session_needs_review">Ei liikkeitä</string>
     <string name="session_needs_review_text">Tähän harjoitukseen ei jäänyt liikkeitä esimerkiksi ilmoittamiesi rajoitusten vuoksi. Lisää liikkeitä tai ohita harjoitus ohjelmastasi.</string>
     <string name="session_needs_review_add">Lisää liikkeitä</string>
     <string name="fb_pain">Kipu</string>
     <string name="mq_mark_discomfort_or_pain">Ilmoita vaiva tai kipu</string>
     <string name="finish_pain_hint">Koskee koko harjoitusta. Jos tietty liike sattui, merkitse se kyseiseen liikkeeseen.</string>
+    <string name="pain_hold_title">Tauolla kivun vuoksi</string>
+    <string name="pain_hold_text">Kuorma, toistot ja sarjat eivät nouse, ennen kuin vahvistat, ettei enää satu. Jos kipu jatkuu, vaihda liike tai kysy neuvoa terveydenhuollon ammattilaiselta.</string>
+    <string name="pain_hold_whole">koko ohjelma</string>
+    <string name="pain_hold_question">Sattuuko vielä? (%1$s)</string>
+    <string name="pain_hold_gone">Ei satu enää</string>
+    <string name="pain_hold_still">Sattuu yhä</string>
 </resources>

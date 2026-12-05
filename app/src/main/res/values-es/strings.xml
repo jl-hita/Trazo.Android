@@ -838,10 +838,16 @@
     <string name="activity_history">Historial de actividad</string>
     <string name="activity_history_empty">Todavía no has registrado ninguna actividad.</string>
     <string name="activity_average_speed_input">Velocidad media (km/h)</string>
-    <string name="session_needs_review">Pendiente de revisión</string>
+    <string name="session_needs_review">Sin ejercicios</string>
     <string name="session_needs_review_text">Esta sesión se ha quedado sin ejercicios, por ejemplo por las limitaciones que indicaste. Añade alguno o sáltala desde tu plan.</string>
     <string name="session_needs_review_add">Añadir ejercicios</string>
     <string name="fb_pain">Dolor</string>
     <string name="mq_mark_discomfort_or_pain">Marcar molestias o dolor</string>
     <string name="finish_pain_hint">Para la sesión en general. Si te dolió un ejercicio concreto, márcalo en ese ejercicio.</string>
+    <string name="pain_hold_title">En pausa por dolor</string>
+    <string name="pain_hold_text">No suben la carga, las repeticiones ni las series hasta que confirmes que ya no duele. Si continúa, sustituye el ejercicio o consulta a un profesional sanitario.</string>
+    <string name="pain_hold_whole">todo el plan</string>
+    <string name="pain_hold_question">¿Sigue doliendo? (%1$s)</string>
+    <string name="pain_hold_gone">Ya no me duele</string>
+    <string name="pain_hold_still">Sigue doliendo</string>
 </resources>

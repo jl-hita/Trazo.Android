@@ -815,10 +815,16 @@
     <string name="activity_history">Историја на активности</string>
     <string name="activity_history_empty">Сè уште немате внесено активност.</string>
     <string name="activity_average_speed_input">Просечна брзина (km/h)</string>
-    <string name="session_needs_review">Чека преглед</string>
+    <string name="session_needs_review">Без вежби</string>
     <string name="session_needs_review_text">Овој тренинг остана без вежби, на пример поради ограничувањата што ги наведе. Додај некои или прескокни го од твојот план.</string>
     <string name="session_needs_review_add">Додај вежби</string>
     <string name="fb_pain">Болка</string>
     <string name="mq_mark_discomfort_or_pain">Пријави непријатност или болка</string>
     <string name="finish_pain_hint">За тренингот во целина. Ако те заболе одредена вежба, означи го тоа кај неа.</string>
+    <string name="pain_hold_title">Паузирано поради болка</string>
+    <string name="pain_hold_text">Товарот, повторувањата и сериите не се зголемуваат додека не потврдиш дека веќе не боли. Ако продолжи, замени ја вежбата или консултирај здравствен стручњак.</string>
+    <string name="pain_hold_whole">целиот план</string>
+    <string name="pain_hold_question">Дали сè уште боли? (%1$s)</string>
+    <string name="pain_hold_gone">Веќе не ме боли</string>
+    <string name="pain_hold_still">Сè уште боли</string>
 </resources>

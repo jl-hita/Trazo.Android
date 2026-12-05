@@ -23,6 +23,15 @@ fun problem(code: Int, title: String): String = """{"title":"$title","status":$c
 class FakePlansApi : PlansApi {
     var undoResponse: () -> Response<SessionView> = { Response.success(sampleSession()) }
     override suspend fun undoLog(sessionId: String) = undoResponse()
+    var painHoldsResponse: () -> Response<List<PainHoldView>> = { Response.success(emptyList()) }
+    val resolvedHolds = mutableListOf<String>()
+    var resolveHoldResponse: () -> Response<Unit> = { Response.success(Unit) }
+    override suspend fun painHolds() = painHoldsResponse()
+    override suspend fun resolvePainHold(holdId: String): Response<Unit> {
+        val response = resolveHoldResponse()
+        if (response.isSuccessful) resolvedHolds += holdId
+        return response
+    }
     var weekResponse: () -> Response<WeekView> = { Response.success(sampleWeek()) }
     /** What the server keeps after a limitations update, so the plan read afterwards shows it. */
     var storedLimitations: List<String> = emptyList()

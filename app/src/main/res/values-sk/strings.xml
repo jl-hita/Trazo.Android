@@ -825,10 +825,16 @@
     <string name="activity_history">História aktivít</string>
     <string name="activity_history_empty">Zatiaľ nemáte zaznamenanú žiadnu aktivitu.</string>
     <string name="activity_average_speed_input">Priemerná rýchlosť (km/h)</string>
-    <string name="session_needs_review">Čaká na kontrolu</string>
+    <string name="session_needs_review">Bez cvikov</string>
     <string name="session_needs_review_text">V tomto tréningu nezostali žiadne cviky, napríklad pre obmedzenia, ktoré si uviedol. Nejaké pridaj alebo ho v pláne preskoč.</string>
     <string name="session_needs_review_add">Pridať cviky</string>
     <string name="fb_pain">Bolesť</string>
     <string name="mq_mark_discomfort_or_pain">Nahlásiť nepohodlie alebo bolesť</string>
     <string name="finish_pain_hint">Pre tréning ako celok. Ak bolel konkrétny cvik, označ to pri ňom.</string>
+    <string name="pain_hold_title">Pozastavené pre bolesť</string>
+    <string name="pain_hold_text">Záťaž, opakovania ani série sa nezvyšujú, kým nepotvrdíš, že už to nebolí. Ak to trvá, cvik nahraď alebo sa obráť na zdravotníka.</string>
+    <string name="pain_hold_whole">celý plán</string>
+    <string name="pain_hold_question">Bolí to ešte? (%1$s)</string>
+    <string name="pain_hold_gone">Už ma to nebolí</string>
+    <string name="pain_hold_still">Stále to bolí</string>
 </resources>

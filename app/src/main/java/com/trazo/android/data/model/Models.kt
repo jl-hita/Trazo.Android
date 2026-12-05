@@ -504,3 +504,6 @@ data class AdjustmentView(
 data class SkipSessionRequest(val reason: String, val notes: String? = null)
 
 data class SkipResult(val session: SessionView, val adapted: Boolean = false, val message: String = "")
+
+/** Something pain holds back until the person says it is gone; without an exercise it is the whole plan. */
+data class PainHoldView(val id: String, val exerciseId: String?, val exerciseName: String?, val since: String)
