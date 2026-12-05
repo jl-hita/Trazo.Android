@@ -811,4 +811,7 @@
     <string name="activity_history">活动记录</string>
     <string name="activity_history_empty">你还没有记录任何活动。</string>
     <string name="activity_average_speed_input">平均速度（km/h）</string>
+    <string name="session_needs_review">待检查</string>
+    <string name="session_needs_review_text">该训练中已没有任何动作，例如由于你填写的限制。请添加动作，或在计划中跳过本次训练。</string>
+    <string name="session_needs_review_add">添加动作</string>
 </resources>

@@ -816,4 +816,7 @@
     <string name="activity_history">Историја на активности</string>
     <string name="activity_history_empty">Сè уште немате внесено активност.</string>
     <string name="activity_average_speed_input">Просечна брзина (km/h)</string>
+    <string name="session_needs_review">Чека преглед</string>
+    <string name="session_needs_review_text">Овој тренинг остана без вежби, на пример поради ограничувањата што ги наведе. Додај некои или прескокни го од твојот план.</string>
+    <string name="session_needs_review_add">Додај вежби</string>
 </resources>

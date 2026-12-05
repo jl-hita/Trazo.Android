@@ -816,4 +816,7 @@
     <string name="activity_history">Etkinlik geçmişi</string>
     <string name="activity_history_empty">Henüz etkinlik kaydetmedin.</string>
     <string name="activity_average_speed_input">Ortalama hız (km/sa)</string>
+    <string name="session_needs_review">İnceleme bekliyor</string>
+    <string name="session_needs_review_text">Bu antrenmanda egzersiz kalmadı; örneğin belirttiğin kısıtlamalar nedeniyle. Egzersiz ekle veya planından atla.</string>
+    <string name="session_needs_review_add">Egzersiz ekle</string>
 </resources>

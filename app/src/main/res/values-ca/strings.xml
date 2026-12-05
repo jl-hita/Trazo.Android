@@ -821,4 +821,7 @@
     <string name="activity_history">Historial d’activitat</string>
     <string name="activity_history_empty">Encara no has registrat cap activitat.</string>
     <string name="activity_average_speed_input">Velocitat mitjana (km/h)</string>
+    <string name="session_needs_review">Pendent de revisió</string>
+    <string name="session_needs_review_text">Aquesta sessió s\'ha quedat sense exercicis, per exemple per les limitacions que vas indicar. Afegeix-ne algun o salta-te-la des del teu pla.</string>
+    <string name="session_needs_review_add">Afegir exercicis</string>
 </resources>

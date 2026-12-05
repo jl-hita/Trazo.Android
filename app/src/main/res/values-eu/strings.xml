@@ -816,4 +816,7 @@
     <string name="activity_history">Jarduera-historiala</string>
     <string name="activity_history_empty">Oraindik ez duzu jarduerarik erregistratu.</string>
     <string name="activity_average_speed_input">Batez besteko abiadura (km/h)</string>
+    <string name="session_needs_review">Berrikusteko</string>
+    <string name="session_needs_review_text">Saio hau ariketarik gabe geratu da, adibidez adierazi zenituen mugengatik. Gehitu batzuk edo saltatu saioa zure planetik.</string>
+    <string name="session_needs_review_add">Gehitu ariketak</string>
 </resources>

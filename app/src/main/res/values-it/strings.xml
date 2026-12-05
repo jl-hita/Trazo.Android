@@ -821,4 +821,7 @@
     <string name="activity_history">Cronologia attività</string>
     <string name="activity_history_empty">Non hai ancora registrato alcuna attività.</string>
     <string name="activity_average_speed_input">Velocità media (km/h)</string>
+    <string name="session_needs_review">Da rivedere</string>
+    <string name="session_needs_review_text">Questa sessione è rimasta senza esercizi, per esempio a causa delle limitazioni che hai indicato. Aggiungine qualcuno o saltala dal tuo piano.</string>
+    <string name="session_needs_review_add">Aggiungi esercizi</string>
 </resources>

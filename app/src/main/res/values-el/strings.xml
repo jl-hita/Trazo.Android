@@ -816,4 +816,7 @@
     <string name="activity_history">Ιστορικό δραστηριοτήτων</string>
     <string name="activity_history_empty">Δεν έχεις καταγράψει ακόμη δραστηριότητα.</string>
     <string name="activity_average_speed_input">Μέση ταχύτητα (χλμ./ώρα)</string>
+    <string name="session_needs_review">Προς έλεγχο</string>
+    <string name="session_needs_review_text">Αυτή η προπόνηση έμεινε χωρίς ασκήσεις, για παράδειγμα λόγω των περιορισμών που δήλωσες. Πρόσθεσε κάποιες ή παράλειψέ την από το πλάνο σου.</string>
+    <string name="session_needs_review_add">Προσθήκη ασκήσεων</string>
 </resources>

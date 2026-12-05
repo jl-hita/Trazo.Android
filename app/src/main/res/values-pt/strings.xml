@@ -821,4 +821,7 @@
     <string name="activity_history">Histórico de atividades</string>
     <string name="activity_history_empty">Ainda não registaste nenhuma atividade.</string>
     <string name="activity_average_speed_input">Velocidade média (km/h)</string>
+    <string name="session_needs_review">Pendente de revisão</string>
+    <string name="session_needs_review_text">Esta sessão ficou sem exercícios, por exemplo devido às limitações que indicaste. Adiciona alguns ou salta-a no teu plano.</string>
+    <string name="session_needs_review_add">Adicionar exercícios</string>
 </resources>
