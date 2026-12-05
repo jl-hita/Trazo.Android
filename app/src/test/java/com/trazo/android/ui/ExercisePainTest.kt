@@ -92,6 +92,37 @@ class ExercisePainTest {
                 LoggedSetView("curl", 1, 20.0, 10, null, true, null, false)
             )
         )
-        assertEquals(mapOf("bench" to WorkoutViewModel.PAIN), WorkoutViewModel.painOf(log))
+        assertEquals(mapOf("bench" to WorkoutViewModel.PAIN), WorkoutViewModel.marksOf(log))
+    }
+
+    @Test fun `a workout undone keeps mild and strong discomfort and the mark of a swapped exercise`() {
+        val log = LogView(
+            "l", "2026-11-17T10:00:00Z", "Completed", "None", "Unknown", null, false, null,
+            listOf(LoggedSetView("curl", 1, 20.0, 10, null, true, null, false)),
+            exerciseFeedback = mapOf(
+                "curl" to ExerciseFeedbackRequest(discomfort = "mild"), "bench" to ExerciseFeedbackRequest(discomfort = "strong"),
+                "old-press" to ExerciseFeedbackRequest(pain = true)
+            )
+        )
+
+        assertEquals(mapOf("curl" to "mild", "bench" to "strong", "old-press" to WorkoutViewModel.PAIN), WorkoutViewModel.marksOf(log))
+    }
+
+    @Test fun `a mark on an exercise swapped out during the workout is still sent, through the queue and the consent`() {
+        // The session no longer has "old-press" nor "old-row": only their marks are left.
+        val request = build(mapOf("old-press" to WorkoutViewModel.PAIN, "old-row" to "strong"))
+
+        assertEquals(
+            mapOf("old-press" to ExerciseFeedbackRequest(pain = true), "old-row" to ExerciseFeedbackRequest(discomfort = "strong")),
+            request.exerciseFeedback
+        )
+        assertTrue(request.sets.none { it.painReported })
+        val queue = PendingLogQueue(JsonFileStore(File(tmp.root, "swapped")))
+        queue.add(PendingLog("s1", request.copy(clientRequestId = "id"), createdAtMillis = 1))
+        val kept = PendingLogQueue(JsonFileStore(File(tmp.root, "swapped"))).all().single().request
+        assertEquals(request.exerciseFeedback, kept.exerciseFeedback)
+        // A rejected log taken back to be corrected shows the same marks.
+        assertEquals(mapOf("old-press" to WorkoutViewModel.PAIN, "old-row" to "strong"), WorkoutViewModel.discomfortOf(kept))
+        assertTrue(kept.withoutHealthData().exerciseFeedback.isNullOrEmpty())
     }
 }
