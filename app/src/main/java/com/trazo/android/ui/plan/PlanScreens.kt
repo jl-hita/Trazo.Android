@@ -101,7 +101,7 @@ fun PlanScreen(
                 val halfDone = state.unfinished.filter { draft ->
                     draft.id !in queued && rejected.none { it.sessionId == draft.id } &&
                         (week.sessions.firstOrNull { it.id == draft.id } ?: state.next?.session?.takeIf { it.id == draft.id })
-                            ?.let { it.log == null && it.status == "Planned" } == true
+                            ?.let { it.log == null && it.status == "Planned" && !it.awaitsReview } == true
                 }
                 items(halfDone, key = { "resume-" + it.id }) { session ->
                     TrazoCard {
@@ -305,7 +305,11 @@ private fun SessionCard(session: SessionView, queued: Boolean = false, onClick: 
             }
             val done = session.log != null
             Text(
-                if (queued) stringResource(R.string.session_queued) else statusLabel(session.log?.outcome ?: session.status),
+                when {
+                    queued -> stringResource(R.string.session_queued)
+                    session.awaitsReview -> stringResource(R.string.session_needs_review)
+                    else -> statusLabel(session.log?.outcome ?: session.status)
+                },
                 color = if (done || queued) TrazoPalette.Ok else TrazoPalette.Muted, style = MaterialTheme.typography.labelLarge
             )
         }

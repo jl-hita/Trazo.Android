@@ -87,6 +87,10 @@ fun WorkoutScreen(
             if (state.restoring) com.trazo.android.ui.common.LoadingBox() else EmptyBox(stringResource(R.string.err_not_found))
             return@Column
         }
+        if (state.session?.awaitsReview == true) {
+            Notice(stringResource(R.string.session_needs_review_text))
+            return@Column
+        }
         Text(
             stringResource(R.string.workout_progress, state.doneSets, state.allSets),
             color = TrazoPalette.TextSecondary, modifier = Modifier.padding(horizontal = 16.dp)

@@ -145,8 +145,13 @@ data class SessionView(
     val sequenceIndex: Int = 0,
     val supersets: List<SupersetView>? = null,
     /** The user fixed something in this session of a generated plan. */
-    val customised: Boolean = false
-)
+    val customised: Boolean = false,
+    /** The limitations left it without exercises: it is reviewed or skipped, never started. */
+    val needsReview: Boolean = false
+) {
+    /** Pending and with nothing to do; also true for a server that does not send [needsReview]. */
+    val awaitsReview: Boolean get() = needsReview || (log == null && status == "Planned" && exercises.isEmpty())
+}
 
 /**
  * A pending session of a generated plan as the user wants it. [scope] is "session" (only this one) or "plan" (this one and

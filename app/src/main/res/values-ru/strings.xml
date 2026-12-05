@@ -826,4 +826,7 @@
     <string name="activity_history">История активности</string>
     <string name="activity_history_empty">Вы ещё не добавили ни одной активности.</string>
     <string name="activity_average_speed_input">Средняя скорость (км/ч)</string>
+    <string name="session_needs_review">Требует проверки</string>
+    <string name="session_needs_review_text">В этой тренировке не осталось упражнений, например из-за указанных тобой ограничений. Добавь упражнения или пропусти её в плане.</string>
+    <string name="session_needs_review_add">Добавить упражнения</string>
 </resources>

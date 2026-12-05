@@ -816,4 +816,7 @@
     <string name="activity_history">Aktivitetshistorik</string>
     <string name="activity_history_empty">Du har ikke registreret nogen aktivitet endnu.</string>
     <string name="activity_average_speed_input">Gennemsnitshastighed (km/t)</string>
+    <string name="session_needs_review">Skal gennemgås</string>
+    <string name="session_needs_review_text">Denne træning har ingen øvelser tilbage, for eksempel på grund af de begrænsninger, du har angivet. Tilføj nogle, eller spring den over i din plan.</string>
+    <string name="session_needs_review_add">Tilføj øvelser</string>
 </resources>

@@ -836,4 +836,7 @@
     <string name="activity_history">سجل النشاط</string>
     <string name="activity_history_empty">لم تسجل أي نشاط بعد.</string>
     <string name="activity_average_speed_input">متوسط السرعة (كم/س)</string>
+    <string name="session_needs_review">بانتظار المراجعة</string>
+    <string name="session_needs_review_text">لم يعد في هذه الجلسة أي تمرين، مثلًا بسبب القيود التي أشرت إليها. أضف تمارين أو تخطَّها من خطتك.</string>
+    <string name="session_needs_review_add">إضافة تمارين</string>
 </resources>

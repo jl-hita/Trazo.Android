@@ -811,4 +811,7 @@
     <string name="activity_history">활동 기록</string>
     <string name="activity_history_empty">아직 기록된 활동이 없습니다.</string>
     <string name="activity_average_speed_input">평균 속도 (km/h)</string>
+    <string name="session_needs_review">검토 필요</string>
+    <string name="session_needs_review_text">알려 주신 제한 사항 등으로 인해 이 세션에 남은 운동이 없습니다. 운동을 추가하거나 플랜에서 건너뛰세요.</string>
+    <string name="session_needs_review_add">운동 추가</string>
 </resources>

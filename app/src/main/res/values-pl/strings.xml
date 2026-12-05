@@ -826,4 +826,7 @@
     <string name="activity_history">Historia aktywności</string>
     <string name="activity_history_empty">Nie zapisano jeszcze żadnej aktywności.</string>
     <string name="activity_average_speed_input">Średnia prędkość (km/h)</string>
+    <string name="session_needs_review">Do przeglądu</string>
+    <string name="session_needs_review_text">W tym treningu nie zostały żadne ćwiczenia, na przykład z powodu podanych ograniczeń. Dodaj jakieś lub pomiń trening w planie.</string>
+    <string name="session_needs_review_add">Dodaj ćwiczenia</string>
 </resources>

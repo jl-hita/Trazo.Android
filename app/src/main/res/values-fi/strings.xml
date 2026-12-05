@@ -816,4 +816,7 @@
     <string name="activity_history">Liikuntahistoria</string>
     <string name="activity_history_empty">Et ole vielä kirjannut liikuntaa.</string>
     <string name="activity_average_speed_input">Keskinopeus (km/h)</string>
+    <string name="session_needs_review">Tarkistettava</string>
+    <string name="session_needs_review_text">Tähän harjoitukseen ei jäänyt liikkeitä esimerkiksi ilmoittamiesi rajoitusten vuoksi. Lisää liikkeitä tai ohita harjoitus ohjelmastasi.</string>
+    <string name="session_needs_review_add">Lisää liikkeitä</string>
 </resources>

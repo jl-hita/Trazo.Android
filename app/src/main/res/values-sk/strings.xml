@@ -826,4 +826,7 @@
     <string name="activity_history">História aktivít</string>
     <string name="activity_history_empty">Zatiaľ nemáte zaznamenanú žiadnu aktivitu.</string>
     <string name="activity_average_speed_input">Priemerná rýchlosť (km/h)</string>
+    <string name="session_needs_review">Čaká na kontrolu</string>
+    <string name="session_needs_review_text">V tomto tréningu nezostali žiadne cviky, napríklad pre obmedzenia, ktoré si uviedol. Nejaké pridaj alebo ho v pláne preskoč.</string>
+    <string name="session_needs_review_add">Pridať cviky</string>
 </resources>

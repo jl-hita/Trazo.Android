@@ -811,4 +811,7 @@
     <string name="activity_history">アクティビティ履歴</string>
     <string name="activity_history_empty">まだアクティビティは記録されていません。</string>
     <string name="activity_average_speed_input">平均速度（km/h）</string>
+    <string name="session_needs_review">要確認</string>
+    <string name="session_needs_review_text">申告した制限などにより、このセッションに種目がなくなりました。種目を追加するか、プランからスキップしてください。</string>
+    <string name="session_needs_review_add">種目を追加</string>
 </resources>

@@ -68,6 +68,12 @@ fun SessionScreen(
                 if (session.customised) Text(stringResource(R.string.session_customised), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                 TrazoLink(onClick = { viewModel.forgetSwapped(); onEdit() }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.session_edit)) }
             }
+            if (session.awaitsReview) item {
+                Notice(stringResource(R.string.session_needs_review_text))
+                if (ui.generated && current?.locked != true) TrazoButton(
+                    onClick = { viewModel.forgetSwapped(); onEdit() }, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)
+                ) { Text(stringResource(R.string.session_needs_review_add)) }
+            }
             itemsIndexed(session.exercises, key = { _, it -> it.exerciseId }) { index, ex ->
                 ExercisePrescription(
                     ex, onExercise,
@@ -87,6 +93,8 @@ fun SessionScreen(
         } else if (session.log == null && sessionId in queued) {
             // Already trained and waiting to be sent: starting it again would record it twice.
             Text(stringResource(R.string.finish_queued), color = TrazoPalette.Ok, modifier = Modifier.padding(16.dp))
+        } else if (session.awaitsReview) {
+            // Nothing to start: the notice above says why and what to do.
         } else if (session.log == null) {
             TrazoButton(onClick = onStart, modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)) {
                 Text(stringResource(if (ui.started) R.string.session_resume else R.string.session_start))

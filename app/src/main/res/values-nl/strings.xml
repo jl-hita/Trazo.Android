@@ -816,4 +816,7 @@
     <string name="activity_history">Activiteitengeschiedenis</string>
     <string name="activity_history_empty">Je hebt nog geen activiteit geregistreerd.</string>
     <string name="activity_average_speed_input">Gemiddelde snelheid (km/u)</string>
+    <string name="session_needs_review">Te controleren</string>
+    <string name="session_needs_review_text">Deze training heeft geen oefeningen meer, bijvoorbeeld door de beperkingen die je hebt aangegeven. Voeg er toe of sla hem over in je schema.</string>
+    <string name="session_needs_review_add">Oefeningen toevoegen</string>
 </resources>

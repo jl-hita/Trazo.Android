@@ -816,4 +816,7 @@
     <string name="activity_history">Aktivitätsverlauf</string>
     <string name="activity_history_empty">Du hast noch keine Aktivität erfasst.</string>
     <string name="activity_average_speed_input">Durchschnittsgeschwindigkeit (km/h)</string>
+    <string name="session_needs_review">Zu überprüfen</string>
+    <string name="session_needs_review_text">Diese Einheit hat keine Übungen mehr, zum Beispiel wegen der Einschränkungen, die du angegeben hast. Füge welche hinzu oder überspringe sie in deinem Plan.</string>
+    <string name="session_needs_review_add">Übungen hinzufügen</string>
 </resources>

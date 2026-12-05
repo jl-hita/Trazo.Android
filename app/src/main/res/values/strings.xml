@@ -862,4 +862,7 @@
     <string name="activity_history">Activity history</string>
     <string name="activity_history_empty">You have not recorded any activity yet.</string>
     <string name="activity_average_speed_input">Average speed (km/h)</string>
+    <string name="session_needs_review">Needs review</string>
+    <string name="session_needs_review_text">This session has no exercises left, for example because of the limitations you declared. Add some, or skip it from your plan.</string>
+    <string name="session_needs_review_add">Add exercises</string>
 </resources>

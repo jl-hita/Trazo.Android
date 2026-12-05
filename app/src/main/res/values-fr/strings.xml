@@ -821,4 +821,7 @@
     <string name="activity_history">Historique des activités</string>
     <string name="activity_history_empty">Aucune activité enregistrée pour le moment.</string>
     <string name="activity_average_speed_input">Vitesse moyenne (km/h)</string>
+    <string name="session_needs_review">À revoir</string>
+    <string name="session_needs_review_text">Cette séance n\'a plus aucun exercice, par exemple à cause des limitations que tu as indiquées. Ajoutes-en ou passe-la depuis ton programme.</string>
+    <string name="session_needs_review_add">Ajouter des exercices</string>
 </resources>

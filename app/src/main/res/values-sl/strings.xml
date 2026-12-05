@@ -826,4 +826,7 @@
     <string name="activity_history">Zgodovina dejavnosti</string>
     <string name="activity_history_empty">Dejavnosti še niste zabeležili.</string>
     <string name="activity_average_speed_input">Povprečna hitrost (km/h)</string>
+    <string name="session_needs_review">Čaka na pregled</string>
+    <string name="session_needs_review_text">V tem treningu ni več nobene vaje, na primer zaradi omejitev, ki si jih navedel. Dodaj katero ali ga preskoči v svojem načrtu.</string>
+    <string name="session_needs_review_add">Dodaj vaje</string>
 </resources>
