@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: какой была нагрузка?</string>
     <string name="mq_right">В самый раз</string>
     <string name="mq_too_much">Слишком большая</string>
-    <string name="mq_mark_discomfort">Отметить дискомфорт</string>
     <string name="fb_discomfort">Дискомфорт</string>
     <string name="fb_low">Низкий</string>
     <string name="fb_mild">Лёгкий</string>
@@ -829,4 +828,7 @@
     <string name="session_needs_review">Требует проверки</string>
     <string name="session_needs_review_text">В этой тренировке не осталось упражнений, например из-за указанных тобой ограничений. Добавь упражнения или пропусти её в плане.</string>
     <string name="session_needs_review_add">Добавить упражнения</string>
+    <string name="fb_pain">Боль</string>
+    <string name="mq_mark_discomfort_or_pain">Отметить дискомфорт или боль</string>
+    <string name="finish_pain_hint">Для тренировки в целом. Если болело в конкретном упражнении, отметь это в нём.</string>
 </resources>

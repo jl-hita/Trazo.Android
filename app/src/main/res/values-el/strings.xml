@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: πώς ήταν η δουλειά;</string>
     <string name="mq_right">Όση πρέπει</string>
     <string name="mq_too_much">Υπερβολική</string>
-    <string name="mq_mark_discomfort">Αναφορά ενόχλησης</string>
     <string name="fb_discomfort">Δυσφορία</string>
     <string name="fb_low">Χαμηλό</string>
     <string name="fb_mild">Ήπια</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Προς έλεγχο</string>
     <string name="session_needs_review_text">Αυτή η προπόνηση έμεινε χωρίς ασκήσεις, για παράδειγμα λόγω των περιορισμών που δήλωσες. Πρόσθεσε κάποιες ή παράλειψέ την από το πλάνο σου.</string>
     <string name="session_needs_review_add">Προσθήκη ασκήσεων</string>
+    <string name="fb_pain">Πόνος</string>
+    <string name="mq_mark_discomfort_or_pain">Δήλωση ενόχλησης ή πόνου</string>
+    <string name="finish_pain_hint">Για την προπόνηση συνολικά. Αν πόνεσες σε συγκεκριμένη άσκηση, σημείωσέ το σε εκείνη.</string>
 </resources>

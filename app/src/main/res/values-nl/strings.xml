@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: hoe was het werk?</string>
     <string name="mq_right">Goed</string>
     <string name="mq_too_much">Te veel</string>
-    <string name="mq_mark_discomfort">Ongemak melden</string>
     <string name="fb_discomfort">Ongemak</string>
     <string name="fb_low">Laag</string>
     <string name="fb_mild">Licht</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Te controleren</string>
     <string name="session_needs_review_text">Deze training heeft geen oefeningen meer, bijvoorbeeld door de beperkingen die je hebt aangegeven. Voeg er toe of sla hem over in je schema.</string>
     <string name="session_needs_review_add">Oefeningen toevoegen</string>
+    <string name="fb_pain">Pijn</string>
+    <string name="mq_mark_discomfort_or_pain">Ongemak of pijn aangeven</string>
+    <string name="finish_pain_hint">Voor de training als geheel. Deed een bepaalde oefening pijn, geef dat dan bij die oefening aan.</string>
 </resources>

@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: koliki je bio rad?</string>
     <string name="mq_right">Taman koliko treba</string>
     <string name="mq_too_much">Previše</string>
-    <string name="mq_mark_discomfort">Prijavi nelagodu</string>
     <string name="fb_discomfort">Nelagoda</string>
     <string name="fb_low">Nizak</string>
     <string name="fb_mild">Blaga</string>
@@ -824,4 +823,7 @@
     <string name="session_needs_review">Čeka pregled</string>
     <string name="session_needs_review_text">Ovaj trening je ostao bez vježbi, na primjer zbog ograničenja koja si naveo. Dodaj neku ili ga preskoči iz svog plana.</string>
     <string name="session_needs_review_add">Dodaj vježbe</string>
+    <string name="fb_pain">Bol</string>
+    <string name="mq_mark_discomfort_or_pain">Prijavi nelagodu ili bol</string>
+    <string name="finish_pain_hint">Za trening u cjelini. Ako te je zaboljela određena vježba, označi to na toj vježbi.</string>
 </resources>

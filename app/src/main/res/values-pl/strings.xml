@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: jaka była praca?</string>
     <string name="mq_right">W sam raz</string>
     <string name="mq_too_much">Za dużo</string>
-    <string name="mq_mark_discomfort">Zgłoś dyskomfort</string>
     <string name="fb_discomfort">Dyskomfort</string>
     <string name="fb_low">Niski</string>
     <string name="fb_mild">Lekki</string>
@@ -829,4 +828,7 @@
     <string name="session_needs_review">Do przeglądu</string>
     <string name="session_needs_review_text">W tym treningu nie zostały żadne ćwiczenia, na przykład z powodu podanych ograniczeń. Dodaj jakieś lub pomiń trening w planie.</string>
     <string name="session_needs_review_add">Dodaj ćwiczenia</string>
+    <string name="fb_pain">Ból</string>
+    <string name="mq_mark_discomfort_or_pain">Zgłoś dyskomfort lub ból</string>
+    <string name="finish_pain_hint">Dotyczy całego treningu. Jeśli bolało przy konkretnym ćwiczeniu, zaznacz to przy nim.</string>
 </resources>

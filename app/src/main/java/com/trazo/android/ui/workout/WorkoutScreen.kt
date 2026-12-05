@@ -508,7 +508,7 @@ private fun SwapScopeDialog(
 
 private val RECOVERY_ANSWERS = listOf("recovered" to R.string.mq_fresh, "justRecovered" to R.string.mq_ready, "notRecovered" to R.string.mq_sore)
 private val WORKLOAD_ANSWERS = listOf("low" to R.string.fb_low, "adequate" to R.string.mq_right, "high" to R.string.mq_too_much)
-private val DISCOMFORT_ANSWERS = listOf("mild" to R.string.fb_mild, "strong" to R.string.fb_strong)
+private val DISCOMFORT_ANSWERS = listOf("mild" to R.string.fb_mild, "strong" to R.string.fb_strong, WorkoutViewModel.PAIN to R.string.fb_pain)
 
 /** One optional question about a muscle, answered with a single tap. */
 @Composable
@@ -523,7 +523,7 @@ private fun MuscleQuestion(question: String, answers: List<Pair<String, Int>>, s
 private fun DiscomfortQuestion(selected: String?, onChoose: (String) -> Unit) {
     var open by rememberSaveable { mutableStateOf(false) }
     if (open || selected != null) MuscleQuestion(stringResource(R.string.fb_discomfort), DISCOMFORT_ANSWERS, selected, onChoose)
-    else TrazoLink(onClick = { open = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.mq_mark_discomfort)) }
+    else TrazoLink(onClick = { open = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.mq_mark_discomfort_or_pain)) }
 }
 
 private val REASONS = listOf("Time", "Fatigue", "Equipment", "Motivation", "Illness", "Other")
@@ -562,6 +562,7 @@ private fun FinishDialog(state: WorkoutState, onDismiss: () -> Unit, onSend: (Fi
                     Spacer(Modifier.width(8.dp))
                     Text(stringResource(R.string.finish_pain))
                 }
+                Text(stringResource(R.string.finish_pain_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                 OutlinedTextField(notes, { notes = it.take(1000) }, label = { Text(stringResource(R.string.finish_notes)) }, modifier = Modifier.fillMaxWidth())
                 (state.finish as? FinishState.Failed)?.let { InlineError(it.error) }
             }

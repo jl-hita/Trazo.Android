@@ -108,6 +108,7 @@ class AppContainer(context: Context) {
         restoreSets = { session, log ->
             drafts.save(
                 session.id, com.trazo.android.ui.workout.WorkoutViewModel.draftOf(log), session = session,
+                discomfort = com.trazo.android.ui.workout.WorkoutViewModel.marksOf(log),
                 form = com.trazo.android.ui.workout.WorkoutViewModel.formOf(log)
             )
         },

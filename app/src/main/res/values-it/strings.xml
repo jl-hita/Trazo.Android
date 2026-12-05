@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: com\'è stato il lavoro?</string>
     <string name="mq_right">Giusto</string>
     <string name="mq_too_much">Troppo</string>
-    <string name="mq_mark_discomfort">Segnala fastidio</string>
     <string name="fb_discomfort">Fastidio</string>
     <string name="fb_low">Basso</string>
     <string name="fb_mild">Lieve</string>
@@ -824,4 +823,7 @@
     <string name="session_needs_review">Da rivedere</string>
     <string name="session_needs_review_text">Questa sessione è rimasta senza esercizi, per esempio a causa delle limitazioni che hai indicato. Aggiungine qualcuno o saltala dal tuo piano.</string>
     <string name="session_needs_review_add">Aggiungi esercizi</string>
+    <string name="fb_pain">Dolore</string>
+    <string name="mq_mark_discomfort_or_pain">Segnala fastidio o dolore</string>
+    <string name="finish_pain_hint">Per la sessione in generale. Se ti ha fatto male un esercizio preciso, segnalo su quell\'esercizio.</string>
 </resources>

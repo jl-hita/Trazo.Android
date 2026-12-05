@@ -74,7 +74,7 @@ data class WorkoutState(
     val finish: FinishState = FinishState.Idle,
     /** The answers about each muscle, by muscle name. */
     val muscles: Map<String, MuscleFeedbackRequest> = emptyMap(),
-    /** Discomfort reported by exercise id: "mild" or "strong". */
+    /** What was marked on each exercise, by id: "mild" or "strong" discomfort, or "pain". */
     val discomfort: Map<String, String> = emptyMap(),
     /** What was answered the last time this workout was finished, when it came back to be corrected. */
     val savedForm: com.trazo.android.data.local.DraftForm? = null,
@@ -466,9 +466,21 @@ class WorkoutViewModel(
                 if (kept.isEmpty) null else muscle to kept
             }.toMap().ifEmpty { null }
 
-        /** The discomfort of a log as the workout screen keeps it. */
-        fun discomfortOf(request: LogSessionRequest): Map<String, String> = request.exerciseFeedback.orEmpty()
-            .mapNotNull { (id, answer) -> answer.discomfort?.takeIf { it != "none" }?.let { id to it } }.toMap()
+        /** The mark of an exercise that hurt. It is sent on its sets, apart from the discomfort answers and the session switch. */
+        const val PAIN = "pain"
+
+        /** The marks of a log as the workout screen keeps them. */
+        fun discomfortOf(request: LogSessionRequest): Map<String, String> = marksOf(request.exerciseFeedback) +
+            request.sets.filter { it.painReported || it.skippedReason == PAIN }.associate { it.exerciseId to PAIN }
+
+        private fun marksOf(feedback: Map<String, ExerciseFeedbackRequest>?): Map<String, String> = feedback.orEmpty()
+            .mapNotNull { (id, answer) ->
+                (if (answer.pain == true) PAIN else answer.discomfort?.takeIf { it != "none" })?.let { id to it }
+            }.toMap()
+
+        /** The marks of a log taken back to be corrected. */
+        fun marksOf(log: LogView): Map<String, String> = marksOf(log.exerciseFeedback) +
+            log.sets.filter { it.pain || it.skippedReason == PAIN }.associate { it.exerciseId to PAIN }
 
         /** The sets of a log as the workout screen keeps them while they are edited. */
         fun draftOf(request: LogSessionRequest): List<DraftSet> = request.sets.map {
@@ -535,6 +547,20 @@ class WorkoutViewModel(
             return day.atTime(now.toLocalTime()).atZone(now.zone).toInstant().toString()
         }
 
+        /**
+         * What is told about exercises apart from their sets. One still in the session says its discomfort once something of it was
+         * done (its pain travels on the sets). One that was swapped out while training keeps what was marked on it.
+         */
+        private fun feedbackFor(entries: List<ExerciseEntry>, marks: Map<String, String>): Map<String, ExerciseFeedbackRequest>? =
+            marks.mapNotNull { (id, mark) ->
+                val entry = entries.firstOrNull { it.exercise.exerciseId == id }
+                when {
+                    entry == null -> id to if (mark == PAIN) ExerciseFeedbackRequest(pain = true) else ExerciseFeedbackRequest(discomfort = mark)
+                    mark != PAIN && entry.sets.any { it.done } -> id to ExerciseFeedbackRequest(discomfort = mark)
+                    else -> null
+                }
+            }.toMap().ifEmpty { null }
+
         fun buildLogRequest(
             entries: List<ExerciseEntry>, form: FinishForm, now: java.time.ZonedDateTime = java.time.ZonedDateTime.now(),
             muscles: Map<String, MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap()
@@ -548,6 +574,8 @@ class WorkoutViewModel(
             }
             val reason = if (outcome == "Completed") "None" else form.reason
             val sets = entries.flatMap { e ->
+                // Pain marked on the exercise travels with every one of its sets, done or not: the server reads it per exercise.
+                val hurt = discomfort[e.exercise.exerciseId] == PAIN
                 e.sets.flatMapIndexed { i, set ->
                     val reps = parseReps(set.reps)
                     // An exercise with no weight to say never sends one, whatever the field held.
@@ -563,7 +591,7 @@ class WorkoutViewModel(
                     }
                     // A set left undone is reported as skipped, which is what lets the engine see fatigue or lack of time.
                     else listOf(LogSetRequest(e.exercise.exerciseId, i + 1, weight, reps, rir, false, skipReasonFor[reason]))
-                }
+                }.map { if (hurt) it.copy(painReported = true) else it }
             }
             return LogSessionRequest(
                 outcome = outcome,
@@ -574,8 +602,7 @@ class WorkoutViewModel(
                 sets = sets,
                 performedAt = performedAtFor(form.performedOn, now),
                 // Only what was really trained is told about, and only answered questions are sent.
-                exerciseFeedback = discomfort.filterKeys { id -> entries.any { e -> e.exercise.exerciseId == id && e.sets.any { it.done } } }
-                    .mapValues { ExerciseFeedbackRequest(discomfort = it.value) }.ifEmpty { null },
+                exerciseFeedback = feedbackFor(entries, discomfort),
                 muscleFeedback = muscleFeedbackFor(entries, muscles)
             )
         }

@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: com ha estat la feina?</string>
     <string name="mq_right">Adequat</string>
     <string name="mq_too_much">Massa</string>
-    <string name="mq_mark_discomfort">Marcar molèsties</string>
     <string name="fb_discomfort">Molèstia</string>
     <string name="fb_low">Baix</string>
     <string name="fb_mild">Lleu</string>
@@ -824,4 +823,7 @@
     <string name="session_needs_review">Pendent de revisió</string>
     <string name="session_needs_review_text">Aquesta sessió s\'ha quedat sense exercicis, per exemple per les limitacions que vas indicar. Afegeix-ne algun o salta-te-la des del teu pla.</string>
     <string name="session_needs_review_add">Afegir exercicis</string>
+    <string name="fb_pain">Dolor</string>
+    <string name="mq_mark_discomfort_or_pain">Marcar molèsties o dolor</string>
+    <string name="finish_pain_hint">Per a la sessió en general. Si t\'ha fet mal un exercici concret, marca-ho en aquell exercici.</string>
 </resources>

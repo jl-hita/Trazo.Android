@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: aká bola záťaž?</string>
     <string name="mq_right">Primeraná</string>
     <string name="mq_too_much">Priveľká</string>
-    <string name="mq_mark_discomfort">Nahlásiť nepohodlie</string>
     <string name="fb_discomfort">Nepohodlie</string>
     <string name="fb_low">Nízky</string>
     <string name="fb_mild">Mierne</string>
@@ -829,4 +828,7 @@
     <string name="session_needs_review">Čaká na kontrolu</string>
     <string name="session_needs_review_text">V tomto tréningu nezostali žiadne cviky, napríklad pre obmedzenia, ktoré si uviedol. Nejaké pridaj alebo ho v pláne preskoč.</string>
     <string name="session_needs_review_add">Pridať cviky</string>
+    <string name="fb_pain">Bolesť</string>
+    <string name="mq_mark_discomfort_or_pain">Nahlásiť nepohodlie alebo bolesť</string>
+    <string name="finish_pain_hint">Pre tréning ako celok. Ak bolel konkrétny cvik, označ to pri ňom.</string>
 </resources>

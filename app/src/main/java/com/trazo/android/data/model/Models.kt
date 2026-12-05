@@ -135,7 +135,9 @@ data class LogView(
     val id: String, val loggedAt: String, val outcome: String, val nonCompletionReason: String, val recovery: String,
     val sessionRpe: Double?, val painReported: Boolean, val notes: String?, val sets: List<LoggedSetView>,
     /** When the workout really happened (the time it was registered is [loggedAt]). */
-    val performedAt: String? = null, val performedOn: String? = null
+    val performedAt: String? = null, val performedOn: String? = null,
+    /** What was answered about each exercise, to take a workout back and correct it; null from an older server. */
+    val exerciseFeedback: Map<String, ExerciseFeedbackRequest>? = null
 )
 
 data class SessionView(
@@ -299,7 +301,7 @@ fun LogSessionRequest.withoutHealthData() = copy(
     nonCompletionReason = if (nonCompletionReason == "Illness") "Other" else nonCompletionReason,
     painReported = false,
     sets = sets.map { it.copy(painReported = false, skippedReason = if (it.skippedReason == "pain" || it.skippedReason == "illness") "other" else it.skippedReason) },
-    exerciseFeedback = exerciseFeedback?.mapValues { it.value.copy(discomfort = null) }?.filterValues { !it.isEmpty }
+    exerciseFeedback = exerciseFeedback?.mapValues { it.value.copy(discomfort = null, pain = null) }?.filterValues { !it.isEmpty }
 )
 
 /**
@@ -311,8 +313,12 @@ data class MuscleFeedbackRequest(val recovery: String? = null, val workload: Str
 }
 
 /** stimulus: low|adequate|high, discomfort: none|mild|strong, preFatigue: recovered|loaded. Each may be null (not answered). */
-data class ExerciseFeedbackRequest(val stimulus: String? = null, val discomfort: String? = null, val preFatigue: String? = null) {
-    val isEmpty: Boolean get() = stimulus == null && discomfort == null && preFatigue == null
+data class ExerciseFeedbackRequest(
+    val stimulus: String? = null, val discomfort: String? = null, val preFatigue: String? = null,
+    /** It hurt. Only for an exercise no longer in the session: one that is carries the flag on its sets. */
+    val pain: Boolean? = null
+) {
+    val isEmpty: Boolean get() = stimulus == null && discomfort == null && preFatigue == null && pain != true
 }
 
 /** One message of the manual-review conversation. [author] is "user" or "team" (the user never sees who on the team). */
