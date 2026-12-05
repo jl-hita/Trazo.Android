@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: каква беше работата?</string>
     <string name="mq_right">Соодветна</string>
     <string name="mq_too_much">Премногу</string>
-    <string name="mq_mark_discomfort">Пријави непријатност</string>
     <string name="fb_discomfort">Непријатност</string>
     <string name="fb_low">Низок</string>
     <string name="fb_mild">Лесна</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Чека преглед</string>
     <string name="session_needs_review_text">Овој тренинг остана без вежби, на пример поради ограничувањата што ги наведе. Додај некои или прескокни го од твојот план.</string>
     <string name="session_needs_review_add">Додај вежби</string>
+    <string name="fb_pain">Болка</string>
+    <string name="mq_mark_discomfort_or_pain">Пријави непријатност или болка</string>
+    <string name="finish_pain_hint">За тренингот во целина. Ако те заболе одредена вежба, означи го тоа кај неа.</string>
 </resources>

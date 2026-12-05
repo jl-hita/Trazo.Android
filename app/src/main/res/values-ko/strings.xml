@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: 운동량은 어땠나요?</string>
     <string name="mq_right">적당함</string>
     <string name="mq_too_much">너무 많음</string>
-    <string name="mq_mark_discomfort">불편감 표시</string>
     <string name="fb_discomfort">불편함</string>
     <string name="fb_low">낮음</string>
     <string name="fb_mild">약함</string>
@@ -814,4 +813,7 @@
     <string name="session_needs_review">검토 필요</string>
     <string name="session_needs_review_text">알려 주신 제한 사항 등으로 인해 이 세션에 남은 운동이 없습니다. 운동을 추가하거나 플랜에서 건너뛰세요.</string>
     <string name="session_needs_review_add">운동 추가</string>
+    <string name="fb_pain">통증</string>
+    <string name="mq_mark_discomfort_or_pain">불편함 또는 통증 표시</string>
+    <string name="finish_pain_hint">세션 전체에 대한 항목입니다. 특정 운동에서 아팠다면 해당 운동에 표시하세요.</string>
 </resources>

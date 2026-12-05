@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: millainen työmäärä oli?</string>
     <string name="mq_right">Sopiva</string>
     <string name="mq_too_much">Liikaa</string>
-    <string name="mq_mark_discomfort">Ilmoita epämukavuus</string>
     <string name="fb_discomfort">Epämukavuus</string>
     <string name="fb_low">Matala</string>
     <string name="fb_mild">Lievä</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Tarkistettava</string>
     <string name="session_needs_review_text">Tähän harjoitukseen ei jäänyt liikkeitä esimerkiksi ilmoittamiesi rajoitusten vuoksi. Lisää liikkeitä tai ohita harjoitus ohjelmastasi.</string>
     <string name="session_needs_review_add">Lisää liikkeitä</string>
+    <string name="fb_pain">Kipu</string>
+    <string name="mq_mark_discomfort_or_pain">Ilmoita vaiva tai kipu</string>
+    <string name="finish_pain_hint">Koskee koko harjoitusta. Jos tietty liike sattui, merkitse se kyseiseen liikkeeseen.</string>
 </resources>

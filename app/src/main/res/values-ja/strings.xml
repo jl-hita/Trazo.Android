@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s：作業量はどうでしたか？</string>
     <string name="mq_right">ちょうどよい</string>
     <string name="mq_too_much">多すぎる</string>
-    <string name="mq_mark_discomfort">違和感を記録</string>
     <string name="fb_discomfort">不快感</string>
     <string name="fb_low">低い</string>
     <string name="fb_mild">軽い</string>
@@ -814,4 +813,7 @@
     <string name="session_needs_review">要確認</string>
     <string name="session_needs_review_text">申告した制限などにより、このセッションに種目がなくなりました。種目を追加するか、プランからスキップしてください。</string>
     <string name="session_needs_review_add">種目を追加</string>
+    <string name="fb_pain">痛み</string>
+    <string name="mq_mark_discomfort_or_pain">違和感・痛みを記録</string>
+    <string name="finish_pain_hint">セッション全体についての項目です。特定の種目で痛みがあった場合は、その種目に記録してください。</string>
 </resources>

@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: hvordan var arbejdet?</string>
     <string name="mq_right">Passende</string>
     <string name="mq_too_much">For meget</string>
-    <string name="mq_mark_discomfort">Angiv ubehag</string>
     <string name="fb_discomfort">Ubehag</string>
     <string name="fb_low">Lav</string>
     <string name="fb_mild">Let</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Skal gennemgås</string>
     <string name="session_needs_review_text">Denne træning har ingen øvelser tilbage, for eksempel på grund af de begrænsninger, du har angivet. Tilføj nogle, eller spring den over i din plan.</string>
     <string name="session_needs_review_add">Tilføj øvelser</string>
+    <string name="fb_pain">Smerte</string>
+    <string name="mq_mark_discomfort_or_pain">Angiv ubehag eller smerte</string>
+    <string name="finish_pain_hint">Gælder hele træningen. Hvis en bestemt øvelse gjorde ondt, så markér det ved øvelsen.</string>
 </resources>

@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: hur var arbetet?</string>
     <string name="mq_right">Lagom</string>
     <string name="mq_too_much">För mycket</string>
-    <string name="mq_mark_discomfort">Ange obehag</string>
     <string name="fb_discomfort">Obehag</string>
     <string name="fb_low">Låg</string>
     <string name="fb_mild">Lindrigt</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Behöver granskas</string>
     <string name="session_needs_review_text">Passet har inga övningar kvar, till exempel på grund av de begränsningar du har angett. Lägg till några eller hoppa över det i ditt schema.</string>
     <string name="session_needs_review_add">Lägg till övningar</string>
+    <string name="fb_pain">Smärta</string>
+    <string name="mq_mark_discomfort_or_pain">Ange obehag eller smärta</string>
+    <string name="finish_pain_hint">Gäller passet som helhet. Om en viss övning gjorde ont, markera det på den övningen.</string>
 </resources>

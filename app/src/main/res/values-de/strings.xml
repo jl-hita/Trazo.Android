@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: wie war das Pensum?</string>
     <string name="mq_right">Passend</string>
     <string name="mq_too_much">Zu viel</string>
-    <string name="mq_mark_discomfort">Beschwerden angeben</string>
     <string name="fb_discomfort">Beschwerden</string>
     <string name="fb_low">Niedrig</string>
     <string name="fb_mild">Leicht</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Zu überprüfen</string>
     <string name="session_needs_review_text">Diese Einheit hat keine Übungen mehr, zum Beispiel wegen der Einschränkungen, die du angegeben hast. Füge welche hinzu oder überspringe sie in deinem Plan.</string>
     <string name="session_needs_review_add">Übungen hinzufügen</string>
+    <string name="fb_pain">Schmerz</string>
+    <string name="mq_mark_discomfort_or_pain">Beschwerden oder Schmerz angeben</string>
+    <string name="finish_pain_hint">Für die Einheit insgesamt. Wenn eine bestimmte Übung wehgetan hat, markiere es bei dieser Übung.</string>
 </resources>

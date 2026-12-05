@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s：训练量如何？</string>
     <string name="mq_right">合适</string>
     <string name="mq_too_much">太多</string>
-    <string name="mq_mark_discomfort">标记不适</string>
     <string name="fb_discomfort">不适感</string>
     <string name="fb_low">低</string>
     <string name="fb_mild">轻微</string>
@@ -814,4 +813,7 @@
     <string name="session_needs_review">待检查</string>
     <string name="session_needs_review_text">该训练中已没有任何动作，例如由于你填写的限制。请添加动作，或在计划中跳过本次训练。</string>
     <string name="session_needs_review_add">添加动作</string>
+    <string name="fb_pain">疼痛</string>
+    <string name="mq_mark_discomfort_or_pain">记录不适或疼痛</string>
+    <string name="finish_pain_hint">此项针对整次训练。如果是某个动作引起疼痛，请在该动作上标记。</string>
 </resources>

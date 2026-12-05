@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: nolakoa izan da lana?</string>
     <string name="mq_right">Egokia</string>
     <string name="mq_too_much">Gehiegi</string>
-    <string name="mq_mark_discomfort">Ondoeza adierazi</string>
     <string name="fb_discomfort">Deserosotasuna</string>
     <string name="fb_low">Baxua</string>
     <string name="fb_mild">Arina</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">Berrikusteko</string>
     <string name="session_needs_review_text">Saio hau ariketarik gabe geratu da, adibidez adierazi zenituen mugengatik. Gehitu batzuk edo saltatu saioa zure planetik.</string>
     <string name="session_needs_review_add">Gehitu ariketak</string>
+    <string name="fb_pain">Mina</string>
+    <string name="mq_mark_discomfort_or_pain">Adierazi eragozpena edo mina</string>
+    <string name="finish_pain_hint">Saio osorako. Ariketa jakin batek min eman badizu, markatu ariketa horretan.</string>
 </resources>

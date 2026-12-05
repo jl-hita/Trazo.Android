@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: كيف كان حجم العمل؟</string>
     <string name="mq_right">مناسب</string>
     <string name="mq_too_much">أكثر من اللازم</string>
-    <string name="mq_mark_discomfort">الإبلاغ عن انزعاج</string>
     <string name="fb_discomfort">الانزعاج</string>
     <string name="fb_low">منخفض</string>
     <string name="fb_mild">خفيف</string>
@@ -839,4 +838,7 @@
     <string name="session_needs_review">بانتظار المراجعة</string>
     <string name="session_needs_review_text">لم يعد في هذه الجلسة أي تمرين، مثلًا بسبب القيود التي أشرت إليها. أضف تمارين أو تخطَّها من خطتك.</string>
     <string name="session_needs_review_add">إضافة تمارين</string>
+    <string name="fb_pain">ألم</string>
+    <string name="mq_mark_discomfort_or_pain">الإبلاغ عن انزعاج أو ألم</string>
+    <string name="finish_pain_hint">للجلسة بشكل عام. إذا آلمك تمرين بعينه، فحدّده في ذلك التمرين.</string>
 </resources>

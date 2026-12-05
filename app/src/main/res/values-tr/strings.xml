@@ -502,7 +502,6 @@
     <string name="mq_workload">%1$s: çalışma nasıldı?</string>
     <string name="mq_right">Yerinde</string>
     <string name="mq_too_much">Çok fazla</string>
-    <string name="mq_mark_discomfort">Rahatsızlık bildir</string>
     <string name="fb_discomfort">Rahatsızlık</string>
     <string name="fb_low">Düşük</string>
     <string name="fb_mild">Hafif</string>
@@ -819,4 +818,7 @@
     <string name="session_needs_review">İnceleme bekliyor</string>
     <string name="session_needs_review_text">Bu antrenmanda egzersiz kalmadı; örneğin belirttiğin kısıtlamalar nedeniyle. Egzersiz ekle veya planından atla.</string>
     <string name="session_needs_review_add">Egzersiz ekle</string>
+    <string name="fb_pain">Ağrı</string>
+    <string name="mq_mark_discomfort_or_pain">Rahatsızlık veya ağrı bildir</string>
+    <string name="finish_pain_hint">Antrenmanın geneli içindir. Belirli bir egzersiz ağrı yaptıysa o egzersizde işaretle.</string>
 </resources>

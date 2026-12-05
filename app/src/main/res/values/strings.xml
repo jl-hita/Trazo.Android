@@ -516,7 +516,6 @@
     <string name="mq_workload">%1$s: how was the work?</string>
     <string name="mq_right">About right</string>
     <string name="mq_too_much">Too much</string>
-    <string name="mq_mark_discomfort">Report discomfort</string>
     <string name="fb_discomfort">Discomfort</string>
     <string name="fb_low">Low</string>
     <string name="fb_mild">Mild</string>
@@ -865,4 +864,7 @@
     <string name="session_needs_review">Needs review</string>
     <string name="session_needs_review_text">This session has no exercises left, for example because of the limitations you declared. Add some, or skip it from your plan.</string>
     <string name="session_needs_review_add">Add exercises</string>
+    <string name="fb_pain">Pain</string>
+    <string name="mq_mark_discomfort_or_pain">Report discomfort or pain</string>
+    <string name="finish_pain_hint">For the session as a whole. If one exercise hurt, mark it on that exercise.</string>
 </resources>
