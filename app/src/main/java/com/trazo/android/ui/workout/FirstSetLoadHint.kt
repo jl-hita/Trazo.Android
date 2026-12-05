@@ -27,6 +27,8 @@ object FirstSetLoadHint {
         val tooHeavy = reps < ex.minRepetitions || (rir != null && target != null && rir <= target - RESERVE_GAP)
         val tooLight = reps >= ex.maxRepetitions && rir != null && target != null && rir >= target + RESERVE_GAP
         if (!tooHeavy && !tooLight) return null
+        // The server holds the increase: only a lighter load may still be proposed.
+        if (!tooHeavy && ex.increaseOnHold) return null
         val increment = if (weight < 20.0) 1.0 else 2.5
         val step = max(increment, (weight * 0.05 / increment).roundToInt() * increment)
         if (step > weight * 0.10) return null

@@ -30,6 +30,14 @@ class FirstSetLoadHintTest {
     }
 
     @Test
+    fun aHeldExerciseIsNeverToldToAddLoad_butMayStillBeToldToTakeSomeOff() {
+        val held = entry("100", "6", "4").let { it.copy(exercise = it.exercise.copy(increaseOnHold = true)) }
+        assertNull(FirstSetLoadHint.of(held, false))
+        val hard = entry("100", "2", "0").let { it.copy(exercise = it.exercise.copy(increaseOnHold = true)) }
+        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(hard, false))
+    }
+
+    @Test
     fun nothingIsProposedWhenAsPlanned_notDone_orTheStepIsTooBig() {
         assertNull(FirstSetLoadHint.of(entry("100", "5", "2"), false))
         assertNull(FirstSetLoadHint.of(entry("100", "2", "0", done = false), false))

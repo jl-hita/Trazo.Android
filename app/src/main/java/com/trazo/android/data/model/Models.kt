@@ -87,7 +87,9 @@ data class ExerciseView(
     /** Null for straight sets. */
     val technique: TechniqueView? = null,
     /** What the weight of a set means (see [LoadMode]); null from an older server. */
-    val loadMode: String? = null
+    val loadMode: String? = null,
+    /** Pain, a strong discomfort, a pause or a deload: no more load than last lifted is proposed. False from an older server. */
+    val increaseOnHold: Boolean = false
 ) {
     val mode: LoadMode get() = LoadMode.of(loadMode)
 }
