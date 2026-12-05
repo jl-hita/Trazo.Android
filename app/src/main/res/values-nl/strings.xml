@@ -815,10 +815,16 @@
     <string name="activity_history">Activiteitengeschiedenis</string>
     <string name="activity_history_empty">Je hebt nog geen activiteit geregistreerd.</string>
     <string name="activity_average_speed_input">Gemiddelde snelheid (km/u)</string>
-    <string name="session_needs_review">Te controleren</string>
+    <string name="session_needs_review">Geen oefeningen</string>
     <string name="session_needs_review_text">Deze training heeft geen oefeningen meer, bijvoorbeeld door de beperkingen die je hebt aangegeven. Voeg er toe of sla hem over in je schema.</string>
     <string name="session_needs_review_add">Oefeningen toevoegen</string>
     <string name="fb_pain">Pijn</string>
     <string name="mq_mark_discomfort_or_pain">Ongemak of pijn aangeven</string>
     <string name="finish_pain_hint">Voor de training als geheel. Deed een bepaalde oefening pijn, geef dat dan bij die oefening aan.</string>
+    <string name="pain_hold_title">Gepauzeerd vanwege pijn</string>
+    <string name="pain_hold_text">Gewicht, herhalingen en sets gaan niet omhoog totdat je bevestigt dat het geen pijn meer doet. Als het aanhoudt, vervang de oefening of raadpleeg een zorgprofessional.</string>
+    <string name="pain_hold_whole">je hele plan</string>
+    <string name="pain_hold_question">Doet het nog pijn? (%1$s)</string>
+    <string name="pain_hold_gone">Het doet geen pijn meer</string>
+    <string name="pain_hold_still">Het doet nog pijn</string>
 </resources>

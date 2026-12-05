@@ -820,10 +820,16 @@
     <string name="activity_history">Histórico de atividades</string>
     <string name="activity_history_empty">Ainda não registaste nenhuma atividade.</string>
     <string name="activity_average_speed_input">Velocidade média (km/h)</string>
-    <string name="session_needs_review">Pendente de revisão</string>
+    <string name="session_needs_review">Sem exercícios</string>
     <string name="session_needs_review_text">Esta sessão ficou sem exercícios, por exemplo devido às limitações que indicaste. Adiciona alguns ou salta-a no teu plano.</string>
     <string name="session_needs_review_add">Adicionar exercícios</string>
     <string name="fb_pain">Dor</string>
     <string name="mq_mark_discomfort_or_pain">Marcar desconforto ou dor</string>
     <string name="finish_pain_hint">Para a sessão em geral. Se um exercício concreto te doeu, marca-o nesse exercício.</string>
+    <string name="pain_hold_title">Em pausa por dor</string>
+    <string name="pain_hold_text">A carga, as repetições e as séries não aumentam até você confirmar que já não dói. Se continuar, substitua o exercício ou consulte um profissional de saúde.</string>
+    <string name="pain_hold_whole">todo o plano</string>
+    <string name="pain_hold_question">Ainda dói? (%1$s)</string>
+    <string name="pain_hold_gone">Já não dói</string>
+    <string name="pain_hold_still">Ainda dói</string>
 </resources>

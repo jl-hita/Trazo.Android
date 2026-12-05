@@ -825,10 +825,16 @@
     <string name="activity_history">Zgodovina dejavnosti</string>
     <string name="activity_history_empty">Dejavnosti še niste zabeležili.</string>
     <string name="activity_average_speed_input">Povprečna hitrost (km/h)</string>
-    <string name="session_needs_review">Čaka na pregled</string>
+    <string name="session_needs_review">Brez vaj</string>
     <string name="session_needs_review_text">V tem treningu ni več nobene vaje, na primer zaradi omejitev, ki si jih navedel. Dodaj katero ali ga preskoči v svojem načrtu.</string>
     <string name="session_needs_review_add">Dodaj vaje</string>
     <string name="fb_pain">Bolečina</string>
     <string name="mq_mark_discomfort_or_pain">Sporoči nelagodje ali bolečino</string>
     <string name="finish_pain_hint">Za trening kot celoto. Če te je bolela določena vaja, to označi pri njej.</string>
+    <string name="pain_hold_title">Ustavljeno zaradi bolečine</string>
+    <string name="pain_hold_text">Obremenitev, ponovitve in serije se ne povečajo, dokler ne potrdiš, da ne boli več. Če vztraja, vajo zamenjaj ali se posvetuj z zdravstvenim delavcem.</string>
+    <string name="pain_hold_whole">celoten načrt</string>
+    <string name="pain_hold_question">Ali še boli? (%1$s)</string>
+    <string name="pain_hold_gone">Ne boli več</string>
+    <string name="pain_hold_still">Še boli</string>
 </resources>

@@ -815,10 +815,16 @@
     <string name="activity_history">Aktivitetshistorikk</string>
     <string name="activity_history_empty">Du har ikke registrert noen aktivitet ennå.</string>
     <string name="activity_average_speed_input">Gjennomsnittsfart (km/t)</string>
-    <string name="session_needs_review">Må gjennomgås</string>
+    <string name="session_needs_review">Ingen øvelser</string>
     <string name="session_needs_review_text">Denne økten har ingen øvelser igjen, for eksempel på grunn av begrensningene du har oppgitt. Legg til noen, eller hopp over den i planen din.</string>
     <string name="session_needs_review_add">Legg til øvelser</string>
     <string name="fb_pain">Smerte</string>
     <string name="mq_mark_discomfort_or_pain">Angi ubehag eller smerte</string>
     <string name="finish_pain_hint">Gjelder økten som helhet. Hvis en bestemt øvelse gjorde vondt, merk det på den øvelsen.</string>
+    <string name="pain_hold_title">Satt på pause på grunn av smerte</string>
+    <string name="pain_hold_text">Belastning, repetisjoner og sett økes ikke før du bekrefter at det ikke lenger gjør vondt. Hvis det fortsetter, bytt ut øvelsen eller kontakt helsepersonell.</string>
+    <string name="pain_hold_whole">hele planen</string>
+    <string name="pain_hold_question">Gjør det fortsatt vondt? (%1$s)</string>
+    <string name="pain_hold_gone">Det gjør ikke vondt lenger</string>
+    <string name="pain_hold_still">Det gjør fortsatt vondt</string>
 </resources>

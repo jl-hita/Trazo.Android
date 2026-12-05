@@ -38,6 +38,8 @@ interface PlansApi {
     @POST("api/v1/plans/current/reschedule") suspend fun reschedule(): Response<RescheduleResult>
     @POST("api/v1/plans/current/sessions/{sessionId}/skip")
     suspend fun skip(@Path("sessionId") sessionId: String, @Body request: SkipSessionRequest): Response<SkipResult>
+    @GET("api/v1/plans/pain-holds") suspend fun painHolds(): Response<List<PainHoldView>>
+    @POST("api/v1/plans/pain-holds/{holdId}/resolve") suspend fun resolvePainHold(@Path("holdId") holdId: String): Response<Unit>
     @POST("api/v1/plans/current/archive") suspend fun archive(@Body request: com.trazo.android.data.model.ArchivePlanRequest): Response<Unit>
     @POST("api/v1/plans/current/sessions/{sessionId}/log")
     suspend fun log(@Path("sessionId") sessionId: String, @Body request: LogSessionRequest): Response<LogResult>

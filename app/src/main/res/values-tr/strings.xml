@@ -815,10 +815,16 @@
     <string name="activity_history">Etkinlik geçmişi</string>
     <string name="activity_history_empty">Henüz etkinlik kaydetmedin.</string>
     <string name="activity_average_speed_input">Ortalama hız (km/sa)</string>
-    <string name="session_needs_review">İnceleme bekliyor</string>
+    <string name="session_needs_review">Egzersiz yok</string>
     <string name="session_needs_review_text">Bu antrenmanda egzersiz kalmadı; örneğin belirttiğin kısıtlamalar nedeniyle. Egzersiz ekle veya planından atla.</string>
     <string name="session_needs_review_add">Egzersiz ekle</string>
     <string name="fb_pain">Ağrı</string>
     <string name="mq_mark_discomfort_or_pain">Rahatsızlık veya ağrı bildir</string>
     <string name="finish_pain_hint">Antrenmanın geneli içindir. Belirli bir egzersiz ağrı yaptıysa o egzersizde işaretle.</string>
+    <string name="pain_hold_title">Ağrı nedeniyle duraklatıldı</string>
+    <string name="pain_hold_text">Artık ağrımadığını onaylayana kadar yük, tekrar ve setler artmaz. Sürerse egzersizi değiştir veya bir sağlık uzmanına danış.</string>
+    <string name="pain_hold_whole">tüm plan</string>
+    <string name="pain_hold_question">Hâlâ ağrıyor mu? (%1$s)</string>
+    <string name="pain_hold_gone">Artık ağrımıyor</string>
+    <string name="pain_hold_still">Hâlâ ağrıyor</string>
 </resources>

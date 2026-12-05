@@ -820,10 +820,16 @@
     <string name="activity_history">Historial d’activitat</string>
     <string name="activity_history_empty">Encara no has registrat cap activitat.</string>
     <string name="activity_average_speed_input">Velocitat mitjana (km/h)</string>
-    <string name="session_needs_review">Pendent de revisió</string>
+    <string name="session_needs_review">Sense exercicis</string>
     <string name="session_needs_review_text">Aquesta sessió s\'ha quedat sense exercicis, per exemple per les limitacions que vas indicar. Afegeix-ne algun o salta-te-la des del teu pla.</string>
     <string name="session_needs_review_add">Afegir exercicis</string>
     <string name="fb_pain">Dolor</string>
     <string name="mq_mark_discomfort_or_pain">Marcar molèsties o dolor</string>
     <string name="finish_pain_hint">Per a la sessió en general. Si t\'ha fet mal un exercici concret, marca-ho en aquell exercici.</string>
+    <string name="pain_hold_title">En pausa per dolor</string>
+    <string name="pain_hold_text">No pugen la càrrega, les repeticions ni les sèries fins que confirmis que ja no fa mal. Si continua, substitueix l\'exercici o consulta un professional sanitari.</string>
+    <string name="pain_hold_whole">tot el pla</string>
+    <string name="pain_hold_question">Encara fa mal? (%1$s)</string>
+    <string name="pain_hold_gone">Ja no em fa mal</string>
+    <string name="pain_hold_still">Encara fa mal</string>
 </resources>

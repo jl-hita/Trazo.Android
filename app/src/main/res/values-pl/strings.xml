@@ -825,10 +825,16 @@
     <string name="activity_history">Historia aktywności</string>
     <string name="activity_history_empty">Nie zapisano jeszcze żadnej aktywności.</string>
     <string name="activity_average_speed_input">Średnia prędkość (km/h)</string>
-    <string name="session_needs_review">Do przeglądu</string>
+    <string name="session_needs_review">Brak ćwiczeń</string>
     <string name="session_needs_review_text">W tym treningu nie zostały żadne ćwiczenia, na przykład z powodu podanych ograniczeń. Dodaj jakieś lub pomiń trening w planie.</string>
     <string name="session_needs_review_add">Dodaj ćwiczenia</string>
     <string name="fb_pain">Ból</string>
     <string name="mq_mark_discomfort_or_pain">Zgłoś dyskomfort lub ból</string>
     <string name="finish_pain_hint">Dotyczy całego treningu. Jeśli bolało przy konkretnym ćwiczeniu, zaznacz to przy nim.</string>
+    <string name="pain_hold_title">Wstrzymane z powodu bólu</string>
+    <string name="pain_hold_text">Obciążenie, powtórzenia i serie nie rosną, dopóki nie potwierdzisz, że już nie boli. Jeśli ból się utrzymuje, zamień ćwiczenie lub skonsultuj się z pracownikiem ochrony zdrowia.</string>
+    <string name="pain_hold_whole">cały plan</string>
+    <string name="pain_hold_question">Czy nadal boli? (%1$s)</string>
+    <string name="pain_hold_gone">Już mnie nie boli</string>
+    <string name="pain_hold_still">Nadal boli</string>
 </resources>

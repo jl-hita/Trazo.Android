@@ -250,6 +250,11 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         onPremium = { nav.navigate(Routes.premium("plan")) },
                         onSendPending = { planVm.sendPending() },
                         autoNeedsPremium = access?.canUpgrade == true,
+                        painHolds = {
+                            val holds: PainHoldsViewModel = containerViewModel(key = "pain-holds") { PainHoldsViewModel(it.plans) }
+                            val delivered by c.plans.delivered.collectAsStateWithLifecycle()
+                            PainHoldsCard(holds, version = delivered, onLifted = { planVm.load() })
+                        },
                         weekExtra = { week -> com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) }) }
                     )
                 }
@@ -351,7 +356,10 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 composable(Routes.SESSION, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
                     val vm: SessionViewModel = containerViewModel(key = "session-$id") { SessionViewModel(it.plans, it.exercises, id, it.drafts) }
-                    SessionScreen(vm, c.plans.week, id, lookup = c.plans::session, onBack = { nav.popBackStack() }, onPremium = { nav.navigate(Routes.premium("session")) }, onStart = { nav.navigate(Routes.workout(id)) }, onExercise = { nav.navigate(Routes.exercise(it)) }, onEdit = { nav.navigate(Routes.sessionEdit(id)) }, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, it.log) })
+                    SessionScreen(vm, c.plans.week, id, lookup = c.plans::session, onBack = { nav.popBackStack() }, onPremium = { nav.navigate(Routes.premium("session")) }, onStart = { nav.navigate(Routes.workout(id)) }, onExercise = { nav.navigate(Routes.exercise(it)) }, onEdit = { nav.navigate(Routes.sessionEdit(id)) }, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, it.log) }, painHolds = {
+                        val holds: PainHoldsViewModel = containerViewModel(key = "pain-holds") { PainHoldsViewModel(it.plans) }
+                        PainHoldsCard(holds)
+                    })
                 }
                 composable(Routes.WORKOUT, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()

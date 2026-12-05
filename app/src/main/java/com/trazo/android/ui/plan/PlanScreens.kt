@@ -60,7 +60,9 @@ fun PlanScreen(
     /** What goes under the sessions of the week: runs, rides and swims. */
     weekExtra: @Composable (WeekView) -> Unit = {},
     onPrograms: () -> Unit = {},
-    onResumeWorkout: (String) -> Unit = {}
+    onResumeWorkout: (String) -> Unit = {},
+    /** What pain is holding back, with the question that can lift it. */
+    painHolds: @Composable () -> Unit = {}
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val pending by viewModel.pendingLogs.collectAsStateWithLifecycle()
@@ -97,6 +99,7 @@ fun PlanScreen(
             ) {
                 waitingPlan?.let { waiting -> item { PendingPlanCard(waiting, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan) } }
                 item { WeekHeader(state.plan, week) }
+                item { painHolds() }
                 // Only what is still to be logged: not what the server already has, nor what waits to be sent.
                 val halfDone = state.unfinished.filter { draft ->
                     draft.id !in queued && rejected.none { it.sessionId == draft.id } &&
