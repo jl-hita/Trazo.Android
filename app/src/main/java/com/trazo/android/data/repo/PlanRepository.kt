@@ -231,6 +231,15 @@ class PlanRepository(
         _pendingPlan.value = null
     }
 
+    suspend fun painHolds(): ApiResult<List<PainHoldView>> = apiCall { api.painHolds() }
+
+    /** The person confirms that one pain is gone. The week is read again: what it held may go up now. */
+    suspend fun resolvePainHold(holdId: String): ApiResult<Unit> {
+        val result = apiCall { api.resolvePainHold(holdId) }
+        if (result is ApiResult.Success) currentWeek()
+        return result
+    }
+
     suspend fun currentPlan(): ApiResult<Fetched<PlanView>> {
         val result = apiCall { api.current() }
         return when {

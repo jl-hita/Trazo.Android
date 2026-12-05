@@ -820,10 +820,16 @@
     <string name="activity_history">Istorija aktivnosti</string>
     <string name="activity_history_empty">Još niste zabeležili aktivnost.</string>
     <string name="activity_average_speed_input">Prosečna brzina (km/h)</string>
-    <string name="session_needs_review">Čeka pregled</string>
+    <string name="session_needs_review">Bez vežbi</string>
     <string name="session_needs_review_text">Ovaj trening je ostao bez vežbi, na primer zbog ograničenja koja si naveo. Dodaj neku ili ga preskoči iz svog plana.</string>
     <string name="session_needs_review_add">Dodaj vežbe</string>
     <string name="fb_pain">Bol</string>
     <string name="mq_mark_discomfort_or_pain">Prijavi nelagodu ili bol</string>
     <string name="finish_pain_hint">Za trening u celini. Ako te je zabolela određena vežba, označi to na toj vežbi.</string>
+    <string name="pain_hold_title">Pauzirano zbog bola</string>
+    <string name="pain_hold_text">Opterećenje, ponavljanja i serije se ne povećavaju dok ne potvrdiš da više ne boli. Ako se nastavi, zameni vežbu ili se obrati zdravstvenom stručnjaku.</string>
+    <string name="pain_hold_whole">ceo plan</string>
+    <string name="pain_hold_question">Da li i dalje boli? (%1$s)</string>
+    <string name="pain_hold_gone">Više me ne boli</string>
+    <string name="pain_hold_still">Još uvek boli</string>
 </resources>

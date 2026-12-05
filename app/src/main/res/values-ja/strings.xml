@@ -810,10 +810,16 @@
     <string name="activity_history">アクティビティ履歴</string>
     <string name="activity_history_empty">まだアクティビティは記録されていません。</string>
     <string name="activity_average_speed_input">平均速度（km/h）</string>
-    <string name="session_needs_review">要確認</string>
+    <string name="session_needs_review">種目なし</string>
     <string name="session_needs_review_text">申告した制限などにより、このセッションに種目がなくなりました。種目を追加するか、プランからスキップしてください。</string>
     <string name="session_needs_review_add">種目を追加</string>
     <string name="fb_pain">痛み</string>
     <string name="mq_mark_discomfort_or_pain">違和感・痛みを記録</string>
     <string name="finish_pain_hint">セッション全体についての項目です。特定の種目で痛みがあった場合は、その種目に記録してください。</string>
+    <string name="pain_hold_title">痛みのため一時停止中</string>
+    <string name="pain_hold_text">もう痛くないと確認するまで、重量・回数・セット数は増えません。続く場合は、種目を入れ替えるか、医療の専門家に相談してください。</string>
+    <string name="pain_hold_whole">プラン全体</string>
+    <string name="pain_hold_question">まだ痛みますか？（%1$s）</string>
+    <string name="pain_hold_gone">もう痛くない</string>
+    <string name="pain_hold_still">まだ痛い</string>
 </resources>

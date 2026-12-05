@@ -40,7 +40,9 @@ fun SessionScreen(
     onExercise: (String) -> Unit,
     onEdit: () -> Unit = {},
     /** The calories of the session, when the user asked for them. */
-    energy: @Composable (SessionView) -> Unit = {}
+    energy: @Composable (SessionView) -> Unit = {},
+    /** What pain is holding back, with the question that can lift it. */
+    painHolds: @Composable () -> Unit = {}
 ) {
     val current by week.collectAsStateWithLifecycle()
     val ui by viewModel.state.collectAsStateWithLifecycle()
@@ -64,6 +66,7 @@ fun SessionScreen(
                 )
                 energy(session)
             }
+            if (!logged) item { painHolds() }
             if (ui.generated && !logged && session.status == "Planned" && current?.locked != true) item {
                 if (session.customised) Text(stringResource(R.string.session_customised), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                 TrazoLink(onClick = { viewModel.forgetSwapped(); onEdit() }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.session_edit)) }

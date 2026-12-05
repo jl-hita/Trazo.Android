@@ -835,10 +835,16 @@
     <string name="activity_history">سجل النشاط</string>
     <string name="activity_history_empty">لم تسجل أي نشاط بعد.</string>
     <string name="activity_average_speed_input">متوسط السرعة (كم/س)</string>
-    <string name="session_needs_review">بانتظار المراجعة</string>
+    <string name="session_needs_review">بلا تمارين</string>
     <string name="session_needs_review_text">لم يعد في هذه الجلسة أي تمرين، مثلًا بسبب القيود التي أشرت إليها. أضف تمارين أو تخطَّها من خطتك.</string>
     <string name="session_needs_review_add">إضافة تمارين</string>
     <string name="fb_pain">ألم</string>
     <string name="mq_mark_discomfort_or_pain">الإبلاغ عن انزعاج أو ألم</string>
     <string name="finish_pain_hint">للجلسة بشكل عام. إذا آلمك تمرين بعينه، فحدّده في ذلك التمرين.</string>
+    <string name="pain_hold_title">متوقف مؤقتًا بسبب الألم</string>
+    <string name="pain_hold_text">لا تزيد الأحمال ولا التكرارات ولا المجموعات حتى تؤكد أن الألم زال. إذا استمر، فاستبدل التمرين أو استشر مختصًا صحيًا.</string>
+    <string name="pain_hold_whole">خطتك كلها</string>
+    <string name="pain_hold_question">هل ما زال يؤلمك؟ (%1$s)</string>
+    <string name="pain_hold_gone">لم يعد يؤلمني</string>
+    <string name="pain_hold_still">ما زال يؤلمني</string>
 </resources>

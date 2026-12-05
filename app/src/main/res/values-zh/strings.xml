@@ -810,10 +810,16 @@
     <string name="activity_history">活动记录</string>
     <string name="activity_history_empty">你还没有记录任何活动。</string>
     <string name="activity_average_speed_input">平均速度（km/h）</string>
-    <string name="session_needs_review">待检查</string>
+    <string name="session_needs_review">没有动作</string>
     <string name="session_needs_review_text">该训练中已没有任何动作，例如由于你填写的限制。请添加动作，或在计划中跳过本次训练。</string>
     <string name="session_needs_review_add">添加动作</string>
     <string name="fb_pain">疼痛</string>
     <string name="mq_mark_discomfort_or_pain">记录不适或疼痛</string>
     <string name="finish_pain_hint">此项针对整次训练。如果是某个动作引起疼痛，请在该动作上标记。</string>
+    <string name="pain_hold_title">因疼痛暂停</string>
+    <string name="pain_hold_text">在你确认不再疼痛之前，重量、次数和组数都不会增加。如果持续，请更换动作或咨询医疗专业人员。</string>
+    <string name="pain_hold_whole">整个计划</string>
+    <string name="pain_hold_question">还疼吗？（%1$s）</string>
+    <string name="pain_hold_gone">已经不疼了</string>
+    <string name="pain_hold_still">还在疼</string>
 </resources>

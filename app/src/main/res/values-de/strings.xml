@@ -815,10 +815,16 @@
     <string name="activity_history">Aktivitätsverlauf</string>
     <string name="activity_history_empty">Du hast noch keine Aktivität erfasst.</string>
     <string name="activity_average_speed_input">Durchschnittsgeschwindigkeit (km/h)</string>
-    <string name="session_needs_review">Zu überprüfen</string>
+    <string name="session_needs_review">Keine Übungen</string>
     <string name="session_needs_review_text">Diese Einheit hat keine Übungen mehr, zum Beispiel wegen der Einschränkungen, die du angegeben hast. Füge welche hinzu oder überspringe sie in deinem Plan.</string>
     <string name="session_needs_review_add">Übungen hinzufügen</string>
     <string name="fb_pain">Schmerz</string>
     <string name="mq_mark_discomfort_or_pain">Beschwerden oder Schmerz angeben</string>
     <string name="finish_pain_hint">Für die Einheit insgesamt. Wenn eine bestimmte Übung wehgetan hat, markiere es bei dieser Übung.</string>
+    <string name="pain_hold_title">Wegen Schmerzen pausiert</string>
+    <string name="pain_hold_text">Gewicht, Wiederholungen und Sätze steigen nicht, bis du bestätigst, dass es nicht mehr schmerzt. Wenn es anhält, ersetze die Übung oder wende dich an eine medizinische Fachperson.</string>
+    <string name="pain_hold_whole">dein ganzer Plan</string>
+    <string name="pain_hold_question">Tut es noch weh? (%1$s)</string>
+    <string name="pain_hold_gone">Es tut nicht mehr weh</string>
+    <string name="pain_hold_still">Es tut noch weh</string>
 </resources>

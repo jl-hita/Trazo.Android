@@ -815,10 +815,16 @@
     <string name="activity_history">Aktivitetshistorik</string>
     <string name="activity_history_empty">Du har inte registrerat någon aktivitet ännu.</string>
     <string name="activity_average_speed_input">Medelhastighet (km/h)</string>
-    <string name="session_needs_review">Behöver granskas</string>
+    <string name="session_needs_review">Inga övningar</string>
     <string name="session_needs_review_text">Passet har inga övningar kvar, till exempel på grund av de begränsningar du har angett. Lägg till några eller hoppa över det i ditt schema.</string>
     <string name="session_needs_review_add">Lägg till övningar</string>
     <string name="fb_pain">Smärta</string>
     <string name="mq_mark_discomfort_or_pain">Ange obehag eller smärta</string>
     <string name="finish_pain_hint">Gäller passet som helhet. Om en viss övning gjorde ont, markera det på den övningen.</string>
+    <string name="pain_hold_title">Pausad på grund av smärta</string>
+    <string name="pain_hold_text">Belastning, repetitioner och set ökar inte förrän du bekräftar att det inte längre gör ont. Om det fortsätter, byt ut övningen eller kontakta vårdpersonal.</string>
+    <string name="pain_hold_whole">hela planen</string>
+    <string name="pain_hold_question">Gör det fortfarande ont? (%1$s)</string>
+    <string name="pain_hold_gone">Det gör inte ont längre</string>
+    <string name="pain_hold_still">Det gör fortfarande ont</string>
 </resources>

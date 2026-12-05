@@ -60,7 +60,10 @@ fun PlanScreen(
     /** What goes under the sessions of the week: runs, rides and swims. */
     weekExtra: @Composable (WeekView) -> Unit = {},
     onPrograms: () -> Unit = {},
-    onResumeWorkout: (String) -> Unit = {}
+    onResumeWorkout: (String) -> Unit = {},
+    /** What pain is holding back, with the question that can lift it. */
+    painHolds: @Composable () -> Unit = {},
+    nothingHeld: Boolean = false
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val pending by viewModel.pendingLogs.collectAsStateWithLifecycle()
@@ -97,6 +100,7 @@ fun PlanScreen(
             ) {
                 waitingPlan?.let { waiting -> item { PendingPlanCard(waiting, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan) } }
                 item { WeekHeader(state.plan, week) }
+                item { painHolds() }
                 // Only what is still to be logged: not what the server already has, nor what waits to be sent.
                 val halfDone = state.unfinished.filter { draft ->
                     draft.id !in queued && rejected.none { it.sessionId == draft.id } &&
@@ -112,7 +116,7 @@ fun PlanScreen(
                     }
                 }
                 // A finished plan has nothing "next": the way on is the button to create the following plan, below.
-                state.next?.takeIf { week.timeline != "Finished" }?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache) } }
+                state.next?.takeIf { week.timeline != "Finished" }?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache, nothingHeld = nothingHeld) } }
                 if (state.fromCache) item { Notice(stringResource(R.string.offline_copy)) }
                 if (pending > 0) item {
                     Notice(stringResource(R.string.plan_pending_logs, pending))

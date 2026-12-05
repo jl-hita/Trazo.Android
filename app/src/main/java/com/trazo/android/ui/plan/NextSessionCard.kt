@@ -62,7 +62,9 @@ fun NextSessionCard(
     rescheduling: Boolean = false, onReschedule: () -> Unit = {},
     skipping: Boolean = false, onSkip: (String, String) -> Unit = { _, _ -> }, onRebuild: () -> Unit = {},
     /** The card comes from the copy on the phone: nothing that needs the server is offered. */
-    offline: Boolean = false
+    offline: Boolean = false,
+    /** The server was read and holds nothing back for pain. */
+    nothingHeld: Boolean = false
 ) {
     var skipDialog by rememberSaveable { mutableStateOf(false) }
     var rebuildDialog by rememberSaveable { mutableStateOf(false) }
@@ -79,7 +81,7 @@ fun NextSessionCard(
         val availability = next.availability
         when {
             availability != null -> Column(Modifier.padding(top = 6.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(
+                if (showsAvailabilityState(availability.state, nothingHeld)) Text(
                     stringResource(
                         when (availability.state) {
                             "Ready" -> R.string.next_ready
@@ -142,6 +144,9 @@ fun NextSessionCard(
         dismissButton = { TextButton(onClick = { rebuildDialog = false }) { Text(stringResource(R.string.cancel)) } }
     )
 }
+
+/** "Your muscles are recovered" would contradict an open pain hold. The cautious states stay: they contradict nothing. */
+internal fun showsAvailabilityState(state: String, nothingHeld: Boolean): Boolean = state != "Ready" || nothingHeld
 
 /** The reasons an omitted session can carry. Agenda reasons change nothing else; Fatigue and Illness let the plan adapt (Premium). */
 private val skipReasons = listOf("Time", "Equipment", "Motivation", "Fatigue", "Illness", "Other")
