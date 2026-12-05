@@ -7,6 +7,7 @@ import com.trazo.android.data.model.PainHoldView
 import com.trazo.android.data.repo.PlanRepository
 import com.trazo.android.testing.*
 import com.trazo.android.ui.plan.PainHoldsViewModel
+import com.trazo.android.ui.plan.showsAvailabilityState
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest
@@ -64,6 +65,26 @@ class PainHoldsTest : ViewModelTestBase() {
         assertEquals(2, viewModel.state.value.holds.size)
         assertNotNull(viewModel.state.value.error)
         assertNull(viewModel.state.value.sending)
+    }
+
+    /** INC-059: "your muscles are recovered" was shown under an open pain hold. */
+    @Test fun `no recovery message while a hold is open, and it returns when none is`() = runTest(dispatcher) {
+        val viewModel = viewModel()
+        fun shown() = showsAvailabilityState("Ready", viewModel.state.value.nothingHeld)
+        assertFalse(shown())
+        viewModel.load()
+        advanceUntilIdle()
+        assertFalse(shown())
+        viewModel.stillHurts("h2")
+        viewModel.gone("h1")
+        advanceUntilIdle()
+        assertTrue(viewModel.state.value.holds.isEmpty())
+        assertFalse(shown())
+        api.painHoldsResponse = { Response.success(emptyList()) }
+        viewModel.load()
+        advanceUntilIdle()
+        assertTrue(shown())
+        assertTrue(showsAvailabilityState("Wait", false))
     }
 
     @Test fun `a failed reading does not clear what was shown`() = runTest(dispatcher) {

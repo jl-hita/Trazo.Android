@@ -35,8 +35,13 @@ data class PainHoldsUiState(
     val holds: List<PainHoldView> = emptyList(),
     /** The hold whose confirmation is being sent. */
     val sending: String? = null,
-    val error: ApiError? = null
-)
+    val error: ApiError? = null,
+    /** Every hold the server has open, shown or not; null until it has been read. */
+    val open: Set<String>? = null
+) {
+    /** Only a reading with nothing open says so: unknown or "still hurts" never does. */
+    val nothingHeld: Boolean get() = open?.isEmpty() == true
+}
 
 /**
  * What pain is holding back. Only "it no longer hurts" lifts a hold, and only once the server has it: saying that it still hurts,
@@ -53,7 +58,9 @@ class PainHoldsViewModel(private val plans: PlanRepository) : ViewModel() {
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { }) {
             // A failure (no connection, an older server) keeps what was shown: it never reads as "nothing is held".
             val result = plans.painHolds()
-            if (result is ApiResult.Success) _state.update { it.copy(holds = result.value.filterNot { h -> h.id in stillHurts }) }
+            if (result is ApiResult.Success) _state.update {
+                it.copy(holds = result.value.filterNot { h -> h.id in stillHurts }, open = result.value.map { h -> h.id }.toSet())
+            }
         }
     }
 
@@ -68,7 +75,7 @@ class PainHoldsViewModel(private val plans: PlanRepository) : ViewModel() {
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { it.copy(sending = null) } }) {
             when (val result = plans.resolvePainHold(id)) {
                 is ApiResult.Success -> {
-                    _state.update { it.copy(holds = it.holds.filterNot { h -> h.id == id }, sending = null) }
+                    _state.update { it.copy(holds = it.holds.filterNot { h -> h.id == id }, sending = null, open = it.open?.minus(id)) }
                     onLifted()
                 }
                 is ApiResult.Failure -> _state.update { it.copy(sending = null, error = result.error) }

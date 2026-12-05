@@ -235,6 +235,11 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                     val state by planVm.state.collectAsStateWithLifecycle()
                     // The week may have changed (a workout was logged, a plan was created): refresh when coming back.
                     LaunchedEffect(Unit) { if (!state.loading && state.week != null) planVm.load() }
+                    // Read here and not only by the card: the recovery line depends on it even when the card is scrolled away.
+                    val holds: PainHoldsViewModel = containerViewModel(key = "pain-holds") { PainHoldsViewModel(it.plans) }
+                    val holdsState by holds.state.collectAsStateWithLifecycle()
+                    val delivered by c.plans.delivered.collectAsStateWithLifecycle()
+                    LaunchedEffect(delivered) { holds.load() }
                     PlanScreen(
                         planVm,
                         onOpenSession = { nav.navigate(Routes.session(it)) },
@@ -250,11 +255,8 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         onPremium = { nav.navigate(Routes.premium("plan")) },
                         onSendPending = { planVm.sendPending() },
                         autoNeedsPremium = access?.canUpgrade == true,
-                        painHolds = {
-                            val holds: PainHoldsViewModel = containerViewModel(key = "pain-holds") { PainHoldsViewModel(it.plans) }
-                            val delivered by c.plans.delivered.collectAsStateWithLifecycle()
-                            PainHoldsCard(holds, version = delivered, onLifted = { planVm.load() })
-                        },
+                        painHolds = { PainHoldsCard(holds, version = delivered, onLifted = { planVm.load() }) },
+                        nothingHeld = holdsState.nothingHeld,
                         weekExtra = { week -> com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) }) }
                     )
                 }
