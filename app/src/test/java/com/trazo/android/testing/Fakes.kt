@@ -135,8 +135,11 @@ class FakePlansApi : PlansApi {
     var sendWithoutMessages = false
     override suspend fun sendReviewMessage(request: ReviewMessageBody): Response<ReviewRequestView> { sentMessage = request; return Response.success(ReviewRequestView("r1", "in_progress", "2026-11-14T10:00:00Z", messages = if (sendWithoutMessages) null else listOf(ReviewMessage("m1", "user", request.body, "2026-11-14T10:01:00Z")))) }
     override suspend fun requestReview(request: ReviewRequestBody): Response<ReviewRequestView> { reviewedWith = request; return Response.success(ReviewRequestView("r1", "pending", "2026-11-14T10:00:00Z")) }
-    override suspend fun log(sessionId: String, request: LogSessionRequest): Response<LogResult> {
+    /** The zone each log was sent with (null: the one of the moment of sending). */
+    val logZones = mutableListOf<String?>()
+    override suspend fun log(sessionId: String, request: LogSessionRequest, timeZone: String?): Response<LogResult> {
         logCalls += sessionId to request
+        logZones += timeZone
         return logResponse(sessionId, request)
     }
     var alternativesResponse: (String) -> Response<AlternativesResult> = { Response.success(AlternativesResult(it, emptyList(), null)) }

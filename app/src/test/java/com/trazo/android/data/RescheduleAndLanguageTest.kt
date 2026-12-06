@@ -54,6 +54,17 @@ class RescheduleAndLanguageTest {
         assertEquals("Bearer a", request.getHeader("Authorization"))
     }
 
+    @Test fun `a request that already says its time zone keeps it, and the others get the one of the device`() {
+        fun zoneOf(request: okhttp3.Request): String? {
+            val chain = FakeChain(request)
+            ContextInterceptor(zone = { "Europe/Madrid" }).intercept(chain)
+            return chain.proceeded!!.header("X-Time-Zone")
+        }
+        val plain = okhttp3.Request.Builder().url("http://localhost/").build()
+        assertEquals("Europe/Madrid", zoneOf(plain))
+        assertEquals("Pacific/Auckland", zoneOf(plain.newBuilder().header("X-Time-Zone", "Pacific/Auckland").build()))
+    }
+
     @Test fun `the language is English only when the device is English`() {
         fun header(language: String): String? {
             val chain = FakeChain(okhttp3.Request.Builder().url("http://localhost/").build())

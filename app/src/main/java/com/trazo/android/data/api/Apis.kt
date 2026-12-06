@@ -41,8 +41,12 @@ interface PlansApi {
     @GET("api/v1/plans/pain-holds") suspend fun painHolds(): Response<List<PainHoldView>>
     @POST("api/v1/plans/pain-holds/{holdId}/resolve") suspend fun resolvePainHold(@Path("holdId") holdId: String): Response<Unit>
     @POST("api/v1/plans/current/archive") suspend fun archive(@Body request: com.trazo.android.data.model.ArchivePlanRequest): Response<Unit>
+    /**
+     * [timeZone] is the zone the workout was recorded in, when it is not the one of the moment of sending: a log that waited in the queue
+     * while the person travelled is still dated where it was done. Null sends the zone of the device now.
+     */
     @POST("api/v1/plans/current/sessions/{sessionId}/log")
-    suspend fun log(@Path("sessionId") sessionId: String, @Body request: LogSessionRequest): Response<LogResult>
+    suspend fun log(@Path("sessionId") sessionId: String, @Body request: LogSessionRequest, @retrofit2.http.Header("X-Time-Zone") timeZone: String?): Response<LogResult>
     @DELETE("api/v1/plans/current/sessions/{sessionId}/log")
     suspend fun undoLog(@Path("sessionId") sessionId: String): Response<SessionView>
     @GET("api/v1/plans/current/sessions/{sessionId}/exercises/{exerciseId}/alternatives")

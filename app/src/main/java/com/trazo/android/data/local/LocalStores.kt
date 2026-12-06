@@ -209,7 +209,9 @@ class ExerciseCache(
  */
 class PendingLog(
     val sessionId: String, val request: LogSessionRequest, val createdAtMillis: Long,
-    val failureKind: String? = null, val failureCode: String? = null, val failureMessage: String? = null
+    val failureKind: String? = null, val failureCode: String? = null, val failureMessage: String? = null,
+    /** The time zone of the device when the workout ended; null in entries queued by earlier versions (sent with the zone of the moment). */
+    val timeZoneId: String? = null
 ) {
     val isRejected: Boolean get() = failureKind != null
 
@@ -217,12 +219,12 @@ class PendingLog(
         ApiError(ErrorKind.entries.firstOrNull { it.name == kind } ?: ErrorKind.Unknown, failureCode, failureMessage)
     }
 
-    fun rejected(error: ApiError) = PendingLog(sessionId, request, createdAtMillis, error.kind.name, error.code, error.serverMessage)
+    fun rejected(error: ApiError) = PendingLog(sessionId, request, createdAtMillis, error.kind.name, error.code, error.serverMessage, timeZoneId)
 
-    fun waiting() = PendingLog(sessionId, request, createdAtMillis)
+    fun waiting() = PendingLog(sessionId, request, createdAtMillis, timeZoneId = timeZoneId)
 
     /** The same workout without its pain, discomfort and illness marks, for someone who withdrew the consent. */
-    fun withoutHealthData() = PendingLog(sessionId, request.withoutHealthData(), createdAtMillis, failureKind, failureCode, failureMessage)
+    fun withoutHealthData() = PendingLog(sessionId, request.withoutHealthData(), createdAtMillis, failureKind, failureCode, failureMessage, timeZoneId)
 
     /** True for the same finished workout, whatever happened to it since. */
     fun sameAs(other: PendingLog) = sessionId == other.sessionId && createdAtMillis == other.createdAtMillis
