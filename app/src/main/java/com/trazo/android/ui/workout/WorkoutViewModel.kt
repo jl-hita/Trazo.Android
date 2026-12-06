@@ -31,7 +31,14 @@ data class SetEntry(
     val weight: String = "", val reps: String = "", val rir: String = "", val done: Boolean = false,
     /** What followed this set in a technique, in order; the last one may be the segment still to do. */
     val segments: List<SetEntry> = emptyList()
-)
+) {
+    /**
+     * Whether the set is done for everything that counts it (the progress, the result of the session, what is sent): marked done AND with
+     * its repetitions. A set marked done whose repetitions were then cleared is not done: it must not be counted in one place and dropped
+     * in another.
+     */
+    val counts: Boolean get() = done && WorkoutViewModel.parseReps(reps) != null
+}
 
 data class ExerciseEntry(val exercise: ExerciseView, val sets: List<SetEntry>)
 
@@ -82,7 +89,7 @@ data class WorkoutState(
     val firstDay: java.time.LocalDate? = null
 ) {
     val allSets: Int get() = entries.sumOf { it.sets.size }
-    val doneSets: Int get() = entries.sumOf { e -> e.sets.count { it.done } }
+    val doneSets: Int get() = entries.sumOf { e -> e.sets.count { it.counts } }
 }
 
 class FinishForm(
@@ -185,7 +192,10 @@ class WorkoutViewModel(
     fun updateSet(exerciseId: String, index: Int, transform: (SetEntry) -> SetEntry) {
         _state.update { s ->
             s.copy(entries = s.entries.map { e ->
-                if (e.exercise.exerciseId != exerciseId) e else e.copy(sets = e.sets.mapIndexed { i, set -> if (i == index) transform(set) else set })
+                if (e.exercise.exerciseId != exerciseId) e else e.copy(sets = e.sets.mapIndexed { i, set ->
+                    // Clearing the repetitions of a set that was marked done takes the mark away: it would otherwise be shown as done and lost.
+                    if (i == index) transform(set).let { changed -> if (changed.done && WorkoutViewModel.parseReps(changed.reps) == null) changed.copy(done = false) else changed } else set
+                })
             })
         }
         saveDraft()
@@ -450,7 +460,7 @@ class WorkoutViewModel(
         fun workloadQuestions(entries: List<ExerciseEntry>, index: Int): List<String> {
             val later = entries.drop(index + 1).flatMap { it.exercise.primaryMuscles }.toSet()
             return entries.getOrNull(index)?.exercise?.primaryMuscles.orEmpty().distinct().filter { muscle ->
-                muscle !in later && entries.filter { muscle in it.exercise.primaryMuscles }.all { e -> e.sets.all { it.done } }
+                muscle !in later && entries.filter { muscle in it.exercise.primaryMuscles }.all { e -> e.sets.all { it.counts } }
             }
         }
 
@@ -462,7 +472,7 @@ class WorkoutViewModel(
             muscles.mapNotNull { (muscle, answer) ->
                 val own = entries.filter { muscle in it.exercise.primaryMuscles }
                 if (own.isEmpty()) return@mapNotNull null
-                val kept = if (own.any { e -> e.sets.any { it.done } }) answer else answer.copy(workload = null)
+                val kept = if (own.any { e -> e.sets.any { it.counts } }) answer else answer.copy(workload = null)
                 if (kept.isEmpty) null else muscle to kept
             }.toMap().ifEmpty { null }
 
@@ -556,7 +566,7 @@ class WorkoutViewModel(
                 val entry = entries.firstOrNull { it.exercise.exerciseId == id }
                 when {
                     entry == null -> id to if (mark == PAIN) ExerciseFeedbackRequest(pain = true) else ExerciseFeedbackRequest(discomfort = mark)
-                    mark != PAIN && entry.sets.any { it.done } -> id to ExerciseFeedbackRequest(discomfort = mark)
+                    mark != PAIN && entry.sets.any { it.counts } -> id to ExerciseFeedbackRequest(discomfort = mark)
                     else -> null
                 }
             }.toMap().ifEmpty { null }
@@ -566,7 +576,7 @@ class WorkoutViewModel(
             muscles: Map<String, MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap()
         ): LogSessionRequest {
             val total = entries.sumOf { it.sets.size }
-            val done = entries.sumOf { e -> e.sets.count { it.done } }
+            val done = entries.sumOf { e -> e.sets.count { it.counts } }
             val outcome = when {
                 done == 0 -> "NotCompleted"
                 done == total -> "Completed"
@@ -582,7 +592,7 @@ class WorkoutViewModel(
                     val sendsWeight = e.exercise.mode.asksForWeight
                     val weight = if (sendsWeight) parseWeight(set.weight) else null
                     val rir = parseRir(set.rir)
-                    if (set.done && reps != null) {
+                    if (set.counts && reps != null) {
                         // Only the segments that were done are sent, numbered without gaps; one not done is not a skipped set.
                         val segments = set.segments.filter { it.done && parseReps(it.reps) != null }.mapIndexed { k, s ->
                             LogSetRequest(e.exercise.exerciseId, i + 1, if (sendsWeight) parseWeight(s.weight) else null, parseReps(s.reps), parseRir(s.rir), true, segment = k + 1)
