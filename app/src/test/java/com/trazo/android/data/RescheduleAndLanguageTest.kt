@@ -54,6 +54,13 @@ class RescheduleAndLanguageTest {
         assertEquals("Bearer a", request.getHeader("Authorization"))
     }
 
+    @Test fun `a queued workout reaches the server with the zone it was queued in, not the one of the device (INC-064)`() = runBlocking {
+        val plans = NetworkModule(server.url("/").toString(), MemoryTokenStore("a", "r"), SessionEvents(), Gson()).create(PlansApi::class.java)
+        server.enqueue(MockResponse().setBody(Gson().toJson(LogResult(sampleSession(), sampleReport()))))
+        plans.log("s1", logRequest(), "Pacific/Auckland")
+        assertEquals("Pacific/Auckland", server.takeRequest().getHeader("X-Time-Zone"))
+    }
+
     @Test fun `a request that already says its time zone keeps it, and the others get the one of the device`() {
         fun zoneOf(request: okhttp3.Request): String? {
             val chain = FakeChain(request)
