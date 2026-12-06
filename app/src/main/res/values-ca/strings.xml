@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Veure només aquest bloc</string>
     <string name="adjustments_after">Després: %1$s</string>
     <string name="adjustments_empty">Encara no hi ha ajustos. Cada vegada que registris una sessió, TRAZO la revisarà i aquí veuràs què ha canviat i per què, o que el pla es manté tal com està.</string>
-    <string name="adjustments_empty_manual">Aquí veuràs les sessions que ometis o moguis. Els ajustos automàtics de sèries, càrregues i descàrregues formen part de Premium.</string>
+    <string name="adjustments_empty_manual">Aquí veuràs les sessions que ometis o moguis. TRAZO no canvia pel seu compte les sèries, les càrregues ni les descàrregues dels plans manuals.</string>
     <string name="workout_proposal_estimate">Càrrega proposada: %1$s kg (estimada a partir de les teves últimes %2$d sessions d\'aquest exercici)</string>
     <string name="finish_recalculated">TRAZO ha recalculat les teves properes sessions amb aquest entrenament. Ajustos: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO ha revisat aquesta sessió i el teu pla es manté tal com està: no ha calgut canviar res.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Passa\'t a Premium</string>
-    <string name="paywall_text">Premium inclou plans generats automàticament i l\'adaptació automàtica dels teus entrenaments, plans manuals inclosos, segons com t\'ha anat cada sessió. Crear i utilitzar plans manuals és gratuït.</string>
+    <string name="paywall_text">Premium inclou plans generats automàticament i la seva adaptació automàtica segons com t\'ha anat cada sessió. Els plans manuals no es modifiquen automàticament; crear-los i utilitzar-los és gratuït.</string>
     <string name="paywall_trial">Prova gratuïta inclosa. Cancel·la-la quan vulguis des de Google Play.</string>
     <string name="paywall_price">%1$s · renovació automàtica</string>
     <string name="paywall_subscribe">Subscriu-me</string>

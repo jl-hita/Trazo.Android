@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ogled samo tega bloka</string>
     <string name="adjustments_after">Potem: %1$s</string>
     <string name="adjustments_empty">Še ni prilagoditev. Vsakič, ko zabeležiš trening, ga TRAZO pregleda in tukaj vidiš, kaj se je spremenilo in zakaj, ali da načrt ostaja nespremenjen.</string>
-    <string name="adjustments_empty_manual">Tukaj vidiš treninge, ki jih preskočiš ali premakneš. Samodejne prilagoditve serij, uteži in razbremenitev so del Premiuma.</string>
+    <string name="adjustments_empty_manual">Tukaj vidiš treninge, ki jih preskočiš ali premakneš. TRAZO nikoli sam ne spreminja serij, uteži ali razbremenitev v ročnih načrtih.</string>
     <string name="workout_proposal_estimate">Predlagana obremenitev: %1$s kg (ocenjeno iz tvojih zadnjih treningov s to vajo: %2$d)</string>
     <string name="finish_recalculated">TRAZO je s tem treningom preračunal tvoje prihajajoče treninge: prilagoditev %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO je ta trening pregledal in tvoj načrt ostaja nespremenjen: nič ni bilo treba spremeniti.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Postani Premium</string>
-    <string name="paywall_text">Premium vključuje samodejno ustvarjene načrte in samodejno prilagajanje tvojih treningov, vključno z ročnimi načrti, glede na to, kako je šel vsak trening. Ustvarjanje in uporaba ročnih načrtov je brezplačna.</string>
+    <string name="paywall_text">Premium vključuje samodejno ustvarjene načrte in njihovo samodejno prilagajanje glede na to, kako je šel vsak trening. Ročni načrti se samodejno ne spreminjajo; njihovo ustvarjanje in uporaba je brezplačna.</string>
     <string name="paywall_trial">Brezplačno preizkusno obdobje je vključeno. Prekličeš lahko kadar koli v Google Play.</string>
     <string name="paywall_price">%1$s · samodejno obnavljanje</string>
     <string name="paywall_subscribe">Naroči se</string>

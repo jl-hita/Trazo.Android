@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Yalnızca bu bloğu gör</string>
     <string name="adjustments_after">Sonrasında: %1$s</string>
     <string name="adjustments_empty">Henüz ayarlama yok. Her seansı kaydettiğinde TRAZO onu inceler ve burada neyin neden değiştiğini ya da planın olduğu gibi kaldığını görürsün.</string>
-    <string name="adjustments_empty_manual">Burada atladığın veya taşıdığın seansları görürsün. Set, yük ve hafifletme haftalarının otomatik ayarlanması Premium\'a dahildir.</string>
+    <string name="adjustments_empty_manual">Burada atladığın veya taşıdığın seansları görürsün. TRAZO elle hazırlanan planlardaki set, yük ve hafifletmeleri asla kendi kendine değiştirmez.</string>
     <string name="workout_proposal_estimate">Önerilen yük: %1$s kg (bu egzersizdeki son %2$d seansından tahmin edildi)</string>
     <string name="finish_recalculated">TRAZO yaklaşan seanslarını bu antrenmanla yeniden hesapladı: %1$d ayarlama.</string>
     <string name="finish_reviewed_kept">TRAZO bu seansı inceledi ve planın olduğu gibi kalıyor: hiçbir şeyin değişmesi gerekmedi.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premium\'a geç</string>
-    <string name="paywall_text">Premium, otomatik oluşturulan planları ve her seansın nasıl geçtiğine göre antrenmanlarının otomatik uyarlanmasını içerir; elle hazırlanan planlar da dahil. Elle plan oluşturmak ve kullanmak ücretsizdir.</string>
+    <string name="paywall_text">Premium, otomatik oluşturulan planları ve her seansın nasıl geçtiğine göre bu planların otomatik uyarlanmasını içerir. Elle hazırlanan planlar otomatik olarak değiştirilmez; bunları oluşturmak ve kullanmak ücretsizdir.</string>
     <string name="paywall_trial">Ücretsiz deneme dahil. İstediğin zaman Google Play\'den iptal et.</string>
     <string name="paywall_price">%1$s · otomatik yenilenir</string>
     <string name="paywall_subscribe">Abone ol</string>

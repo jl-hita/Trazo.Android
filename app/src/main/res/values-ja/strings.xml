@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">このブロックのみ見る</string>
     <string name="adjustments_after">調整後：%1$s</string>
     <string name="adjustments_empty">まだ調整はありません。トレーニングを記録するたびにTRAZOが確認し、何がなぜ変わったか、またはプランがそのままであることをここでお知らせします。</string>
-    <string name="adjustments_empty_manual">ここにはスキップまたは移動したトレーニングが表示されます。セット数・重量・ディロードの自動調整はPremiumの機能です。</string>
+    <string name="adjustments_empty_manual">ここにはスキップまたは移動したトレーニングが表示されます。TRAZOが手動プランのセット数・重量・ディロードを自動で変更することはありません。</string>
     <string name="workout_proposal_estimate">提案重量：%1$s kg（この種目の直近%2$d回のトレーニングから推定）</string>
     <string name="finish_recalculated">TRAZOは今回のトレーニングをもとに、今後のトレーニングを再計算しました：調整%1$d件。</string>
     <string name="finish_reviewed_kept">TRAZOはこのトレーニングを確認しました。プランはそのままで、変更の必要はありませんでした。</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premiumにアップグレード</string>
-    <string name="paywall_text">Premiumには、自動作成プランと、各トレーニングの感触に基づく自動調整（手動プランを含む）が含まれます。手動プランの作成と利用は無料です。</string>
+    <string name="paywall_text">Premiumには、自動作成プランと、各トレーニングの感触に基づくそのプランの自動調整が含まれます。手動プランが自動で変更されることはありません。手動プランの作成と利用は無料です。</string>
     <string name="paywall_trial">無料トライアル付き。Google Playからいつでも解約できます。</string>
     <string name="paywall_price">%1$s · 自動更新</string>
     <string name="paywall_subscribe">登録する</string>

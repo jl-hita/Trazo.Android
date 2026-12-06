@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Prikaži samo ovaj blok</string>
     <string name="adjustments_after">Posle: %1$s</string>
     <string name="adjustments_empty">Još nema prilagođavanja. Svaki put kad zabeležiš trening, TRAZO ga pregleda i ovde vidiš šta se promenilo i zašto, ili da plan ostaje kakav jeste.</string>
-    <string name="adjustments_empty_manual">Ovde vidiš treninge koje preskočiš ili pomeriš. Automatska prilagođavanja serija, težina i rasterećenja deo su Premiuma.</string>
+    <string name="adjustments_empty_manual">Ovde vidiš treninge koje preskočiš ili pomeriš. TRAZO sam nikada ne menja serije, težine ni rasterećenja u ručnim planovima.</string>
     <string name="workout_proposal_estimate">Predložena težina: %1$s kg (procenjeno prema tvojim poslednjim treninzima sa ovom vežbom: %2$d)</string>
     <string name="finish_recalculated">TRAZO je ponovo izračunao tvoje predstojeće treninge prema ovom treningu: prilagođavanja %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO je pregledao ovaj trening i tvoj plan ostaje kakav jeste: ništa nije trebalo menjati.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Postani Premium</string>
-    <string name="paywall_text">Premium uključuje automatski napravljene planove i automatsko prilagođavanje tvojih treninga, uključujući ručne planove, prema tome kako je prošao svaki trening. Pravljenje i korišćenje ručnih planova je besplatno.</string>
+    <string name="paywall_text">Premium uključuje automatski napravljene planove i njihovo automatsko prilagođavanje prema tome kako je prošao svaki trening. Ručni planovi se ne menjaju automatski; njihovo pravljenje i korišćenje je besplatno.</string>
     <string name="paywall_trial">Besplatni probni period je uključen. Otkaži kad god želiš u Google Playu.</string>
     <string name="paywall_price">%1$s · automatska obnova</string>
     <string name="paywall_subscribe">Pretplati se</string>

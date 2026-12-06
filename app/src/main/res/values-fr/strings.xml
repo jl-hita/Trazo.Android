@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Voir seulement ce bloc</string>
     <string name="adjustments_after">Ensuite : %1$s</string>
     <string name="adjustments_empty">Aucun ajustement pour le moment. Chaque fois que tu enregistres une séance, TRAZO la passe en revue et tu verras ici ce qui a changé et pourquoi, ou que le plan reste tel quel.</string>
-    <string name="adjustments_empty_manual">Ici tu verras les séances que tu sautes ou déplaces. Les ajustements automatiques des séries, des charges et des décharges font partie de Premium.</string>
+    <string name="adjustments_empty_manual">Ici tu verras les séances que tu sautes ou déplaces. TRAZO ne modifie jamais tout seul les séries, les charges ni les décharges des plans manuels.</string>
     <string name="workout_proposal_estimate">Charge proposée : %1$s kg (estimée d\'après tes %2$d dernières séances de cet exercice)</string>
     <string name="finish_recalculated">TRAZO a recalculé tes prochaines séances avec cet entraînement. Ajustements : %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO a passé cette séance en revue et ton plan reste tel quel : rien n\'a eu besoin de changer.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Passer à Premium</string>
-    <string name="paywall_text">Premium comprend des plans générés automatiquement et l\'adaptation automatique de tes entraînements, plans manuels inclus, selon le ressenti de chaque séance. Créer et utiliser des plans manuels est gratuit.</string>
+    <string name="paywall_text">Premium comprend des plans générés automatiquement et leur adaptation automatique selon le ressenti de chaque séance. Les plans manuels ne sont jamais modifiés automatiquement ; les créer et les utiliser est gratuit.</string>
     <string name="paywall_trial">Essai gratuit inclus. Annule quand tu veux depuis Google Play.</string>
     <string name="paywall_price">%1$s · renouvellement automatique</string>
     <string name="paywall_subscribe">S\'abonner</string>

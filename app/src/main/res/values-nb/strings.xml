@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Se bare denne blokken</string>
     <string name="adjustments_after">Etterpå: %1$s</string>
     <string name="adjustments_empty">Ingen justeringer ennå. Hver gang du registrerer en økt, går TRAZO gjennom den, og du ser her hva som er endret og hvorfor, eller at planen blir som den er.</string>
-    <string name="adjustments_empty_manual">Her ser du øktene du hopper over eller flytter. Automatiske justeringer av sett, vekter og avlastninger er en del av Premium.</string>
+    <string name="adjustments_empty_manual">Her ser du øktene du hopper over eller flytter. TRAZO endrer aldri sett, vekter eller avlastninger i manuelle planer av seg selv.</string>
     <string name="workout_proposal_estimate">Foreslått vekt: %1$s kg (anslått ut fra de siste %2$d øktene dine med denne øvelsen)</string>
     <string name="finish_recalculated">TRAZO har regnet om de kommende øktene dine med denne treningsøkten. Justeringer: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO har gått gjennom denne økten, og planen din blir som den er: ingenting trengte å endres.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Skaff Premium</string>
-    <string name="paywall_text">Premium inkluderer automatisk lagde planer og automatisk tilpasning av treningsøktene dine, også manuelle planer, ut fra hvordan hver økt føltes. Det er gratis å lage og bruke manuelle planer.</string>
+    <string name="paywall_text">Premium inkluderer automatisk lagde planer og automatisk tilpasning av dem, ut fra hvordan hver økt føltes. Manuelle planer endres ikke automatisk; det er gratis å lage og bruke dem.</string>
     <string name="paywall_trial">Gratis prøveperiode inkludert. Si opp når som helst via Google Play.</string>
     <string name="paywall_price">%1$s · fornyes automatisk</string>
     <string name="paywall_subscribe">Abonner</string>

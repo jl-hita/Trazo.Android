@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Bekijk alleen dit blok</string>
     <string name="adjustments_after">Daarna: %1$s</string>
     <string name="adjustments_empty">Nog geen aanpassingen. Elke keer dat je een training vastlegt, beoordeelt TRAZO die en zie je hier wat er veranderd is en waarom, of dat het plan blijft zoals het is.</string>
-    <string name="adjustments_empty_manual">Hier zie je de trainingen die je overslaat of verplaatst. Automatische aanpassingen van sets, gewichten en deloads horen bij Premium.</string>
+    <string name="adjustments_empty_manual">Hier zie je de trainingen die je overslaat of verplaatst. TRAZO past sets, gewichten of deloads van handmatige plannen nooit zelf aan.</string>
     <string name="workout_proposal_estimate">Voorgesteld gewicht: %1$s kg (geschat op basis van je laatste %2$d trainingen met deze oefening)</string>
     <string name="finish_recalculated">TRAZO heeft je komende trainingen herberekend met deze training. Aanpassingen: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO heeft deze training beoordeeld en je plan blijft zoals het is: er hoefde niets te veranderen.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Word Premium</string>
-    <string name="paywall_text">Premium bevat automatisch gemaakte plannen en automatische aanpassing van je trainingen, handmatige plannen inbegrepen, op basis van hoe elke training aanvoelde. Handmatige plannen maken en gebruiken is gratis.</string>
+    <string name="paywall_text">Premium bevat automatisch gemaakte plannen en hun automatische aanpassing op basis van hoe elke training aanvoelde. Handmatige plannen worden nooit automatisch aangepast; ze maken en gebruiken is gratis.</string>
     <string name="paywall_trial">Gratis proefperiode inbegrepen. Op elk moment opzegbaar via Google Play.</string>
     <string name="paywall_price">%1$s · wordt automatisch verlengd</string>
     <string name="paywall_subscribe">Abonneren</string>

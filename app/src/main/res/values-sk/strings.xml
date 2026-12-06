@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Zobraziť len tento blok</string>
     <string name="adjustments_after">Potom: %1$s</string>
     <string name="adjustments_empty">Zatiaľ žiadne úpravy. Zakaždým, keď zapíšeš tréning, TRAZO ho skontroluje a tu uvidíš, čo sa zmenilo a prečo, alebo že plán zostáva bez zmeny.</string>
-    <string name="adjustments_empty_manual">Tu uvidíš tréningy, ktoré preskočíš alebo presunieš. Automatické úpravy sérií, váh a odľahčení sú súčasťou Premium.</string>
+    <string name="adjustments_empty_manual">Tu uvidíš tréningy, ktoré preskočíš alebo presunieš. TRAZO nikdy sám nemení série, váhy ani odľahčenia v ručných plánoch.</string>
     <string name="workout_proposal_estimate">Navrhnutá záťaž: %1$s kg (odhadnuté z tvojich posledných tréningov s týmto cvikom: %2$d)</string>
     <string name="finish_recalculated">TRAZO prepočítalo tvoje nadchádzajúce tréningy podľa tohto tréningu: úprav %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO tento tréning skontrolovalo a tvoj plán zostáva bez zmeny: nebolo treba nič meniť.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Získaj Premium</string>
-    <string name="paywall_text">Premium zahŕňa automaticky vytvárané plány a automatické prispôsobenie tvojich tréningov, vrátane ručných plánov, podľa toho, ako sa ti každý tréning darilo. Vytváranie a používanie ručných plánov je zadarmo.</string>
+    <string name="paywall_text">Premium zahŕňa automaticky vytvárané plány a ich automatické prispôsobenie podľa toho, ako sa ti každý tréning darilo. Ručné plány sa automaticky nemenia; ich vytváranie a používanie je zadarmo.</string>
     <string name="paywall_trial">Skúšobné obdobie zadarmo v cene. Zrušiť môžeš kedykoľvek v Google Play.</string>
     <string name="paywall_price">%1$s · automatické obnovovanie</string>
     <string name="paywall_subscribe">Predplatiť</string>

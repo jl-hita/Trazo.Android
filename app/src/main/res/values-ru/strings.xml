@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Показать только этот блок</string>
     <string name="adjustments_after">После: %1$s</string>
     <string name="adjustments_empty">Корректировок пока нет. Каждый раз, когда вы записываете тренировку, TRAZO проверяет её, и здесь вы увидите, что изменилось и почему, или что план остаётся прежним.</string>
-    <string name="adjustments_empty_manual">Здесь вы увидите пропущенные или перенесённые тренировки. Автоматическая корректировка подходов, весов и разгрузок входит в Premium.</string>
+    <string name="adjustments_empty_manual">Здесь вы увидите пропущенные или перенесённые тренировки. TRAZO никогда не меняет сам подходы, веса и разгрузки в ручных планах.</string>
     <string name="workout_proposal_estimate">Предлагаемый вес: %1$s кг (оценка по вашим последним тренировкам с этим упражнением: %2$d)</string>
     <string name="finish_recalculated">TRAZO пересчитал ваши ближайшие тренировки с учётом этой тренировки: корректировок — %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO проверил эту тренировку, и ваш план остаётся прежним: менять ничего не потребовалось.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Перейти на Premium</string>
-    <string name="paywall_text">Premium включает автоматически создаваемые планы и автоматическую подстройку ваших тренировок, в том числе ручных планов, по тому, как прошла каждая тренировка. Создавать и использовать ручные планы бесплатно.</string>
+    <string name="paywall_text">Premium включает автоматически создаваемые планы и их автоматическую подстройку по тому, как прошла каждая тренировка. Ручные планы автоматически не меняются; создавать и использовать их бесплатно.</string>
     <string name="paywall_trial">Бесплатный пробный период включён. Отменить можно в любой момент в Google Play.</string>
     <string name="paywall_price">%1$s · автопродление</string>
     <string name="paywall_subscribe">Подписаться</string>

@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Vedi solo questo blocco</string>
     <string name="adjustments_after">Dopo: %1$s</string>
     <string name="adjustments_empty">Ancora nessuna modifica. Ogni volta che registri una sessione TRAZO la rivede e qui vedrai cosa è cambiato e perché, oppure che il piano resta com\'è.</string>
-    <string name="adjustments_empty_manual">Qui vedrai le sessioni che salti o sposti. Le modifiche automatiche di serie, carichi e scarichi fanno parte di Premium.</string>
+    <string name="adjustments_empty_manual">Qui vedrai le sessioni che salti o sposti. TRAZO non modifica mai da solo serie, carichi o scarichi dei piani manuali.</string>
     <string name="workout_proposal_estimate">Carico proposto: %1$s kg (stimato dalle tue ultime %2$d sessioni di questo esercizio)</string>
     <string name="finish_recalculated">TRAZO ha ricalcolato le tue prossime sessioni con questo allenamento. Modifiche: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO ha rivisto questa sessione e il tuo piano resta com\'è: non c\'era nulla da cambiare.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Passa a Premium</string>
-    <string name="paywall_text">Premium include piani generati automaticamente e l\'adattamento automatico dei tuoi allenamenti, piani manuali compresi, in base a come è andata ogni sessione. Creare e usare piani manuali è gratis.</string>
+    <string name="paywall_text">Premium include piani generati automaticamente e il loro adattamento automatico in base a come è andata ogni sessione. I piani manuali non vengono mai modificati automaticamente; crearli e usarli è gratis.</string>
     <string name="paywall_trial">Prova gratuita inclusa. Annulla quando vuoi da Google Play.</string>
     <string name="paywall_price">%1$s · rinnovo automatico</string>
     <string name="paywall_subscribe">Abbonati</string>

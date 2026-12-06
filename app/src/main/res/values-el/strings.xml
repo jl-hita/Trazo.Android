@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Δες μόνο αυτό το μπλοκ</string>
     <string name="adjustments_after">Μετά: %1$s</string>
     <string name="adjustments_empty">Δεν υπάρχουν ακόμη προσαρμογές. Κάθε φορά που καταγράφεις μια προπόνηση, το TRAZO την ελέγχει και εδώ βλέπεις τι άλλαξε και γιατί, ή ότι το πρόγραμμα μένει όπως είναι.</string>
-    <string name="adjustments_empty_manual">Εδώ βλέπεις τις προπονήσεις που παραλείπεις ή μετακινείς. Οι αυτόματες προσαρμογές σετ, βαρών και αποφορτίσεων ανήκουν στο Premium.</string>
+    <string name="adjustments_empty_manual">Εδώ βλέπεις τις προπονήσεις που παραλείπεις ή μετακινείς. Το TRAZO δεν αλλάζει μόνο του σετ, βάρη ή αποφορτίσεις στα χειροκίνητα προγράμματα.</string>
     <string name="workout_proposal_estimate">Προτεινόμενο βάρος: %1$s kg (εκτίμηση από τις τελευταίες %2$d προπονήσεις σου με αυτή την άσκηση)</string>
     <string name="finish_recalculated">Το TRAZO υπολόγισε ξανά τις επόμενες προπονήσεις σου με βάση αυτή την προπόνηση. Προσαρμογές: %1$d.</string>
     <string name="finish_reviewed_kept">Το TRAZO έλεγξε αυτή την προπόνηση και το πρόγραμμά σου μένει όπως είναι: δεν χρειάστηκε να αλλάξει τίποτα.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Απόκτησε Premium</string>
-    <string name="paywall_text">Το Premium περιλαμβάνει αυτόματα δημιουργημένα προγράμματα και αυτόματη προσαρμογή των προπονήσεών σου, και των χειροκίνητων προγραμμάτων, ανάλογα με το πώς πήγε κάθε προπόνηση. Η δημιουργία και η χρήση χειροκίνητων προγραμμάτων είναι δωρεάν.</string>
+    <string name="paywall_text">Το Premium περιλαμβάνει αυτόματα δημιουργημένα προγράμματα και την αυτόματη προσαρμογή τους ανάλογα με το πώς πήγε κάθε προπόνηση. Τα χειροκίνητα προγράμματα δεν αλλάζουν αυτόματα· η δημιουργία και η χρήση τους είναι δωρεάν.</string>
     <string name="paywall_trial">Περιλαμβάνεται δωρεάν δοκιμή. Ακύρωσε όποτε θέλεις από το Google Play.</string>
     <string name="paywall_price">%1$s · αυτόματη ανανέωση</string>
     <string name="paywall_subscribe">Συνδρομή</string>

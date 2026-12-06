@@ -55,7 +55,7 @@
     <string name="adjustments_only_block">See only this block</string>
     <string name="adjustments_after">After: %1$s</string>
     <string name="adjustments_empty">No adjustments yet. Every time you log a session TRAZO reviews it and you will see here what changed and why, or that the plan stays as it is.</string>
-    <string name="adjustments_empty_manual">Here you will see the sessions you skip or move. Automatic adjustments of sets, loads and deloads are part of Premium.</string>
+    <string name="adjustments_empty_manual">Here you will see the sessions you skip or move. TRAZO never changes the sets, loads or deloads of manual plans on its own.</string>
     <string name="workout_proposal_estimate">Proposed load: %1$s kg (estimated from your last %2$d sessions of this exercise)</string>
     <string name="finish_recalculated">TRAZO has recalculated your upcoming sessions with this workout. Adjustments: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO reviewed this session and your plan stays as it is: nothing needed to change.</string>
@@ -275,7 +275,7 @@
 
     <!-- Paywall -->
     <string name="paywall_title">Go Premium</string>
-    <string name="paywall_text">Premium includes automatically generated plans and automatic adaptation of your workouts, manual plans included, based on how each session felt. Creating and using manual plans is free.</string>
+    <string name="paywall_text">Premium includes automatically generated plans and their automatic adaptation based on how each session felt. Manual plans are not changed automatically; creating and using them is free.</string>
     <string name="paywall_trial">Free trial included. Cancel any time from Google Play.</string>
     <string name="paywall_price">%1$s · auto-renewing</string>
     <string name="paywall_subscribe">Subscribe</string>

@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">이 블록만 보기</string>
     <string name="adjustments_after">이후: %1$s</string>
     <string name="adjustments_empty">아직 조정이 없습니다. 운동을 기록할 때마다 TRAZO가 검토하고, 무엇이 왜 바뀌었는지 또는 플랜이 그대로인지 여기에 표시됩니다.</string>
-    <string name="adjustments_empty_manual">여기에는 건너뛰거나 옮긴 운동이 표시됩니다. 세트, 중량, 디로드의 자동 조정은 Premium 기능입니다.</string>
+    <string name="adjustments_empty_manual">여기에는 건너뛰거나 옮긴 운동이 표시됩니다. TRAZO는 수동 플랜의 세트, 중량, 디로드를 자동으로 바꾸지 않습니다.</string>
     <string name="workout_proposal_estimate">제안 중량: %1$s kg (이 운동의 최근 %2$d회 기록으로 추정)</string>
     <string name="finish_recalculated">TRAZO가 이번 운동을 반영해 앞으로의 운동을 다시 계산했습니다: 조정 %1$d건.</string>
     <string name="finish_reviewed_kept">TRAZO가 이 운동을 검토했고 플랜은 그대로입니다. 바꿀 필요가 없었습니다.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premium 시작하기</string>
-    <string name="paywall_text">Premium에는 자동 생성 플랜과, 각 운동이 어땠는지에 따른 운동 자동 조정(수동 플랜 포함)이 포함됩니다. 수동 플랜은 무료로 만들고 사용할 수 있습니다.</string>
+    <string name="paywall_text">Premium에는 자동 생성 플랜과, 각 운동이 어땠는지에 따른 해당 플랜의 자동 조정이 포함됩니다. 수동 플랜은 자동으로 바뀌지 않으며, 만들고 사용하는 것은 무료입니다.</string>
     <string name="paywall_trial">무료 체험이 포함되어 있습니다. Google Play에서 언제든지 해지할 수 있습니다.</string>
     <string name="paywall_price">%1$s · 자동 갱신</string>
     <string name="paywall_subscribe">구독</string>

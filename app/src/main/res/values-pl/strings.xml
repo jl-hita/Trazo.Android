@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Zobacz tylko ten blok</string>
     <string name="adjustments_after">Po: %1$s</string>
     <string name="adjustments_empty">Na razie brak korekt. Za każdym razem, gdy zapiszesz sesję, TRAZO ją sprawdzi, a tutaj zobaczysz, co się zmieniło i dlaczego, albo że plan pozostaje bez zmian.</string>
-    <string name="adjustments_empty_manual">Tutaj zobaczysz sesje, które pomijasz lub przenosisz. Automatyczne korekty serii, obciążeń i odciążeń są częścią Premium.</string>
+    <string name="adjustments_empty_manual">Tutaj zobaczysz sesje, które pomijasz lub przenosisz. TRAZO nigdy samodzielnie nie zmienia serii, obciążeń ani odciążeń w planach ręcznych.</string>
     <string name="workout_proposal_estimate">Proponowane obciążenie: %1$s kg (oszacowane na podstawie Twoich ostatnich sesji z tym ćwiczeniem: %2$d)</string>
     <string name="finish_recalculated">TRAZO przeliczyło Twoje nadchodzące sesje na podstawie tego treningu. Korekty: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO sprawdziło tę sesję i Twój plan pozostaje bez zmian: nic nie trzeba było poprawiać.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Przejdź na Premium</string>
-    <string name="paywall_text">Premium obejmuje automatycznie tworzone plany i automatyczne dostosowywanie treningów, także planów ręcznych, na podstawie tego, jak poszła każda sesja. Tworzenie i używanie planów ręcznych jest bezpłatne.</string>
+    <string name="paywall_text">Premium obejmuje automatycznie tworzone plany i ich automatyczne dostosowywanie na podstawie tego, jak poszła każda sesja. Plany ręczne nie są zmieniane automatycznie; ich tworzenie i używanie jest bezpłatne.</string>
     <string name="paywall_trial">Bezpłatny okres próbny w cenie. Anuluj w dowolnej chwili w Google Play.</string>
     <string name="paywall_price">%1$s · automatyczne odnawianie</string>
     <string name="paywall_subscribe">Subskrybuj</string>

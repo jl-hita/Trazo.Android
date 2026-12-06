@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">仅查看本阶段</string>
     <string name="adjustments_after">之后：%1$s</string>
     <string name="adjustments_empty">暂无调整。每次你记录训练，TRAZO 都会进行检查，你可以在这里看到有哪些改动及原因，或计划保持不变。</string>
-    <string name="adjustments_empty_manual">这里会显示你跳过或移动的训练。组数、重量和减负周的自动调整属于 Premium。</string>
+    <string name="adjustments_empty_manual">这里会显示你跳过或移动的训练。TRAZO 不会自行更改手动计划的组数、重量或减负周。</string>
     <string name="workout_proposal_estimate">建议重量：%1$s kg（根据你最近 %2$d 次该动作的训练估算）</string>
     <string name="finish_recalculated">TRAZO 已根据本次训练重新计算你接下来的训练：%1$d 项调整。</string>
     <string name="finish_reviewed_kept">TRAZO 已检查本次训练，你的计划保持不变：无需任何更改。</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">升级 Premium</string>
-    <string name="paywall_text">Premium 包含自动生成的计划，以及根据每次训练的感受自动调整你的训练（包括手动计划）。创建和使用手动计划是免费的。</string>
+    <string name="paywall_text">Premium 包含自动生成的计划，以及根据每次训练的感受对这些计划进行的自动调整。手动计划不会被自动修改；创建和使用手动计划是免费的。</string>
     <string name="paywall_trial">包含免费试用。可随时在 Google Play 取消。</string>
     <string name="paywall_price">%1$s · 自动续订</string>
     <string name="paywall_subscribe">订阅</string>

@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Прикажи само овој блок</string>
     <string name="adjustments_after">Потоа: %1$s</string>
     <string name="adjustments_empty">Сè уште нема прилагодувања. Секој пат кога ќе евидентираш тренинг, TRAZO го прегледува и овде гледаш што се променило и зошто, или дека планот останува каков што е.</string>
-    <string name="adjustments_empty_manual">Овде ги гледаш тренинзите што ги прескокнуваш или ги поместуваш. Автоматските прилагодувања на серии, тежини и растоварувања се дел од Premium.</string>
+    <string name="adjustments_empty_manual">Овде ги гледаш тренинзите што ги прескокнуваш или ги поместуваш. TRAZO сам не ги менува сериите, тежините и растоварувањата во рачните планови.</string>
     <string name="workout_proposal_estimate">Предложена тежина: %1$s kg (проценето според твоите последни %2$d тренинзи со оваа вежба)</string>
     <string name="finish_recalculated">TRAZO ги пресмета повторно твоите следни тренинзи со овој тренинг. Прилагодувања: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO го прегледа овој тренинг и твојот план останува каков што е: не требаше ништо да се менува.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Преземи Premium</string>
-    <string name="paywall_text">Premium вклучува автоматски создадени планови и автоматско прилагодување на твоите тренинзи, вклучувајќи ги и рачните планови, според тоа како поминал секој тренинг. Создавањето и користењето рачни планови е бесплатно.</string>
+    <string name="paywall_text">Premium вклучува автоматски создадени планови и нивно автоматско прилагодување според тоа како поминал секој тренинг. Рачните планови не се менуваат автоматски; нивното создавање и користење е бесплатно.</string>
     <string name="paywall_trial">Бесплатен пробен период е вклучен. Откажи кога сакаш преку Google Play.</string>
     <string name="paywall_price">%1$s · автоматско обновување</string>
     <string name="paywall_subscribe">Претплати се</string>

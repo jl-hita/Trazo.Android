@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">عرض هذه الكتلة فقط</string>
     <string name="adjustments_after">بعد ذلك: %1$s</string>
     <string name="adjustments_empty">لا توجد تعديلات بعد. في كل مرة تسجّل فيها تمرينًا، يراجعه TRAZO وسترى هنا ما تغيّر ولماذا، أو أن الخطة تبقى كما هي.</string>
-    <string name="adjustments_empty_manual">سترى هنا التمارين التي تتخطاها أو تنقلها. التعديلات التلقائية للمجموعات والأوزان وأسابيع التخفيف جزء من Premium.</string>
+    <string name="adjustments_empty_manual">سترى هنا التمارين التي تتخطاها أو تنقلها. لا يغيّر TRAZO من تلقاء نفسه مجموعات الخطط اليدوية أو أوزانها أو أسابيع التخفيف فيها.</string>
     <string name="workout_proposal_estimate">الوزن المقترح: %1$s كغ (تقدير بناءً على آخر %2$d تمارين لك بهذا التمرين)</string>
     <string name="finish_recalculated">أعاد TRAZO حساب تمارينك القادمة بناءً على هذا التمرين. التعديلات: %1$d.</string>
     <string name="finish_reviewed_kept">راجع TRAZO هذا التمرين وتبقى خطتك كما هي: لم يكن هناك ما يحتاج إلى تغيير.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">احصل على Premium</string>
-    <string name="paywall_text">يشمل Premium خططًا تُنشأ تلقائيًا وتكييفًا تلقائيًا لتمارينك، بما فيها الخطط اليدوية، بحسب كيف سارت كل جلسة. إنشاء الخطط اليدوية واستخدامها مجاني.</string>
+    <string name="paywall_text">يشمل Premium خططًا تُنشأ تلقائيًا وتكييفها تلقائيًا بحسب كيف سارت كل جلسة. لا تتغير الخطط اليدوية تلقائيًا، وإنشاؤها واستخدامها مجاني.</string>
     <string name="paywall_trial">تجربة مجانية مشمولة. يمكنك الإلغاء في أي وقت من Google Play.</string>
     <string name="paywall_price">%1$s · تجديد تلقائي</string>
     <string name="paywall_subscribe">اشترك</string>

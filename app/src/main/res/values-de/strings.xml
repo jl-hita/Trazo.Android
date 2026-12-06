@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Nur diesen Block ansehen</string>
     <string name="adjustments_after">Danach: %1$s</string>
     <string name="adjustments_empty">Noch keine Anpassungen. Jedes Mal, wenn du eine Einheit erfasst, prüft TRAZO sie, und hier siehst du, was sich geändert hat und warum – oder dass der Plan unverändert bleibt.</string>
-    <string name="adjustments_empty_manual">Hier siehst du die Einheiten, die du auslässt oder verschiebst. Automatische Anpassungen von Sätzen, Gewichten und Entlastungen gehören zu Premium.</string>
+    <string name="adjustments_empty_manual">Hier siehst du die Einheiten, die du auslässt oder verschiebst. TRAZO ändert Sätze, Gewichte und Entlastungen manueller Pläne nie von selbst.</string>
     <string name="workout_proposal_estimate">Vorgeschlagenes Gewicht: %1$s kg (geschätzt aus deinen letzten %2$d Einheiten mit dieser Übung)</string>
     <string name="finish_recalculated">TRAZO hat deine kommenden Einheiten mit diesem Training neu berechnet. Anpassungen: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO hat diese Einheit geprüft, und dein Plan bleibt unverändert: Es musste nichts angepasst werden.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premium holen</string>
-    <string name="paywall_text">Premium umfasst automatisch erstellte Pläne und die automatische Anpassung deiner Trainings, auch bei manuellen Plänen, abhängig davon, wie sich jede Einheit angefühlt hat. Manuelle Pläne zu erstellen und zu nutzen ist kostenlos.</string>
+    <string name="paywall_text">Premium umfasst automatisch erstellte Pläne und deren automatische Anpassung, abhängig davon, wie sich jede Einheit angefühlt hat. Manuelle Pläne werden nie automatisch geändert; sie zu erstellen und zu nutzen ist kostenlos.</string>
     <string name="paywall_trial">Kostenlose Testphase inklusive. Jederzeit über Google Play kündbar.</string>
     <string name="paywall_price">%1$s · verlängert sich automatisch</string>
     <string name="paywall_subscribe">Abonnieren</string>

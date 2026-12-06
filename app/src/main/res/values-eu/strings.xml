@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ikusi bloke hau bakarrik</string>
     <string name="adjustments_after">Ondoren: %1$s</string>
     <string name="adjustments_empty">Oraindik ez dago doikuntzarik. Saio bat erregistratzen duzun bakoitzean, TRAZOk berrikusi egiten du, eta hemen ikusiko duzu zer aldatu den eta zergatik, edo plana den bezala jarraitzen duela.</string>
-    <string name="adjustments_empty_manual">Hemen saltatzen edo mugitzen dituzun saioak ikusiko dituzu. Serieen, kargen eta arintzeen doikuntza automatikoak Premium-en parte dira.</string>
+    <string name="adjustments_empty_manual">Hemen saltatzen edo mugitzen dituzun saioak ikusiko dituzu. TRAZOk ez ditu bere kabuz aldatzen eskuzko planen serieak, kargak edo arintzeak.</string>
     <string name="workout_proposal_estimate">Proposatutako karga: %1$s kg (ariketa honen azken %2$d saioetan oinarrituta kalkulatua)</string>
     <string name="finish_recalculated">TRAZOk berriro kalkulatu ditu zure hurrengo saioak entrenamendu honekin: %1$d doikuntza.</string>
     <string name="finish_reviewed_kept">TRAZOk saio hau berrikusi du eta zure plana den bezala jarraitzen du: ez zen ezer aldatu behar izan.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Pasa Premiumera</string>
-    <string name="paywall_text">Premium-ek automatikoki sortutako planak eta zure entrenamenduen egokitzapen automatikoa barne hartzen ditu, eskuzko planak ere bai, saio bakoitzak nola sentitu den kontuan hartuta. Eskuzko planak sortzea eta erabiltzea doakoa da.</string>
+    <string name="paywall_text">Premium-ek automatikoki sortutako planak eta haien egokitzapen automatikoa barne hartzen ditu, saio bakoitzak nola sentitu den kontuan hartuta. Eskuzko planak ez dira automatikoki aldatzen; sortzea eta erabiltzea doakoa da.</string>
     <string name="paywall_trial">Doako proba barne. Utzi nahi duzunean Google Playtik.</string>
     <string name="paywall_price">%1$s · automatikoki berritzen da</string>
     <string name="paywall_subscribe">Harpidetu</string>

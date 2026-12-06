@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ver só este bloque</string>
     <string name="adjustments_after">Despois: %1$s</string>
     <string name="adjustments_empty">Aínda non hai axustes. Cada vez que rexistres unha sesión, TRAZO revisaa e aquí verás que cambiou e por que, ou que o plan se mantén tal como está.</string>
-    <string name="adjustments_empty_manual">Aquí verás as sesións que omitas ou movas. Os axustes automáticos de series, cargas e descargas forman parte de Premium.</string>
+    <string name="adjustments_empty_manual">Aquí verás as sesións que omitas ou movas. TRAZO non cambia por si mesmo as series, as cargas nin as descargas dos plans manuais.</string>
     <string name="workout_proposal_estimate">Carga proposta: %1$s kg (estimada a partir das túas últimas %2$d sesións deste exercicio)</string>
     <string name="finish_recalculated">TRAZO recalculou as túas próximas sesións con este adestramento. Axustes: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO revisou esta sesión e o teu plan mantense tal como está: non foi preciso cambiar nada.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Pasa a Premium</string>
-    <string name="paywall_text">Premium inclúe plans xerados automaticamente e a adaptación automática dos teus adestramentos, plans manuais incluídos, segundo como foi cada sesión. Crear e usar plans manuais é gratuíto.</string>
+    <string name="paywall_text">Premium inclúe plans xerados automaticamente e a súa adaptación automática segundo como foi cada sesión. Os plans manuais non se modifican automaticamente; crealos e usalos é gratuíto.</string>
     <string name="paywall_trial">Proba gratuíta incluída. Cancela cando queiras desde Google Play.</string>
     <string name="paywall_price">%1$s · renovación automática</string>
     <string name="paywall_subscribe">Subscribirme</string>
