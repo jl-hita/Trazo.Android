@@ -275,7 +275,7 @@
     <string name="paywall_failed">购买未能完成。除非你看到 Google Play 的扣款，否则不会收费。</string>
     <string name="paywall_close">以后再说</string>
     <string name="premium_get">获取 Premium</string>
-    <string name="finish_adaptation_locked">你的训练已保存。计划的自动调整是 Premium 功能。</string>
+    <string name="finish_adaptation_locked">你的手动计划始终由你掌控。 Premium 提供高级建议，只有在你接受后才会应用。</string>
     <!-- Login -->
     <string name="login_tagline">训练 · 进步 · 前行</string>
     <string name="login_email">电子邮箱</string>

@@ -282,7 +282,7 @@
     <string name="paywall_failed">Ostoa ei voitu viimeistellä. Sinua ei ole veloitettu, ellet näe Google Playn veloitusta.</string>
     <string name="paywall_close">Ei nyt</string>
     <string name="premium_get">Hanki Premium</string>
-    <string name="finish_adaptation_locked">Treenisi tallennettiin. Ohjelmasi automaattinen mukautus on Premium-ominaisuus.</string>
+    <string name="finish_adaptation_locked">Käsin tehty ohjelmasi pysyy sinun hallinnassasi. Premium tarjoaa edistyneitä suosituksia, jotka otetaan käyttöön vain, jos hyväksyt ne.</string>
     <!-- Login -->
     <string name="login_tagline">TREENAA · KEHITY · ETENE</string>
     <string name="login_email">Sähköposti</string>

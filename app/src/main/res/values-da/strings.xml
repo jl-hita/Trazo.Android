@@ -282,7 +282,7 @@
     <string name="paywall_failed">Købet kunne ikke gennemføres. Du er ikke blevet trukket, medmindre du ser en betaling fra Google Play.</string>
     <string name="paywall_close">Ikke nu</string>
     <string name="premium_get">Få Premium</string>
-    <string name="finish_adaptation_locked">Dit træningspas er gemt. Automatisk tilpasning af din plan er en Premium-funktion.</string>
+    <string name="finish_adaptation_locked">Din manuelle plan er stadig under din kontrol. Premium tilbyder avancerede anbefalinger, som kun anvendes, hvis du accepterer dem.</string>
     <!-- Login -->
     <string name="login_tagline">TRÆN · FORBEDR · KOM VIDERE</string>
     <string name="login_email">E-mail</string>

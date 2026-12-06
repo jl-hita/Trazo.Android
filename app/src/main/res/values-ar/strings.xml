@@ -282,7 +282,7 @@
     <string name="paywall_failed">تعذّر إتمام عملية الشراء. لم يتم خصم أي مبلغ ما لم ترَ خصمًا من Google Play.</string>
     <string name="paywall_close">ليس الآن</string>
     <string name="premium_get">احصل على Premium</string>
-    <string name="finish_adaptation_locked">تم حفظ تمرينك. التكيّف التلقائي للخطة ميزة في Premium.</string>
+    <string name="finish_adaptation_locked">تبقى خطتك اليدوية تحت سيطرتك. يقدّم Premium توصيات متقدمة، ولا تُطبَّق إلا إذا قبلتها.</string>
     <!-- Login -->
     <string name="login_tagline">تدرّب · تحسّن · تقدّم</string>
     <string name="login_email">البريد الإلكتروني</string>

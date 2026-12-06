@@ -282,7 +282,7 @@
     <string name="paywall_failed">Купувањето не можеше да се заврши. Ништо не ти е наплатено освен ако не видиш наплата од Google Play.</string>
     <string name="paywall_close">Не сега</string>
     <string name="premium_get">Земи Premium</string>
-    <string name="finish_adaptation_locked">Твојот тренинг е зачуван. Автоматското прилагодување на планот е функција на Premium.</string>
+    <string name="finish_adaptation_locked">Твојот рачен план останува под твоја контрола. Premium нуди напредни препораки, кои се применуваат само ако ги прифатиш.</string>
     <!-- Login -->
     <string name="login_tagline">ТРЕНИРАЈ · ПОДОБРУВАЈ СЕ · НАПРЕДУВАЈ</string>
     <string name="login_email">Е-пошта</string>

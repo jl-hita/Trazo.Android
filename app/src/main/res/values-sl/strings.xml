@@ -282,7 +282,7 @@
     <string name="paywall_failed">Nakupa ni bilo mogoče dokončati. Nič ti ni bilo zaračunano, razen če vidiš bremenitev Google Play.</string>
     <string name="paywall_close">Ne zdaj</string>
     <string name="premium_get">Pridobi Premium</string>
-    <string name="finish_adaptation_locked">Tvoj trening je shranjen. Samodejno prilagajanje načrta je funkcija Premium.</string>
+    <string name="finish_adaptation_locked">Tvoj ročni načrt ostaja pod tvojim nadzorom. Premium ponuja napredna priporočila, ki se uporabijo samo, če jih sprejmeš.</string>
     <!-- Login -->
     <string name="login_tagline">TRENIRAJ · NAPREDUJ · PRIDOBIVAJ</string>
     <string name="login_email">E-pošta</string>

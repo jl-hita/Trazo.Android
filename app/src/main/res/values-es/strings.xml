@@ -281,7 +281,7 @@
     <string name="paywall_failed">No se ha podido completar la compra. No se te ha cobrado si no ves un cargo de Google Play.</string>
     <string name="paywall_close">Ahora no</string>
     <string name="premium_get">Hazte Premium</string>
-    <string name="finish_adaptation_locked">Tu entrenamiento se ha guardado. La adaptación automática de tu plan es una función Premium.</string>
+    <string name="finish_adaptation_locked">Tu plan manual sigue bajo tu control. Premium ofrece recomendaciones avanzadas, que solo se aplican si tú las aceptas.</string>
 
     <!-- Plan finished -->
     <string name="plan_next_plan">Crear el siguiente plan</string>

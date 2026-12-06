@@ -282,7 +282,7 @@
     <string name="paywall_failed">De aankoop kon niet worden voltooid. Je bent niets kwijt, tenzij je een afschrijving van Google Play ziet.</string>
     <string name="paywall_close">Nu niet</string>
     <string name="premium_get">Premium nemen</string>
-    <string name="finish_adaptation_locked">Je training is opgeslagen. Automatische aanpassing van je plan is een Premium-functie.</string>
+    <string name="finish_adaptation_locked">Je handmatige plan blijft onder jouw controle. Premium biedt geavanceerde aanbevelingen, die alleen worden toegepast als je ze accepteert.</string>
     <!-- Login -->
     <string name="login_tagline">TRAIN · VERBETER · KOM VERDER</string>
     <string name="login_email">E-mail</string>

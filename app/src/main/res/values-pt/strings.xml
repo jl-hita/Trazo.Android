@@ -275,7 +275,7 @@
     <string name="paywall_failed">Não foi possível concluir a compra. Você não foi cobrado, a menos que veja uma cobrança do Google Play.</string>
     <string name="paywall_close">Agora não</string>
     <string name="premium_get">Obter Premium</string>
-    <string name="finish_adaptation_locked">Seu treino foi salvo. A adaptação automática do seu plano é um recurso Premium.</string>
+    <string name="finish_adaptation_locked">O seu plano manual continua sob o seu controle. O Premium oferece recomendações avançadas, que só são aplicadas se você as aceitar.</string>
     <!-- Login -->
     <string name="login_tagline">TREINE · MELHORE · AVANCE</string>
     <string name="login_email">E-mail</string>

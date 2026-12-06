@@ -282,7 +282,7 @@
     <string name="paywall_failed">Non se puido completar a compra. Non se che cobrou nada salvo que vexas un cargo de Google Play.</string>
     <string name="paywall_close">Agora non</string>
     <string name="premium_get">Obter Premium</string>
-    <string name="finish_adaptation_locked">O teu adestramento gardouse. A adaptación automática do plan é unha función de Premium.</string>
+    <string name="finish_adaptation_locked">O teu plan manual segue baixo o teu control. Premium ofrece recomendacións avanzadas, que só se aplican se as aceptas.</string>
     <!-- Login -->
     <string name="login_tagline">ADESTRA · MELLORA · AVANZA</string>
     <string name="login_email">Correo electrónico</string>

@@ -282,7 +282,7 @@
     <string name="paywall_failed">Не удалось завершить покупку. Деньги не списаны, если только вы не видите списания от Google Play.</string>
     <string name="paywall_close">Не сейчас</string>
     <string name="premium_get">Получить Premium</string>
-    <string name="finish_adaptation_locked">Тренировка сохранена. Автоматическая подстройка плана — функция Premium.</string>
+    <string name="finish_adaptation_locked">Ваш ручной план остаётся под вашим контролем. Premium предлагает расширенные рекомендации, которые применяются, только если вы их примете.</string>
     <!-- Login -->
     <string name="login_tagline">ТРЕНИРУЙСЯ · УЛУЧШАЙСЯ · ДВИГАЙСЯ ВПЕРЁД</string>
     <string name="login_email">Эл. почта</string>

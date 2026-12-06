@@ -275,7 +275,7 @@
     <string name="paywall_failed">Satın alma tamamlanamadı. Google Play\'den bir ücret görmediysen ücret alınmadı.</string>
     <string name="paywall_close">Şimdi değil</string>
     <string name="premium_get">Premium\'u edin</string>
-    <string name="finish_adaptation_locked">Antrenmanın kaydedildi. Planının otomatik uyarlanması bir Premium özelliğidir.</string>
+    <string name="finish_adaptation_locked">Elle hazırladığın plan senin kontrolünde kalır. Premium gelişmiş öneriler sunar; bu öneriler yalnızca sen kabul edersen uygulanır.</string>
     <!-- Login -->
     <string name="login_tagline">ANTRENMAN YAP · GELİŞ · İLERLE</string>
     <string name="login_email">E-posta</string>

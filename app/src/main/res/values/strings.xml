@@ -285,7 +285,7 @@
     <string name="paywall_failed">The purchase couldn\'t be completed. You haven\'t been charged unless you see a Google Play charge.</string>
     <string name="paywall_close">Not now</string>
     <string name="premium_get">Get Premium</string>
-    <string name="finish_adaptation_locked">Your workout was saved. Automatic adaptation of your plan is a Premium feature.</string>
+    <string name="finish_adaptation_locked">Your manual plan stays under your control. Premium offers advanced recommendations, which are only applied if you accept them.</string>
 
     <!-- Login -->
     <string name="login_tagline">TRAIN · IMPROVE · ADVANCE</string>

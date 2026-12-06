@@ -282,7 +282,7 @@
     <string name="paywall_failed">Kupnju nije bilo moguće dovršiti. Ništa ti nije naplaćeno osim ako ne vidiš naplatu Google Playa.</string>
     <string name="paywall_close">Ne sada</string>
     <string name="premium_get">Nabavi Premium</string>
-    <string name="finish_adaptation_locked">Tvoj je trening spremljen. Automatsko prilagođavanje plana je Premium značajka.</string>
+    <string name="finish_adaptation_locked">Tvoj ručni plan ostaje pod tvojom kontrolom. Premium nudi napredne preporuke, koje se primjenjuju samo ako ih prihvatiš.</string>
     <!-- Login -->
     <string name="login_tagline">TRENIRAJ · NAPREDUJ · IDI DALJE</string>
     <string name="login_email">E-pošta</string>

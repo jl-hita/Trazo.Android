@@ -589,8 +589,9 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
             val report = done.result?.adaptation
             if (report != null) {
                 SectionTitle(stringResource(R.string.finish_adaptation))
+                // Without Premium the description of the session is still given; "none" means there was no reading to show.
+                if (!report.locked || report.sessionAction != "none") report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
                 if (report.locked) Notice(stringResource(R.string.finish_adaptation_locked))
-                else report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
                 val names = done.result.session.exercises.associate { it.exerciseId to it.name }
                 WorkoutViewModel.groupAdvice(report.exercises).forEach { same ->
                     TrazoCard {

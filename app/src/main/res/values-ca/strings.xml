@@ -275,7 +275,7 @@
     <string name="paywall_failed">No s\'ha pogut completar la compra. No se\'t ha cobrat res tret que vegis un càrrec de Google Play.</string>
     <string name="paywall_close">Ara no</string>
     <string name="premium_get">Aconsegueix Premium</string>
-    <string name="finish_adaptation_locked">El teu entrenament s\'ha desat. L\'adaptació automàtica del pla és una funció de Premium.</string>
+    <string name="finish_adaptation_locked">El teu pla manual continua sota el teu control. Premium ofereix recomanacions avançades, que només s\'apliquen si les acceptes.</string>
     <!-- Login -->
     <string name="login_tagline">ENTRENA · MILLORA · AVANÇA</string>
     <string name="login_email">Correu electrònic</string>

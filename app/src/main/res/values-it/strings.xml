@@ -275,7 +275,7 @@
     <string name="paywall_failed">L\'acquisto non si è potuto completare. Non ti è stato addebitato nulla, a meno che tu non veda un addebito di Google Play.</string>
     <string name="paywall_close">Non ora</string>
     <string name="premium_get">Ottieni Premium</string>
-    <string name="finish_adaptation_locked">Il tuo allenamento è stato salvato. L\'adattamento automatico del piano è una funzione Premium.</string>
+    <string name="finish_adaptation_locked">Il tuo piano manuale resta sotto il tuo controllo. Premium offre raccomandazioni avanzate, che vengono applicate solo se le accetti.</string>
     <!-- Login -->
     <string name="login_tagline">ALLENATI · MIGLIORA · AVANZA</string>
     <string name="login_email">E-mail</string>

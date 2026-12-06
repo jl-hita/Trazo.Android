@@ -275,7 +275,7 @@
     <string name="paywall_failed">L\'achat n\'a pas pu être finalisé. Tu n\'as pas été débité, sauf si tu vois un prélèvement Google Play.</string>
     <string name="paywall_close">Pas maintenant</string>
     <string name="premium_get">Obtenir Premium</string>
-    <string name="finish_adaptation_locked">Ton entraînement a été enregistré. L\'adaptation automatique de ton plan est une fonctionnalité Premium.</string>
+    <string name="finish_adaptation_locked">Ton plan manuel reste sous ton contrôle. Premium propose des recommandations avancées, qui ne sont appliquées que si tu les acceptes.</string>
     <!-- Login -->
     <string name="login_tagline">S\'ENTRAÎNER · S\'AMÉLIORER · PROGRESSER</string>
     <string name="login_email">E-mail</string>

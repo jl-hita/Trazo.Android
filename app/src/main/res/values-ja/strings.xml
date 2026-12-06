@@ -282,7 +282,7 @@
     <string name="paywall_failed">購入を完了できませんでした。Google Playからの請求が表示されていなければ、請求は発生していません。</string>
     <string name="paywall_close">今はしない</string>
     <string name="premium_get">Premiumを入手</string>
-    <string name="finish_adaptation_locked">トレーニングを保存しました。プランの自動調整はPremiumの機能です。</string>
+    <string name="finish_adaptation_locked">手動プランはあなたの管理下にあります。 Premiumでは高度なおすすめを利用できます。おすすめは、あなたが承認した場合にのみ適用されます。</string>
     <!-- Login -->
     <string name="login_tagline">鍛える · 上達する · 前進する</string>
     <string name="login_email">メールアドレス</string>

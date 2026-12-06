@@ -275,7 +275,7 @@
     <string name="paywall_failed">Der Kauf konnte nicht abgeschlossen werden. Es wurde nichts abgebucht, es sei denn, du siehst eine Abbuchung von Google Play.</string>
     <string name="paywall_close">Nicht jetzt</string>
     <string name="premium_get">Premium holen</string>
-    <string name="finish_adaptation_locked">Dein Training wurde gespeichert. Die automatische Anpassung deines Plans ist eine Premium-Funktion.</string>
+    <string name="finish_adaptation_locked">Dein manueller Plan bleibt unter deiner Kontrolle. Premium bietet erweiterte Empfehlungen, die nur angewendet werden, wenn du sie annimmst.</string>
     <!-- Login -->
     <string name="login_tagline">TRAINIEREN · BESSER WERDEN · VORANKOMMEN</string>
     <string name="login_email">E-Mail</string>

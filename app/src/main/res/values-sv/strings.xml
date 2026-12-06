@@ -275,7 +275,7 @@
     <string name="paywall_failed">Köpet kunde inte slutföras. Du har inte debiterats om du inte ser en debitering från Google Play.</string>
     <string name="paywall_close">Inte nu</string>
     <string name="premium_get">Skaffa Premium</string>
-    <string name="finish_adaptation_locked">Ditt träningspass sparades. Automatisk anpassning av planen är en Premium-funktion.</string>
+    <string name="finish_adaptation_locked">Din manuella plan förblir under din kontroll. Premium erbjuder avancerade rekommendationer, som bara tillämpas om du godkänner dem.</string>
     <!-- Login -->
     <string name="login_tagline">TRÄNA · FÖRBÄTTRA · KOM FRAMÅT</string>
     <string name="login_email">E-post</string>

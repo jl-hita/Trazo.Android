@@ -282,7 +282,7 @@
     <string name="paywall_failed">Η αγορά δεν ολοκληρώθηκε. Δεν σου έχει γίνει χρέωση, εκτός αν δεις χρέωση από το Google Play.</string>
     <string name="paywall_close">Όχι τώρα</string>
     <string name="premium_get">Απόκτησε Premium</string>
-    <string name="finish_adaptation_locked">Η προπόνησή σου αποθηκεύτηκε. Η αυτόματη προσαρμογή του προγράμματος είναι λειτουργία Premium.</string>
+    <string name="finish_adaptation_locked">Το χειροκίνητο πρόγραμμά σου παραμένει υπό τον έλεγχό σου. Το Premium προσφέρει προηγμένες συστάσεις, που εφαρμόζονται μόνο αν τις αποδεχτείς.</string>
     <!-- Login -->
     <string name="login_tagline">ΠΡΟΠΟΝΗΣΟΥ · ΒΕΛΤΙΩΣΟΥ · ΠΡΟΧΩΡΑ</string>
     <string name="login_email">Email</string>

@@ -282,7 +282,7 @@
     <string name="paywall_failed">Nákup se nepodařilo dokončit. Nic ti nebylo strženo, pokud nevidíš platbu od Google Play.</string>
     <string name="paywall_close">Teď ne</string>
     <string name="premium_get">Získat Premium</string>
-    <string name="finish_adaptation_locked">Tvůj trénink byl uložen. Automatické přizpůsobení plánu je funkce Premium.</string>
+    <string name="finish_adaptation_locked">Tvůj ruční plán zůstává pod tvou kontrolou. Premium nabízí pokročilá doporučení, která se použijí, jen pokud je přijmeš.</string>
     <!-- Login -->
     <string name="login_tagline">TRÉNUJ · ZLEPŠUJ SE · POSOUVEJ SE</string>
     <string name="login_email">E-mail</string>

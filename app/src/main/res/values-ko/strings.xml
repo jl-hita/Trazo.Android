@@ -282,7 +282,7 @@
     <string name="paywall_failed">구매를 완료하지 못했습니다. Google Play 청구 내역이 보이지 않는다면 요금이 청구되지 않았습니다.</string>
     <string name="paywall_close">나중에</string>
     <string name="premium_get">Premium 받기</string>
-    <string name="finish_adaptation_locked">운동이 저장되었습니다. 플랜 자동 조정은 Premium 기능입니다.</string>
+    <string name="finish_adaptation_locked">수동 플랜은 계속 직접 관리합니다. Premium은 고급 추천을 제공하며, 추천은 직접 수락한 경우에만 적용됩니다.</string>
     <!-- Login -->
     <string name="login_tagline">운동 · 향상 · 전진</string>
     <string name="login_email">이메일</string>

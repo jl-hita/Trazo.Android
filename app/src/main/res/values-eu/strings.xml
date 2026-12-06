@@ -282,7 +282,7 @@
     <string name="paywall_failed">Erosketa ezin izan da osatu. Ez zaizu ezer kobratu, Google Playren kargurik ikusten ez baduzu behintzat.</string>
     <string name="paywall_close">Orain ez</string>
     <string name="premium_get">Lortu Premium</string>
-    <string name="finish_adaptation_locked">Zure entrenamendua gorde da. Planaren egokitzapen automatikoa Premium funtzioa da.</string>
+    <string name="finish_adaptation_locked">Zure eskuzko planak zure kontrolpean jarraitzen du. Premium-ek gomendio aurreratuak eskaintzen ditu, zuk onartzen badituzu bakarrik aplikatzen direnak.</string>
     <!-- Login -->
     <string name="login_tagline">ENTRENATU · HOBETU · AURRERA EGIN</string>
     <string name="login_email">Posta elektronikoa</string>
