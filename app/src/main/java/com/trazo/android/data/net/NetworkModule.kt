@@ -46,9 +46,14 @@ class ContextInterceptor(
     private val zone: () -> String = { java.time.ZoneId.systemDefault().id },
     private val appVersion: () -> String = { com.trazo.android.BuildConfig.VERSION_NAME }
 ) : Interceptor {
-    override fun intercept(chain: Interceptor.Chain): Response =
-        chain.proceed(chain.request().newBuilder().header("Accept-Language", language()).header("X-Time-Zone", zone()).header("X-App-Version", appVersion())
-            .header("X-Client-Capabilities", CAPABILITIES).build())
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        // A request that already says its zone (a log recorded elsewhere and sent later) keeps it.
+        val builder = request.newBuilder().header("Accept-Language", language()).header("X-App-Version", appVersion())
+            .header("X-Client-Capabilities", CAPABILITIES)
+        if (request.header("X-Time-Zone") == null) builder.header("X-Time-Zone", zone())
+        return chain.proceed(builder.build())
+    }
 }
 
 /**

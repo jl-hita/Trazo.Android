@@ -54,7 +54,9 @@ class PlanRepository(
      */
     private val beforeHealthData: suspend () -> Unit = {},
     /** Keeps a manual plan written without a connection until it can be sent. */
-    private val pendingPlanStore: com.trazo.android.data.local.PendingPlanStore? = null
+    private val pendingPlanStore: com.trazo.android.data.local.PendingPlanStore? = null,
+    /** The time zone of the device now; a workout is dated in the zone it ended in, not in the one it is sent from. */
+    private val zone: () -> String = { java.time.ZoneId.systemDefault().id }
 ) {
     /** Cache and queue are JSON files: reading or writing them must never happen on the main thread. */
     private suspend fun <T> disk(block: () -> T): T = withContext(io) { block() }
@@ -419,14 +421,14 @@ class PlanRepository(
     suspend fun submitLog(sessionId: String, request: LogSessionRequest, now: Long = System.currentTimeMillis()): LogOutcome {
         // The moment of the workout and the identity of the request are fixed HERE, once: the first attempt, every retry and a
         // later send from the queue carry the same values, so a log delivered late is still dated when the workout happened.
-        val entry = PendingLog(sessionId, stamp(sessionId, request, now), now)
+        val entry = PendingLog(sessionId, stamp(sessionId, request, now), now, timeZoneId = zone())
         // A phone that cannot save it can still send it: the failure is reported and the request goes on.
         try { disk { queue.add(entry) } } catch (e: CancellationException) { throw e } catch (e: Exception) { Diagnostics.report(e) }
         var answered = false
         try {
             return flushLock.withLock {
                 beforeHealthData()
-                when (val result = apiCall { api.log(sessionId, entry.request) }) {
+                when (val result = apiCall { api.log(sessionId, entry.request, entry.timeZoneId) }) {
                     is ApiResult.Success -> {
                         answered = true
                         disk { queue.remove(entry) }
@@ -469,7 +471,7 @@ class PlanRepository(
         for (item in disk { queue.all() }.filterNot { it.isRejected }.sortedBy { it.createdAtMillis }) {
             beforeHealthData()
             // Logs queued by an older version have no date: the moment they were queued is when the workout ended.
-            val result = apiCall { api.log(item.sessionId, stamp(item.sessionId, item.request, item.createdAtMillis)) }
+            val result = apiCall { api.log(item.sessionId, stamp(item.sessionId, item.request, item.createdAtMillis), item.timeZoneId) }
             if (result is ApiResult.Success) {
                 replaceSession(result.value.session)
                 disk { queue.remove(item) }

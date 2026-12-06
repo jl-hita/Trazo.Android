@@ -383,3 +383,58 @@ class PlanRepositoryTest {
         assertEquals(key, queue.all().single().request.clientRequestId)
     }
 }
+
+/** INC-064: a workout is dated in the zone it ended in, not in the one of the device when the queue finally sends it. */
+class LogTimeZoneTest {
+    @get:Rule val tmp = TemporaryFolder()
+    private lateinit var api: FakePlansApi
+    private lateinit var queue: PendingLogQueue
+    private var zone = "Europe/Madrid"
+    private lateinit var repo: PlanRepository
+
+    @Before fun setUp() {
+        api = FakePlansApi()
+        queue = PendingLogQueue(JsonFileStore(File(tmp.root, "queue")))
+        repo = PlanRepository(api, PlanCache(JsonFileStore(File(tmp.root, "cache")), { 0L }, { LocalDate.of(2026, 11, 17) }), queue, zone = { zone })
+    }
+
+    private fun ok(): Response<LogResult> = Response.success(LogResult(sampleSession(), sampleReport()))
+
+    @Test fun `a workout that waits while the device changes zone is sent with the zone it ended in`() = runTest {
+        api.logResponse = { _, _ -> networkFailure() }
+        repo.submitLog("s1", logRequest(), now = 1_000)
+        assertEquals("Europe/Madrid", queue.all().single().timeZoneId)
+
+        zone = "Pacific/Auckland" // the person flew; the connection comes back there
+        api.logResponse = { _, _ -> ok() }
+        repo.flushPending()
+
+        assertEquals(listOf<String?>("Europe/Madrid", "Europe/Madrid"), api.logZones)
+        assertTrue(queue.all().isEmpty())
+    }
+
+    @Test fun `a workout sent at once carries the zone of that moment`() = runTest {
+        api.logResponse = { _, _ -> ok() }
+        zone = "America/Mexico_City"
+        repo.submitLog("s1", logRequest(), now = 1_000)
+        assertEquals(listOf<String?>("America/Mexico_City"), api.logZones)
+    }
+
+    @Test fun `an entry queued by an earlier version has no zone and is sent as it always was`() = runTest {
+        queue.add(PendingLog("old", logRequest(), 1))
+        api.logResponse = { _, _ -> ok() }
+        repo.flushPending()
+        assertEquals(listOf<String?>(null), api.logZones)
+    }
+
+    @Test fun `a rejected entry keeps its zone when it is sent again`() = runTest {
+        api.logResponse = { _, _ -> httpError(409, """{"title":"session_already_logged","detail":"x"}""") }
+        repo.submitLog("s1", logRequest(), now = 1_000)
+        val rejected = queue.all().single()
+        assertTrue(rejected.isRejected)
+        assertEquals("Europe/Madrid", rejected.timeZoneId)
+        zone = "Asia/Tokyo"
+        assertEquals("Europe/Madrid", rejected.waiting().timeZoneId)
+        assertEquals("Europe/Madrid", rejected.withoutHealthData().timeZoneId)
+    }
+}

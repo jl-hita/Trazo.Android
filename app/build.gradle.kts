@@ -16,6 +16,12 @@ val apiBasePath = providers.gradleProperty("apiBasePath").orElse("/").get().let 
 }.let { if (it.endsWith("/")) it else "$it/" }
 val composedApiUrl = "$apiScheme://$apiHost:$apiPort$apiBasePath"
 val debugApiUrl = explicitApiBaseUrl ?: composedApiUrl
+// A debug build is for a local server. If the address comes from gradle.properties (apiHost) or from -PapiBaseUrl and it is not a local one,
+// say so every time: it is easy to forget that the machine has a production host there (INC-060).
+URI(debugApiUrl).host.let { host ->
+ if (host != "10.0.2.2" && host != "localhost" && host != "127.0.0.1")
+  logger.warn("TRAZO: the debug build will talk to a server that is not local (the host is not printed here). The address comes from apiHost/apiBaseUrl (gradle.properties or -P). For a local API use -PapiBaseUrl=http://10.0.2.2:5001/")
+}
 val hasExplicitReleaseEndpoint = configuredApiHost != null ||
  providers.gradleProperty("apiPort").isPresent ||
  providers.gradleProperty("apiScheme").isPresent

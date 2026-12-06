@@ -35,6 +35,8 @@ El módulo `app` admite estas propiedades Gradle. Las propiedades de API y OAuth
 | `apiPort` | `5001` | Puerto HTTP(S) |
 | `apiBasePath` | `/` | Prefijo de ruta, si el servidor está configurado para ello |
 | `apiBaseUrl` | — | URL completa; tiene prioridad sobre las propiedades anteriores |
+
+Si la dirección de una compilación de depuración no es local (`10.0.2.2`, `localhost` o `127.0.0.1`), Gradle lo avisa en cada ejecución con una línea que empieza por `TRAZO:`. Pasa algo así en un equipo que tiene un host real en `~/.gradle/gradle.properties`: para probar contra una API local usa `-PapiBaseUrl=http://10.0.2.2:5001/`.
 | `googleWebClientId` | cadena vacía | OAuth Client ID de tipo Web usado para solicitar ID tokens de Google |
 
 La URL completa debe acabar en `/`. El endpoint release no tiene un valor real de producción por defecto: si no se configura, queda deliberadamente en `https://api.example.invalid/` para evitar publicar una aplicación apuntando por accidente al servidor de ejemplo.
