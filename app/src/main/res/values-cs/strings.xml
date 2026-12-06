@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Ruční plán</string>
     <string name="plan_choice_manual_desc">Dny a cviky si poskládáš sám (sama). Zdarma, vždy.</string>
     <string name="plan_choice_manual_b1">Plná kontrola nad každou rutinou</string>
-    <string name="plan_choice_manual_b2">S Premium TRAZO přizpůsobí zátěže a objem tvému pokroku</string>
+    <string name="plan_choice_manual_b2">Tvé váhy, série a pauzy se samy nemění</string>
     <string name="plan_choice_hint">Nejsi si jistý(á)? Automatický plán je nejkratší cesta, jak začít trénovat.</string>
     <string name="manual_start">Vytvořit ruční plán</string>
     <string name="onb_title_auto">Vytvořit automatický plán</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Název plánu</string>
     <string name="manual_weeks">Délka: %1$d týdnů</string>
     <string name="manual_days">Tréninkové dny</string>
-    <string name="manual_days_hint">Každá rutina se opakuje každý týden. S Premium se přizpůsobuje sama, jak zapisuješ tréninky.</string>
+    <string name="manual_days_hint">Každá rutina se opakuje každý týden. TRAZO ji nikdy sám nemění: o vahách, sériích i pauzách rozhoduješ ty.</string>
     <string name="manual_routine_title">Název rutiny</string>
     <string name="manual_add_exercise">Přidat cvik</string>
     <string name="manual_remove">Odebrat</string>

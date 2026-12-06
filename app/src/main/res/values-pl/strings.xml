@@ -366,7 +366,7 @@
     <string name="plan_choice_manual_title">Plan ręczny</string>
     <string name="plan_choice_manual_desc">Ułóż dni i ćwiczenia samodzielnie. Bezpłatnie, zawsze.</string>
     <string name="plan_choice_manual_b1">Pełna kontrola nad każdą rutyną</string>
-    <string name="plan_choice_manual_b2">Z Premium TRAZO dostosowuje obciążenia i objętość do Twojego postępu</string>
+    <string name="plan_choice_manual_b2">Twoje ciężary, serie i przerwy nie zmieniają się same</string>
     <string name="plan_choice_hint">Nie wiesz, co wybrać? Plan automatyczny to najkrótsza droga do rozpoczęcia treningów.</string>
     <string name="manual_start">Utwórz plan ręczny</string>
     <string name="onb_title_auto">Utwórz plan automatyczny</string>
@@ -388,7 +388,7 @@
     <string name="manual_name">Nazwa planu</string>
     <string name="manual_weeks">Długość: %1$d tyg.</string>
     <string name="manual_days">Dni treningowe</string>
-    <string name="manual_days_hint">Każda rutyna powtarza się co tydzień. Z Premium dostosowuje się sama w miarę zapisywania treningów.</string>
+    <string name="manual_days_hint">Każda rutyna powtarza się co tydzień. TRAZO nigdy nie zmienia jej samodzielnie: to Ty decydujesz o ciężarach, seriach i przerwach.</string>
     <string name="manual_routine_title">Nazwa rutyny</string>
     <string name="manual_add_exercise">Dodaj ćwiczenie</string>
     <string name="manual_remove">Usuń</string>

@@ -366,7 +366,7 @@
     <string name="plan_choice_manual_title">Manueller Plan</string>
     <string name="plan_choice_manual_desc">Stelle Tage und Übungen selbst zusammen. Kostenlos, immer.</string>
     <string name="plan_choice_manual_b1">Volle Kontrolle über jede Routine</string>
-    <string name="plan_choice_manual_b2">Mit Premium passt TRAZO Gewichte und Umfang an deinen Fortschritt an</string>
+    <string name="plan_choice_manual_b2">Deine Gewichte, Sätze und Pausen ändern sich nie von selbst</string>
     <string name="plan_choice_hint">Unsicher? Der automatische Plan ist der kürzeste Weg, mit dem Training zu beginnen.</string>
     <string name="manual_start">Manuellen Plan erstellen</string>
     <string name="onb_title_auto">Automatischen Plan erstellen</string>
@@ -388,7 +388,7 @@
     <string name="manual_name">Name des Plans</string>
     <string name="manual_weeks">Dauer: %1$d Wochen</string>
     <string name="manual_days">Trainingstage</string>
-    <string name="manual_days_hint">Jede Routine wiederholt sich jede Woche. Mit Premium passt sie sich von selbst an, während du deine Trainings erfasst.</string>
+    <string name="manual_days_hint">Jede Routine wiederholt sich jede Woche. TRAZO ändert sie nie von selbst: du entscheidest über Gewichte, Sätze und Pausen.</string>
     <string name="manual_routine_title">Name der Routine</string>
     <string name="manual_add_exercise">Übung hinzufügen</string>
     <string name="manual_remove">Entfernen</string>

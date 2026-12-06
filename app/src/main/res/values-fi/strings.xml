@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Manuaalinen ohjelma</string>
     <string name="plan_choice_manual_desc">Rakenna päivät ja liikkeet itse. Ilmaista, aina.</string>
     <string name="plan_choice_manual_b1">Täysi hallinta jokaiseen rutiiniin</string>
-    <string name="plan_choice_manual_b2">Premiumilla TRAZO mukauttaa painot ja määrän edistymiseesi</string>
+    <string name="plan_choice_manual_b2">Painosi, settisi ja levosi eivät muutu itsestään</string>
     <string name="plan_choice_hint">Epävarma? Automaattinen ohjelma on lyhin tie treenaamisen aloittamiseen.</string>
     <string name="manual_start">Luo manuaalinen ohjelma</string>
     <string name="onb_title_auto">Luo automaattinen ohjelma</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Ohjelman nimi</string>
     <string name="manual_weeks">Kesto: %1$d viikkoa</string>
     <string name="manual_days">Treenipäivät</string>
-    <string name="manual_days_hint">Jokainen rutiini toistuu joka viikko. Premiumilla se mukautuu itse, kun kirjaat treenejäsi.</string>
+    <string name="manual_days_hint">Jokainen rutiini toistuu joka viikko. TRAZO ei koskaan muuta sitä itsestään: sinä päätät painoista, seteistä ja levoista.</string>
     <string name="manual_routine_title">Rutiinin nimi</string>
     <string name="manual_add_exercise">Lisää liike</string>
     <string name="manual_remove">Poista</string>

@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Χειροκίνητο πρόγραμμα</string>
     <string name="plan_choice_manual_desc">Φτιάξε μόνος σου τις ημέρες και τις ασκήσεις. Δωρεάν, πάντα.</string>
     <string name="plan_choice_manual_b1">Πλήρης έλεγχος κάθε ρουτίνας</string>
-    <string name="plan_choice_manual_b2">Με το Premium, το TRAZO προσαρμόζει βάρη και όγκο στην πρόοδό σου</string>
+    <string name="plan_choice_manual_b2">Τα βάρη, τα σετ και η ξεκούρασή σου δεν αλλάζουν μόνα τους</string>
     <string name="plan_choice_hint">Δεν είσαι σίγουρος; Το αυτόματο πρόγραμμα είναι ο συντομότερος δρόμος για να ξεκινήσεις προπόνηση.</string>
     <string name="manual_start">Δημιουργία χειροκίνητου προγράμματος</string>
     <string name="onb_title_auto">Δημιουργία αυτόματου προγράμματος</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Όνομα προγράμματος</string>
     <string name="manual_weeks">Διάρκεια: %1$d εβδομάδες</string>
     <string name="manual_days">Ημέρες προπόνησης</string>
-    <string name="manual_days_hint">Κάθε ρουτίνα επαναλαμβάνεται κάθε εβδομάδα. Με το Premium προσαρμόζεται μόνη της καθώς καταγράφεις προπονήσεις.</string>
+    <string name="manual_days_hint">Κάθε ρουτίνα επαναλαμβάνεται κάθε εβδομάδα. Το TRAZO δεν την αλλάζει ποτέ μόνο του: εσύ αποφασίζεις βάρη, σετ και ξεκούραση.</string>
     <string name="manual_routine_title">Όνομα ρουτίνας</string>
     <string name="manual_add_exercise">Προσθήκη άσκησης</string>
     <string name="manual_remove">Αφαίρεση</string>

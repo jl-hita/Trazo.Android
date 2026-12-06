@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Ручной план</string>
     <string name="plan_choice_manual_desc">Составьте дни и упражнения сами. Бесплатно, всегда.</string>
     <string name="plan_choice_manual_b1">Полный контроль над каждой программой</string>
-    <string name="plan_choice_manual_b2">С Premium TRAZO подстраивает веса и объём под ваш прогресс</string>
+    <string name="plan_choice_manual_b2">Ваши веса, подходы и отдых не меняются сами</string>
     <string name="plan_choice_hint">Не уверены? Автоматический план — самый короткий путь к началу тренировок.</string>
     <string name="manual_start">Создать ручной план</string>
     <string name="onb_title_auto">Создать автоматический план</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Название плана</string>
     <string name="manual_weeks">Длительность: %1$d нед.</string>
     <string name="manual_days">Дни тренировок</string>
-    <string name="manual_days_hint">Каждая программа повторяется каждую неделю. С Premium она подстраивается сама по мере записи тренировок.</string>
+    <string name="manual_days_hint">Каждая программа повторяется каждую неделю. TRAZO никогда не меняет её сам: вы сами решаете, какие веса, подходы и отдых использовать.</string>
     <string name="manual_routine_title">Название программы</string>
     <string name="manual_add_exercise">Добавить упражнение</string>
     <string name="manual_remove">Удалить</string>

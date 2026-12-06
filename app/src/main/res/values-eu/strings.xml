@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Eskuzko plana</string>
     <string name="plan_choice_manual_desc">Eraiki zuk zeuk egunak eta ariketak. Doakoa, betiko.</string>
     <string name="plan_choice_manual_b1">Errutina bakoitzaren kontrol osoa</string>
-    <string name="plan_choice_manual_b2">Premium-ekin, TRAZOk kargak eta bolumena zure aurrerapenera egokitzen ditu</string>
+    <string name="plan_choice_manual_b2">Zure kargak, serieak eta atsedenak ez dira beren kabuz aldatzen</string>
     <string name="plan_choice_hint">Zalantzan? Plan automatikoa da entrenatzen hasteko bide laburrena.</string>
     <string name="manual_start">Sortu eskuzko plana</string>
     <string name="onb_title_auto">Sortu plan automatikoa</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Planaren izena</string>
     <string name="manual_weeks">Iraupena: %1$d aste</string>
     <string name="manual_days">Entrenamendu-egunak</string>
-    <string name="manual_days_hint">Errutina bakoitza astero errepikatzen da. Premium-ekin, entrenamenduak erregistratu ahala bere kabuz egokitzen da.</string>
+    <string name="manual_days_hint">Errutina bakoitza astero errepikatzen da. TRAZOk ez du inoiz bere kabuz aldatzen: zuk erabakitzen dituzu kargak, seriak eta atsedenak.</string>
     <string name="manual_routine_title">Errutinaren izena</string>
     <string name="manual_add_exercise">Gehitu ariketa</string>
     <string name="manual_remove">Kendu</string>

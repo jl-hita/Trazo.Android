@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Ručni plan</string>
     <string name="plan_choice_manual_desc">Sam složi dane i vježbe. Besplatno, uvijek.</string>
     <string name="plan_choice_manual_b1">Potpuna kontrola nad svakom rutinom</string>
-    <string name="plan_choice_manual_b2">S Premiumom TRAZO prilagođava težine i volumen tvom napretku</string>
+    <string name="plan_choice_manual_b2">Tvoje težine, serije i odmori se ne mijenjaju sami</string>
     <string name="plan_choice_hint">Nisi siguran? Automatski plan najkraći je put do početka treniranja.</string>
     <string name="manual_start">Izradi ručni plan</string>
     <string name="onb_title_auto">Izradi automatski plan</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Naziv plana</string>
     <string name="manual_weeks">Trajanje: %1$d sedmica</string>
     <string name="manual_days">Dani treninga</string>
-    <string name="manual_days_hint">Svaka se rutina ponavlja svake sedmice. S Premiumom se sama prilagođava kako bilježiš treninge.</string>
+    <string name="manual_days_hint">Svaka se rutina ponavlja svake sedmice. TRAZO je nikad ne mijenja sam: ti odlučuješ o težinama, serijama i odmorima.</string>
     <string name="manual_routine_title">Naziv rutine</string>
     <string name="manual_add_exercise">Dodaj vježbu</string>
     <string name="manual_remove">Ukloni</string>

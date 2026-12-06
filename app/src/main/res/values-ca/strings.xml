@@ -366,7 +366,7 @@
     <string name="plan_choice_manual_title">Pla manual</string>
     <string name="plan_choice_manual_desc">Construeix tu mateix els dies i els exercicis. Gratuït, sempre.</string>
     <string name="plan_choice_manual_b1">Control total de cada rutina</string>
-    <string name="plan_choice_manual_b2">Amb Premium, TRAZO adapta càrregues i volum al teu progrés</string>
+    <string name="plan_choice_manual_b2">Les teves càrregues, sèries i descansos no canvien soles</string>
     <string name="plan_choice_hint">No ho tens clar? El pla automàtic és el camí més curt per començar a entrenar.</string>
     <string name="manual_start">Crea un pla manual</string>
     <string name="onb_title_auto">Crea un pla automàtic</string>
@@ -388,7 +388,7 @@
     <string name="manual_name">Nom del pla</string>
     <string name="manual_weeks">Durada: %1$d setmanes</string>
     <string name="manual_days">Dies d\'entrenament</string>
-    <string name="manual_days_hint">Cada rutina es repeteix cada setmana. Amb Premium s\'adapta sola a mesura que registres els entrenaments.</string>
+    <string name="manual_days_hint">Cada rutina es repeteix cada setmana. TRAZO no la canvia mai pel seu compte: tu decideixes les càrregues, les sèries i els descansos.</string>
     <string name="manual_routine_title">Nom de la rutina</string>
     <string name="manual_add_exercise">Afegeix un exercici</string>
     <string name="manual_remove">Elimina</string>

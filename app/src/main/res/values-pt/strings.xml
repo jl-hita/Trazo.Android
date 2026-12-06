@@ -366,7 +366,7 @@
     <string name="plan_choice_manual_title">Plano manual</string>
     <string name="plan_choice_manual_desc">Monte os dias e os exercícios você mesmo. Grátis, sempre.</string>
     <string name="plan_choice_manual_b1">Controle total de cada rotina</string>
-    <string name="plan_choice_manual_b2">Com o Premium, o TRAZO adapta cargas e volume ao seu progresso</string>
+    <string name="plan_choice_manual_b2">Suas cargas, séries e descansos nunca mudam sozinhos</string>
     <string name="plan_choice_hint">Em dúvida? O plano automático é o caminho mais curto para começar a treinar.</string>
     <string name="manual_start">Criar plano manual</string>
     <string name="onb_title_auto">Criar plano automático</string>
@@ -388,7 +388,7 @@
     <string name="manual_name">Nome do plano</string>
     <string name="manual_weeks">Duração: %1$d semanas</string>
     <string name="manual_days">Dias de treino</string>
-    <string name="manual_days_hint">Cada rotina se repete toda semana. Com o Premium, ela se adapta sozinha conforme você registra seus treinos.</string>
+    <string name="manual_days_hint">Cada rotina se repete toda semana. O TRAZO nunca a altera por conta própria: você decide as cargas, as séries e os descansos.</string>
     <string name="manual_routine_title">Nome da rotina</string>
     <string name="manual_add_exercise">Adicionar exercício</string>
     <string name="manual_remove">Remover</string>

@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">手動プラン</string>
     <string name="plan_choice_manual_desc">曜日と種目を自分で組みます。いつでも無料です。</string>
     <string name="plan_choice_manual_b1">ルーティンを完全にコントロール</string>
-    <string name="plan_choice_manual_b2">Premiumなら、TRAZOが進歩に合わせて重量と量を調整</string>
+    <string name="plan_choice_manual_b2">重量・セット・休憩が勝手に変わることはありません</string>
     <string name="plan_choice_hint">迷ったら？自動プランがトレーニングを始める最短ルートです。</string>
     <string name="manual_start">手動プランを作成</string>
     <string name="onb_title_auto">自動プランを作成</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">プラン名</string>
     <string name="manual_weeks">期間：%1$d週間</string>
     <string name="manual_days">トレーニング日</string>
-    <string name="manual_days_hint">各ルーティンは毎週繰り返されます。Premiumなら、トレーニングを記録するたびに自動で調整されます。</string>
+    <string name="manual_days_hint">各ルーティンは毎週繰り返されます。 TRAZOが自動で変更することはありません。重量・セット・休憩は、あなたが決めます。</string>
     <string name="manual_routine_title">ルーティン名</string>
     <string name="manual_add_exercise">種目を追加</string>
     <string name="manual_remove">削除</string>

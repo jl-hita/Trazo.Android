@@ -366,7 +366,7 @@
     <string name="plan_choice_manual_title">Manuell plan</string>
     <string name="plan_choice_manual_desc">Bygg dagarna och övningarna själv. Gratis, alltid.</string>
     <string name="plan_choice_manual_b1">Full kontroll över varje rutin</string>
-    <string name="plan_choice_manual_b2">Med Premium anpassar TRAZO vikter och volym efter din progression</string>
+    <string name="plan_choice_manual_b2">Dina vikter, set och vila ändras aldrig av sig själva</string>
     <string name="plan_choice_hint">Osäker? Den automatiska planen är det snabbaste sättet att komma igång med träningen.</string>
     <string name="manual_start">Skapa manuell plan</string>
     <string name="onb_title_auto">Skapa automatisk plan</string>
@@ -388,7 +388,7 @@
     <string name="manual_name">Planens namn</string>
     <string name="manual_weeks">Längd: %1$d veckor</string>
     <string name="manual_days">Träningsdagar</string>
-    <string name="manual_days_hint">Varje rutin upprepas varje vecka. Med Premium anpassar den sig själv när du loggar dina träningspass.</string>
+    <string name="manual_days_hint">Varje rutin upprepas varje vecka. TRAZO ändrar den aldrig av sig själv: du bestämmer vikter, set och vila.</string>
     <string name="manual_routine_title">Rutinens namn</string>
     <string name="manual_add_exercise">Lägg till övning</string>
     <string name="manual_remove">Ta bort</string>

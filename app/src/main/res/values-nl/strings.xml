@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Handmatig plan</string>
     <string name="plan_choice_manual_desc">Stel de dagen en oefeningen zelf samen. Gratis, altijd.</string>
     <string name="plan_choice_manual_b1">Volledige controle over elke routine</string>
-    <string name="plan_choice_manual_b2">Met Premium past TRAZO gewichten en volume aan je voortgang aan</string>
+    <string name="plan_choice_manual_b2">Je gewichten, sets en rust veranderen nooit vanzelf</string>
     <string name="plan_choice_hint">Twijfel je? Het automatische plan is de kortste weg om te beginnen met trainen.</string>
     <string name="manual_start">Handmatig plan maken</string>
     <string name="onb_title_auto">Automatisch plan maken</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Naam van het plan</string>
     <string name="manual_weeks">Duur: %1$d weken</string>
     <string name="manual_days">Trainingsdagen</string>
-    <string name="manual_days_hint">Elke routine herhaalt zich elke week. Met Premium past ze zich vanzelf aan terwijl je je trainingen vastlegt.</string>
+    <string name="manual_days_hint">Elke routine herhaalt zich elke week. TRAZO past ze nooit zelf aan: jij bepaalt gewichten, sets en rust.</string>
     <string name="manual_routine_title">Naam van de routine</string>
     <string name="manual_add_exercise">Oefening toevoegen</string>
     <string name="manual_remove">Verwijderen</string>

@@ -366,7 +366,7 @@
     <string name="plan_choice_manual_title">Elle plan</string>
     <string name="plan_choice_manual_desc">Günleri ve egzersizleri kendin kur. Ücretsiz, her zaman.</string>
     <string name="plan_choice_manual_b1">Her rutin üzerinde tam kontrol</string>
-    <string name="plan_choice_manual_b2">Premium ile TRAZO yükleri ve hacmi ilerlemene göre uyarlar</string>
+    <string name="plan_choice_manual_b2">Yüklerin, setlerin ve dinlenmen kendiliğinden değişmez</string>
     <string name="plan_choice_hint">Emin değil misin? Otomatik plan, antrenmana başlamanın en kısa yoludur.</string>
     <string name="manual_start">Elle plan oluştur</string>
     <string name="onb_title_auto">Otomatik plan oluştur</string>
@@ -388,7 +388,7 @@
     <string name="manual_name">Plan adı</string>
     <string name="manual_weeks">Süre: %1$d hafta</string>
     <string name="manual_days">Antrenman günleri</string>
-    <string name="manual_days_hint">Her rutin her hafta tekrarlanır. Premium ile antrenmanlarını kaydettikçe kendiliğinden uyarlanır.</string>
+    <string name="manual_days_hint">Her rutin her hafta tekrarlanır. TRAZO onu asla kendi kendine değiştirmez: yükleri, setleri ve dinlenmeyi sen belirlersin.</string>
     <string name="manual_routine_title">Rutin adı</string>
     <string name="manual_add_exercise">Egzersiz ekle</string>
     <string name="manual_remove">Kaldır</string>

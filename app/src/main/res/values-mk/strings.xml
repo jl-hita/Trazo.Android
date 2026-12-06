@@ -373,7 +373,7 @@
     <string name="plan_choice_manual_title">Рачен план</string>
     <string name="plan_choice_manual_desc">Сам ги составуваш деновите и вежбите. Бесплатно, секогаш.</string>
     <string name="plan_choice_manual_b1">Целосна контрола врз секоја рутина</string>
-    <string name="plan_choice_manual_b2">Со Premium, TRAZO ги прилагодува тежините и волуменот на твојот напредок</string>
+    <string name="plan_choice_manual_b2">Твоите тежини, серии и одмори не се менуваат сами</string>
     <string name="plan_choice_hint">Не си сигурен? Автоматскиот план е најкраткиот пат за да почнеш да тренираш.</string>
     <string name="manual_start">Создади рачен план</string>
     <string name="onb_title_auto">Создади автоматски план</string>
@@ -395,7 +395,7 @@
     <string name="manual_name">Име на планот</string>
     <string name="manual_weeks">Траење: %1$d недели</string>
     <string name="manual_days">Денови за тренинг</string>
-    <string name="manual_days_hint">Секоја рутина се повторува секоја недела. Со Premium се прилагодува сама додека евидентираш тренинзи.</string>
+    <string name="manual_days_hint">Секоја рутина се повторува секоја недела. TRAZO никогаш не ја менува сам: ти одлучуваш за тежините, сериите и одморите.</string>
     <string name="manual_routine_title">Име на рутината</string>
     <string name="manual_add_exercise">Додај вежба</string>
     <string name="manual_remove">Отстрани</string>
