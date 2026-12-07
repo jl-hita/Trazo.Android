@@ -273,6 +273,29 @@ class PlanRepository(
 
     suspend fun block(): ApiResult<BlockView> = apiCall { api.block() }
 
+    suspend fun loadRecommendations(): ApiResult<com.trazo.android.data.model.LoadRecommendationsView> =
+        apiCall { api.loadRecommendations() }
+
+    /**
+     * Saves an accepted load. It is never queued: without an answer nothing is taken as done. With one, the copies of the sessions
+     * are read again; a workout not yet sent keeps what was written in it.
+     */
+    suspend fun acceptLoad(
+        id: String, request: com.trazo.android.data.model.AcceptLoadRequest
+    ): ApiResult<com.trazo.android.data.model.LoadAcceptedView> {
+        val result = apiCall { api.acceptLoad(id, request) }
+        if (result is ApiResult.Success) {
+            _week.value = null; carried = null; disk { cache.clear() }
+            // The current week may not hold the session (a later one): the screen still has to show it.
+            edited = result.value.session
+            currentWeek()
+        }
+        return result
+    }
+
+    suspend fun dismissLoad(id: String, request: com.trazo.android.data.model.DismissLoadRequest): ApiResult<Unit> =
+        apiCall { api.dismissLoad(id, request) }
+
     /**
      * The session to do next, decided by the backend (program order, whatever its date), with its position and recovery advice.
      * When the server cannot answer, the last one seen is given without the advice, which would be stale by then.

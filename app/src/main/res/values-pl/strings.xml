@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Zobacz tylko ten blok</string>
     <string name="adjustments_after">Po: %1$s</string>
     <string name="adjustments_empty">Na razie brak korekt. Za każdym razem, gdy zapiszesz sesję, TRAZO ją sprawdzi, a tutaj zobaczysz, co się zmieniło i dlaczego, albo że plan pozostaje bez zmian.</string>
-    <string name="adjustments_empty_manual">Tutaj zobaczysz sesje, które pomijasz lub przenosisz. TRAZO nigdy samodzielnie nie zmienia serii, obciążeń ani odciążeń w planach ręcznych.</string>
+    <string name="adjustments_empty_manual">Tu zobaczysz treningi pominięte lub przeniesione oraz przyjęte zalecenia. TRAZO samo nie zmienia serii, obciążeń ani rozładowań w planach ręcznych.</string>
     <string name="workout_proposal_estimate">Proponowane obciążenie: %1$s kg (oszacowane na podstawie Twoich ostatnich sesji z tym ćwiczeniem: %2$d)</string>
     <string name="finish_recalculated">TRAZO przeliczyło Twoje nadchodzące sesje na podstawie tego treningu. Korekty: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO sprawdziło tę sesję i Twój plan pozostaje bez zmian: nic nie trzeba było poprawiać.</string>
@@ -840,4 +840,28 @@
     <string name="pain_hold_question">Czy nadal boli? (%1$s)</string>
     <string name="pain_hold_gone">Już mnie nie boli</string>
     <string name="pain_hold_still">Nadal boli</string>
+    <string name="load_advice_link">TRAZO proponuje %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO proponuje %1$s kg wspomagania</string>
+    <string name="load_advice_review">Sprawdź</string>
+    <string name="load_advice_title">Zalecenie obciążenia</string>
+    <string name="load_advice_none">brak ustawionego obciążenia</string>
+    <string name="load_advice_current">Teraz w planie: %1$s</string>
+    <string name="load_advice_last">Ostatnio zapisane: %1$s</string>
+    <string name="load_advice_proposed">Zalecane: %1$s</string>
+    <string name="load_advice_field">Obciążenie do zapisania (kg)</string>
+    <string name="load_advice_field_added">Dodatkowy ciężar do zapisania (kg)</string>
+    <string name="load_advice_field_assisted">Wspomaganie do zapisania (kg)</string>
+    <string name="load_advice_limit">Na razie możesz zapisać najwyżej %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Na razie potrzebujesz co najmniej %1$s kg wspomagania.</string>
+    <string name="load_advice_control">Zmienia się tylko ten trening. Ty decydujesz: zmień wartość albo zostaw plan bez zmian.</string>
+    <string name="load_advice_save">Zapisz w planie</string>
+    <string name="load_advice_not_now">Nie teraz</string>
+    <string name="load_advice_saved">Zapisano w planie: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Nie udało się potwierdzić. Sprawdź połączenie i spróbuj ponownie; nic nie zostanie zastosowane dwa razy.</string>
+    <string name="load_advice_outdated">To się zmieniło, odkąd to widziałeś. Nic nie zostało zmienione: sprawdź nowe wartości.</string>
+    <string name="load_advice_gone">To zalecenie już nie obowiązuje. Nic nie zostało zmienione.</string>
+    <string name="workout_proposal_decrease">Propozycja: zmniejsz do %1$s kg</string>
+    <string name="workout_proposal_less_help">Propozycja: mniej wspomagania, %1$s kg</string>
+    <string name="adjustments_title_manual">Zmiany w twoim planie</string>
+    <string name="adjustments_accepted">Przyjęte zalecenia: %1$d</string>
 </resources>

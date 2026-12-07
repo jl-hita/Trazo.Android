@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Prikaži samo ovaj blok</string>
     <string name="adjustments_after">Poslije: %1$s</string>
     <string name="adjustments_empty">Još nema prilagodbi. Svaki put kad zabilježiš trening, TRAZO ga pregleda i ovdje vidiš što se promijenilo i zašto, ili da plan ostaje kakav je.</string>
-    <string name="adjustments_empty_manual">Ovdje vidiš treninge koje preskočiš ili premjestiš. TRAZO sam ne mijenja serije, težine ni rasterećenja u ručnim planovima.</string>
+    <string name="adjustments_empty_manual">Ovdje ćeš vidjeti treninge koje preskočiš ili premjestiš i preporuke koje prihvatiš. TRAZO sam ne mijenja serije, opterećenja ni rasterećenja ručnih planova.</string>
     <string name="workout_proposal_estimate">Predložena težina: %1$s kg (procijenjeno prema tvojim zadnjim treninzima s ovom vježbom: %2$d)</string>
     <string name="finish_recalculated">TRAZO je ponovno izračunao tvoje nadolazeće treninge prema ovom treningu: prilagodbi %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO je pregledao ovaj trening i tvoj plan ostaje kakav je: nije trebalo ništa mijenjati.</string>
@@ -835,4 +835,28 @@
     <string name="pain_hold_question">Boli li još? (%1$s)</string>
     <string name="pain_hold_gone">Više me ne boli</string>
     <string name="pain_hold_still">Još boli</string>
+    <string name="load_advice_link">TRAZO predlaže %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO predlaže pomoć od %1$s kg</string>
+    <string name="load_advice_review">Pregledaj</string>
+    <string name="load_advice_title">Preporuka opterećenja</string>
+    <string name="load_advice_none">bez zadanog opterećenja</string>
+    <string name="load_advice_current">Sada u tvom planu: %1$s</string>
+    <string name="load_advice_last">Zadnje zabilježeno: %1$s</string>
+    <string name="load_advice_proposed">Preporučeno: %1$s</string>
+    <string name="load_advice_field">Opterećenje za spremanje (kg)</string>
+    <string name="load_advice_field_added">Dodatni uteg za spremanje (kg)</string>
+    <string name="load_advice_field_assisted">Pomoć za spremanje (kg)</string>
+    <string name="load_advice_limit">Zasad možeš spremiti najviše %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Zasad ti treba najmanje %1$s kg pomoći.</string>
+    <string name="load_advice_control">Mijenja se samo taj trening. Ti odlučuješ: izmijeni vrijednost ili ostavi plan kakav jest.</string>
+    <string name="load_advice_save">Spremi u plan</string>
+    <string name="load_advice_not_now">Ne sada</string>
+    <string name="load_advice_saved">Spremljeno u plan: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Nije bilo moguće potvrditi. Provjeri vezu i pokušaj ponovno; neće se primijeniti dvaput.</string>
+    <string name="load_advice_outdated">Promijenilo se otkako si vidio. Ništa nije izmijenjeno: pogledaj nove vrijednosti.</string>
+    <string name="load_advice_gone">Ova preporuka više ne vrijedi. Ništa nije izmijenjeno.</string>
+    <string name="workout_proposal_decrease">Prijedlog: smanji na %1$s kg</string>
+    <string name="workout_proposal_less_help">Prijedlog: manje pomoći, %1$s kg</string>
+    <string name="adjustments_title_manual">Promjene tvog plana</string>
+    <string name="adjustments_accepted">Preporuke koje si prihvatio: %1$d</string>
 </resources>

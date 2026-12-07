@@ -29,6 +29,14 @@ interface PlansApi {
     @GET("api/v1/plans/current/blocks/summary") suspend fun blockSummaries(): Response<BlockSummaries>
     @GET("api/v1/plans/current/recommendations") suspend fun recommendations(): Response<Recommendations>
     @GET("api/v1/plans/current/adaptations") suspend fun adaptations(@Query("take") take: Int = 50, @Query("scope") scope: String = "block"): Response<AdaptationHistoryView>
+    @GET("api/v1/plans/current/load-recommendations")
+    suspend fun loadRecommendations(): Response<com.trazo.android.data.model.LoadRecommendationsView>
+    @POST("api/v1/plans/current/load-recommendations/{id}/accept")
+    suspend fun acceptLoad(
+        @Path("id") id: String, @Body request: com.trazo.android.data.model.AcceptLoadRequest
+    ): Response<com.trazo.android.data.model.LoadAcceptedView>
+    @POST("api/v1/plans/current/load-recommendations/{id}/dismiss")
+    suspend fun dismissLoad(@Path("id") id: String, @Body request: com.trazo.android.data.model.DismissLoadRequest): Response<Unit>
     @GET("api/v1/plans/current/history") suspend fun history(@Query("take") take: Int = 30): Response<List<HistoryItem>>
     @GET("api/v1/plans/current/review-request") suspend fun reviewRequest(@Query("messages") messages: Boolean = false): Response<ReviewRequestView>
     @POST("api/v1/plans/current/review-request") suspend fun requestReview(@Body request: ReviewRequestBody): Response<ReviewRequestView>

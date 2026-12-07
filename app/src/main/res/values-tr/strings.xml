@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Yalnızca bu bloğu gör</string>
     <string name="adjustments_after">Sonrasında: %1$s</string>
     <string name="adjustments_empty">Henüz ayarlama yok. Her seansı kaydettiğinde TRAZO onu inceler ve burada neyin neden değiştiğini ya da planın olduğu gibi kaldığını görürsün.</string>
-    <string name="adjustments_empty_manual">Burada atladığın veya taşıdığın seansları görürsün. TRAZO elle hazırlanan planlardaki set, yük ve hafifletmeleri asla kendi kendine değiştirmez.</string>
+    <string name="adjustments_empty_manual">Atladığın veya taşıdığın antrenmanları ve kabul ettiğin önerileri burada göreceksin. TRAZO elle oluşturulan planların setlerini, yüklerini ve hafifletme haftalarını kendiliğinden değiştirmez.</string>
     <string name="workout_proposal_estimate">Önerilen yük: %1$s kg (bu egzersizdeki son %2$d seansından tahmin edildi)</string>
     <string name="finish_recalculated">TRAZO yaklaşan seanslarını bu antrenmanla yeniden hesapladı: %1$d ayarlama.</string>
     <string name="finish_reviewed_kept">TRAZO bu seansı inceledi ve planın olduğu gibi kalıyor: hiçbir şeyin değişmesi gerekmedi.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Hâlâ ağrıyor mu? (%1$s)</string>
     <string name="pain_hold_gone">Artık ağrımıyor</string>
     <string name="pain_hold_still">Hâlâ ağrıyor</string>
+    <string name="load_advice_link">TRAZO %1$s kg öneriyor</string>
+    <string name="load_advice_link_assisted">TRAZO %1$s kg yardım öneriyor</string>
+    <string name="load_advice_review">İncele</string>
+    <string name="load_advice_title">Yük önerisi</string>
+    <string name="load_advice_none">belirlenmiş yük yok</string>
+    <string name="load_advice_current">Planında şu an: %1$s</string>
+    <string name="load_advice_last">Son kayıt: %1$s</string>
+    <string name="load_advice_proposed">Önerilen: %1$s</string>
+    <string name="load_advice_field">Kaydedilecek yük (kg)</string>
+    <string name="load_advice_field_added">Kaydedilecek ek ağırlık (kg)</string>
+    <string name="load_advice_field_assisted">Kaydedilecek yardım (kg)</string>
+    <string name="load_advice_limit">Şimdilik en fazla %1$s kg kaydedebilirsin.</string>
+    <string name="load_advice_limit_assisted">Şimdilik en az %1$s kg yardıma ihtiyacın var.</string>
+    <string name="load_advice_control">Yalnızca o antrenman değişir. Karar senin: değeri düzenle ya da planını olduğu gibi bırak.</string>
+    <string name="load_advice_save">Planına kaydet</string>
+    <string name="load_advice_not_now">Şimdi değil</string>
+    <string name="load_advice_saved">Planına kaydedildi: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Doğrulanamadı. Bağlantını kontrol edip tekrar dene; iki kez uygulanmaz.</string>
+    <string name="load_advice_outdated">Sen gördükten sonra değişti. Hiçbir şey değiştirilmedi: yeni değerlere bak.</string>
+    <string name="load_advice_gone">Bu öneri artık geçerli değil. Hiçbir şey değiştirilmedi.</string>
+    <string name="workout_proposal_decrease">Öneri: %1$s kg\'a düşür</string>
+    <string name="workout_proposal_less_help">Öneri: daha az yardım, %1$s kg</string>
+    <string name="adjustments_title_manual">Planındaki değişiklikler</string>
+    <string name="adjustments_accepted">Kabul ettiğin öneriler: %1$d</string>
 </resources>

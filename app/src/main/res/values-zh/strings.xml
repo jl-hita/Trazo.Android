@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">仅查看本阶段</string>
     <string name="adjustments_after">之后：%1$s</string>
     <string name="adjustments_empty">暂无调整。每次你记录训练，TRAZO 都会进行检查，你可以在这里看到有哪些改动及原因，或计划保持不变。</string>
-    <string name="adjustments_empty_manual">这里会显示你跳过或移动的训练。TRAZO 不会自行更改手动计划的组数、重量或减负周。</string>
+    <string name="adjustments_empty_manual">这里会显示你跳过或移动的训练，以及你采纳的建议。TRAZO 不会自行更改手动计划的组数、重量或减量周。</string>
     <string name="workout_proposal_estimate">建议重量：%1$s kg（根据你最近 %2$d 次该动作的训练估算）</string>
     <string name="finish_recalculated">TRAZO 已根据本次训练重新计算你接下来的训练：%1$d 项调整。</string>
     <string name="finish_reviewed_kept">TRAZO 已检查本次训练，你的计划保持不变：无需任何更改。</string>
@@ -825,4 +825,28 @@
     <string name="pain_hold_question">还疼吗？（%1$s）</string>
     <string name="pain_hold_gone">已经不疼了</string>
     <string name="pain_hold_still">还在疼</string>
+    <string name="load_advice_link">TRAZO 建议 %1$s 公斤</string>
+    <string name="load_advice_link_assisted">TRAZO 建议辅助 %1$s 公斤</string>
+    <string name="load_advice_review">查看</string>
+    <string name="load_advice_title">重量建议</string>
+    <string name="load_advice_none">未设定重量</string>
+    <string name="load_advice_current">计划中现为：%1$s</string>
+    <string name="load_advice_last">上次记录：%1$s</string>
+    <string name="load_advice_proposed">建议：%1$s</string>
+    <string name="load_advice_field">要保存的重量（公斤）</string>
+    <string name="load_advice_field_added">要保存的负重（公斤）</string>
+    <string name="load_advice_field_assisted">要保存的辅助重量（公斤）</string>
+    <string name="load_advice_limit">目前最多可保存 %1$s 公斤。</string>
+    <string name="load_advice_limit_assisted">目前至少需要 %1$s 公斤辅助。</string>
+    <string name="load_advice_control">只改动那一次训练。由你决定：修改数值，或保持计划不变。</string>
+    <string name="load_advice_save">保存到计划</string>
+    <string name="load_advice_not_now">暂不</string>
+    <string name="load_advice_saved">已保存到计划：%1$s 公斤</string>
+    <string name="load_advice_unconfirmed">无法确认。请检查网络后重试；不会重复应用。</string>
+    <string name="load_advice_outdated">你查看之后内容已变化。未做任何修改，请查看新数值。</string>
+    <string name="load_advice_gone">该建议已失效。未做任何修改。</string>
+    <string name="workout_proposal_decrease">建议：降到 %1$s 公斤</string>
+    <string name="workout_proposal_less_help">建议：减少辅助，%1$s 公斤</string>
+    <string name="adjustments_title_manual">计划变更</string>
+    <string name="adjustments_accepted">你采纳的建议：%1$d</string>
 </resources>

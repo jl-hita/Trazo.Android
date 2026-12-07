@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ikusi bloke hau bakarrik</string>
     <string name="adjustments_after">Ondoren: %1$s</string>
     <string name="adjustments_empty">Oraindik ez dago doikuntzarik. Saio bat erregistratzen duzun bakoitzean, TRAZOk berrikusi egiten du, eta hemen ikusiko duzu zer aldatu den eta zergatik, edo plana den bezala jarraitzen duela.</string>
-    <string name="adjustments_empty_manual">Hemen saltatzen edo mugitzen dituzun saioak ikusiko dituzu. TRAZOk ez ditu bere kabuz aldatzen eskuzko planen serieak, kargak edo arintzeak.</string>
+    <string name="adjustments_empty_manual">Hemen ikusiko dituzu saltatzen edo lekuz aldatzen dituzun saioak eta onartzen dituzun gomendioak. TRAZOk ez ditu bere kabuz aldatzen eskuzko planen serieak, kargak edo deskargak.</string>
     <string name="workout_proposal_estimate">Proposatutako karga: %1$s kg (ariketa honen azken %2$d saioetan oinarrituta kalkulatua)</string>
     <string name="finish_recalculated">TRAZOk berriro kalkulatu ditu zure hurrengo saioak entrenamendu honekin: %1$d doikuntza.</string>
     <string name="finish_reviewed_kept">TRAZOk saio hau berrikusi du eta zure plana den bezala jarraitzen du: ez zen ezer aldatu behar izan.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Oraindik min ematen du? (%1$s)</string>
     <string name="pain_hold_gone">Jada ez dit minik ematen</string>
     <string name="pain_hold_still">Oraindik min ematen du</string>
+    <string name="load_advice_link">TRAZOk %1$s kg proposatzen du</string>
+    <string name="load_advice_link_assisted">TRAZOk %1$s kg-ko laguntza proposatzen du</string>
+    <string name="load_advice_review">Berrikusi</string>
+    <string name="load_advice_title">Karga-gomendioa</string>
+    <string name="load_advice_none">kargarik finkatu gabe</string>
+    <string name="load_advice_current">Orain zure planean: %1$s</string>
+    <string name="load_advice_last">Azken erregistroa: %1$s</string>
+    <string name="load_advice_proposed">Gomendatua: %1$s</string>
+    <string name="load_advice_field">Gordetzeko karga (kg)</string>
+    <string name="load_advice_field_added">Gordetzeko lasta (kg)</string>
+    <string name="load_advice_field_assisted">Gordetzeko laguntza (kg)</string>
+    <string name="load_advice_limit">Oraingoz gehienez %1$s kg gorde ditzakezu.</string>
+    <string name="load_advice_limit_assisted">Oraingoz gutxienez %1$s kg-ko laguntza behar duzu.</string>
+    <string name="load_advice_control">Saio hori bakarrik aldatzen da. Zuk erabakitzen duzu: aldatu balioa edo utzi plana dagoen bezala.</string>
+    <string name="load_advice_save">Gorde zure planean</string>
+    <string name="load_advice_not_now">Orain ez</string>
+    <string name="load_advice_saved">Zure planean gordeta: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Ezin izan da baieztatu. Egiaztatu konexioa eta saiatu berriro; ez da bi aldiz aplikatuko.</string>
+    <string name="load_advice_outdated">Ikusi zenuenetik aldatu da. Ez da ezer aldatu: begiratu balio berriak.</string>
+    <string name="load_advice_gone">Gomendio hau jada ez da baliagarria. Ez da ezer aldatu.</string>
+    <string name="workout_proposal_decrease">Proposamena: jaitsi %1$s kg-ra</string>
+    <string name="workout_proposal_less_help">Proposamena: laguntza gutxiago, %1$s kg</string>
+    <string name="adjustments_title_manual">Zure planaren aldaketak</string>
+    <string name="adjustments_accepted">Onartu dituzun gomendioak: %1$d</string>
 </resources>

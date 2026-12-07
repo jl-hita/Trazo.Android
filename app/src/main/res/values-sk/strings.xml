@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Zobraziť len tento blok</string>
     <string name="adjustments_after">Potom: %1$s</string>
     <string name="adjustments_empty">Zatiaľ žiadne úpravy. Zakaždým, keď zapíšeš tréning, TRAZO ho skontroluje a tu uvidíš, čo sa zmenilo a prečo, alebo že plán zostáva bez zmeny.</string>
-    <string name="adjustments_empty_manual">Tu uvidíš tréningy, ktoré preskočíš alebo presunieš. TRAZO nikdy sám nemení série, váhy ani odľahčenia v ručných plánoch.</string>
+    <string name="adjustments_empty_manual">Tu uvidíš tréningy, ktoré preskočíš alebo presunieš, a odporúčania, ktoré prijmeš. TRAZO samo nemení série, záťaže ani odľahčenia v ručných plánoch.</string>
     <string name="workout_proposal_estimate">Navrhnutá záťaž: %1$s kg (odhadnuté z tvojich posledných tréningov s týmto cvikom: %2$d)</string>
     <string name="finish_recalculated">TRAZO prepočítalo tvoje nadchádzajúce tréningy podľa tohto tréningu: úprav %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO tento tréning skontrolovalo a tvoj plán zostáva bez zmeny: nebolo treba nič meniť.</string>
@@ -840,4 +840,28 @@
     <string name="pain_hold_question">Bolí to ešte? (%1$s)</string>
     <string name="pain_hold_gone">Už ma to nebolí</string>
     <string name="pain_hold_still">Stále to bolí</string>
+    <string name="load_advice_link">TRAZO navrhuje %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO navrhuje dopomoc %1$s kg</string>
+    <string name="load_advice_review">Skontrolovať</string>
+    <string name="load_advice_title">Odporúčanie záťaže</string>
+    <string name="load_advice_none">záťaž nenastavená</string>
+    <string name="load_advice_current">Teraz v pláne: %1$s</string>
+    <string name="load_advice_last">Naposledy zapísané: %1$s</string>
+    <string name="load_advice_proposed">Odporúčané: %1$s</string>
+    <string name="load_advice_field">Záťaž na uloženie (kg)</string>
+    <string name="load_advice_field_added">Prídavná záťaž na uloženie (kg)</string>
+    <string name="load_advice_field_assisted">Dopomoc na uloženie (kg)</string>
+    <string name="load_advice_limit">Zatiaľ môžeš uložiť najviac %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Zatiaľ potrebuješ dopomoc aspoň %1$s kg.</string>
+    <string name="load_advice_control">Zmení sa len tento tréning. Rozhoduješ ty: uprav hodnotu alebo nechaj plán tak.</string>
+    <string name="load_advice_save">Uložiť do plánu</string>
+    <string name="load_advice_not_now">Teraz nie</string>
+    <string name="load_advice_saved">Uložené do plánu: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Nepodarilo sa potvrdiť. Skontroluj pripojenie a skús to znova; nepoužije sa dvakrát.</string>
+    <string name="load_advice_outdated">Od zobrazenia sa to zmenilo. Nič sa neupravilo: skontroluj nové hodnoty.</string>
+    <string name="load_advice_gone">Toto odporúčanie už neplatí. Nič sa neupravilo.</string>
+    <string name="workout_proposal_decrease">Návrh: znížiť na %1$s kg</string>
+    <string name="workout_proposal_less_help">Návrh: menej dopomoci, %1$s kg</string>
+    <string name="adjustments_title_manual">Zmeny tvojho plánu</string>
+    <string name="adjustments_accepted">Prijaté odporúčania: %1$d</string>
 </resources>

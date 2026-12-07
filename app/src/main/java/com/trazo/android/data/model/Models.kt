@@ -97,7 +97,7 @@ data class ExerciseView(
 data class LastSetView(val setNumber: Int, val weightKg: Double?, val repetitions: Int?, val rir: Double?)
 
 /**
- * [suggestionBasis] is "repeat" (same load), "increase" (every set reached the top of the range), "recalibrate" (last done too long ago: no load is proposed or prefilled)
+ * [suggestionBasis] is "repeat" (same load), "increase" (every set reached the top of the range), "decrease" (manual plans), "recalibrate" (last done too long ago: no load is proposed or prefilled)
  * or "estimate" (Premium: estimated from
  * the best of the last [basedOnSessions] sessions of the exercise).
  */
@@ -123,7 +123,31 @@ data class AdaptationHistoryView(
     val reviews: Int = 0, val changes: Int = 0, val sessionsAdjusted: Int = 0, val automatic: Boolean = false,
     val entries: List<AdaptationEntryView> = emptyList(),
     /** "block" (the block in progress, the default) or "plan" (every block of the active plan). */
-    val scope: String = "block", val planChanges: Int = 0, val hasEarlier: Boolean = false
+    val scope: String = "block", val planChanges: Int = 0, val hasEarlier: Boolean = false,
+    /** Load recommendations the user accepted: theirs, in neither [changes] nor [sessionsAdjusted]. */
+    val acceptedByUser: Int = 0
+)
+
+/**
+ * A change of load proposed for the next pending session of a manual plan. [action] is "increase" or "decrease" of the number; in an
+ * assisted exercise the number is the help. [limitKg], when something holds progression back, is the most (or, assisted, the least)
+ * that may be saved.
+ */
+data class LoadRecommendationView(
+    val id: String, val sessionId: String, val sessionTitle: String, val date: String?, val exerciseId: String, val name: String,
+    val loadMode: String?, val minRepetitions: Int, val maxRepetitions: Int, val targetRir: Double?, val currentTargetKg: Double?,
+    val lastUsedKg: Double?, val proposedKg: Double, val action: String, val explanation: String, val basedOnDate: String,
+    val limitKg: Double? = null
+)
+
+data class LoadRecommendationsView(val items: List<LoadRecommendationView> = emptyList(), val locked: Boolean = false)
+
+data class AcceptLoadRequest(val clientRequestId: String, val sessionId: String, val exerciseId: String, val loadKg: Double)
+
+data class DismissLoadRequest(val sessionId: String, val exerciseId: String)
+
+data class LoadAcceptedView(
+    val session: SessionView, val previousKg: Double?, val appliedKg: Double, val sessionsChanged: Int, val replayed: Boolean = false
 )
 
 data class LoggedSetView(

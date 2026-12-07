@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">このブロックのみ見る</string>
     <string name="adjustments_after">調整後：%1$s</string>
     <string name="adjustments_empty">まだ調整はありません。トレーニングを記録するたびにTRAZOが確認し、何がなぜ変わったか、またはプランがそのままであることをここでお知らせします。</string>
-    <string name="adjustments_empty_manual">ここにはスキップまたは移動したトレーニングが表示されます。TRAZOが手動プランのセット数・重量・ディロードを自動で変更することはありません。</string>
+    <string name="adjustments_empty_manual">スキップや移動をしたセッションと、適用したおすすめがここに表示されます。TRAZOが手動プランのセット、重量、ディロードを勝手に変えることはありません。</string>
     <string name="workout_proposal_estimate">提案重量：%1$s kg（この種目の直近%2$d回のトレーニングから推定）</string>
     <string name="finish_recalculated">TRAZOは今回のトレーニングをもとに、今後のトレーニングを再計算しました：調整%1$d件。</string>
     <string name="finish_reviewed_kept">TRAZOはこのトレーニングを確認しました。プランはそのままで、変更の必要はありませんでした。</string>
@@ -825,4 +825,28 @@
     <string name="pain_hold_question">まだ痛みますか？（%1$s）</string>
     <string name="pain_hold_gone">もう痛くない</string>
     <string name="pain_hold_still">まだ痛い</string>
+    <string name="load_advice_link">TRAZOの提案：%1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZOの提案：補助 %1$s kg</string>
+    <string name="load_advice_review">確認する</string>
+    <string name="load_advice_title">重量のおすすめ</string>
+    <string name="load_advice_none">設定なし</string>
+    <string name="load_advice_current">現在のプラン：%1$s</string>
+    <string name="load_advice_last">直近の記録：%1$s</string>
+    <string name="load_advice_proposed">おすすめ：%1$s</string>
+    <string name="load_advice_field">保存する重量（kg）</string>
+    <string name="load_advice_field_added">保存する加重（kg）</string>
+    <string name="load_advice_field_assisted">保存する補助重量（kg）</string>
+    <string name="load_advice_limit">今は最大 %1$s kg まで保存できます。</string>
+    <string name="load_advice_limit_assisted">今は少なくとも %1$s kg の補助が必要です。</string>
+    <string name="load_advice_control">変わるのはそのセッションだけです。値を編集するか、プランをそのままにするかはあなた次第です。</string>
+    <string name="load_advice_save">プランに保存</string>
+    <string name="load_advice_not_now">今はしない</string>
+    <string name="load_advice_saved">プランに保存しました：%1$s kg</string>
+    <string name="load_advice_unconfirmed">確認できませんでした。接続を確認して再試行してください。二重に適用されることはありません。</string>
+    <string name="load_advice_outdated">表示後に内容が変わりました。何も変更されていません。新しい値を確認してください。</string>
+    <string name="load_advice_gone">このおすすめは無効になりました。何も変更されていません。</string>
+    <string name="workout_proposal_decrease">提案：%1$s kg に下げる</string>
+    <string name="workout_proposal_less_help">提案：補助を減らして %1$s kg</string>
+    <string name="adjustments_title_manual">プランの変更</string>
+    <string name="adjustments_accepted">適用したおすすめ：%1$d</string>
 </resources>

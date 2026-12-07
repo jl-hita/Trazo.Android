@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Bekijk alleen dit blok</string>
     <string name="adjustments_after">Daarna: %1$s</string>
     <string name="adjustments_empty">Nog geen aanpassingen. Elke keer dat je een training vastlegt, beoordeelt TRAZO die en zie je hier wat er veranderd is en waarom, of dat het plan blijft zoals het is.</string>
-    <string name="adjustments_empty_manual">Hier zie je de trainingen die je overslaat of verplaatst. TRAZO past sets, gewichten of deloads van handmatige plannen nooit zelf aan.</string>
+    <string name="adjustments_empty_manual">Hier zie je de trainingen die je overslaat of verplaatst en de adviezen die je accepteert. TRAZO verandert sets, gewichten of deloads van handmatige schema\'s nooit uit zichzelf.</string>
     <string name="workout_proposal_estimate">Voorgesteld gewicht: %1$s kg (geschat op basis van je laatste %2$d trainingen met deze oefening)</string>
     <string name="finish_recalculated">TRAZO heeft je komende trainingen herberekend met deze training. Aanpassingen: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO heeft deze training beoordeeld en je plan blijft zoals het is: er hoefde niets te veranderen.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Doet het nog pijn? (%1$s)</string>
     <string name="pain_hold_gone">Het doet geen pijn meer</string>
     <string name="pain_hold_still">Het doet nog pijn</string>
+    <string name="load_advice_link">TRAZO stelt %1$s kg voor</string>
+    <string name="load_advice_link_assisted">TRAZO stelt %1$s kg ondersteuning voor</string>
+    <string name="load_advice_review">Bekijken</string>
+    <string name="load_advice_title">Gewichtsadvies</string>
+    <string name="load_advice_none">geen gewicht ingesteld</string>
+    <string name="load_advice_current">Nu in je schema: %1$s</string>
+    <string name="load_advice_last">Laatst genoteerd: %1$s</string>
+    <string name="load_advice_proposed">Geadviseerd: %1$s</string>
+    <string name="load_advice_field">Op te slaan gewicht (kg)</string>
+    <string name="load_advice_field_added">Op te slaan extra gewicht (kg)</string>
+    <string name="load_advice_field_assisted">Op te slaan ondersteuning (kg)</string>
+    <string name="load_advice_limit">Voorlopig kun je hoogstens %1$s kg opslaan.</string>
+    <string name="load_advice_limit_assisted">Voorlopig heb je minstens %1$s kg ondersteuning nodig.</string>
+    <string name="load_advice_control">Alleen die training verandert. Jij beslist: pas de waarde aan of laat je schema zoals het is.</string>
+    <string name="load_advice_save">Opslaan in je schema</string>
+    <string name="load_advice_not_now">Niet nu</string>
+    <string name="load_advice_saved">Opgeslagen in je schema: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Het kon niet worden bevestigd. Controleer de verbinding en probeer opnieuw; het wordt niet twee keer toegepast.</string>
+    <string name="load_advice_outdated">Dit is veranderd sinds je het zag. Er is niets aangepast: bekijk de nieuwe waarden.</string>
+    <string name="load_advice_gone">Dit advies geldt niet meer. Er is niets aangepast.</string>
+    <string name="workout_proposal_decrease">Voorstel: verlagen naar %1$s kg</string>
+    <string name="workout_proposal_less_help">Voorstel: minder ondersteuning, %1$s kg</string>
+    <string name="adjustments_title_manual">Wijzigingen in je schema</string>
+    <string name="adjustments_accepted">Geaccepteerde adviezen: %1$d</string>
 </resources>

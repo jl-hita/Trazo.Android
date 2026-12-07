@@ -493,8 +493,9 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
 fun AdaptationsScreen(viewModel: AdaptationsViewModel, onBack: () -> Unit) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     Column(Modifier.fillMaxSize()) {
-        TrazoTopBar(stringResource(R.string.adjustments_title), onBack)
         val history = state.history
+        // In a plan the user wrote the list is theirs, not what TRAZO adjusted.
+        TrazoTopBar(stringResource(if (history?.automatic == false) R.string.adjustments_title_manual else R.string.adjustments_title), onBack)
         when {
             state.loading -> LoadingBox()
             state.error != null -> ErrorBox(state.error!!, viewModel::load)
@@ -506,6 +507,7 @@ fun AdaptationsScreen(viewModel: AdaptationsViewModel, onBack: () -> Unit) {
                         stringResource(if (state.wholePlan) R.string.adjustments_totals_plan else R.string.adjustments_totals_block, history.changes, history.sessionsAdjusted, history.reviews),
                         style = MaterialTheme.typography.titleMedium
                     )
+                    if (history.acceptedByUser > 0) Text(stringResource(R.string.adjustments_accepted, history.acceptedByUser), color = TrazoPalette.Link)
                 }
                 if (history.entries.isEmpty()) item { Text(stringResource(R.string.adjustments_block_empty), color = TrazoPalette.TextSecondary) }
                 // Earlier blocks are not forgotten, but the screen is about what is being trained now.

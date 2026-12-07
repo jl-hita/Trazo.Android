@@ -23,6 +23,22 @@ fun problem(code: Int, title: String): String = """{"title":"$title","status":$c
 class FakePlansApi : PlansApi {
     var undoResponse: () -> Response<SessionView> = { Response.success(sampleSession()) }
     override suspend fun undoLog(sessionId: String) = undoResponse()
+    var recommendationsResponse: () -> Response<LoadRecommendationsView> = { Response.success(LoadRecommendationsView()) }
+    var acceptResponse: (AcceptLoadRequest) -> Response<LoadAcceptedView> = {
+        Response.success(LoadAcceptedView(sampleSession(it.sessionId), null, it.loadKg, 1))
+    }
+    var dismissResponse: () -> Response<Unit> = { Response.success(Unit) }
+    val accepted = mutableListOf<Pair<String, AcceptLoadRequest>>()
+    val dismissed = mutableListOf<Pair<String, DismissLoadRequest>>()
+    override suspend fun loadRecommendations() = recommendationsResponse()
+    override suspend fun acceptLoad(id: String, request: AcceptLoadRequest): Response<LoadAcceptedView> {
+        accepted += id to request
+        return acceptResponse(request)
+    }
+    override suspend fun dismissLoad(id: String, request: DismissLoadRequest): Response<Unit> {
+        dismissed += id to request
+        return dismissResponse()
+    }
     var painHoldsResponse: () -> Response<List<PainHoldView>> = { Response.success(emptyList()) }
     val resolvedHolds = mutableListOf<String>()
     var resolveHoldResponse: () -> Response<Unit> = { Response.success(Unit) }

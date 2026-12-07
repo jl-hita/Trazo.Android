@@ -40,6 +40,9 @@ import com.trazo.android.ui.plan.LoadModeTag
 import com.trazo.android.ui.plan.supersetHint
 import com.trazo.android.ui.plan.warmupText
 import com.trazo.android.ui.catalog.ExerciseInfoDialog
+import com.trazo.android.ui.plan.LoadAdviceLine
+import com.trazo.android.ui.plan.LoadAdviceSheet
+import com.trazo.android.ui.plan.LoadAdviceViewModel
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoField
@@ -55,7 +58,9 @@ fun WorkoutScreen(
     viewModel: WorkoutViewModel, onExit: () -> Unit, onExercise: (String) -> Unit, onRestStarted: () -> Unit = {},
     exactAlarm: ExactAlarmOffer? = null,
     /** The calories of the workout just sent, when the user asked for them. */
-    energy: @Composable () -> Unit = {}
+    energy: @Composable () -> Unit = {},
+    /** The load recommendations of a manual plan, offered once the workout is sent. */
+    loadAdvice: LoadAdviceViewModel? = null
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val resting = state.rest != null
@@ -79,7 +84,7 @@ fun WorkoutScreen(
     BackHandler(enabled = done == null) { confirmLeave = true }
     val health = com.trazo.android.ui.common.LocalHealthGate.current
 
-    if (done != null) { FinishedScreen(done, onExit, energy); return }
+    if (done != null) { FinishedScreen(done, onExit, energy, loadAdvice); return }
 
     Column(Modifier.fillMaxSize().imePadding()) {
         TrazoTopBar(state.session?.title ?: stringResource(R.string.workout_title), onBack = { confirmLeave = true })
@@ -259,6 +264,10 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
         when (last.suggestionBasis) {
             "increase" -> stringResource(R.string.workout_proposal_increase, WorkoutViewModel.formatKg(proposed))
             "estimate" -> stringResource(R.string.workout_proposal_estimate, WorkoutViewModel.formatKg(proposed), last.basedOnSessions ?: 2)
+            "decrease" -> stringResource(
+                if (mode == LoadMode.Assisted) R.string.workout_proposal_less_help else R.string.workout_proposal_decrease,
+                WorkoutViewModel.formatKg(proposed)
+            )
             else -> stringResource(R.string.workout_proposal_repeat, WorkoutViewModel.formatKg(proposed))
         },
         color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
@@ -581,7 +590,13 @@ private fun FinishDialog(state: WorkoutState, onDismiss: () -> Unit, onSend: (Fi
 }
 
 @Composable
-private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @Composable () -> Unit) {
+private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @Composable () -> Unit, loadAdvice: LoadAdviceViewModel?) {
+    // Only for a manual plan with recommendations, and only with the server's answer: a queued workout offers none.
+    val advice = loadAdvice?.takeIf { done.result?.adaptation?.let { it.manual && !it.locked } == true }
+    LaunchedEffect(advice != null) {
+        if (advice != null) advice.refresh()
+    }
+    advice?.let { LoadAdviceSheet(it) }
     Column(Modifier.fillMaxSize()) {
         TrazoTopBar(stringResource(R.string.finish_sent))
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -605,6 +620,9 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
                         (if (shared) loads.take(1) else loads).forEach { (id, load) ->
                             val target = stringResource(if (report.manual) R.string.finish_suggested_load else R.string.session_target_load, WorkoutViewModel.formatKg(load))
                             Text(if (shared || same.size == 1) target else "${names[id].orEmpty()} · $target", color = TrazoPalette.Link)
+                        }
+                        advice?.let { vm ->
+                            same.forEach { LoadAdviceLine(vm, it.exerciseId, name = names[it.exerciseId].takeIf { same.size > 1 }) }
                         }
                     }
                 }

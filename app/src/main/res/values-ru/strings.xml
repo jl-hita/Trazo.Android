@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Показать только этот блок</string>
     <string name="adjustments_after">После: %1$s</string>
     <string name="adjustments_empty">Корректировок пока нет. Каждый раз, когда вы записываете тренировку, TRAZO проверяет её, и здесь вы увидите, что изменилось и почему, или что план остаётся прежним.</string>
-    <string name="adjustments_empty_manual">Здесь вы увидите пропущенные или перенесённые тренировки. TRAZO никогда не меняет сам подходы, веса и разгрузки в ручных планах.</string>
+    <string name="adjustments_empty_manual">Здесь будут пропущенные и перенесённые тренировки и принятые рекомендации. TRAZO сам не меняет подходы, веса и разгрузки в ручных планах.</string>
     <string name="workout_proposal_estimate">Предлагаемый вес: %1$s кг (оценка по вашим последним тренировкам с этим упражнением: %2$d)</string>
     <string name="finish_recalculated">TRAZO пересчитал ваши ближайшие тренировки с учётом этой тренировки: корректировок — %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO проверил эту тренировку, и ваш план остаётся прежним: менять ничего не потребовалось.</string>
@@ -840,4 +840,28 @@
     <string name="pain_hold_question">Всё ещё болит? (%1$s)</string>
     <string name="pain_hold_gone">Больше не болит</string>
     <string name="pain_hold_still">Всё ещё болит</string>
+    <string name="load_advice_link">TRAZO предлагает %1$s кг</string>
+    <string name="load_advice_link_assisted">TRAZO предлагает помощь %1$s кг</string>
+    <string name="load_advice_review">Посмотреть</string>
+    <string name="load_advice_title">Рекомендация по весу</string>
+    <string name="load_advice_none">вес не задан</string>
+    <string name="load_advice_current">Сейчас в плане: %1$s</string>
+    <string name="load_advice_last">Последняя запись: %1$s</string>
+    <string name="load_advice_proposed">Рекомендуется: %1$s</string>
+    <string name="load_advice_field">Вес для сохранения (кг)</string>
+    <string name="load_advice_field_added">Отягощение для сохранения (кг)</string>
+    <string name="load_advice_field_assisted">Помощь для сохранения (кг)</string>
+    <string name="load_advice_limit">Пока можно сохранить не более %1$s кг.</string>
+    <string name="load_advice_limit_assisted">Пока нужна помощь не менее %1$s кг.</string>
+    <string name="load_advice_control">Изменится только эта тренировка. Решаете вы: измените значение или оставьте план как есть.</string>
+    <string name="load_advice_save">Сохранить в план</string>
+    <string name="load_advice_not_now">Не сейчас</string>
+    <string name="load_advice_saved">Сохранено в план: %1$s кг</string>
+    <string name="load_advice_unconfirmed">Не удалось подтвердить. Проверьте соединение и повторите; дважды это не применится.</string>
+    <string name="load_advice_outdated">С момента просмотра всё изменилось. Ничего не изменено: проверьте новые значения.</string>
+    <string name="load_advice_gone">Эта рекомендация больше не действует. Ничего не изменено.</string>
+    <string name="workout_proposal_decrease">Предложение: снизить до %1$s кг</string>
+    <string name="workout_proposal_less_help">Предложение: меньше помощи, %1$s кг</string>
+    <string name="adjustments_title_manual">Изменения вашего плана</string>
+    <string name="adjustments_accepted">Принятые рекомендации: %1$d</string>
 </resources>

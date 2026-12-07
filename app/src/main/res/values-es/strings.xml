@@ -54,7 +54,7 @@
     <string name="adjustments_only_block">Ver solo este bloque</string>
     <string name="adjustments_after">Tras: %1$s</string>
     <string name="adjustments_empty">Aún no hay ajustes. Cada vez que registres una sesión, TRAZO la revisará y verás aquí qué ha cambiado y por qué, o que el plan se mantiene.</string>
-    <string name="adjustments_empty_manual">Aquí verás las sesiones que omitas o recoloques. TRAZO no cambia por su cuenta las series, cargas ni descargas de los planes manuales.</string>
+    <string name="adjustments_empty_manual">Aquí verás las sesiones que omitas o recoloques y las recomendaciones que aceptes. TRAZO no cambia por su cuenta las series, cargas ni descargas de los planes manuales.</string>
     <string name="workout_proposal_estimate">Propuesta de hoy: %1$s kg (estimada con tus últimas %2$d sesiones de este ejercicio)</string>
     <string name="finish_recalculated">TRAZO ha recalculado tus próximas sesiones con este entrenamiento. Ajustes: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO ha revisado esta sesión y tu plan se mantiene: no hacía falta cambiar nada.</string>
@@ -853,4 +853,28 @@
     <string name="pain_hold_question">¿Sigue doliendo? (%1$s)</string>
     <string name="pain_hold_gone">Ya no me duele</string>
     <string name="pain_hold_still">Sigue doliendo</string>
+    <string name="load_advice_link">TRAZO propone %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO propone %1$s kg de ayuda</string>
+    <string name="load_advice_review">Revisar</string>
+    <string name="load_advice_title">Recomendación de carga</string>
+    <string name="load_advice_none">sin carga fijada</string>
+    <string name="load_advice_current">Ahora en tu plan: %1$s</string>
+    <string name="load_advice_last">Última registrada: %1$s</string>
+    <string name="load_advice_proposed">Recomendada: %1$s</string>
+    <string name="load_advice_field">Carga a guardar (kg)</string>
+    <string name="load_advice_field_added">Lastre a guardar (kg)</string>
+    <string name="load_advice_field_assisted">Ayuda a guardar (kg)</string>
+    <string name="load_advice_limit">Por ahora puedes guardar %1$s kg como máximo.</string>
+    <string name="load_advice_limit_assisted">Por ahora necesitas al menos %1$s kg de ayuda.</string>
+    <string name="load_advice_control">Solo cambia esa sesión. Tú decides: edita el valor o deja tu plan como está.</string>
+    <string name="load_advice_save">Guardar en tu plan</string>
+    <string name="load_advice_not_now">Ahora no</string>
+    <string name="load_advice_saved">Guardado en tu plan: %1$s kg</string>
+    <string name="load_advice_unconfirmed">No se ha podido confirmar. Revisa la conexión y vuelve a intentarlo; no se aplicará dos veces.</string>
+    <string name="load_advice_outdated">Ha cambiado desde que la viste. No se ha modificado nada: revisa los valores nuevos.</string>
+    <string name="load_advice_gone">Esta recomendación ya no vale. No se ha modificado nada.</string>
+    <string name="workout_proposal_decrease">Propuesta: bajar a %1$s kg</string>
+    <string name="workout_proposal_less_help">Propuesta: menos ayuda, %1$s kg</string>
+    <string name="adjustments_title_manual">Cambios de tu plan</string>
+    <string name="adjustments_accepted">Recomendaciones que aceptaste: %1$d</string>
 </resources>

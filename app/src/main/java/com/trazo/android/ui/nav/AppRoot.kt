@@ -63,6 +63,7 @@ import com.trazo.android.ui.plan.*
 import com.trazo.android.ui.manual.ManualPlanScreen
 import com.trazo.android.ui.manual.ManualPlanViewModel
 import com.trazo.android.ui.theme.TrazoPalette
+import com.trazo.android.ui.plan.LoadAdviceViewModel
 import com.trazo.android.ui.workout.WorkoutScreen
 import com.trazo.android.ui.workout.WorkoutViewModel
 
@@ -358,14 +359,16 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 composable(Routes.SESSION, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
                     val vm: SessionViewModel = containerViewModel(key = "session-$id") { SessionViewModel(it.plans, it.exercises, id, it.drafts) }
+                    val loadAdvice: LoadAdviceViewModel = containerViewModel(key = "load-advice-$id") { LoadAdviceViewModel(it.plans) }
                     SessionScreen(vm, c.plans.week, id, lookup = c.plans::session, onBack = { nav.popBackStack() }, onPremium = { nav.navigate(Routes.premium("session")) }, onStart = { nav.navigate(Routes.workout(id)) }, onExercise = { nav.navigate(Routes.exercise(it)) }, onEdit = { nav.navigate(Routes.sessionEdit(id)) }, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, it.log) }, painHolds = {
                         val holds: PainHoldsViewModel = containerViewModel(key = "pain-holds") { PainHoldsViewModel(it.plans) }
                         PainHoldsCard(holds)
-                    })
+                    }, loadAdvice = loadAdvice)
                 }
                 composable(Routes.WORKOUT, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
                     val vm: WorkoutViewModel = containerViewModel(key = "workout-$id") { WorkoutViewModel(it.plans, it.drafts, id, exercises = it.exercises, alarms = it.restAlarms) }
+                    val loadAdvice: LoadAdviceViewModel = containerViewModel(key = "load-advice-done-$id") { LoadAdviceViewModel(it.plans) }
                     // Without notifications there is no alert to be late, so the offer waits for them.
                     val exactAlarm = remember {
                         com.trazo.android.rest.ExactAlarmOffer(
@@ -374,7 +377,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                             decline = { c.exactAlarmChoice.declined = true }
                         )
                     }
-                    WorkoutScreen(vm, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, Unit) }, onRestStarted = askRestNotifications, exactAlarm = exactAlarm, onExit = { planVm.load(); nav.popBackStack(Routes.PLAN, inclusive = false) }, onExercise = { nav.navigate(Routes.exercise(it)) })
+                    WorkoutScreen(vm, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, Unit) }, onRestStarted = askRestNotifications, exactAlarm = exactAlarm, loadAdvice = loadAdvice, onExit = { planVm.load(); nav.popBackStack(Routes.PLAN, inclusive = false) }, onExercise = { nav.navigate(Routes.exercise(it)) })
                 }
                 composable(Routes.EXERCISE, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()

@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">عرض هذه الكتلة فقط</string>
     <string name="adjustments_after">بعد ذلك: %1$s</string>
     <string name="adjustments_empty">لا توجد تعديلات بعد. في كل مرة تسجّل فيها تمرينًا، يراجعه TRAZO وسترى هنا ما تغيّر ولماذا، أو أن الخطة تبقى كما هي.</string>
-    <string name="adjustments_empty_manual">سترى هنا التمارين التي تتخطاها أو تنقلها. لا يغيّر TRAZO من تلقاء نفسه مجموعات الخطط اليدوية أو أوزانها أو أسابيع التخفيف فيها.</string>
+    <string name="adjustments_empty_manual">سترى هنا الحصص التي تتخطاها أو تنقلها والتوصيات التي تقبلها. لا يغيّر TRAZO من تلقاء نفسه المجموعات أو الأحمال أو أسابيع التخفيف في الخطط اليدوية.</string>
     <string name="workout_proposal_estimate">الوزن المقترح: %1$s كغ (تقدير بناءً على آخر %2$d تمارين لك بهذا التمرين)</string>
     <string name="finish_recalculated">أعاد TRAZO حساب تمارينك القادمة بناءً على هذا التمرين. التعديلات: %1$d.</string>
     <string name="finish_reviewed_kept">راجع TRAZO هذا التمرين وتبقى خطتك كما هي: لم يكن هناك ما يحتاج إلى تغيير.</string>
@@ -850,4 +850,28 @@
     <string name="pain_hold_question">هل ما زال يؤلمك؟ (%1$s)</string>
     <string name="pain_hold_gone">لم يعد يؤلمني</string>
     <string name="pain_hold_still">ما زال يؤلمني</string>
+    <string name="load_advice_link">يقترح TRAZO %1$s كجم</string>
+    <string name="load_advice_link_assisted">يقترح TRAZO مساعدة %1$s كجم</string>
+    <string name="load_advice_review">مراجعة</string>
+    <string name="load_advice_title">توصية الحمل</string>
+    <string name="load_advice_none">لا يوجد حمل محدد</string>
+    <string name="load_advice_current">في خطتك الآن: %1$s</string>
+    <string name="load_advice_last">آخر ما سُجل: %1$s</string>
+    <string name="load_advice_proposed">الموصى به: %1$s</string>
+    <string name="load_advice_field">الحمل المراد حفظه (كجم)</string>
+    <string name="load_advice_field_added">الوزن المضاف المراد حفظه (كجم)</string>
+    <string name="load_advice_field_assisted">المساعدة المراد حفظها (كجم)</string>
+    <string name="load_advice_limit">يمكنك الآن حفظ %1$s كجم كحد أقصى.</string>
+    <string name="load_advice_limit_assisted">تحتاج الآن إلى مساعدة لا تقل عن %1$s كجم.</string>
+    <string name="load_advice_control">تتغير تلك الحصة فقط. القرار لك: عدّل القيمة أو اترك خطتك كما هي.</string>
+    <string name="load_advice_save">حفظ في خطتك</string>
+    <string name="load_advice_not_now">ليس الآن</string>
+    <string name="load_advice_saved">حُفظ في خطتك: %1$s كجم</string>
+    <string name="load_advice_unconfirmed">تعذر التأكيد. تحقق من الاتصال وأعد المحاولة؛ لن يُطبق مرتين.</string>
+    <string name="load_advice_outdated">تغيّرت التوصية منذ أن رأيتها. لم يُعدل شيء: راجع القيم الجديدة.</string>
+    <string name="load_advice_gone">لم تعد هذه التوصية صالحة. لم يُعدل شيء.</string>
+    <string name="workout_proposal_decrease">المقترح: خفض إلى %1$s كجم</string>
+    <string name="workout_proposal_less_help">المقترح: مساعدة أقل، %1$s كجم</string>
+    <string name="adjustments_title_manual">تغييرات خطتك</string>
+    <string name="adjustments_accepted">التوصيات التي قبلتها: %1$d</string>
 </resources>
