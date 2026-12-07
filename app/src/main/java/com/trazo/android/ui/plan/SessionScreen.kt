@@ -25,6 +25,8 @@ import com.trazo.android.ui.theme.TrazoPalette
 import com.trazo.android.ui.workout.AlternativesDialog
 import com.trazo.android.ui.workout.WorkoutViewModel
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 
 /** The prescription of one session: sets, repetitions, RIR, rest and load target for each exercise. */
 @Composable
@@ -64,6 +66,10 @@ fun SessionScreen(
         val advice = loadAdvice?.takeIf { session.manual && !logged && session.status == "Planned" && !ui.started && sessionId !in queued }
         LaunchedEffect(advice != null) {
             if (advice != null) advice.refresh()
+        }
+        // What a swap left on screen would hide the load just saved.
+        LaunchedEffect(loadAdvice) {
+            loadAdvice?.state?.map { it.saved }?.distinctUntilChanged()?.collect { if (it.isNotEmpty()) viewModel.forgetSwapped() }
         }
         LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item {
