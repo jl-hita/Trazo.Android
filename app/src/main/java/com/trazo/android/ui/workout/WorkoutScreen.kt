@@ -149,7 +149,7 @@ fun WorkoutScreen(
                         ) { viewModel.answerRecovery(muscle, it) }
                     }
                     // Said once, with the first questions of the session.
-                    if (position == 0) Text(stringResource(R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+                    if (position == 0) Text(stringResource(if (state.session?.manual == true) R.string.fb_hint_manual else R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     ex.technique?.let {
                         Text(techniqueSummary(it), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
@@ -182,7 +182,7 @@ fun WorkoutScreen(
                             }
                         }
                     }
-                    FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null)?.let { hint ->
+                    FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null, state.session?.adviceWithheld == true)?.let { hint ->
                         val kg = WorkoutViewModel.formatKg(hint.weightKg)
                         Text(
                             stringResource(if (hint.heavier) R.string.workout_next_heavier else R.string.workout_next_lighter, kg),

@@ -497,6 +497,7 @@
     <string name="manual_save">Gorde aldaketak</string>
     <string name="manual_saving">Gordetzen…</string>
     <string name="fb_hint">Aukerakoa. Premium-ekin, TRAZOk zure serieak doitzen ditu erantzunen arabera. Ondoeza adierazteak ez ditu zure ariketak aldatzen.</string>
+    <string name="fb_hint_manual">Aukerakoa. Zure erantzunek ez dituzte zure eskuzko planeko serieak edo ariketak aldatzen.</string>
     <string name="mq_recovery">%1$s: azken aldiaz geroztik errekuperatu zara?</string>
     <string name="mq_fresh">Guztiz</string>
     <string name="mq_ready">Justu</string>

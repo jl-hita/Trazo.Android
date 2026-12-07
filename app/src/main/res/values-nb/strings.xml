@@ -497,6 +497,7 @@
     <string name="manual_save">Lagre endringer</string>
     <string name="manual_saving">Lagrer…</string>
     <string name="fb_hint">Valgfritt. Med Premium justerer TRAZO settene dine ut fra svarene dine. Å melde ubehag endrer ikke øvelsene dine.</string>
+    <string name="fb_hint_manual">Valgfritt. Svarene dine endrer ikke sett eller øvelser i den manuelle planen din.</string>
     <string name="mq_recovery">%1$s: var du restituert siden sist?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Så vidt</string>

@@ -497,6 +497,7 @@
     <string name="manual_save">変更を保存</string>
     <string name="manual_saving">保存中…</string>
     <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。違和感を記録しても、種目は変わりません。</string>
+    <string name="fb_hint_manual">任意です。回答しても、手動プランのセットや種目は変わりません。</string>
     <string name="mq_recovery">%1$s：前回から回復していましたか？</string>
     <string name="mq_fresh">十分に</string>
     <string name="mq_ready">ぎりぎり</string>

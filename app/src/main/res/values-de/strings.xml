@@ -497,6 +497,7 @@
     <string name="manual_save">Änderungen speichern</string>
     <string name="manual_saving">Wird gespeichert…</string>
     <string name="fb_hint">Optional. Mit Premium passt TRAZO deine Sätze anhand deiner Antworten an. Beschwerden anzugeben ändert deine Übungen nicht.</string>
+    <string name="fb_hint_manual">Optional. Deine Antworten ändern weder Sätze noch Übungen deines manuellen Plans.</string>
     <string name="mq_recovery">%1$s: seit dem letzten Mal erholt?</string>
     <string name="mq_fresh">Vollständig</string>
     <string name="mq_ready">Gerade so</string>

@@ -497,6 +497,7 @@
     <string name="manual_save">保存更改</string>
     <string name="manual_saving">正在保存…</string>
     <string name="fb_hint">可选。使用 Premium，TRAZO 会根据你的回答调整组数。标记不适不会更换你的动作。</string>
+    <string name="fb_hint_manual">可选。你的回答不会改变手动计划的组数或动作。</string>
     <string name="mq_recovery">%1$s：距上次是否已恢复？</string>
     <string name="mq_fresh">完全恢复</string>
     <string name="mq_ready">刚好</string>

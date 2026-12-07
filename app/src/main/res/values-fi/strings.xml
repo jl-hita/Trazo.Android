@@ -497,6 +497,7 @@
     <string name="manual_save">Tallenna muutokset</string>
     <string name="manual_saving">Tallennetaan…</string>
     <string name="fb_hint">Valinnainen. Premiumilla TRAZO säätää settejäsi vastaustesi perusteella. Epämukavuuden ilmoittaminen ei muuta harjoitteitasi.</string>
+    <string name="fb_hint_manual">Valinnainen. Vastauksesi eivät muuta käsin tehdyn ohjelmasi sarjoja tai liikkeitä.</string>
     <string name="mq_recovery">%1$s: olitko palautunut viime kerrasta?</string>
     <string name="mq_fresh">Täysin</string>
     <string name="mq_ready">Juuri ja juuri</string>

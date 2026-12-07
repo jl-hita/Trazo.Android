@@ -497,6 +497,7 @@
     <string name="manual_save">Gem ændringer</string>
     <string name="manual_saving">Gemmer…</string>
     <string name="fb_hint">Valgfrit. Med Premium justerer TRAZO dine sæt ud fra dine svar. Angiver du ubehag, ændres dine øvelser ikke.</string>
+    <string name="fb_hint_manual">Valgfrit. Dine svar ændrer ikke sæt eller øvelser i din manuelle plan.</string>
     <string name="mq_recovery">%1$s: var du restitueret siden sidst?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Lige akkurat</string>

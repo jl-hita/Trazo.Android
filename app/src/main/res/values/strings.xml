@@ -511,6 +511,7 @@
     <string name="manual_save">Save changes</string>
     <string name="manual_saving">Saving…</string>
     <string name="fb_hint">Optional. With Premium, TRAZO adjusts your sets from your answers. Reporting discomfort does not change your exercises.</string>
+    <string name="fb_hint_manual">Optional. Your answers do not change the sets or exercises of your manual plan.</string>
     <string name="mq_recovery">%1$s: recovered since last time?</string>
     <string name="mq_fresh">Fully</string>
     <string name="mq_ready">Just about</string>

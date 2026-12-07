@@ -497,6 +497,7 @@
     <string name="manual_save">Сохранить изменения</string>
     <string name="manual_saving">Сохранение…</string>
     <string name="fb_hint">Необязательно. С Premium TRAZO подстраивает ваши подходы по ответам. Отметка о дискомфорте не меняет ваши упражнения.</string>
+    <string name="fb_hint_manual">Необязательно. Ваши ответы не меняют подходы и упражнения ручного плана.</string>
     <string name="mq_recovery">%1$s: восстановились после прошлого раза?</string>
     <string name="mq_fresh">Полностью</string>
     <string name="mq_ready">Едва</string>

@@ -497,6 +497,7 @@
     <string name="manual_save">حفظ التغييرات</string>
     <string name="manual_saving">جارٍ الحفظ…</string>
     <string name="fb_hint">اختياري. مع Premium يعدّل TRAZO مجموعاتك بناءً على إجاباتك. الإبلاغ عن انزعاج لا يغيّر تمارينك.</string>
+    <string name="fb_hint_manual">اختياري. لا تغيّر إجاباتك مجموعات خطتك اليدوية ولا تمارينها.</string>
     <string name="mq_recovery">%1$s: هل تعافيت منذ المرة السابقة؟</string>
     <string name="mq_fresh">تمامًا</string>
     <string name="mq_ready">بالكاد</string>

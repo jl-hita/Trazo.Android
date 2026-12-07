@@ -497,6 +497,7 @@
     <string name="manual_save">Αποθήκευση αλλαγών</string>
     <string name="manual_saving">Αποθήκευση…</string>
     <string name="fb_hint">Προαιρετικό. Με το Premium, το TRAZO προσαρμόζει τα σετ σου με βάση τις απαντήσεις σου. Η αναφορά ενόχλησης δεν αλλάζει τις ασκήσεις σου.</string>
+    <string name="fb_hint_manual">Προαιρετικό. Οι απαντήσεις σου δεν αλλάζουν τα σετ ούτε τις ασκήσεις του χειροκίνητου προγράμματός σου.</string>
     <string name="mq_recovery">%1$s: είχατε αποκατασταθεί από την προηγούμενη φορά;</string>
     <string name="mq_fresh">Πλήρως</string>
     <string name="mq_ready">Οριακά</string>

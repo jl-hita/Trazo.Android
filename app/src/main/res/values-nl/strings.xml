@@ -497,6 +497,7 @@
     <string name="manual_save">Wijzigingen opslaan</string>
     <string name="manual_saving">Opslaan…</string>
     <string name="fb_hint">Optioneel. Met Premium past TRAZO je sets aan op basis van je antwoorden. Ongemak melden verandert je oefeningen niet.</string>
+    <string name="fb_hint_manual">Optioneel. Je antwoorden veranderen de sets en oefeningen van je handmatige plan niet.</string>
     <string name="mq_recovery">%1$s: hersteld sinds de vorige keer?</string>
     <string name="mq_fresh">Ruimschoots</string>
     <string name="mq_ready">Net</string>

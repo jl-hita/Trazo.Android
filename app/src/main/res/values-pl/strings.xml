@@ -497,6 +497,7 @@
     <string name="manual_save">Zapisz zmiany</string>
     <string name="manual_saving">Zapisywanie…</string>
     <string name="fb_hint">Opcjonalnie. Z Premium TRAZO dostosowuje Twoje serie na podstawie odpowiedzi. Zgłoszenie dyskomfortu nie zmienia Twoich ćwiczeń.</string>
+    <string name="fb_hint_manual">Opcjonalne. Twoje odpowiedzi nie zmieniają serii ani ćwiczeń w planie ręcznym.</string>
     <string name="mq_recovery">%1$s: czy była regeneracja od ostatniego razu?</string>
     <string name="mq_fresh">Pełna</string>
     <string name="mq_ready">Ledwo</string>

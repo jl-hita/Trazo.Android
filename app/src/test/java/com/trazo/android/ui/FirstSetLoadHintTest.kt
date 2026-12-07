@@ -45,6 +45,12 @@ class FirstSetLoadHintTest {
     }
 
     @Test
+    fun withoutRecommendationsNoLoadIsProposed_lighterOrHeavier() {
+        assertNull(FirstSetLoadHint.of(entry("100", "4", "0"), false, withheld = true))
+        assertNull(FirstSetLoadHint.of(entry("100", "6", "4"), false, withheld = true))
+    }
+
+    @Test
     fun onlyTheFirstSetIsRead() {
         val second = entry("100", "2", "0").let { it.copy(sets = listOf(it.sets[0], it.sets[0], it.sets[2])) }
         assertNull(FirstSetLoadHint.of(second, false))

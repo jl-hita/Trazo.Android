@@ -497,6 +497,7 @@
     <string name="manual_save">Shrani spremembe</string>
     <string name="manual_saving">Shranjevanje …</string>
     <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore. Prijava nelagodja ne spremeni tvojih vaj.</string>
+    <string name="fb_hint_manual">Neobvezno. Tvoji odgovori ne spreminjajo serij ali vaj v tvojem ročnem načrtu.</string>
     <string name="mq_recovery">%1$s: ste si od zadnjič opomogli?</string>
     <string name="mq_fresh">Popolnoma</string>
     <string name="mq_ready">Ravno prav</string>

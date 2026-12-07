@@ -497,6 +497,7 @@
     <string name="manual_save">Desa els canvis</string>
     <string name="manual_saving">Desant…</string>
     <string name="fb_hint">Opcional. Amb Premium, TRAZO ajusta les teves sèries segons les respostes. Marcar molèsties no canvia els teus exercicis.</string>
+    <string name="fb_hint_manual">Opcional. Les teves respostes no canvien les sèries ni els exercicis del teu pla manual.</string>
     <string name="mq_recovery">%1$s: t\'havies recuperat des de l\'última vegada?</string>
     <string name="mq_fresh">De sobres</string>
     <string name="mq_ready">Just</string>

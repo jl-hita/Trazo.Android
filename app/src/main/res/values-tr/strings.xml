@@ -497,6 +497,7 @@
     <string name="manual_save">Değişiklikleri kaydet</string>
     <string name="manual_saving">Kaydediliyor…</string>
     <string name="fb_hint">İsteğe bağlı. Premium ile TRAZO setlerini yanıtlarına göre ayarlar. Rahatsızlık bildirmek egzersizlerini değiştirmez.</string>
+    <string name="fb_hint_manual">İsteğe bağlı. Yanıtların, elle hazırladığın planın setlerini veya egzersizlerini değiştirmez.</string>
     <string name="mq_recovery">%1$s: son seferden beri toparlandın mı?</string>
     <string name="mq_fresh">Tamamen</string>
     <string name="mq_ready">Ancak</string>

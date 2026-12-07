@@ -497,6 +497,7 @@
     <string name="manual_save">Gardar os cambios</string>
     <string name="manual_saving">Gardando…</string>
     <string name="fb_hint">Opcional. Con Premium, TRAZO axusta as túas series segundo as respostas. Marcar molestias non cambia os teus exercicios.</string>
+    <string name="fb_hint_manual">Opcional. As túas respostas non cambian as series nin os exercicios do teu plan manual.</string>
     <string name="mq_recovery">%1$s: recuperaras desde a última vez?</string>
     <string name="mq_fresh">De sobra</string>
     <string name="mq_ready">Xusto</string>

@@ -497,6 +497,7 @@
     <string name="manual_save">Enregistrer les modifications</string>
     <string name="manual_saving">Enregistrement…</string>
     <string name="fb_hint">Facultatif. Avec Premium, TRAZO ajuste tes séries d\'après tes réponses. Signaler une gêne ne change pas tes exercices.</string>
+    <string name="fb_hint_manual">Facultatif. Tes réponses ne changent ni les séries ni les exercices de ton plan manuel.</string>
     <string name="mq_recovery">%1$s : récupéré depuis la dernière fois ?</string>
     <string name="mq_fresh">Largement</string>
     <string name="mq_ready">Tout juste</string>

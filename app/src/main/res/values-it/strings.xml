@@ -497,6 +497,7 @@
     <string name="manual_save">Salva le modifiche</string>
     <string name="manual_saving">Salvataggio…</string>
     <string name="fb_hint">Facoltativo. Con Premium, TRAZO regola le tue serie in base alle risposte. Segnalare un fastidio non cambia i tuoi esercizi.</string>
+    <string name="fb_hint_manual">Facoltativo. Le tue risposte non cambiano le serie né gli esercizi del tuo piano manuale.</string>
     <string name="mq_recovery">%1$s: recuperato dall\'ultima volta?</string>
     <string name="mq_fresh">Del tutto</string>
     <string name="mq_ready">Appena</string>

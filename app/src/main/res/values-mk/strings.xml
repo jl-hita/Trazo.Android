@@ -497,6 +497,7 @@
     <string name="manual_save">Зачувај ги промените</string>
     <string name="manual_saving">Се зачувува…</string>
     <string name="fb_hint">Незадолжително. Со Premium, TRAZO ги прилагодува твоите серии според одговорите. Пријавувањето непријатност не ги менува твоите вежби.</string>
+    <string name="fb_hint_manual">Незадолжително. Твоите одговори не ги менуваат сериите ни вежбите во твојот рачен план.</string>
     <string name="mq_recovery">%1$s: дали се опоравивте од минатиот пат?</string>
     <string name="mq_fresh">Целосно</string>
     <string name="mq_ready">Тукушто</string>

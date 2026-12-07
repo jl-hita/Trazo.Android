@@ -497,6 +497,7 @@
     <string name="manual_save">Spara ändringar</string>
     <string name="manual_saving">Sparar…</string>
     <string name="fb_hint">Valfritt. Med Premium justerar TRAZO dina set utifrån dina svar. Att ange obehag ändrar inte dina övningar.</string>
+    <string name="fb_hint_manual">Valfritt. Dina svar ändrar inte set eller övningar i din manuella plan.</string>
     <string name="mq_recovery">%1$s: återhämtad sedan sist?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Nätt och jämnt</string>

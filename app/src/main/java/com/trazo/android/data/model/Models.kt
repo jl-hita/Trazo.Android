@@ -151,7 +151,11 @@ data class SessionView(
     /** The user fixed something in this session of a generated plan. */
     val customised: Boolean = false,
     /** The limitations left it without exercises: it is reviewed or skipped, never started. */
-    val needsReview: Boolean = false
+    val needsReview: Boolean = false,
+    /** A session of a plan the user wrote: what they answer or lift never changes it. */
+    val manual: Boolean = false,
+    /** A manual plan without Premium: no advice on what load to use, the one computed in the app included. */
+    val adviceWithheld: Boolean = false
 ) {
     /** Pending and with nothing to do; also true for a server that does not send [needsReview]. */
     val awaitsReview: Boolean get() = needsReview || (log == null && status == "Planned" && exercises.isEmpty())

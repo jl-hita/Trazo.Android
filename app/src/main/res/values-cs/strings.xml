@@ -497,6 +497,7 @@
     <string name="manual_save">Uložit změny</string>
     <string name="manual_saving">Ukládání…</string>
     <string name="fb_hint">Volitelné. S Premium TRAZO upravuje tvé série podle odpovědí. Nahlášení nepohodlí tvé cviky nezmění.</string>
+    <string name="fb_hint_manual">Nepovinné. Tvé odpovědi nemění série ani cviky tvého ručního plánu.</string>
     <string name="mq_recovery">%1$s: zotavili jste se od minula?</string>
     <string name="mq_fresh">Úplně</string>
     <string name="mq_ready">Tak akorát</string>

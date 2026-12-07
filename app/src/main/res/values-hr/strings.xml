@@ -497,6 +497,7 @@
     <string name="manual_save">Spremi promjene</string>
     <string name="manual_saving">Spremanje…</string>
     <string name="fb_hint">Neobavezno. S Premiumom TRAZO prilagođava tvoje serije prema odgovorima. Prijava nelagode ne mijenja tvoje vježbe.</string>
+    <string name="fb_hint_manual">Neobavezno. Tvoji odgovori ne mijenjaju serije ni vježbe tvog ručnog plana.</string>
     <string name="mq_recovery">%1$s: jeste li se oporavili od prošlog puta?</string>
     <string name="mq_fresh">Potpuno</string>
     <string name="mq_ready">Taman</string>

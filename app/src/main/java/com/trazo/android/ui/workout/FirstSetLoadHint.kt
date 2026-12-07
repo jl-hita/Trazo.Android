@@ -15,7 +15,9 @@ data class LoadHint(val weightKg: Double, val heavier: Boolean)
 object FirstSetLoadHint {
     private const val RESERVE_GAP = 2.0
 
-    fun of(entry: ExerciseEntry, discomfort: Boolean): LoadHint? {
+    /** [withheld]: a manual plan without Premium, where proposing a load, lighter or heavier, is not given. */
+    fun of(entry: ExerciseEntry, discomfort: Boolean, withheld: Boolean = false): LoadHint? {
+        if (withheld) return null
         val ex = entry.exercise
         if (ex.mode != LoadMode.External || ex.technique != null || ex.progressionRule == "None" || discomfort) return null
         val first = entry.sets.firstOrNull()?.takeIf { it.done } ?: return null
