@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">이 블록만 보기</string>
     <string name="adjustments_after">이후: %1$s</string>
     <string name="adjustments_empty">아직 조정이 없습니다. 운동을 기록할 때마다 TRAZO가 검토하고, 무엇이 왜 바뀌었는지 또는 플랜이 그대로인지 여기에 표시됩니다.</string>
-    <string name="adjustments_empty_manual">여기에는 건너뛰거나 옮긴 운동이 표시됩니다. TRAZO는 수동 플랜의 세트, 중량, 디로드를 자동으로 바꾸지 않습니다.</string>
+    <string name="adjustments_empty_manual">건너뛰거나 옮긴 세션과 수락한 권장 사항이 여기에 표시됩니다. TRAZO는 수동 플랜의 세트, 중량, 디로드를 스스로 바꾸지 않습니다.</string>
     <string name="workout_proposal_estimate">제안 중량: %1$s kg (이 운동의 최근 %2$d회 기록으로 추정)</string>
     <string name="finish_recalculated">TRAZO가 이번 운동을 반영해 앞으로의 운동을 다시 계산했습니다: 조정 %1$d건.</string>
     <string name="finish_reviewed_kept">TRAZO가 이 운동을 검토했고 플랜은 그대로입니다. 바꿀 필요가 없었습니다.</string>
@@ -825,4 +825,28 @@
     <string name="pain_hold_question">아직 아픈가요? (%1$s)</string>
     <string name="pain_hold_gone">이제 안 아파요</string>
     <string name="pain_hold_still">아직 아파요</string>
+    <string name="load_advice_link">TRAZO 제안: %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO 제안: 보조 %1$s kg</string>
+    <string name="load_advice_review">검토</string>
+    <string name="load_advice_title">중량 권장</string>
+    <string name="load_advice_none">설정된 중량 없음</string>
+    <string name="load_advice_current">현재 플랜: %1$s</string>
+    <string name="load_advice_last">최근 기록: %1$s</string>
+    <string name="load_advice_proposed">권장: %1$s</string>
+    <string name="load_advice_field">저장할 중량(kg)</string>
+    <string name="load_advice_field_added">저장할 추가 중량(kg)</string>
+    <string name="load_advice_field_assisted">저장할 보조 중량(kg)</string>
+    <string name="load_advice_limit">지금은 최대 %1$s kg까지 저장할 수 있습니다.</string>
+    <string name="load_advice_limit_assisted">지금은 최소 %1$s kg의 보조가 필요합니다.</string>
+    <string name="load_advice_control">해당 세션만 바뀝니다. 값을 수정하거나 플랜을 그대로 둘지는 직접 결정하세요.</string>
+    <string name="load_advice_save">플랜에 저장</string>
+    <string name="load_advice_not_now">나중에</string>
+    <string name="load_advice_saved">플랜에 저장됨: %1$s kg</string>
+    <string name="load_advice_unconfirmed">확인할 수 없었습니다. 연결을 확인하고 다시 시도하세요. 두 번 적용되지 않습니다.</string>
+    <string name="load_advice_outdated">확인한 이후 내용이 바뀌었습니다. 아무것도 변경되지 않았습니다. 새 값을 확인하세요.</string>
+    <string name="load_advice_gone">이 권장 사항은 더 이상 유효하지 않습니다. 아무것도 변경되지 않았습니다.</string>
+    <string name="workout_proposal_decrease">제안: %1$s kg으로 낮추기</string>
+    <string name="workout_proposal_less_help">제안: 보조 줄이기, %1$s kg</string>
+    <string name="adjustments_title_manual">플랜 변경 내역</string>
+    <string name="adjustments_accepted">수락한 권장 사항: %1$d</string>
 </resources>

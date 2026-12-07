@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Voir seulement ce bloc</string>
     <string name="adjustments_after">Ensuite : %1$s</string>
     <string name="adjustments_empty">Aucun ajustement pour le moment. Chaque fois que tu enregistres une séance, TRAZO la passe en revue et tu verras ici ce qui a changé et pourquoi, ou que le plan reste tel quel.</string>
-    <string name="adjustments_empty_manual">Ici tu verras les séances que tu sautes ou déplaces. TRAZO ne modifie jamais tout seul les séries, les charges ni les décharges des plans manuels.</string>
+    <string name="adjustments_empty_manual">Tu verras ici les séances que tu sautes ou déplaces et les recommandations que tu acceptes. TRAZO ne change jamais de lui-même les séries, charges ou décharges des programmes manuels.</string>
     <string name="workout_proposal_estimate">Charge proposée : %1$s kg (estimée d\'après tes %2$d dernières séances de cet exercice)</string>
     <string name="finish_recalculated">TRAZO a recalculé tes prochaines séances avec cet entraînement. Ajustements : %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO a passé cette séance en revue et ton plan reste tel quel : rien n\'a eu besoin de changer.</string>
@@ -835,4 +835,28 @@
     <string name="pain_hold_question">Ça fait encore mal ? (%1$s)</string>
     <string name="pain_hold_gone">Ça ne fait plus mal</string>
     <string name="pain_hold_still">Ça fait encore mal</string>
+    <string name="load_advice_link">TRAZO propose %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO propose %1$s kg d\'assistance</string>
+    <string name="load_advice_review">Vérifier</string>
+    <string name="load_advice_title">Recommandation de charge</string>
+    <string name="load_advice_none">aucune charge fixée</string>
+    <string name="load_advice_current">Dans ton programme : %1$s</string>
+    <string name="load_advice_last">Dernière notée : %1$s</string>
+    <string name="load_advice_proposed">Recommandée : %1$s</string>
+    <string name="load_advice_field">Charge à enregistrer (kg)</string>
+    <string name="load_advice_field_added">Lest à enregistrer (kg)</string>
+    <string name="load_advice_field_assisted">Assistance à enregistrer (kg)</string>
+    <string name="load_advice_limit">Pour l\'instant, tu peux enregistrer %1$s kg au maximum.</string>
+    <string name="load_advice_limit_assisted">Pour l\'instant, il te faut au moins %1$s kg d\'assistance.</string>
+    <string name="load_advice_control">Seule cette séance change. C\'est toi qui décides : modifie la valeur ou laisse ton programme tel quel.</string>
+    <string name="load_advice_save">Enregistrer dans ton programme</string>
+    <string name="load_advice_not_now">Pas maintenant</string>
+    <string name="load_advice_saved">Enregistré dans ton programme : %1$s kg</string>
+    <string name="load_advice_unconfirmed">Impossible de confirmer. Vérifie la connexion et réessaie ; rien ne sera appliqué deux fois.</string>
+    <string name="load_advice_outdated">Cela a changé depuis que tu l\'as vu. Rien n\'a été modifié : vérifie les nouvelles valeurs.</string>
+    <string name="load_advice_gone">Cette recommandation n\'est plus valable. Rien n\'a été modifié.</string>
+    <string name="workout_proposal_decrease">Proposition : descendre à %1$s kg</string>
+    <string name="workout_proposal_less_help">Proposition : moins d\'assistance, %1$s kg</string>
+    <string name="adjustments_title_manual">Changements de ton programme</string>
+    <string name="adjustments_accepted">Recommandations acceptées : %1$d</string>
 </resources>

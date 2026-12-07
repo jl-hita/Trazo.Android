@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Visa bara det här blocket</string>
     <string name="adjustments_after">Efteråt: %1$s</string>
     <string name="adjustments_empty">Inga justeringar ännu. Varje gång du loggar ett pass går TRAZO igenom det och du ser här vad som ändrats och varför, eller att planen förblir som den är.</string>
-    <string name="adjustments_empty_manual">Här ser du passen du hoppar över eller flyttar. TRAZO ändrar aldrig av sig själv set, vikter eller avlastningar i manuella planer.</string>
+    <string name="adjustments_empty_manual">Här ser du passen du hoppar över eller flyttar och rekommendationerna du godkänner. TRAZO ändrar aldrig set, belastningar eller avlastningar i manuella program på egen hand.</string>
     <string name="workout_proposal_estimate">Föreslagen vikt: %1$s kg (uppskattad utifrån dina senaste %2$d pass med den här övningen)</string>
     <string name="finish_recalculated">TRAZO har räknat om dina kommande pass med det här träningspasset. Justeringar: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO har gått igenom det här passet och din plan förblir som den är: inget behövde ändras.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Gör det fortfarande ont? (%1$s)</string>
     <string name="pain_hold_gone">Det gör inte ont längre</string>
     <string name="pain_hold_still">Det gör fortfarande ont</string>
+    <string name="load_advice_link">TRAZO föreslår %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO föreslår %1$s kg hjälp</string>
+    <string name="load_advice_review">Granska</string>
+    <string name="load_advice_title">Belastningsförslag</string>
+    <string name="load_advice_none">ingen belastning inställd</string>
+    <string name="load_advice_current">I ditt program nu: %1$s</string>
+    <string name="load_advice_last">Senast loggat: %1$s</string>
+    <string name="load_advice_proposed">Rekommenderat: %1$s</string>
+    <string name="load_advice_field">Belastning att spara (kg)</string>
+    <string name="load_advice_field_added">Extravikt att spara (kg)</string>
+    <string name="load_advice_field_assisted">Hjälp att spara (kg)</string>
+    <string name="load_advice_limit">Just nu kan du spara högst %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Just nu behöver du minst %1$s kg hjälp.</string>
+    <string name="load_advice_control">Bara det passet ändras. Du bestämmer: ändra värdet eller låt programmet vara.</string>
+    <string name="load_advice_save">Spara i programmet</string>
+    <string name="load_advice_not_now">Inte nu</string>
+    <string name="load_advice_saved">Sparat i programmet: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Det kunde inte bekräftas. Kontrollera anslutningen och försök igen; det tillämpas inte två gånger.</string>
+    <string name="load_advice_outdated">Det har ändrats sedan du såg det. Inget ändrades: kontrollera de nya värdena.</string>
+    <string name="load_advice_gone">Förslaget gäller inte längre. Inget ändrades.</string>
+    <string name="workout_proposal_decrease">Förslag: sänk till %1$s kg</string>
+    <string name="workout_proposal_less_help">Förslag: mindre hjälp, %1$s kg</string>
+    <string name="adjustments_title_manual">Ändringar i ditt program</string>
+    <string name="adjustments_accepted">Godkända rekommendationer: %1$d</string>
 </resources>

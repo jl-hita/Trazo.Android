@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Näytä vain tämä jakso</string>
     <string name="adjustments_after">Sen jälkeen: %1$s</string>
     <string name="adjustments_empty">Ei vielä muutoksia. Aina kun kirjaat treenin, TRAZO tarkistaa sen, ja täällä näet mikä muuttui ja miksi, tai että ohjelma pysyy ennallaan.</string>
-    <string name="adjustments_empty_manual">Täällä näet treenit, jotka ohitat tai siirrät. TRAZO ei muuta itsestään käsin tehtyjen ohjelmien settejä, painoja tai kevennyksiä.</string>
+    <string name="adjustments_empty_manual">Täällä näet ohittamasi tai siirtämäsi treenit ja hyväksymäsi suositukset. TRAZO ei muuta itse manuaalisten ohjelmien sarjoja, kuormia tai kevennyksiä.</string>
     <string name="workout_proposal_estimate">Ehdotettu paino: %1$s kg (arvioitu viimeisen %2$d tämän liikkeen treenin perusteella)</string>
     <string name="finish_recalculated">TRAZO laski tulevat treenisi uudelleen tämän treenin perusteella. Muutokset: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO tarkisti tämän treenin, ja ohjelmasi pysyy ennallaan: mitään ei tarvinnut muuttaa.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Sattuuko vielä? (%1$s)</string>
     <string name="pain_hold_gone">Ei satu enää</string>
     <string name="pain_hold_still">Sattuu yhä</string>
+    <string name="load_advice_link">TRAZO ehdottaa %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO ehdottaa %1$s kg avustusta</string>
+    <string name="load_advice_review">Tarkista</string>
+    <string name="load_advice_title">Kuormasuositus</string>
+    <string name="load_advice_none">kuormaa ei asetettu</string>
+    <string name="load_advice_current">Ohjelmassasi nyt: %1$s</string>
+    <string name="load_advice_last">Viimeksi kirjattu: %1$s</string>
+    <string name="load_advice_proposed">Suositus: %1$s</string>
+    <string name="load_advice_field">Tallennettava kuorma (kg)</string>
+    <string name="load_advice_field_added">Tallennettava lisäpaino (kg)</string>
+    <string name="load_advice_field_assisted">Tallennettava avustus (kg)</string>
+    <string name="load_advice_limit">Toistaiseksi voit tallentaa enintään %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Toistaiseksi tarvitset vähintään %1$s kg avustusta.</string>
+    <string name="load_advice_control">Vain se treeni muuttuu. Sinä päätät: muokkaa arvoa tai jätä ohjelma ennalleen.</string>
+    <string name="load_advice_save">Tallenna ohjelmaan</string>
+    <string name="load_advice_not_now">Ei nyt</string>
+    <string name="load_advice_saved">Tallennettu ohjelmaan: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Vahvistusta ei saatu. Tarkista yhteys ja yritä uudelleen; sitä ei tehdä kahdesti.</string>
+    <string name="load_advice_outdated">Tämä on muuttunut näkemäsi jälkeen. Mitään ei muutettu: katso uudet arvot.</string>
+    <string name="load_advice_gone">Suositus ei enää päde. Mitään ei muutettu.</string>
+    <string name="workout_proposal_decrease">Ehdotus: laske %1$s kg:aan</string>
+    <string name="workout_proposal_less_help">Ehdotus: vähemmän avustusta, %1$s kg</string>
+    <string name="adjustments_title_manual">Ohjelmasi muutokset</string>
+    <string name="adjustments_accepted">Hyväksymäsi suositukset: %1$d</string>
 </resources>

@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Прикажи само овој блок</string>
     <string name="adjustments_after">Потоа: %1$s</string>
     <string name="adjustments_empty">Сè уште нема прилагодувања. Секој пат кога ќе евидентираш тренинг, TRAZO го прегледува и овде гледаш што се променило и зошто, или дека планот останува каков што е.</string>
-    <string name="adjustments_empty_manual">Овде ги гледаш тренинзите што ги прескокнуваш или ги поместуваш. TRAZO сам не ги менува сериите, тежините и растоварувањата во рачните планови.</string>
+    <string name="adjustments_empty_manual">Тука ќе ги гледаш тренинзите што ги прескокнуваш или преместуваш и препораките што ги прифаќаш. TRAZO сам не ги менува сериите, товарите ни растоварувањата на рачните планови.</string>
     <string name="workout_proposal_estimate">Предложена тежина: %1$s kg (проценето според твоите последни %2$d тренинзи со оваа вежба)</string>
     <string name="finish_recalculated">TRAZO ги пресмета повторно твоите следни тренинзи со овој тренинг. Прилагодувања: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO го прегледа овој тренинг и твојот план останува каков што е: не требаше ништо да се менува.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Дали сè уште боли? (%1$s)</string>
     <string name="pain_hold_gone">Веќе не ме боли</string>
     <string name="pain_hold_still">Сè уште боли</string>
+    <string name="load_advice_link">TRAZO предлага %1$s кг</string>
+    <string name="load_advice_link_assisted">TRAZO предлага помош од %1$s кг</string>
+    <string name="load_advice_review">Прегледај</string>
+    <string name="load_advice_title">Препорака за товар</string>
+    <string name="load_advice_none">без зададен товар</string>
+    <string name="load_advice_current">Сега во твојот план: %1$s</string>
+    <string name="load_advice_last">Последно евидентирано: %1$s</string>
+    <string name="load_advice_proposed">Препорачано: %1$s</string>
+    <string name="load_advice_field">Товар за зачувување (кг)</string>
+    <string name="load_advice_field_added">Дополнителен тег за зачувување (кг)</string>
+    <string name="load_advice_field_assisted">Помош за зачувување (кг)</string>
+    <string name="load_advice_limit">Засега можеш да зачуваш најмногу %1$s кг.</string>
+    <string name="load_advice_limit_assisted">Засега ти треба најмалку %1$s кг помош.</string>
+    <string name="load_advice_control">Се менува само тој тренинг. Ти одлучуваш: измени ја вредноста или остави го планот каков што е.</string>
+    <string name="load_advice_save">Зачувај во планот</string>
+    <string name="load_advice_not_now">Не сега</string>
+    <string name="load_advice_saved">Зачувано во планот: %1$s кг</string>
+    <string name="load_advice_unconfirmed">Не можеше да се потврди. Провери ја врската и обиди се пак; нема да се примени двапати.</string>
+    <string name="load_advice_outdated">Се смени откако го виде. Ништо не е изменето: провери ги новите вредности.</string>
+    <string name="load_advice_gone">Оваа препорака веќе не важи. Ништо не е изменето.</string>
+    <string name="workout_proposal_decrease">Предлог: намали на %1$s кг</string>
+    <string name="workout_proposal_less_help">Предлог: помалку помош, %1$s кг</string>
+    <string name="adjustments_title_manual">Промени во твојот план</string>
+    <string name="adjustments_accepted">Препораки што ги прифати: %1$d</string>
 </resources>

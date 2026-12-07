@@ -42,7 +42,9 @@ fun SessionScreen(
     /** The calories of the session, when the user asked for them. */
     energy: @Composable (SessionView) -> Unit = {},
     /** What pain is holding back, with the question that can lift it. */
-    painHolds: @Composable () -> Unit = {}
+    painHolds: @Composable () -> Unit = {},
+    /** The load recommendations of a manual plan; null where there are none to offer. */
+    loadAdvice: LoadAdviceViewModel? = null
 ) {
     val current by week.collectAsStateWithLifecycle()
     val ui by viewModel.state.collectAsStateWithLifecycle()
@@ -58,6 +60,11 @@ fun SessionScreen(
             return@Column
         }
         val logged = session.log != null
+        // Only before the workout: not in one under way or already done and waiting to be sent.
+        val advice = loadAdvice?.takeIf { session.manual && !logged && session.status == "Planned" && !ui.started && sessionId !in queued }
+        LaunchedEffect(advice != null) {
+            if (advice != null) advice.refresh()
+        }
         LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item {
                 Text(
@@ -84,7 +91,8 @@ fun SessionScreen(
                     // A session already done keeps its exercises: what was done is shown instead of a swap.
                     onSwap = if (logged || current?.locked == true) null else ({ viewModel.showAlternatives(ex.exerciseId) }),
                     onInfo = { info = ex.exerciseId },
-                    done = session.log?.sets?.filter { it.exerciseId == ex.exerciseId }
+                    done = session.log?.sets?.filter { it.exerciseId == ex.exerciseId },
+                    advice = { advice?.let { LoadAdviceLine(it, ex.exerciseId, sessionId) } }
                 )
             }
         }
@@ -112,6 +120,7 @@ fun SessionScreen(
             }
         }
     }
+    loadAdvice?.let { LoadAdviceSheet(it) }
     if (confirmUndo) AlertDialog(
         onDismissRequest = { confirmUndo = false },
         title = { Text(stringResource(R.string.undo_log_action)) },
@@ -158,7 +167,9 @@ fun ExercisePrescription(
     /** The sets logged for this exercise when the session is done (weight, repetitions, reserve). */
     done: List<LoggedSetView>? = null,
     /** What the superset asks after a set of this exercise. */
-    supersetText: String? = null
+    supersetText: String? = null,
+    /** A load recommendation for this exercise, under its target. */
+    advice: @Composable () -> Unit = {}
 ) {
     TrazoCard {
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
@@ -188,6 +199,7 @@ fun ExercisePrescription(
         ex.targetLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Link) }
         // Never done and no target: the weight is the person's to choose today (only for a load that is moved).
         if (ex.targetLoadKg == null && ex.lastPerformance == null && ex.mode == LoadMode.External) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+        advice()
         warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
         if (ex.swappedFromExerciseId != null) Text(stringResource(R.string.session_swapped), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         if (!done.isNullOrEmpty()) {

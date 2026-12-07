@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Nur diesen Block ansehen</string>
     <string name="adjustments_after">Danach: %1$s</string>
     <string name="adjustments_empty">Noch keine Anpassungen. Jedes Mal, wenn du eine Einheit erfasst, prüft TRAZO sie, und hier siehst du, was sich geändert hat und warum – oder dass der Plan unverändert bleibt.</string>
-    <string name="adjustments_empty_manual">Hier siehst du die Einheiten, die du auslässt oder verschiebst. TRAZO ändert Sätze, Gewichte und Entlastungen manueller Pläne nie von selbst.</string>
+    <string name="adjustments_empty_manual">Hier siehst du die Einheiten, die du auslässt oder verschiebst, und die Empfehlungen, die du übernimmst. TRAZO ändert Sätze, Lasten und Entlastungen manueller Pläne nie von selbst.</string>
     <string name="workout_proposal_estimate">Vorgeschlagenes Gewicht: %1$s kg (geschätzt aus deinen letzten %2$d Einheiten mit dieser Übung)</string>
     <string name="finish_recalculated">TRAZO hat deine kommenden Einheiten mit diesem Training neu berechnet. Anpassungen: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO hat diese Einheit geprüft, und dein Plan bleibt unverändert: Es musste nichts angepasst werden.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Tut es noch weh? (%1$s)</string>
     <string name="pain_hold_gone">Es tut nicht mehr weh</string>
     <string name="pain_hold_still">Es tut noch weh</string>
+    <string name="load_advice_link">TRAZO schlägt %1$s kg vor</string>
+    <string name="load_advice_link_assisted">TRAZO schlägt %1$s kg Unterstützung vor</string>
+    <string name="load_advice_review">Prüfen</string>
+    <string name="load_advice_title">Lastempfehlung</string>
+    <string name="load_advice_none">keine Last festgelegt</string>
+    <string name="load_advice_current">Jetzt in deinem Plan: %1$s</string>
+    <string name="load_advice_last">Zuletzt erfasst: %1$s</string>
+    <string name="load_advice_proposed">Empfohlen: %1$s</string>
+    <string name="load_advice_field">Zu speichernde Last (kg)</string>
+    <string name="load_advice_field_added">Zu speicherndes Zusatzgewicht (kg)</string>
+    <string name="load_advice_field_assisted">Zu speichernde Unterstützung (kg)</string>
+    <string name="load_advice_limit">Derzeit kannst du höchstens %1$s kg speichern.</string>
+    <string name="load_advice_limit_assisted">Derzeit brauchst du mindestens %1$s kg Unterstützung.</string>
+    <string name="load_advice_control">Nur diese Einheit ändert sich. Du entscheidest: Wert anpassen oder den Plan so lassen.</string>
+    <string name="load_advice_save">In deinem Plan speichern</string>
+    <string name="load_advice_not_now">Jetzt nicht</string>
+    <string name="load_advice_saved">In deinem Plan gespeichert: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Es konnte nicht bestätigt werden. Prüfe die Verbindung und versuche es erneut; es wird nicht doppelt angewendet.</string>
+    <string name="load_advice_outdated">Das hat sich geändert, seit du es gesehen hast. Nichts wurde geändert: Prüfe die neuen Werte.</string>
+    <string name="load_advice_gone">Diese Empfehlung gilt nicht mehr. Nichts wurde geändert.</string>
+    <string name="workout_proposal_decrease">Vorschlag: auf %1$s kg senken</string>
+    <string name="workout_proposal_less_help">Vorschlag: weniger Unterstützung, %1$s kg</string>
+    <string name="adjustments_title_manual">Änderungen an deinem Plan</string>
+    <string name="adjustments_accepted">Übernommene Empfehlungen: %1$d</string>
 </resources>

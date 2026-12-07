@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Δες μόνο αυτό το μπλοκ</string>
     <string name="adjustments_after">Μετά: %1$s</string>
     <string name="adjustments_empty">Δεν υπάρχουν ακόμη προσαρμογές. Κάθε φορά που καταγράφεις μια προπόνηση, το TRAZO την ελέγχει και εδώ βλέπεις τι άλλαξε και γιατί, ή ότι το πρόγραμμα μένει όπως είναι.</string>
-    <string name="adjustments_empty_manual">Εδώ βλέπεις τις προπονήσεις που παραλείπεις ή μετακινείς. Το TRAZO δεν αλλάζει μόνο του σετ, βάρη ή αποφορτίσεις στα χειροκίνητα προγράμματα.</string>
+    <string name="adjustments_empty_manual">Εδώ θα βλέπεις τις προπονήσεις που παραλείπεις ή μετακινείς και τις συστάσεις που αποδέχεσαι. Το TRAZO δεν αλλάζει από μόνο του σετ, φορτία ή αποφορτίσεις στα χειροκίνητα πλάνα.</string>
     <string name="workout_proposal_estimate">Προτεινόμενο βάρος: %1$s kg (εκτίμηση από τις τελευταίες %2$d προπονήσεις σου με αυτή την άσκηση)</string>
     <string name="finish_recalculated">Το TRAZO υπολόγισε ξανά τις επόμενες προπονήσεις σου με βάση αυτή την προπόνηση. Προσαρμογές: %1$d.</string>
     <string name="finish_reviewed_kept">Το TRAZO έλεγξε αυτή την προπόνηση και το πρόγραμμά σου μένει όπως είναι: δεν χρειάστηκε να αλλάξει τίποτα.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Πονάει ακόμα; (%1$s)</string>
     <string name="pain_hold_gone">Δεν πονάει πια</string>
     <string name="pain_hold_still">Πονάει ακόμα</string>
+    <string name="load_advice_link">Το TRAZO προτείνει %1$s kg</string>
+    <string name="load_advice_link_assisted">Το TRAZO προτείνει υποβοήθηση %1$s kg</string>
+    <string name="load_advice_review">Έλεγχος</string>
+    <string name="load_advice_title">Σύσταση φορτίου</string>
+    <string name="load_advice_none">χωρίς ορισμένο φορτίο</string>
+    <string name="load_advice_current">Τώρα στο πλάνο σου: %1$s</string>
+    <string name="load_advice_last">Τελευταία καταγραφή: %1$s</string>
+    <string name="load_advice_proposed">Συνιστάται: %1$s</string>
+    <string name="load_advice_field">Φορτίο προς αποθήκευση (kg)</string>
+    <string name="load_advice_field_added">Πρόσθετο βάρος προς αποθήκευση (kg)</string>
+    <string name="load_advice_field_assisted">Υποβοήθηση προς αποθήκευση (kg)</string>
+    <string name="load_advice_limit">Προς το παρόν μπορείς να αποθηκεύσεις έως %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Προς το παρόν χρειάζεσαι τουλάχιστον %1$s kg υποβοήθηση.</string>
+    <string name="load_advice_control">Αλλάζει μόνο αυτή η προπόνηση. Εσύ αποφασίζεις: άλλαξε την τιμή ή άφησε το πλάνο ως έχει.</string>
+    <string name="load_advice_save">Αποθήκευση στο πλάνο</string>
+    <string name="load_advice_not_now">Όχι τώρα</string>
+    <string name="load_advice_saved">Αποθηκεύτηκε στο πλάνο: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Δεν ήταν δυνατή η επιβεβαίωση. Έλεγξε τη σύνδεση και δοκίμασε ξανά· δεν θα εφαρμοστεί δύο φορές.</string>
+    <string name="load_advice_outdated">Άλλαξε από τότε που την είδες. Δεν τροποποιήθηκε τίποτα: δες τις νέες τιμές.</string>
+    <string name="load_advice_gone">Αυτή η σύσταση δεν ισχύει πια. Δεν τροποποιήθηκε τίποτα.</string>
+    <string name="workout_proposal_decrease">Πρόταση: μείωση σε %1$s kg</string>
+    <string name="workout_proposal_less_help">Πρόταση: λιγότερη υποβοήθηση, %1$s kg</string>
+    <string name="adjustments_title_manual">Αλλαγές στο πλάνο σου</string>
+    <string name="adjustments_accepted">Συστάσεις που αποδέχτηκες: %1$d</string>
 </resources>

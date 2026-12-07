@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Veure només aquest bloc</string>
     <string name="adjustments_after">Després: %1$s</string>
     <string name="adjustments_empty">Encara no hi ha ajustos. Cada vegada que registris una sessió, TRAZO la revisarà i aquí veuràs què ha canviat i per què, o que el pla es manté tal com està.</string>
-    <string name="adjustments_empty_manual">Aquí veuràs les sessions que ometis o moguis. TRAZO no canvia pel seu compte les sèries, les càrregues ni les descàrregues dels plans manuals.</string>
+    <string name="adjustments_empty_manual">Aquí veuràs les sessions que ometis o recol·loquis i les recomanacions que acceptis. TRAZO no canvia pel seu compte les sèries, càrregues ni descàrregues dels plans manuals.</string>
     <string name="workout_proposal_estimate">Càrrega proposada: %1$s kg (estimada a partir de les teves últimes %2$d sessions d\'aquest exercici)</string>
     <string name="finish_recalculated">TRAZO ha recalculat les teves properes sessions amb aquest entrenament. Ajustos: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO ha revisat aquesta sessió i el teu pla es manté tal com està: no ha calgut canviar res.</string>
@@ -835,4 +835,28 @@
     <string name="pain_hold_question">Encara fa mal? (%1$s)</string>
     <string name="pain_hold_gone">Ja no em fa mal</string>
     <string name="pain_hold_still">Encara fa mal</string>
+    <string name="load_advice_link">TRAZO proposa %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO proposa %1$s kg d\'ajuda</string>
+    <string name="load_advice_review">Revisa</string>
+    <string name="load_advice_title">Recomanació de càrrega</string>
+    <string name="load_advice_none">sense càrrega fixada</string>
+    <string name="load_advice_current">Ara al teu pla: %1$s</string>
+    <string name="load_advice_last">Última registrada: %1$s</string>
+    <string name="load_advice_proposed">Recomanada: %1$s</string>
+    <string name="load_advice_field">Càrrega a desar (kg)</string>
+    <string name="load_advice_field_added">Llast a desar (kg)</string>
+    <string name="load_advice_field_assisted">Ajuda a desar (kg)</string>
+    <string name="load_advice_limit">De moment pots desar %1$s kg com a màxim.</string>
+    <string name="load_advice_limit_assisted">De moment necessites almenys %1$s kg d\'ajuda.</string>
+    <string name="load_advice_control">Només canvia aquesta sessió. Tu decideixes: edita el valor o deixa el pla com està.</string>
+    <string name="load_advice_save">Desa al teu pla</string>
+    <string name="load_advice_not_now">Ara no</string>
+    <string name="load_advice_saved">Desat al teu pla: %1$s kg</string>
+    <string name="load_advice_unconfirmed">No s\'ha pogut confirmar. Revisa la connexió i torna-ho a provar; no s\'aplicarà dues vegades.</string>
+    <string name="load_advice_outdated">Ha canviat des que la vas veure. No s\'ha modificat res: revisa els valors nous.</string>
+    <string name="load_advice_gone">Aquesta recomanació ja no val. No s\'ha modificat res.</string>
+    <string name="workout_proposal_decrease">Proposta: baixar a %1$s kg</string>
+    <string name="workout_proposal_less_help">Proposta: menys ajuda, %1$s kg</string>
+    <string name="adjustments_title_manual">Canvis del teu pla</string>
+    <string name="adjustments_accepted">Recomanacions que has acceptat: %1$d</string>
 </resources>

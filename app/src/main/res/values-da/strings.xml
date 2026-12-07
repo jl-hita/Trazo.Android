@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Se kun denne blok</string>
     <string name="adjustments_after">Bagefter: %1$s</string>
     <string name="adjustments_empty">Ingen justeringer endnu. Hver gang du registrerer et pas, gennemgår TRAZO det, og du kan her se, hvad der er ændret og hvorfor, eller at planen forbliver, som den er.</string>
-    <string name="adjustments_empty_manual">Her ser du de pas, du springer over eller flytter. TRAZO ændrer ikke selv sæt, vægte eller deloads i manuelle planer.</string>
+    <string name="adjustments_empty_manual">Her ser du de pas, du springer over eller flytter, og de anbefalinger, du accepterer. TRAZO ændrer aldrig selv sæt, belastninger eller aflastninger i manuelle planer.</string>
     <string name="workout_proposal_estimate">Foreslået vægt: %1$s kg (anslået ud fra dine seneste %2$d pas med denne øvelse)</string>
     <string name="finish_recalculated">TRAZO har genberegnet dine kommende pas ud fra dette træningspas. Justeringer: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO har gennemgået dette pas, og din plan forbliver, som den er: intet behøvede at ændres.</string>
@@ -830,4 +830,28 @@
     <string name="pain_hold_question">Gør det stadig ondt? (%1$s)</string>
     <string name="pain_hold_gone">Det gør ikke ondt længere</string>
     <string name="pain_hold_still">Det gør stadig ondt</string>
+    <string name="load_advice_link">TRAZO foreslår %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO foreslår %1$s kg hjælp</string>
+    <string name="load_advice_review">Gennemse</string>
+    <string name="load_advice_title">Anbefalet belastning</string>
+    <string name="load_advice_none">ingen fast belastning</string>
+    <string name="load_advice_current">I din plan nu: %1$s</string>
+    <string name="load_advice_last">Sidst registreret: %1$s</string>
+    <string name="load_advice_proposed">Anbefalet: %1$s</string>
+    <string name="load_advice_field">Belastning der gemmes (kg)</string>
+    <string name="load_advice_field_added">Ekstra vægt der gemmes (kg)</string>
+    <string name="load_advice_field_assisted">Hjælp der gemmes (kg)</string>
+    <string name="load_advice_limit">Lige nu kan du højst gemme %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Lige nu har du brug for mindst %1$s kg hjælp.</string>
+    <string name="load_advice_control">Kun det pas ændres. Du bestemmer: ret værdien, eller lad planen være.</string>
+    <string name="load_advice_save">Gem i din plan</string>
+    <string name="load_advice_not_now">Ikke nu</string>
+    <string name="load_advice_saved">Gemt i din plan: %1$s kg</string>
+    <string name="load_advice_unconfirmed">Det kunne ikke bekræftes. Tjek forbindelsen og prøv igen; det anvendes ikke to gange.</string>
+    <string name="load_advice_outdated">Det har ændret sig, siden du så det. Intet blev ændret: se de nye værdier.</string>
+    <string name="load_advice_gone">Anbefalingen gælder ikke længere. Intet blev ændret.</string>
+    <string name="workout_proposal_decrease">Forslag: sænk til %1$s kg</string>
+    <string name="workout_proposal_less_help">Forslag: mindre hjælp, %1$s kg</string>
+    <string name="adjustments_title_manual">Ændringer i din plan</string>
+    <string name="adjustments_accepted">Anbefalinger du har accepteret: %1$d</string>
 </resources>
