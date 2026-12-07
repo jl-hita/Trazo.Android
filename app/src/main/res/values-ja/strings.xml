@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">このブロックのみ見る</string>
     <string name="adjustments_after">調整後：%1$s</string>
     <string name="adjustments_empty">まだ調整はありません。トレーニングを記録するたびにTRAZOが確認し、何がなぜ変わったか、またはプランがそのままであることをここでお知らせします。</string>
-    <string name="adjustments_empty_manual">ここにはスキップまたは移動したトレーニングが表示されます。セット数・重量・ディロードの自動調整はPremiumの機能です。</string>
+    <string name="adjustments_empty_manual">ここにはスキップまたは移動したトレーニングが表示されます。TRAZOが手動プランのセット数・重量・ディロードを自動で変更することはありません。</string>
     <string name="workout_proposal_estimate">提案重量：%1$s kg（この種目の直近%2$d回のトレーニングから推定）</string>
     <string name="finish_recalculated">TRAZOは今回のトレーニングをもとに、今後のトレーニングを再計算しました：調整%1$d件。</string>
     <string name="finish_reviewed_kept">TRAZOはこのトレーニングを確認しました。プランはそのままで、変更の必要はありませんでした。</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premiumにアップグレード</string>
-    <string name="paywall_text">Premiumには、自動作成プランと、各トレーニングの感触に基づく自動調整（手動プランを含む）が含まれます。手動プランの作成と利用は無料です。</string>
+    <string name="paywall_text">無料では、手動プランの作成、トレーニングの記録、確認、分析ができます。Premiumではおすすめと、自動で調整される自動生成プランが使えます。手動プランでは、おすすめはあなたが承認した場合にのみ適用されます。</string>
     <string name="paywall_trial">無料トライアル付き。Google Playからいつでも解約できます。</string>
     <string name="paywall_price">%1$s · 自動更新</string>
     <string name="paywall_subscribe">登録する</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">購入を完了できませんでした。Google Playからの請求が表示されていなければ、請求は発生していません。</string>
     <string name="paywall_close">今はしない</string>
     <string name="premium_get">Premiumを入手</string>
-    <string name="finish_adaptation_locked">トレーニングを保存しました。プランの自動調整はPremiumの機能です。</string>
+    <string name="finish_adaptation_locked">手動プランはあなたの管理下にあります。 Premiumでは高度なおすすめを利用できます。おすすめは、あなたが承認した場合にのみ適用されます。</string>
+    <string name="finish_session_reading">トレーニングの振り返り</string>
+    <string name="finish_suggested_load">おすすめの重量: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">鍛える · 上達する · 前進する</string>
     <string name="login_email">メールアドレス</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">手動プラン</string>
     <string name="plan_choice_manual_desc">曜日と種目を自分で組みます。いつでも無料です。</string>
     <string name="plan_choice_manual_b1">ルーティンを完全にコントロール</string>
-    <string name="plan_choice_manual_b2">Premiumなら、TRAZOが進歩に合わせて重量と量を調整</string>
+    <string name="plan_choice_manual_b2">重量・セット・休憩が勝手に変わることはありません</string>
     <string name="plan_choice_hint">迷ったら？自動プランがトレーニングを始める最短ルートです。</string>
     <string name="manual_start">手動プランを作成</string>
     <string name="onb_title_auto">自動プランを作成</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">プラン名</string>
     <string name="manual_weeks">期間：%1$d週間</string>
     <string name="manual_days">トレーニング日</string>
-    <string name="manual_days_hint">各ルーティンは毎週繰り返されます。Premiumなら、トレーニングを記録するたびに自動で調整されます。</string>
+    <string name="manual_days_hint">各ルーティンは毎週繰り返されます。 TRAZOが自動で変更することはありません。重量・セット・休憩は、あなたが決めます。</string>
     <string name="manual_routine_title">ルーティン名</string>
     <string name="manual_add_exercise">種目を追加</string>
     <string name="manual_remove">削除</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">次の種目とのスーパーセットを解除</string>
     <string name="plan_edit_button">プランを編集</string>
     <string name="manual_edit_title">プランを編集</string>
-    <string name="manual_edit_note">変更は今日から適用されます。すでに記録した内容と過去の日はそのままです。TRAZOが今後のトレーニング向けに調整した重量はリセットされます。</string>
+    <string name="manual_edit_note">変更は今日から適用されます。すでに記録した内容と過去の日はそのままです。</string>
     <string name="manual_save">変更を保存</string>
     <string name="manual_saving">保存中…</string>
     <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。違和感を記録しても、種目は変わりません。</string>
+    <string name="fb_hint_manual">任意です。回答しても、手動プランのセットや種目は変わりません。</string>
     <string name="mq_recovery">%1$s：前回から回復していましたか？</string>
     <string name="mq_fresh">十分に</string>
     <string name="mq_ready">ぎりぎり</string>
@@ -619,7 +622,7 @@
     <string name="plan_create_auto">自動プランを作成</string>
     <string name="plan_auto_needs_premium">自動プラン生成を使うには、Premiumが必要です。</string>
     <string name="plan_premium_includes_title">Premiumに含まれるもの</string>
-    <string name="plan_premium_includes">自動プランの生成エンジンと、各トレーニングのフィードバックに基づくプランの調整。</string>
+    <string name="plan_premium_includes">自動生成プランとトレーニングごとの自動調整、そして手動プラン向けのおすすめ（あなたが承認した場合にのみ適用されます）。</string>
     <string name="onb_start">スタート地点</string>
     <string name="onb_ready_regular">定期的にトレーニングしている</string>
     <string name="onb_ready_new">ジムは初めて</string>

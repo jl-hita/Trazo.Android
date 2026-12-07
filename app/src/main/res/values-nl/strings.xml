@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Bekijk alleen dit blok</string>
     <string name="adjustments_after">Daarna: %1$s</string>
     <string name="adjustments_empty">Nog geen aanpassingen. Elke keer dat je een training vastlegt, beoordeelt TRAZO die en zie je hier wat er veranderd is en waarom, of dat het plan blijft zoals het is.</string>
-    <string name="adjustments_empty_manual">Hier zie je de trainingen die je overslaat of verplaatst. Automatische aanpassingen van sets, gewichten en deloads horen bij Premium.</string>
+    <string name="adjustments_empty_manual">Hier zie je de trainingen die je overslaat of verplaatst. TRAZO past sets, gewichten of deloads van handmatige plannen nooit zelf aan.</string>
     <string name="workout_proposal_estimate">Voorgesteld gewicht: %1$s kg (geschat op basis van je laatste %2$d trainingen met deze oefening)</string>
     <string name="finish_recalculated">TRAZO heeft je komende trainingen herberekend met deze training. Aanpassingen: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO heeft deze training beoordeeld en je plan blijft zoals het is: er hoefde niets te veranderen.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Word Premium</string>
-    <string name="paywall_text">Premium bevat automatisch gemaakte plannen en automatische aanpassing van je trainingen, handmatige plannen inbegrepen, op basis van hoe elke training aanvoelde. Handmatige plannen maken en gebruiken is gratis.</string>
+    <string name="paywall_text">Gratis kun je handmatige plannen maken, je trainingen vastleggen, bekijken en analyseren. Premium voegt aanbevelingen en gegenereerde plannen toe, die zich automatisch aanpassen. In je handmatige plannen wordt een aanbeveling alleen toegepast als je die accepteert.</string>
     <string name="paywall_trial">Gratis proefperiode inbegrepen. Op elk moment opzegbaar via Google Play.</string>
     <string name="paywall_price">%1$s · wordt automatisch verlengd</string>
     <string name="paywall_subscribe">Abonneren</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">De aankoop kon niet worden voltooid. Je bent niets kwijt, tenzij je een afschrijving van Google Play ziet.</string>
     <string name="paywall_close">Nu niet</string>
     <string name="premium_get">Premium nemen</string>
-    <string name="finish_adaptation_locked">Je training is opgeslagen. Automatische aanpassing van je plan is een Premium-functie.</string>
+    <string name="finish_adaptation_locked">Je handmatige plan blijft onder jouw controle. Premium biedt geavanceerde aanbevelingen, die alleen worden toegepast als je ze accepteert.</string>
+    <string name="finish_session_reading">Terugblik op de training</string>
+    <string name="finish_suggested_load">Voorgesteld gewicht: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRAIN · VERBETER · KOM VERDER</string>
     <string name="login_email">E-mail</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Handmatig plan</string>
     <string name="plan_choice_manual_desc">Stel de dagen en oefeningen zelf samen. Gratis, altijd.</string>
     <string name="plan_choice_manual_b1">Volledige controle over elke routine</string>
-    <string name="plan_choice_manual_b2">Met Premium past TRAZO gewichten en volume aan je voortgang aan</string>
+    <string name="plan_choice_manual_b2">Je gewichten, sets en rust veranderen nooit vanzelf</string>
     <string name="plan_choice_hint">Twijfel je? Het automatische plan is de kortste weg om te beginnen met trainen.</string>
     <string name="manual_start">Handmatig plan maken</string>
     <string name="onb_title_auto">Automatisch plan maken</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Naam van het plan</string>
     <string name="manual_weeks">Duur: %1$d weken</string>
     <string name="manual_days">Trainingsdagen</string>
-    <string name="manual_days_hint">Elke routine herhaalt zich elke week. Met Premium past ze zich vanzelf aan terwijl je je trainingen vastlegt.</string>
+    <string name="manual_days_hint">Elke routine herhaalt zich elke week. TRAZO past ze nooit zelf aan: jij bepaalt gewichten, sets en rust.</string>
     <string name="manual_routine_title">Naam van de routine</string>
     <string name="manual_add_exercise">Oefening toevoegen</string>
     <string name="manual_remove">Verwijderen</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Superset met de volgende opheffen</string>
     <string name="plan_edit_button">Plan bewerken</string>
     <string name="manual_edit_title">Plan bewerken</string>
-    <string name="manual_edit_note">Wijzigingen gelden vanaf vandaag. Wat je al hebt vastgelegd en vorige dagen blijven zoals ze zijn; gewichten die TRAZO voor de komende trainingen had aangepast, worden teruggezet.</string>
+    <string name="manual_edit_note">Wijzigingen gelden vanaf vandaag. Wat je al hebt vastgelegd en vorige dagen blijven zoals ze zijn.</string>
     <string name="manual_save">Wijzigingen opslaan</string>
     <string name="manual_saving">Opslaan…</string>
     <string name="fb_hint">Optioneel. Met Premium past TRAZO je sets aan op basis van je antwoorden. Ongemak melden verandert je oefeningen niet.</string>
+    <string name="fb_hint_manual">Optioneel. Je antwoorden veranderen de sets en oefeningen van je handmatige plan niet.</string>
     <string name="mq_recovery">%1$s: hersteld sinds de vorige keer?</string>
     <string name="mq_fresh">Ruimschoots</string>
     <string name="mq_ready">Net</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Automatisch plan maken</string>
     <string name="plan_auto_needs_premium">Om de automatische plangenerator te gebruiken, moet je Premium-gebruiker zijn.</string>
     <string name="plan_premium_includes_title">Jouw Premium bevat</string>
-    <string name="plan_premium_includes">De engine die automatische plannen maakt en de aanpassing van het plan op basis van de feedback van elke training.</string>
+    <string name="plan_premium_includes">Gegenereerde plannen en hun automatische aanpassing na elke training, en aanbevelingen voor je handmatige plannen, die alleen worden toegepast als je ze accepteert.</string>
     <string name="onb_start">Waar je begint</string>
     <string name="onb_ready_regular">Ik train regelmatig</string>
     <string name="onb_ready_new">Ik ben nieuw in de sportschool</string>

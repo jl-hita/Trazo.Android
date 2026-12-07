@@ -54,7 +54,7 @@
     <string name="adjustments_only_block">Ver solo este bloque</string>
     <string name="adjustments_after">Tras: %1$s</string>
     <string name="adjustments_empty">Aún no hay ajustes. Cada vez que registres una sesión, TRAZO la revisará y verás aquí qué ha cambiado y por qué, o que el plan se mantiene.</string>
-    <string name="adjustments_empty_manual">Aquí verás las sesiones que omitas o recoloques. Los ajustes automáticos de series, cargas y descargas son parte de Premium.</string>
+    <string name="adjustments_empty_manual">Aquí verás las sesiones que omitas o recoloques. TRAZO no cambia por su cuenta las series, cargas ni descargas de los planes manuales.</string>
     <string name="workout_proposal_estimate">Propuesta de hoy: %1$s kg (estimada con tus últimas %2$d sesiones de este ejercicio)</string>
     <string name="finish_recalculated">TRAZO ha recalculado tus próximas sesiones con este entrenamiento. Ajustes: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO ha revisado esta sesión y tu plan se mantiene: no hacía falta cambiar nada.</string>
@@ -271,7 +271,7 @@
 
     <!-- Paywall -->
     <string name="paywall_title">Pásate a Premium</string>
-    <string name="paywall_text">Premium incluye los planes generados automáticamente y la adaptación automática de tus entrenamientos, también en tus planes manuales, según cómo te sienta cada sesión. Crear y usar planes manuales es gratis.</string>
+    <string name="paywall_text">Gratis puedes crear planes manuales, registrar tus entrenamientos, consultarlos y analizarlos. Premium añade recomendaciones y los planes generados, que se adaptan automáticamente. En tus planes manuales, una recomendación solo se aplica si tú la aceptas.</string>
     <string name="paywall_trial">Prueba gratis incluida. Cancela cuando quieras desde Google Play.</string>
     <string name="paywall_price">%1$s · renovación automática</string>
     <string name="paywall_subscribe">Suscribirme</string>
@@ -281,7 +281,9 @@
     <string name="paywall_failed">No se ha podido completar la compra. No se te ha cobrado si no ves un cargo de Google Play.</string>
     <string name="paywall_close">Ahora no</string>
     <string name="premium_get">Hazte Premium</string>
-    <string name="finish_adaptation_locked">Tu entrenamiento se ha guardado. La adaptación automática de tu plan es una función Premium.</string>
+    <string name="finish_adaptation_locked">Tu plan manual sigue bajo tu control. Premium ofrece recomendaciones avanzadas, que solo se aplican si tú las aceptas.</string>
+    <string name="finish_session_reading">Lectura de la sesión</string>
+    <string name="finish_suggested_load">Carga sugerida: %1$s kg</string>
 
     <!-- Plan finished -->
     <string name="plan_next_plan">Crear el siguiente plan</string>
@@ -381,7 +383,7 @@
     <string name="plan_choice_manual_title">Plan manual</string>
     <string name="plan_choice_manual_desc">Monta tú los días y los ejercicios. Gratis siempre.</string>
     <string name="plan_choice_manual_b1">Control total de cada rutina</string>
-    <string name="plan_choice_manual_b2">Con Premium, TRAZO adapta las cargas y el volumen a tu progreso</string>
+    <string name="plan_choice_manual_b2">Tus cargas, series y descansos no cambian solos</string>
     <string name="plan_choice_hint">¿Dudas? El plan automático es el camino más corto para empezar a entrenar.</string>
     <string name="manual_start">Crear plan manual</string>
     <string name="onb_title_auto">Crear plan automático</string>
@@ -403,7 +405,7 @@
     <string name="manual_name">Nombre del plan</string>
     <string name="manual_weeks">Duración: %1$d semanas</string>
     <string name="manual_days">Días de entrenamiento</string>
-    <string name="manual_days_hint">Cada rutina se repite todas las semanas. Con Premium se adaptará sola mientras registras tus entrenamientos.</string>
+    <string name="manual_days_hint">Cada rutina se repite todas las semanas. TRAZO nunca la cambia por su cuenta: tú decides las cargas, las series y los descansos.</string>
     <string name="manual_routine_title">Nombre de la rutina</string>
     <string name="manual_add_exercise">Añadir ejercicio</string>
     <string name="manual_remove">Quitar</string>
@@ -508,10 +510,11 @@
     <string name="manual_unlink">Quitar la superserie con el siguiente</string>
     <string name="plan_edit_button">Editar el plan</string>
     <string name="manual_edit_title">Editar plan</string>
-    <string name="manual_edit_note">Los cambios se aplican desde hoy. Lo que ya has registrado y los días pasados no se tocan; las cargas que había ajustado TRAZO en las próximas sesiones se reinician.</string>
+    <string name="manual_edit_note">Los cambios se aplican desde hoy. Lo que ya has registrado y los días pasados no se tocan.</string>
     <string name="manual_save">Guardar cambios</string>
     <string name="manual_saving">Guardando…</string>
     <string name="fb_hint">Opcional. Con Premium, TRAZO ajusta las series a partir de tus respuestas. Marcar molestias no cambia tus ejercicios.</string>
+    <string name="fb_hint_manual">Opcional. Tus respuestas no cambian las series ni los ejercicios de tu plan manual.</string>
     <string name="mq_recovery">%1$s: ¿te habías recuperado desde la última vez?</string>
     <string name="mq_fresh">De sobra</string>
     <string name="mq_ready">Justo</string>
@@ -641,7 +644,7 @@
     <string name="plan_create_auto">Crear plan automático</string>
     <string name="plan_auto_needs_premium">Para usar el generador automático de planes necesitas ser usuario Premium.</string>
     <string name="plan_premium_includes_title">Tu Premium incluye</string>
-    <string name="plan_premium_includes">El motor generador de planes automáticos y la adaptación de tu plan según el feedback de cada sesión.</string>
+    <string name="plan_premium_includes">Los planes generados y su adaptación automática según cada sesión, y recomendaciones para tus planes manuales, que solo se aplican si tú las aceptas.</string>
     <string name="onb_start">Tu punto de partida</string>
     <string name="onb_ready_regular">Entreno con regularidad</string>
     <string name="onb_ready_new">Soy nuevo en el gimnasio</string>

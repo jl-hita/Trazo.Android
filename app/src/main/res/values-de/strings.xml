@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Nur diesen Block ansehen</string>
     <string name="adjustments_after">Danach: %1$s</string>
     <string name="adjustments_empty">Noch keine Anpassungen. Jedes Mal, wenn du eine Einheit erfasst, prüft TRAZO sie, und hier siehst du, was sich geändert hat und warum – oder dass der Plan unverändert bleibt.</string>
-    <string name="adjustments_empty_manual">Hier siehst du die Einheiten, die du auslässt oder verschiebst. Automatische Anpassungen von Sätzen, Gewichten und Entlastungen gehören zu Premium.</string>
+    <string name="adjustments_empty_manual">Hier siehst du die Einheiten, die du auslässt oder verschiebst. TRAZO ändert Sätze, Gewichte und Entlastungen manueller Pläne nie von selbst.</string>
     <string name="workout_proposal_estimate">Vorgeschlagenes Gewicht: %1$s kg (geschätzt aus deinen letzten %2$d Einheiten mit dieser Übung)</string>
     <string name="finish_recalculated">TRAZO hat deine kommenden Einheiten mit diesem Training neu berechnet. Anpassungen: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO hat diese Einheit geprüft, und dein Plan bleibt unverändert: Es musste nichts angepasst werden.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premium holen</string>
-    <string name="paywall_text">Premium umfasst automatisch erstellte Pläne und die automatische Anpassung deiner Trainings, auch bei manuellen Plänen, abhängig davon, wie sich jede Einheit angefühlt hat. Manuelle Pläne zu erstellen und zu nutzen ist kostenlos.</string>
+    <string name="paywall_text">Kostenlos kannst du manuelle Pläne erstellen, deine Trainings erfassen, ansehen und auswerten. Premium bringt Empfehlungen und generierte Pläne, die sich automatisch anpassen. In deinen manuellen Plänen wird eine Empfehlung nur angewendet, wenn du sie annimmst.</string>
     <string name="paywall_trial">Kostenlose Testphase inklusive. Jederzeit über Google Play kündbar.</string>
     <string name="paywall_price">%1$s · verlängert sich automatisch</string>
     <string name="paywall_subscribe">Abonnieren</string>
@@ -275,7 +275,9 @@
     <string name="paywall_failed">Der Kauf konnte nicht abgeschlossen werden. Es wurde nichts abgebucht, es sei denn, du siehst eine Abbuchung von Google Play.</string>
     <string name="paywall_close">Nicht jetzt</string>
     <string name="premium_get">Premium holen</string>
-    <string name="finish_adaptation_locked">Dein Training wurde gespeichert. Die automatische Anpassung deines Plans ist eine Premium-Funktion.</string>
+    <string name="finish_adaptation_locked">Dein manueller Plan bleibt unter deiner Kontrolle. Premium bietet erweiterte Empfehlungen, die nur angewendet werden, wenn du sie annimmst.</string>
+    <string name="finish_session_reading">Auswertung der Einheit</string>
+    <string name="finish_suggested_load">Vorgeschlagenes Gewicht: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRAINIEREN · BESSER WERDEN · VORANKOMMEN</string>
     <string name="login_email">E-Mail</string>
@@ -366,7 +368,7 @@
     <string name="plan_choice_manual_title">Manueller Plan</string>
     <string name="plan_choice_manual_desc">Stelle Tage und Übungen selbst zusammen. Kostenlos, immer.</string>
     <string name="plan_choice_manual_b1">Volle Kontrolle über jede Routine</string>
-    <string name="plan_choice_manual_b2">Mit Premium passt TRAZO Gewichte und Umfang an deinen Fortschritt an</string>
+    <string name="plan_choice_manual_b2">Deine Gewichte, Sätze und Pausen ändern sich nie von selbst</string>
     <string name="plan_choice_hint">Unsicher? Der automatische Plan ist der kürzeste Weg, mit dem Training zu beginnen.</string>
     <string name="manual_start">Manuellen Plan erstellen</string>
     <string name="onb_title_auto">Automatischen Plan erstellen</string>
@@ -388,7 +390,7 @@
     <string name="manual_name">Name des Plans</string>
     <string name="manual_weeks">Dauer: %1$d Wochen</string>
     <string name="manual_days">Trainingstage</string>
-    <string name="manual_days_hint">Jede Routine wiederholt sich jede Woche. Mit Premium passt sie sich von selbst an, während du deine Trainings erfasst.</string>
+    <string name="manual_days_hint">Jede Routine wiederholt sich jede Woche. TRAZO ändert sie nie von selbst: du entscheidest über Gewichte, Sätze und Pausen.</string>
     <string name="manual_routine_title">Name der Routine</string>
     <string name="manual_add_exercise">Übung hinzufügen</string>
     <string name="manual_remove">Entfernen</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Supersatz mit der nächsten Übung aufheben</string>
     <string name="plan_edit_button">Plan bearbeiten</string>
     <string name="manual_edit_title">Plan bearbeiten</string>
-    <string name="manual_edit_note">Änderungen gelten ab heute. Bereits Erfasstes und vergangene Tage bleiben unverändert; Gewichte, die TRAZO für die kommenden Einheiten angepasst hatte, werden zurückgesetzt.</string>
+    <string name="manual_edit_note">Änderungen gelten ab heute. Bereits Erfasstes und vergangene Tage bleiben unverändert.</string>
     <string name="manual_save">Änderungen speichern</string>
     <string name="manual_saving">Wird gespeichert…</string>
     <string name="fb_hint">Optional. Mit Premium passt TRAZO deine Sätze anhand deiner Antworten an. Beschwerden anzugeben ändert deine Übungen nicht.</string>
+    <string name="fb_hint_manual">Optional. Deine Antworten ändern weder Sätze noch Übungen deines manuellen Plans.</string>
     <string name="mq_recovery">%1$s: seit dem letzten Mal erholt?</string>
     <string name="mq_fresh">Vollständig</string>
     <string name="mq_ready">Gerade so</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Automatischen Plan erstellen</string>
     <string name="plan_auto_needs_premium">Um den automatischen Plangenerator zu nutzen, musst du Premium-Nutzer sein.</string>
     <string name="plan_premium_includes_title">Dein Premium umfasst</string>
-    <string name="plan_premium_includes">Die Engine für automatische Pläne und die Plananpassung anhand des Feedbacks jeder Einheit.</string>
+    <string name="plan_premium_includes">Generierte Pläne und ihre automatische Anpassung nach jeder Einheit sowie Empfehlungen für deine manuellen Pläne, die nur angewendet werden, wenn du sie annimmst.</string>
     <string name="onb_start">Wo du gerade stehst</string>
     <string name="onb_ready_regular">Ich trainiere regelmäßig</string>
     <string name="onb_ready_new">Ich bin neu im Fitnessstudio</string>

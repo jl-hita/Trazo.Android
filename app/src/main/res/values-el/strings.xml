@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Δες μόνο αυτό το μπλοκ</string>
     <string name="adjustments_after">Μετά: %1$s</string>
     <string name="adjustments_empty">Δεν υπάρχουν ακόμη προσαρμογές. Κάθε φορά που καταγράφεις μια προπόνηση, το TRAZO την ελέγχει και εδώ βλέπεις τι άλλαξε και γιατί, ή ότι το πρόγραμμα μένει όπως είναι.</string>
-    <string name="adjustments_empty_manual">Εδώ βλέπεις τις προπονήσεις που παραλείπεις ή μετακινείς. Οι αυτόματες προσαρμογές σετ, βαρών και αποφορτίσεων ανήκουν στο Premium.</string>
+    <string name="adjustments_empty_manual">Εδώ βλέπεις τις προπονήσεις που παραλείπεις ή μετακινείς. Το TRAZO δεν αλλάζει μόνο του σετ, βάρη ή αποφορτίσεις στα χειροκίνητα προγράμματα.</string>
     <string name="workout_proposal_estimate">Προτεινόμενο βάρος: %1$s kg (εκτίμηση από τις τελευταίες %2$d προπονήσεις σου με αυτή την άσκηση)</string>
     <string name="finish_recalculated">Το TRAZO υπολόγισε ξανά τις επόμενες προπονήσεις σου με βάση αυτή την προπόνηση. Προσαρμογές: %1$d.</string>
     <string name="finish_reviewed_kept">Το TRAZO έλεγξε αυτή την προπόνηση και το πρόγραμμά σου μένει όπως είναι: δεν χρειάστηκε να αλλάξει τίποτα.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Απόκτησε Premium</string>
-    <string name="paywall_text">Το Premium περιλαμβάνει αυτόματα δημιουργημένα προγράμματα και αυτόματη προσαρμογή των προπονήσεών σου, και των χειροκίνητων προγραμμάτων, ανάλογα με το πώς πήγε κάθε προπόνηση. Η δημιουργία και η χρήση χειροκίνητων προγραμμάτων είναι δωρεάν.</string>
+    <string name="paywall_text">Δωρεάν μπορείς να φτιάχνεις χειροκίνητα προγράμματα, να καταγράφεις τις προπονήσεις σου, να τις βλέπεις και να τις αναλύεις. Το Premium προσθέτει συστάσεις και παραγόμενα προγράμματα, που προσαρμόζονται αυτόματα. Στα χειροκίνητα προγράμματά σου μια σύσταση εφαρμόζεται μόνο αν την αποδεχτείς.</string>
     <string name="paywall_trial">Περιλαμβάνεται δωρεάν δοκιμή. Ακύρωσε όποτε θέλεις από το Google Play.</string>
     <string name="paywall_price">%1$s · αυτόματη ανανέωση</string>
     <string name="paywall_subscribe">Συνδρομή</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Η αγορά δεν ολοκληρώθηκε. Δεν σου έχει γίνει χρέωση, εκτός αν δεις χρέωση από το Google Play.</string>
     <string name="paywall_close">Όχι τώρα</string>
     <string name="premium_get">Απόκτησε Premium</string>
-    <string name="finish_adaptation_locked">Η προπόνησή σου αποθηκεύτηκε. Η αυτόματη προσαρμογή του προγράμματος είναι λειτουργία Premium.</string>
+    <string name="finish_adaptation_locked">Το χειροκίνητο πρόγραμμά σου παραμένει υπό τον έλεγχό σου. Το Premium προσφέρει προηγμένες συστάσεις, που εφαρμόζονται μόνο αν τις αποδεχτείς.</string>
+    <string name="finish_session_reading">Ανάγνωση της προπόνησης</string>
+    <string name="finish_suggested_load">Προτεινόμενο βάρος: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ΠΡΟΠΟΝΗΣΟΥ · ΒΕΛΤΙΩΣΟΥ · ΠΡΟΧΩΡΑ</string>
     <string name="login_email">Email</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Χειροκίνητο πρόγραμμα</string>
     <string name="plan_choice_manual_desc">Φτιάξε μόνος σου τις ημέρες και τις ασκήσεις. Δωρεάν, πάντα.</string>
     <string name="plan_choice_manual_b1">Πλήρης έλεγχος κάθε ρουτίνας</string>
-    <string name="plan_choice_manual_b2">Με το Premium, το TRAZO προσαρμόζει βάρη και όγκο στην πρόοδό σου</string>
+    <string name="plan_choice_manual_b2">Τα βάρη, τα σετ και η ξεκούρασή σου δεν αλλάζουν μόνα τους</string>
     <string name="plan_choice_hint">Δεν είσαι σίγουρος; Το αυτόματο πρόγραμμα είναι ο συντομότερος δρόμος για να ξεκινήσεις προπόνηση.</string>
     <string name="manual_start">Δημιουργία χειροκίνητου προγράμματος</string>
     <string name="onb_title_auto">Δημιουργία αυτόματου προγράμματος</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Όνομα προγράμματος</string>
     <string name="manual_weeks">Διάρκεια: %1$d εβδομάδες</string>
     <string name="manual_days">Ημέρες προπόνησης</string>
-    <string name="manual_days_hint">Κάθε ρουτίνα επαναλαμβάνεται κάθε εβδομάδα. Με το Premium προσαρμόζεται μόνη της καθώς καταγράφεις προπονήσεις.</string>
+    <string name="manual_days_hint">Κάθε ρουτίνα επαναλαμβάνεται κάθε εβδομάδα. Το TRAZO δεν την αλλάζει ποτέ μόνο του: εσύ αποφασίζεις βάρη, σετ και ξεκούραση.</string>
     <string name="manual_routine_title">Όνομα ρουτίνας</string>
     <string name="manual_add_exercise">Προσθήκη άσκησης</string>
     <string name="manual_remove">Αφαίρεση</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Αφαίρεση σούπερσετ με την επόμενη</string>
     <string name="plan_edit_button">Επεξεργασία προγράμματος</string>
     <string name="manual_edit_title">Επεξεργασία προγράμματος</string>
-    <string name="manual_edit_note">Οι αλλαγές ισχύουν από σήμερα. Ό,τι έχεις ήδη καταγράψει και οι περασμένες ημέρες μένουν όπως είναι· τα βάρη που είχε προσαρμόσει το TRAZO για τις επόμενες προπονήσεις επανέρχονται.</string>
+    <string name="manual_edit_note">Οι αλλαγές ισχύουν από σήμερα. Ό,τι έχεις ήδη καταγράψει και οι περασμένες ημέρες μένουν όπως είναι.</string>
     <string name="manual_save">Αποθήκευση αλλαγών</string>
     <string name="manual_saving">Αποθήκευση…</string>
     <string name="fb_hint">Προαιρετικό. Με το Premium, το TRAZO προσαρμόζει τα σετ σου με βάση τις απαντήσεις σου. Η αναφορά ενόχλησης δεν αλλάζει τις ασκήσεις σου.</string>
+    <string name="fb_hint_manual">Προαιρετικό. Οι απαντήσεις σου δεν αλλάζουν τα σετ ούτε τις ασκήσεις του χειροκίνητου προγράμματός σου.</string>
     <string name="mq_recovery">%1$s: είχατε αποκατασταθεί από την προηγούμενη φορά;</string>
     <string name="mq_fresh">Πλήρως</string>
     <string name="mq_ready">Οριακά</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Δημιουργία αυτόματου προγράμματος</string>
     <string name="plan_auto_needs_premium">Για να χρησιμοποιήσεις τον αυτόματο δημιουργό προγραμμάτων πρέπει να είσαι χρήστης Premium.</string>
     <string name="plan_premium_includes_title">Το Premium σου περιλαμβάνει</string>
-    <string name="plan_premium_includes">Τη μηχανή αυτόματης δημιουργίας προγραμμάτων και την προσαρμογή του προγράμματος με βάση τα σχόλια κάθε προπόνησης.</string>
+    <string name="plan_premium_includes">Τα παραγόμενα προγράμματα και η αυτόματη προσαρμογή τους μετά από κάθε προπόνηση, καθώς και συστάσεις για τα χειροκίνητα προγράμματά σου, που εφαρμόζονται μόνο αν τις αποδεχτείς.</string>
     <string name="onb_start">Από πού ξεκινάς</string>
     <string name="onb_ready_regular">Προπονούμαι τακτικά</string>
     <string name="onb_ready_new">Είμαι καινούργιος στο γυμναστήριο</string>

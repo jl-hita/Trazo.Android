@@ -42,4 +42,11 @@ class LoadModeTest {
         assertNull(WorkoutViewModel.proposedLoad(exercise.copy(targetLoadKg = null, lastPerformance = old)))
         assertEquals(80.0, WorkoutViewModel.proposedLoad(exercise.copy(targetLoadKg = null, lastPerformance = old.copy(suggestionBasis = "repeat")))!!, 0.0)
     }
+
+    @Test fun `without recommendations the last weight is not put in the fields, a written target is`() {
+        val last = LastPerformanceView("2026-01-10", listOf(LastSetView(1, 80.0, 8, 2.0)), null, null, adviceWithheld = true)
+
+        assertNull(WorkoutViewModel.proposedLoad(exercise.copy(targetLoadKg = null, lastPerformance = last)))
+        assertEquals(20.0, WorkoutViewModel.proposedLoad(exercise.copy(lastPerformance = last))!!, 0.0)
+    }
 }

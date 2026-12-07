@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Прикажи само овој блок</string>
     <string name="adjustments_after">Потоа: %1$s</string>
     <string name="adjustments_empty">Сè уште нема прилагодувања. Секој пат кога ќе евидентираш тренинг, TRAZO го прегледува и овде гледаш што се променило и зошто, или дека планот останува каков што е.</string>
-    <string name="adjustments_empty_manual">Овде ги гледаш тренинзите што ги прескокнуваш или ги поместуваш. Автоматските прилагодувања на серии, тежини и растоварувања се дел од Premium.</string>
+    <string name="adjustments_empty_manual">Овде ги гледаш тренинзите што ги прескокнуваш или ги поместуваш. TRAZO сам не ги менува сериите, тежините и растоварувањата во рачните планови.</string>
     <string name="workout_proposal_estimate">Предложена тежина: %1$s kg (проценето според твоите последни %2$d тренинзи со оваа вежба)</string>
     <string name="finish_recalculated">TRAZO ги пресмета повторно твоите следни тренинзи со овој тренинг. Прилагодувања: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO го прегледа овој тренинг и твојот план останува каков што е: не требаше ништо да се менува.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Преземи Premium</string>
-    <string name="paywall_text">Premium вклучува автоматски создадени планови и автоматско прилагодување на твоите тренинзи, вклучувајќи ги и рачните планови, според тоа како поминал секој тренинг. Создавањето и користењето рачни планови е бесплатно.</string>
+    <string name="paywall_text">Бесплатно можеш да правиш рачни планови, да ги евидентираш тренинзите, да ги прегледуваш и анализираш. Premium додава препораки и генерирани планови, кои се прилагодуваат автоматски. Во рачните планови препораката се применува само ако ја прифатиш.</string>
     <string name="paywall_trial">Бесплатен пробен период е вклучен. Откажи кога сакаш преку Google Play.</string>
     <string name="paywall_price">%1$s · автоматско обновување</string>
     <string name="paywall_subscribe">Претплати се</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Купувањето не можеше да се заврши. Ништо не ти е наплатено освен ако не видиш наплата од Google Play.</string>
     <string name="paywall_close">Не сега</string>
     <string name="premium_get">Земи Premium</string>
-    <string name="finish_adaptation_locked">Твојот тренинг е зачуван. Автоматското прилагодување на планот е функција на Premium.</string>
+    <string name="finish_adaptation_locked">Твојот рачен план останува под твоја контрола. Premium нуди напредни препораки, кои се применуваат само ако ги прифатиш.</string>
+    <string name="finish_session_reading">Преглед на тренингот</string>
+    <string name="finish_suggested_load">Предложена тежина: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ТРЕНИРАЈ · ПОДОБРУВАЈ СЕ · НАПРЕДУВАЈ</string>
     <string name="login_email">Е-пошта</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Рачен план</string>
     <string name="plan_choice_manual_desc">Сам ги составуваш деновите и вежбите. Бесплатно, секогаш.</string>
     <string name="plan_choice_manual_b1">Целосна контрола врз секоја рутина</string>
-    <string name="plan_choice_manual_b2">Со Premium, TRAZO ги прилагодува тежините и волуменот на твојот напредок</string>
+    <string name="plan_choice_manual_b2">Твоите тежини, серии и одмори не се менуваат сами</string>
     <string name="plan_choice_hint">Не си сигурен? Автоматскиот план е најкраткиот пат за да почнеш да тренираш.</string>
     <string name="manual_start">Создади рачен план</string>
     <string name="onb_title_auto">Создади автоматски план</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Име на планот</string>
     <string name="manual_weeks">Траење: %1$d недели</string>
     <string name="manual_days">Денови за тренинг</string>
-    <string name="manual_days_hint">Секоја рутина се повторува секоја недела. Со Premium се прилагодува сама додека евидентираш тренинзи.</string>
+    <string name="manual_days_hint">Секоја рутина се повторува секоја недела. TRAZO никогаш не ја менува сам: ти одлучуваш за тежините, сериите и одморите.</string>
     <string name="manual_routine_title">Име на рутината</string>
     <string name="manual_add_exercise">Додај вежба</string>
     <string name="manual_remove">Отстрани</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Отстрани ја суперсеријата со следната</string>
     <string name="plan_edit_button">Уреди го планот</string>
     <string name="manual_edit_title">Уреди план</string>
-    <string name="manual_edit_note">Промените важат од денес. Она што веќе си го евидентирал и поминатите денови остануваат како што се; тежините што TRAZO ги прилагодил за следните тренинзи се ресетираат.</string>
+    <string name="manual_edit_note">Промените важат од денес. Она што веќе си го евидентирал и поминатите денови остануваат како што се.</string>
     <string name="manual_save">Зачувај ги промените</string>
     <string name="manual_saving">Се зачувува…</string>
     <string name="fb_hint">Незадолжително. Со Premium, TRAZO ги прилагодува твоите серии според одговорите. Пријавувањето непријатност не ги менува твоите вежби.</string>
+    <string name="fb_hint_manual">Незадолжително. Твоите одговори не ги менуваат сериите ни вежбите во твојот рачен план.</string>
     <string name="mq_recovery">%1$s: дали се опоравивте од минатиот пат?</string>
     <string name="mq_fresh">Целосно</string>
     <string name="mq_ready">Тукушто</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Создади автоматски план</string>
     <string name="plan_auto_needs_premium">За да го користиш автоматскиот генератор на планови, мораш да бидеш Premium корисник.</string>
     <string name="plan_premium_includes_title">Твојот Premium вклучува</string>
-    <string name="plan_premium_includes">Моторот што создава автоматски планови и прилагодување на планот според повратните информации од секој тренинг.</string>
+    <string name="plan_premium_includes">Генерираните планови и нивното автоматско прилагодување по секој тренинг, како и препораки за рачните планови, кои се применуваат само ако ги прифатиш.</string>
     <string name="onb_start">Од каде почнуваш</string>
     <string name="onb_ready_regular">Тренирам редовно</string>
     <string name="onb_ready_new">Нов сум во теретана</string>

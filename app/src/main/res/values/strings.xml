@@ -55,7 +55,7 @@
     <string name="adjustments_only_block">See only this block</string>
     <string name="adjustments_after">After: %1$s</string>
     <string name="adjustments_empty">No adjustments yet. Every time you log a session TRAZO reviews it and you will see here what changed and why, or that the plan stays as it is.</string>
-    <string name="adjustments_empty_manual">Here you will see the sessions you skip or move. Automatic adjustments of sets, loads and deloads are part of Premium.</string>
+    <string name="adjustments_empty_manual">Here you will see the sessions you skip or move. TRAZO never changes the sets, loads or deloads of manual plans on its own.</string>
     <string name="workout_proposal_estimate">Proposed load: %1$s kg (estimated from your last %2$d sessions of this exercise)</string>
     <string name="finish_recalculated">TRAZO has recalculated your upcoming sessions with this workout. Adjustments: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO reviewed this session and your plan stays as it is: nothing needed to change.</string>
@@ -275,7 +275,7 @@
 
     <!-- Paywall -->
     <string name="paywall_title">Go Premium</string>
-    <string name="paywall_text">Premium includes automatically generated plans and automatic adaptation of your workouts, manual plans included, based on how each session felt. Creating and using manual plans is free.</string>
+    <string name="paywall_text">For free you can create manual plans, log your workouts, look them up and analyse them. Premium adds recommendations and generated plans, which adapt automatically. In your manual plans, a recommendation is only applied if you accept it.</string>
     <string name="paywall_trial">Free trial included. Cancel any time from Google Play.</string>
     <string name="paywall_price">%1$s · auto-renewing</string>
     <string name="paywall_subscribe">Subscribe</string>
@@ -285,7 +285,9 @@
     <string name="paywall_failed">The purchase couldn\'t be completed. You haven\'t been charged unless you see a Google Play charge.</string>
     <string name="paywall_close">Not now</string>
     <string name="premium_get">Get Premium</string>
-    <string name="finish_adaptation_locked">Your workout was saved. Automatic adaptation of your plan is a Premium feature.</string>
+    <string name="finish_adaptation_locked">Your manual plan stays under your control. Premium offers advanced recommendations, which are only applied if you accept them.</string>
+    <string name="finish_session_reading">Session reading</string>
+    <string name="finish_suggested_load">Suggested load: %1$s kg</string>
 
     <!-- Login -->
     <string name="login_tagline">TRAIN · IMPROVE · ADVANCE</string>
@@ -378,7 +380,7 @@
     <string name="plan_choice_manual_title">Manual plan</string>
     <string name="plan_choice_manual_desc">Build the days and exercises yourself. Free, always.</string>
     <string name="plan_choice_manual_b1">Full control of every routine</string>
-    <string name="plan_choice_manual_b2">With Premium, TRAZO adapts loads and volume to your progress</string>
+    <string name="plan_choice_manual_b2">Your loads, sets and rest never change on their own</string>
     <string name="plan_choice_hint">Not sure? The automatic plan is the shortest way to start training.</string>
     <string name="manual_start">Create manual plan</string>
     <string name="onb_title_auto">Create automatic plan</string>
@@ -400,7 +402,7 @@
     <string name="manual_name">Plan name</string>
     <string name="manual_weeks">Length: %1$d weeks</string>
     <string name="manual_days">Training days</string>
-    <string name="manual_days_hint">Each routine repeats every week. With Premium it adapts by itself as you log your workouts.</string>
+    <string name="manual_days_hint">Each routine repeats every week. TRAZO never changes it on its own: you decide the loads, sets and rest.</string>
     <string name="manual_routine_title">Routine name</string>
     <string name="manual_add_exercise">Add exercise</string>
     <string name="manual_remove">Remove</string>
@@ -505,10 +507,11 @@
     <string name="manual_unlink">Remove the superset with the next one</string>
     <string name="plan_edit_button">Edit the plan</string>
     <string name="manual_edit_title">Edit plan</string>
-    <string name="manual_edit_note">Changes apply from today. What you already logged and past days stay as they are; loads TRAZO had adjusted for the coming sessions are reset.</string>
+    <string name="manual_edit_note">Changes apply from today. What you already logged and past days stay as they are.</string>
     <string name="manual_save">Save changes</string>
     <string name="manual_saving">Saving…</string>
     <string name="fb_hint">Optional. With Premium, TRAZO adjusts your sets from your answers. Reporting discomfort does not change your exercises.</string>
+    <string name="fb_hint_manual">Optional. Your answers do not change the sets or exercises of your manual plan.</string>
     <string name="mq_recovery">%1$s: recovered since last time?</string>
     <string name="mq_fresh">Fully</string>
     <string name="mq_ready">Just about</string>
@@ -666,7 +669,7 @@
     <string name="plan_create_auto">Create automatic plan</string>
     <string name="plan_auto_needs_premium">To use the automatic plan generator you need to be a Premium user.</string>
     <string name="plan_premium_includes_title">Your Premium includes</string>
-    <string name="plan_premium_includes">The automatic plan generator engine and plan adaptation based on the feedback from each session.</string>
+    <string name="plan_premium_includes">Generated plans and their automatic adaptation after each session, and recommendations for your manual plans, which are only applied if you accept them.</string>
     <string name="onb_start">Where you are starting from</string>
     <string name="onb_ready_regular">I train regularly</string>
     <string name="onb_ready_new">I’m new to the gym</string>

@@ -149,7 +149,7 @@ fun WorkoutScreen(
                         ) { viewModel.answerRecovery(muscle, it) }
                     }
                     // Said once, with the first questions of the session.
-                    if (position == 0) Text(stringResource(R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+                    if (position == 0) Text(stringResource(if (state.session?.manual == true) R.string.fb_hint_manual else R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     ex.technique?.let {
                         Text(techniqueSummary(it), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
@@ -182,7 +182,7 @@ fun WorkoutScreen(
                             }
                         }
                     }
-                    FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null)?.let { hint ->
+                    FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null, state.session?.adviceWithheld == true)?.let { hint ->
                         val kg = WorkoutViewModel.formatKg(hint.weightKg)
                         Text(
                             stringResource(if (hint.heavier) R.string.workout_next_heavier else R.string.workout_next_lighter, kg),
@@ -250,7 +250,7 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
         stringResource(R.string.workout_last_time, formatDate(last.date), sets),
         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
     )
-    if (showProposal && last.suggestionBasis == "recalibrate") Text(
+    if (showProposal && !last.adviceWithheld && last.suggestionBasis == "recalibrate") Text(
         stringResource(R.string.workout_proposal_recalibrate),
         color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
     )
@@ -588,9 +588,11 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
             if (done.queued) Notice(stringResource(R.string.finish_queued)) else energy()
             val report = done.result?.adaptation
             if (report != null) {
-                SectionTitle(stringResource(R.string.finish_adaptation))
+                // A plan the user wrote is not adapted by TRAZO: what follows is a reading of the session.
+                SectionTitle(stringResource(if (report.manual || report.locked) R.string.finish_session_reading else R.string.finish_adaptation))
+                // Without Premium the description of the session is still given; "none" means there was no reading to show.
+                if (!report.locked || report.sessionAction != "none") report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
                 if (report.locked) Notice(stringResource(R.string.finish_adaptation_locked))
-                else report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
                 val names = done.result.session.exercises.associate { it.exerciseId to it.name }
                 WorkoutViewModel.groupAdvice(report.exercises).forEach { same ->
                     TrazoCard {
@@ -601,7 +603,7 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
                         val loads = same.mapNotNull { advice -> advice.nextLoadKg?.let { advice.exerciseId to it } }
                         val shared = loads.size == same.size && loads.map { it.second }.distinct().size == 1
                         (if (shared) loads.take(1) else loads).forEach { (id, load) ->
-                            val target = stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(load))
+                            val target = stringResource(if (report.manual) R.string.finish_suggested_load else R.string.session_target_load, WorkoutViewModel.formatKg(load))
                             Text(if (shared || same.size == 1) target else "${names[id].orEmpty()} · $target", color = TrazoPalette.Link)
                         }
                     }
@@ -611,7 +613,7 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
                     SectionTitle(stringResource(R.string.finish_applied))
                     Text(stringResource(R.string.finish_recalculated, report.applied.size), color = TrazoPalette.Link)
                     report.applied.forEach { Text("• ${it.explanation}") }
-                } else if (!report.locked) {
+                } else if (!report.locked && !report.manual) {
                     Text(stringResource(R.string.finish_reviewed_kept), color = TrazoPalette.TextSecondary)
                 }
                 if (report.notes.isNotEmpty()) {

@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">عرض هذه الكتلة فقط</string>
     <string name="adjustments_after">بعد ذلك: %1$s</string>
     <string name="adjustments_empty">لا توجد تعديلات بعد. في كل مرة تسجّل فيها تمرينًا، يراجعه TRAZO وسترى هنا ما تغيّر ولماذا، أو أن الخطة تبقى كما هي.</string>
-    <string name="adjustments_empty_manual">سترى هنا التمارين التي تتخطاها أو تنقلها. التعديلات التلقائية للمجموعات والأوزان وأسابيع التخفيف جزء من Premium.</string>
+    <string name="adjustments_empty_manual">سترى هنا التمارين التي تتخطاها أو تنقلها. لا يغيّر TRAZO من تلقاء نفسه مجموعات الخطط اليدوية أو أوزانها أو أسابيع التخفيف فيها.</string>
     <string name="workout_proposal_estimate">الوزن المقترح: %1$s كغ (تقدير بناءً على آخر %2$d تمارين لك بهذا التمرين)</string>
     <string name="finish_recalculated">أعاد TRAZO حساب تمارينك القادمة بناءً على هذا التمرين. التعديلات: %1$d.</string>
     <string name="finish_reviewed_kept">راجع TRAZO هذا التمرين وتبقى خطتك كما هي: لم يكن هناك ما يحتاج إلى تغيير.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">احصل على Premium</string>
-    <string name="paywall_text">يشمل Premium خططًا تُنشأ تلقائيًا وتكييفًا تلقائيًا لتمارينك، بما فيها الخطط اليدوية، بحسب كيف سارت كل جلسة. إنشاء الخطط اليدوية واستخدامها مجاني.</string>
+    <string name="paywall_text">مجانًا يمكنك إنشاء خطط يدوية وتسجيل تمارينك ومراجعتها وتحليلها. يضيف Premium التوصيات والخطط المُولَّدة التي تتكيّف تلقائيًا. في خططك اليدوية لا تُطبَّق أي توصية إلا إذا قبلتها.</string>
     <string name="paywall_trial">تجربة مجانية مشمولة. يمكنك الإلغاء في أي وقت من Google Play.</string>
     <string name="paywall_price">%1$s · تجديد تلقائي</string>
     <string name="paywall_subscribe">اشترك</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">تعذّر إتمام عملية الشراء. لم يتم خصم أي مبلغ ما لم ترَ خصمًا من Google Play.</string>
     <string name="paywall_close">ليس الآن</string>
     <string name="premium_get">احصل على Premium</string>
-    <string name="finish_adaptation_locked">تم حفظ تمرينك. التكيّف التلقائي للخطة ميزة في Premium.</string>
+    <string name="finish_adaptation_locked">تبقى خطتك اليدوية تحت سيطرتك. يقدّم Premium توصيات متقدمة، ولا تُطبَّق إلا إذا قبلتها.</string>
+    <string name="finish_session_reading">قراءة الجلسة</string>
+    <string name="finish_suggested_load">الوزن المقترح: %1$s كغ</string>
     <!-- Login -->
     <string name="login_tagline">تدرّب · تحسّن · تقدّم</string>
     <string name="login_email">البريد الإلكتروني</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">خطة يدوية</string>
     <string name="plan_choice_manual_desc">ابنِ الأيام والتمارين بنفسك. مجانًا، دائمًا.</string>
     <string name="plan_choice_manual_b1">تحكّم كامل في كل روتين</string>
-    <string name="plan_choice_manual_b2">مع Premium يكيّف TRAZO الأوزان والحجم مع تقدّمك</string>
+    <string name="plan_choice_manual_b2">أوزانك ومجموعاتك وراحتك لا تتغير من تلقاء نفسها</string>
     <string name="plan_choice_hint">لست متأكدًا؟ الخطة التلقائية أقصر طريق لبدء التدريب.</string>
     <string name="manual_start">إنشاء خطة يدوية</string>
     <string name="onb_title_auto">إنشاء خطة تلقائية</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">اسم الخطة</string>
     <string name="manual_weeks">المدة: %1$d أسابيع</string>
     <string name="manual_days">أيام التدريب</string>
-    <string name="manual_days_hint">يتكرر كل روتين أسبوعيًا. مع Premium يتكيّف تلقائيًا أثناء تسجيلك لتمارينك.</string>
+    <string name="manual_days_hint">يتكرر كل روتين أسبوعيًا. لا يغيّرها TRAZO من تلقاء نفسه أبدًا: أنت من يقرّر الأوزان والمجموعات والراحة.</string>
     <string name="manual_routine_title">اسم الروتين</string>
     <string name="manual_add_exercise">إضافة تمرين</string>
     <string name="manual_remove">إزالة</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">إزالة السوبر سيت مع التالي</string>
     <string name="plan_edit_button">تعديل الخطة</string>
     <string name="manual_edit_title">تعديل الخطة</string>
-    <string name="manual_edit_note">تسري التغييرات من اليوم. ما سجّلته مسبقًا والأيام الماضية يبقيان كما هما؛ وتُعاد تهيئة الأوزان التي عدّلها TRAZO للتمارين القادمة.</string>
+    <string name="manual_edit_note">تسري التغييرات من اليوم. ما سجّلته مسبقًا والأيام الماضية يبقيان كما هما.</string>
     <string name="manual_save">حفظ التغييرات</string>
     <string name="manual_saving">جارٍ الحفظ…</string>
     <string name="fb_hint">اختياري. مع Premium يعدّل TRAZO مجموعاتك بناءً على إجاباتك. الإبلاغ عن انزعاج لا يغيّر تمارينك.</string>
+    <string name="fb_hint_manual">اختياري. لا تغيّر إجاباتك مجموعات خطتك اليدوية ولا تمارينها.</string>
     <string name="mq_recovery">%1$s: هل تعافيت منذ المرة السابقة؟</string>
     <string name="mq_fresh">تمامًا</string>
     <string name="mq_ready">بالكاد</string>
@@ -634,7 +637,7 @@
     <string name="plan_create_auto">إنشاء خطة تلقائية</string>
     <string name="plan_auto_needs_premium">لاستخدام مولّد الخطط التلقائي يجب أن تكون مستخدمًا لـ Premium.</string>
     <string name="plan_premium_includes_title">يشمل Premium الخاص بك</string>
-    <string name="plan_premium_includes">محرّك إنشاء الخطط التلقائية وتكييف الخطة بناءً على ملاحظات كل تمرين.</string>
+    <string name="plan_premium_includes">الخطط المُولَّدة وتكيّفها التلقائي بعد كل جلسة، وتوصيات لخططك اليدوية لا تُطبَّق إلا إذا قبلتها.</string>
     <string name="onb_start">من أين تبدأ</string>
     <string name="onb_ready_regular">أتدرّب بانتظام</string>
     <string name="onb_ready_new">أنا جديد في النادي</string>

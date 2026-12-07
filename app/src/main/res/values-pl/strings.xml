@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Zobacz tylko ten blok</string>
     <string name="adjustments_after">Po: %1$s</string>
     <string name="adjustments_empty">Na razie brak korekt. Za każdym razem, gdy zapiszesz sesję, TRAZO ją sprawdzi, a tutaj zobaczysz, co się zmieniło i dlaczego, albo że plan pozostaje bez zmian.</string>
-    <string name="adjustments_empty_manual">Tutaj zobaczysz sesje, które pomijasz lub przenosisz. Automatyczne korekty serii, obciążeń i odciążeń są częścią Premium.</string>
+    <string name="adjustments_empty_manual">Tutaj zobaczysz sesje, które pomijasz lub przenosisz. TRAZO nigdy samodzielnie nie zmienia serii, obciążeń ani odciążeń w planach ręcznych.</string>
     <string name="workout_proposal_estimate">Proponowane obciążenie: %1$s kg (oszacowane na podstawie Twoich ostatnich sesji z tym ćwiczeniem: %2$d)</string>
     <string name="finish_recalculated">TRAZO przeliczyło Twoje nadchodzące sesje na podstawie tego treningu. Korekty: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO sprawdziło tę sesję i Twój plan pozostaje bez zmian: nic nie trzeba było poprawiać.</string>
@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Przejdź na Premium</string>
-    <string name="paywall_text">Premium obejmuje automatycznie tworzone plany i automatyczne dostosowywanie treningów, także planów ręcznych, na podstawie tego, jak poszła każda sesja. Tworzenie i używanie planów ręcznych jest bezpłatne.</string>
+    <string name="paywall_text">Za darmo możesz tworzyć plany ręczne, zapisywać treningi, przeglądać je i analizować. Premium dodaje rekomendacje i plany generowane, które dostosowują się automatycznie. W planach ręcznych rekomendacja jest stosowana tylko wtedy, gdy ją zaakceptujesz.</string>
     <string name="paywall_trial">Bezpłatny okres próbny w cenie. Anuluj w dowolnej chwili w Google Play.</string>
     <string name="paywall_price">%1$s · automatyczne odnawianie</string>
     <string name="paywall_subscribe">Subskrybuj</string>
@@ -275,7 +275,9 @@
     <string name="paywall_failed">Nie udało się sfinalizować zakupu. Nic nie zostało pobrane, chyba że widzisz obciążenie z Google Play.</string>
     <string name="paywall_close">Nie teraz</string>
     <string name="premium_get">Zdobądź Premium</string>
-    <string name="finish_adaptation_locked">Twój trening został zapisany. Automatyczne dostosowywanie planu to funkcja Premium.</string>
+    <string name="finish_adaptation_locked">Twój plan ręczny pozostaje pod Twoją kontrolą. Premium oferuje zaawansowane rekomendacje, które są stosowane tylko wtedy, gdy je zaakceptujesz.</string>
+    <string name="finish_session_reading">Analiza sesji</string>
+    <string name="finish_suggested_load">Sugerowane obciążenie: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRENUJ · POPRAWIAJ SIĘ · IDŹ NAPRZÓD</string>
     <string name="login_email">E-mail</string>
@@ -366,7 +368,7 @@
     <string name="plan_choice_manual_title">Plan ręczny</string>
     <string name="plan_choice_manual_desc">Ułóż dni i ćwiczenia samodzielnie. Bezpłatnie, zawsze.</string>
     <string name="plan_choice_manual_b1">Pełna kontrola nad każdą rutyną</string>
-    <string name="plan_choice_manual_b2">Z Premium TRAZO dostosowuje obciążenia i objętość do Twojego postępu</string>
+    <string name="plan_choice_manual_b2">Twoje ciężary, serie i przerwy nie zmieniają się same</string>
     <string name="plan_choice_hint">Nie wiesz, co wybrać? Plan automatyczny to najkrótsza droga do rozpoczęcia treningów.</string>
     <string name="manual_start">Utwórz plan ręczny</string>
     <string name="onb_title_auto">Utwórz plan automatyczny</string>
@@ -388,7 +390,7 @@
     <string name="manual_name">Nazwa planu</string>
     <string name="manual_weeks">Długość: %1$d tyg.</string>
     <string name="manual_days">Dni treningowe</string>
-    <string name="manual_days_hint">Każda rutyna powtarza się co tydzień. Z Premium dostosowuje się sama w miarę zapisywania treningów.</string>
+    <string name="manual_days_hint">Każda rutyna powtarza się co tydzień. TRAZO nigdy nie zmienia jej samodzielnie: to Ty decydujesz o ciężarach, seriach i przerwach.</string>
     <string name="manual_routine_title">Nazwa rutyny</string>
     <string name="manual_add_exercise">Dodaj ćwiczenie</string>
     <string name="manual_remove">Usuń</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Usuń superserię z następnym</string>
     <string name="plan_edit_button">Edytuj plan</string>
     <string name="manual_edit_title">Edytuj plan</string>
-    <string name="manual_edit_note">Zmiany obowiązują od dziś. To, co już zapisałeś, i minione dni pozostają bez zmian; obciążenia, które TRAZO dostosowało na nadchodzące sesje, są zerowane.</string>
+    <string name="manual_edit_note">Zmiany obowiązują od dziś. To, co już zapisałeś, i minione dni pozostają bez zmian.</string>
     <string name="manual_save">Zapisz zmiany</string>
     <string name="manual_saving">Zapisywanie…</string>
     <string name="fb_hint">Opcjonalnie. Z Premium TRAZO dostosowuje Twoje serie na podstawie odpowiedzi. Zgłoszenie dyskomfortu nie zmienia Twoich ćwiczeń.</string>
+    <string name="fb_hint_manual">Opcjonalne. Twoje odpowiedzi nie zmieniają serii ani ćwiczeń w planie ręcznym.</string>
     <string name="mq_recovery">%1$s: czy była regeneracja od ostatniego razu?</string>
     <string name="mq_fresh">Pełna</string>
     <string name="mq_ready">Ledwo</string>
@@ -628,7 +631,7 @@
     <string name="plan_create_auto">Utwórz plan automatyczny</string>
     <string name="plan_auto_needs_premium">Aby korzystać z automatycznego generatora planów, musisz być użytkownikiem Premium.</string>
     <string name="plan_premium_includes_title">Twoje Premium obejmuje</string>
-    <string name="plan_premium_includes">Silnik automatycznego generowania planów i dostosowywanie planu na podstawie opinii o każdej sesji.</string>
+    <string name="plan_premium_includes">Plany generowane i ich automatyczne dostosowanie po każdej sesji oraz rekomendacje do planów ręcznych, stosowane tylko po Twojej akceptacji.</string>
     <string name="onb_start">Skąd zaczynasz</string>
     <string name="onb_ready_regular">Trenuję regularnie</string>
     <string name="onb_ready_new">Jestem nowy na siłowni</string>

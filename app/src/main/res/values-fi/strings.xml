@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Näytä vain tämä jakso</string>
     <string name="adjustments_after">Sen jälkeen: %1$s</string>
     <string name="adjustments_empty">Ei vielä muutoksia. Aina kun kirjaat treenin, TRAZO tarkistaa sen, ja täällä näet mikä muuttui ja miksi, tai että ohjelma pysyy ennallaan.</string>
-    <string name="adjustments_empty_manual">Täällä näet treenit, jotka ohitat tai siirrät. Settien, painojen ja kevennysten automaattiset muutokset kuuluvat Premiumiin.</string>
+    <string name="adjustments_empty_manual">Täällä näet treenit, jotka ohitat tai siirrät. TRAZO ei muuta itsestään käsin tehtyjen ohjelmien settejä, painoja tai kevennyksiä.</string>
     <string name="workout_proposal_estimate">Ehdotettu paino: %1$s kg (arvioitu viimeisen %2$d tämän liikkeen treenin perusteella)</string>
     <string name="finish_recalculated">TRAZO laski tulevat treenisi uudelleen tämän treenin perusteella. Muutokset: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO tarkisti tämän treenin, ja ohjelmasi pysyy ennallaan: mitään ei tarvinnut muuttaa.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Hanki Premium</string>
-    <string name="paywall_text">Premium sisältää automaattisesti luodut ohjelmat ja treeniesi automaattisen mukautuksen, myös käsin tehdyissä ohjelmissa, sen mukaan miltä kukin treeni tuntui. Käsin tehtyjen ohjelmien luominen ja käyttö on ilmaista.</string>
+    <string name="paywall_text">Ilmaiseksi voit tehdä omia ohjelmia, kirjata treenisi sekä tarkastella ja analysoida niitä. Premium lisää suositukset ja luodut ohjelmat, jotka mukautuvat automaattisesti. Käsin tehdyissä ohjelmissasi suositus otetaan käyttöön vain, jos hyväksyt sen.</string>
     <string name="paywall_trial">Ilmainen kokeilu sisältyy. Peruuta milloin tahansa Google Playssa.</string>
     <string name="paywall_price">%1$s · uusiutuu automaattisesti</string>
     <string name="paywall_subscribe">Tilaa</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Ostoa ei voitu viimeistellä. Sinua ei ole veloitettu, ellet näe Google Playn veloitusta.</string>
     <string name="paywall_close">Ei nyt</string>
     <string name="premium_get">Hanki Premium</string>
-    <string name="finish_adaptation_locked">Treenisi tallennettiin. Ohjelmasi automaattinen mukautus on Premium-ominaisuus.</string>
+    <string name="finish_adaptation_locked">Käsin tehty ohjelmasi pysyy sinun hallinnassasi. Premium tarjoaa edistyneitä suosituksia, jotka otetaan käyttöön vain, jos hyväksyt ne.</string>
+    <string name="finish_session_reading">Treenin yhteenveto</string>
+    <string name="finish_suggested_load">Ehdotettu paino: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TREENAA · KEHITY · ETENE</string>
     <string name="login_email">Sähköposti</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Manuaalinen ohjelma</string>
     <string name="plan_choice_manual_desc">Rakenna päivät ja liikkeet itse. Ilmaista, aina.</string>
     <string name="plan_choice_manual_b1">Täysi hallinta jokaiseen rutiiniin</string>
-    <string name="plan_choice_manual_b2">Premiumilla TRAZO mukauttaa painot ja määrän edistymiseesi</string>
+    <string name="plan_choice_manual_b2">Painosi, settisi ja levosi eivät muutu itsestään</string>
     <string name="plan_choice_hint">Epävarma? Automaattinen ohjelma on lyhin tie treenaamisen aloittamiseen.</string>
     <string name="manual_start">Luo manuaalinen ohjelma</string>
     <string name="onb_title_auto">Luo automaattinen ohjelma</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Ohjelman nimi</string>
     <string name="manual_weeks">Kesto: %1$d viikkoa</string>
     <string name="manual_days">Treenipäivät</string>
-    <string name="manual_days_hint">Jokainen rutiini toistuu joka viikko. Premiumilla se mukautuu itse, kun kirjaat treenejäsi.</string>
+    <string name="manual_days_hint">Jokainen rutiini toistuu joka viikko. TRAZO ei koskaan muuta sitä itsestään: sinä päätät painoista, seteistä ja levoista.</string>
     <string name="manual_routine_title">Rutiinin nimi</string>
     <string name="manual_add_exercise">Lisää liike</string>
     <string name="manual_remove">Poista</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Poista supersetti seuraavan kanssa</string>
     <string name="plan_edit_button">Muokkaa ohjelmaa</string>
     <string name="manual_edit_title">Muokkaa ohjelmaa</string>
-    <string name="manual_edit_note">Muutokset tulevat voimaan tänään. Jo kirjaamasi ja menneet päivät pysyvät ennallaan; painot, jotka TRAZO oli säätänyt tuleviin treeneihin, nollataan.</string>
+    <string name="manual_edit_note">Muutokset tulevat voimaan tänään. Jo kirjaamasi ja menneet päivät pysyvät ennallaan.</string>
     <string name="manual_save">Tallenna muutokset</string>
     <string name="manual_saving">Tallennetaan…</string>
     <string name="fb_hint">Valinnainen. Premiumilla TRAZO säätää settejäsi vastaustesi perusteella. Epämukavuuden ilmoittaminen ei muuta harjoitteitasi.</string>
+    <string name="fb_hint_manual">Valinnainen. Vastauksesi eivät muuta käsin tehdyn ohjelmasi sarjoja tai liikkeitä.</string>
     <string name="mq_recovery">%1$s: olitko palautunut viime kerrasta?</string>
     <string name="mq_fresh">Täysin</string>
     <string name="mq_ready">Juuri ja juuri</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Luo automaattinen ohjelma</string>
     <string name="plan_auto_needs_premium">Automaattisen ohjelmageneraattorin käyttö vaatii Premium-käyttäjän aseman.</string>
     <string name="plan_premium_includes_title">Premiumisi sisältää</string>
-    <string name="plan_premium_includes">Automaattisten ohjelmien luontimoottorin ja ohjelman mukautuksen kunkin treenin palautteen perusteella.</string>
+    <string name="plan_premium_includes">Luodut ohjelmat ja niiden automaattinen mukautuminen jokaisen treenin jälkeen sekä suositukset käsin tehtyihin ohjelmiisi; ne otetaan käyttöön vain, jos hyväksyt ne.</string>
     <string name="onb_start">Mistä aloitat</string>
     <string name="onb_ready_regular">Treenaan säännöllisesti</string>
     <string name="onb_ready_new">Olen uusi kuntosalilla</string>

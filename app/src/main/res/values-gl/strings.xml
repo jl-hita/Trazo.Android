@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ver só este bloque</string>
     <string name="adjustments_after">Despois: %1$s</string>
     <string name="adjustments_empty">Aínda non hai axustes. Cada vez que rexistres unha sesión, TRAZO revisaa e aquí verás que cambiou e por que, ou que o plan se mantén tal como está.</string>
-    <string name="adjustments_empty_manual">Aquí verás as sesións que omitas ou movas. Os axustes automáticos de series, cargas e descargas forman parte de Premium.</string>
+    <string name="adjustments_empty_manual">Aquí verás as sesións que omitas ou movas. TRAZO non cambia por si mesmo as series, as cargas nin as descargas dos plans manuais.</string>
     <string name="workout_proposal_estimate">Carga proposta: %1$s kg (estimada a partir das túas últimas %2$d sesións deste exercicio)</string>
     <string name="finish_recalculated">TRAZO recalculou as túas próximas sesións con este adestramento. Axustes: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO revisou esta sesión e o teu plan mantense tal como está: non foi preciso cambiar nada.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Pasa a Premium</string>
-    <string name="paywall_text">Premium inclúe plans xerados automaticamente e a adaptación automática dos teus adestramentos, plans manuais incluídos, segundo como foi cada sesión. Crear e usar plans manuais é gratuíto.</string>
+    <string name="paywall_text">De balde podes crear plans manuais, rexistrar os adestramentos, consultalos e analizalos. Premium engade recomendacións e os plans xerados, que se adaptan automaticamente. Nos teus plans manuais, unha recomendación só se aplica se a aceptas.</string>
     <string name="paywall_trial">Proba gratuíta incluída. Cancela cando queiras desde Google Play.</string>
     <string name="paywall_price">%1$s · renovación automática</string>
     <string name="paywall_subscribe">Subscribirme</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Non se puido completar a compra. Non se che cobrou nada salvo que vexas un cargo de Google Play.</string>
     <string name="paywall_close">Agora non</string>
     <string name="premium_get">Obter Premium</string>
-    <string name="finish_adaptation_locked">O teu adestramento gardouse. A adaptación automática do plan é unha función de Premium.</string>
+    <string name="finish_adaptation_locked">O teu plan manual segue baixo o teu control. Premium ofrece recomendacións avanzadas, que só se aplican se as aceptas.</string>
+    <string name="finish_session_reading">Lectura da sesión</string>
+    <string name="finish_suggested_load">Carga suxerida: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ADESTRA · MELLORA · AVANZA</string>
     <string name="login_email">Correo electrónico</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Plan manual</string>
     <string name="plan_choice_manual_desc">Constrúe ti mesmo os días e os exercicios. Gratuíto, sempre.</string>
     <string name="plan_choice_manual_b1">Control total de cada rutina</string>
-    <string name="plan_choice_manual_b2">Con Premium, TRAZO adapta cargas e volume ao teu progreso</string>
+    <string name="plan_choice_manual_b2">As túas cargas, series e descansos non cambian soas</string>
     <string name="plan_choice_hint">Non o tes claro? O plan automático é o camiño máis curto para comezar a adestrar.</string>
     <string name="manual_start">Crear plan manual</string>
     <string name="onb_title_auto">Crear plan automático</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Nome do plan</string>
     <string name="manual_weeks">Duración: %1$d semanas</string>
     <string name="manual_days">Días de adestramento</string>
-    <string name="manual_days_hint">Cada rutina repítese todas as semanas. Con Premium adáptase soa a medida que rexistras os adestramentos.</string>
+    <string name="manual_days_hint">Cada rutina repítese todas as semanas. TRAZO nunca a cambia por si mesmo: ti decides as cargas, as series e os descansos.</string>
     <string name="manual_routine_title">Nome da rutina</string>
     <string name="manual_add_exercise">Engadir exercicio</string>
     <string name="manual_remove">Eliminar</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Quitar a superserie co seguinte</string>
     <string name="plan_edit_button">Editar o plan</string>
     <string name="manual_edit_title">Editar plan</string>
-    <string name="manual_edit_note">Os cambios aplícanse desde hoxe. O que xa rexistraches e os días pasados quedan como están; as cargas que TRAZO axustara para as próximas sesións restablécense.</string>
+    <string name="manual_edit_note">Os cambios aplícanse desde hoxe. O que xa rexistraches e os días pasados quedan como están.</string>
     <string name="manual_save">Gardar os cambios</string>
     <string name="manual_saving">Gardando…</string>
     <string name="fb_hint">Opcional. Con Premium, TRAZO axusta as túas series segundo as respostas. Marcar molestias non cambia os teus exercicios.</string>
+    <string name="fb_hint_manual">Opcional. As túas respostas non cambian as series nin os exercicios do teu plan manual.</string>
     <string name="mq_recovery">%1$s: recuperaras desde a última vez?</string>
     <string name="mq_fresh">De sobra</string>
     <string name="mq_ready">Xusto</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Crear plan automático</string>
     <string name="plan_auto_needs_premium">Para usar o xerador de plans automático hai que ser usuario Premium.</string>
     <string name="plan_premium_includes_title">O teu Premium inclúe</string>
-    <string name="plan_premium_includes">O motor xerador de plans automáticos e a adaptación do plan segundo o feedback de cada sesión.</string>
+    <string name="plan_premium_includes">Os plans xerados e a súa adaptación automática segundo cada sesión, e recomendacións para os teus plans manuais, que só se aplican se as aceptas.</string>
     <string name="onb_start">Desde onde partes</string>
     <string name="onb_ready_regular">Adestro con regularidade</string>
     <string name="onb_ready_new">Son novo no ximnasio</string>

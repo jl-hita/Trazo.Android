@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Se kun denne blok</string>
     <string name="adjustments_after">Bagefter: %1$s</string>
     <string name="adjustments_empty">Ingen justeringer endnu. Hver gang du registrerer et pas, gennemgår TRAZO det, og du kan her se, hvad der er ændret og hvorfor, eller at planen forbliver, som den er.</string>
-    <string name="adjustments_empty_manual">Her ser du de pas, du springer over eller flytter. Automatiske justeringer af sæt, vægte og deloads er en del af Premium.</string>
+    <string name="adjustments_empty_manual">Her ser du de pas, du springer over eller flytter. TRAZO ændrer ikke selv sæt, vægte eller deloads i manuelle planer.</string>
     <string name="workout_proposal_estimate">Foreslået vægt: %1$s kg (anslået ud fra dine seneste %2$d pas med denne øvelse)</string>
     <string name="finish_recalculated">TRAZO har genberegnet dine kommende pas ud fra dette træningspas. Justeringer: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO har gennemgået dette pas, og din plan forbliver, som den er: intet behøvede at ændres.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Få Premium</string>
-    <string name="paywall_text">Premium indeholder automatisk oprettede planer og automatisk tilpasning af dine træningspas, også manuelle planer, ud fra hvordan hvert pas føltes. Det er gratis at oprette og bruge manuelle planer.</string>
+    <string name="paywall_text">Gratis kan du lave manuelle planer, registrere dine træningspas, se dem og analysere dem. Premium tilføjer anbefalinger og genererede planer, som tilpasses automatisk. I dine manuelle planer anvendes en anbefaling kun, hvis du accepterer den.</string>
     <string name="paywall_trial">Gratis prøveperiode inkluderet. Opsig når som helst via Google Play.</string>
     <string name="paywall_price">%1$s · fornyes automatisk</string>
     <string name="paywall_subscribe">Abonnér</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Købet kunne ikke gennemføres. Du er ikke blevet trukket, medmindre du ser en betaling fra Google Play.</string>
     <string name="paywall_close">Ikke nu</string>
     <string name="premium_get">Få Premium</string>
-    <string name="finish_adaptation_locked">Dit træningspas er gemt. Automatisk tilpasning af din plan er en Premium-funktion.</string>
+    <string name="finish_adaptation_locked">Din manuelle plan er stadig under din kontrol. Premium tilbyder avancerede anbefalinger, som kun anvendes, hvis du accepterer dem.</string>
+    <string name="finish_session_reading">Gennemgang af passet</string>
+    <string name="finish_suggested_load">Foreslået vægt: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRÆN · FORBEDR · KOM VIDERE</string>
     <string name="login_email">E-mail</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Manuel plan</string>
     <string name="plan_choice_manual_desc">Byg dagene og øvelserne selv. Gratis, altid.</string>
     <string name="plan_choice_manual_b1">Fuld kontrol over hver rutine</string>
-    <string name="plan_choice_manual_b2">Med Premium tilpasser TRAZO vægte og volumen til din fremgang</string>
+    <string name="plan_choice_manual_b2">Dine vægte, sæt og hvile ændrer sig aldrig af sig selv</string>
     <string name="plan_choice_hint">Usikker? Den automatiske plan er den korteste vej til at komme i gang med at træne.</string>
     <string name="manual_start">Opret manuel plan</string>
     <string name="onb_title_auto">Opret automatisk plan</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Planens navn</string>
     <string name="manual_weeks">Længde: %1$d uger</string>
     <string name="manual_days">Træningsdage</string>
-    <string name="manual_days_hint">Hver rutine gentages hver uge. Med Premium tilpasser den sig selv, efterhånden som du registrerer dine træningspas.</string>
+    <string name="manual_days_hint">Hver rutine gentages hver uge. TRAZO ændrer den aldrig af sig selv: du bestemmer vægte, sæt og hvile.</string>
     <string name="manual_routine_title">Rutinens navn</string>
     <string name="manual_add_exercise">Tilføj øvelse</string>
     <string name="manual_remove">Fjern</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Fjern supersettet med den næste</string>
     <string name="plan_edit_button">Rediger planen</string>
     <string name="manual_edit_title">Rediger plan</string>
-    <string name="manual_edit_note">Ændringer gælder fra i dag. Det, du allerede har registreret, og tidligere dage forbliver, som de er; vægte, TRAZO havde justeret til de kommende pas, nulstilles.</string>
+    <string name="manual_edit_note">Ændringer gælder fra i dag. Det, du allerede har registreret, og tidligere dage forbliver, som de er.</string>
     <string name="manual_save">Gem ændringer</string>
     <string name="manual_saving">Gemmer…</string>
     <string name="fb_hint">Valgfrit. Med Premium justerer TRAZO dine sæt ud fra dine svar. Angiver du ubehag, ændres dine øvelser ikke.</string>
+    <string name="fb_hint_manual">Valgfrit. Dine svar ændrer ikke sæt eller øvelser i din manuelle plan.</string>
     <string name="mq_recovery">%1$s: var du restitueret siden sidst?</string>
     <string name="mq_fresh">Helt</string>
     <string name="mq_ready">Lige akkurat</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Opret automatisk plan</string>
     <string name="plan_auto_needs_premium">For at bruge den automatiske plangenerator skal du være Premium-bruger.</string>
     <string name="plan_premium_includes_title">Dit Premium indeholder</string>
-    <string name="plan_premium_includes">Motoren, der opretter automatiske planer, og tilpasningen af planen ud fra feedbacken fra hvert pas.</string>
+    <string name="plan_premium_includes">Genererede planer og deres automatiske tilpasning efter hvert pas samt anbefalinger til dine manuelle planer, som kun anvendes, hvis du accepterer dem.</string>
     <string name="onb_start">Hvor du starter</string>
     <string name="onb_ready_regular">Jeg træner regelmæssigt</string>
     <string name="onb_ready_new">Jeg er ny i fitnesscenteret</string>

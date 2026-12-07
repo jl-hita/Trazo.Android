@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ikusi bloke hau bakarrik</string>
     <string name="adjustments_after">Ondoren: %1$s</string>
     <string name="adjustments_empty">Oraindik ez dago doikuntzarik. Saio bat erregistratzen duzun bakoitzean, TRAZOk berrikusi egiten du, eta hemen ikusiko duzu zer aldatu den eta zergatik, edo plana den bezala jarraitzen duela.</string>
-    <string name="adjustments_empty_manual">Hemen saltatzen edo mugitzen dituzun saioak ikusiko dituzu. Serieen, kargen eta arintzeen doikuntza automatikoak Premium-en parte dira.</string>
+    <string name="adjustments_empty_manual">Hemen saltatzen edo mugitzen dituzun saioak ikusiko dituzu. TRAZOk ez ditu bere kabuz aldatzen eskuzko planen serieak, kargak edo arintzeak.</string>
     <string name="workout_proposal_estimate">Proposatutako karga: %1$s kg (ariketa honen azken %2$d saioetan oinarrituta kalkulatua)</string>
     <string name="finish_recalculated">TRAZOk berriro kalkulatu ditu zure hurrengo saioak entrenamendu honekin: %1$d doikuntza.</string>
     <string name="finish_reviewed_kept">TRAZOk saio hau berrikusi du eta zure plana den bezala jarraitzen du: ez zen ezer aldatu behar izan.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Pasa Premiumera</string>
-    <string name="paywall_text">Premium-ek automatikoki sortutako planak eta zure entrenamenduen egokitzapen automatikoa barne hartzen ditu, eskuzko planak ere bai, saio bakoitzak nola sentitu den kontuan hartuta. Eskuzko planak sortzea eta erabiltzea doakoa da.</string>
+    <string name="paywall_text">Doan eskuzko planak sor ditzakezu, entrenamenduak erregistratu, kontsultatu eta aztertu. Premium-ek gomendioak eta sortutako planak gehitzen ditu, automatikoki egokitzen direnak. Zure eskuzko planetan, gomendio bat zuk onartzen baduzu bakarrik aplikatzen da.</string>
     <string name="paywall_trial">Doako proba barne. Utzi nahi duzunean Google Playtik.</string>
     <string name="paywall_price">%1$s · automatikoki berritzen da</string>
     <string name="paywall_subscribe">Harpidetu</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Erosketa ezin izan da osatu. Ez zaizu ezer kobratu, Google Playren kargurik ikusten ez baduzu behintzat.</string>
     <string name="paywall_close">Orain ez</string>
     <string name="premium_get">Lortu Premium</string>
-    <string name="finish_adaptation_locked">Zure entrenamendua gorde da. Planaren egokitzapen automatikoa Premium funtzioa da.</string>
+    <string name="finish_adaptation_locked">Zure eskuzko planak zure kontrolpean jarraitzen du. Premium-ek gomendio aurreratuak eskaintzen ditu, zuk onartzen badituzu bakarrik aplikatzen direnak.</string>
+    <string name="finish_session_reading">Saioaren irakurketa</string>
+    <string name="finish_suggested_load">Iradokitako karga: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ENTRENATU · HOBETU · AURRERA EGIN</string>
     <string name="login_email">Posta elektronikoa</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Eskuzko plana</string>
     <string name="plan_choice_manual_desc">Eraiki zuk zeuk egunak eta ariketak. Doakoa, betiko.</string>
     <string name="plan_choice_manual_b1">Errutina bakoitzaren kontrol osoa</string>
-    <string name="plan_choice_manual_b2">Premium-ekin, TRAZOk kargak eta bolumena zure aurrerapenera egokitzen ditu</string>
+    <string name="plan_choice_manual_b2">Zure kargak, serieak eta atsedenak ez dira beren kabuz aldatzen</string>
     <string name="plan_choice_hint">Zalantzan? Plan automatikoa da entrenatzen hasteko bide laburrena.</string>
     <string name="manual_start">Sortu eskuzko plana</string>
     <string name="onb_title_auto">Sortu plan automatikoa</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Planaren izena</string>
     <string name="manual_weeks">Iraupena: %1$d aste</string>
     <string name="manual_days">Entrenamendu-egunak</string>
-    <string name="manual_days_hint">Errutina bakoitza astero errepikatzen da. Premium-ekin, entrenamenduak erregistratu ahala bere kabuz egokitzen da.</string>
+    <string name="manual_days_hint">Errutina bakoitza astero errepikatzen da. TRAZOk ez du inoiz bere kabuz aldatzen: zuk erabakitzen dituzu kargak, seriak eta atsedenak.</string>
     <string name="manual_routine_title">Errutinaren izena</string>
     <string name="manual_add_exercise">Gehitu ariketa</string>
     <string name="manual_remove">Kendu</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Kendu hurrengoarekiko superseria</string>
     <string name="plan_edit_button">Editatu plana</string>
     <string name="manual_edit_title">Editatu plana</string>
-    <string name="manual_edit_note">Aldaketak gaurtik aurrera aplikatzen dira. Dagoeneko erregistratutakoa eta iraganeko egunak dauden bezala geratzen dira; TRAZOk hurrengo saioetarako doitutako kargak berrezartzen dira.</string>
+    <string name="manual_edit_note">Aldaketak gaurtik aurrera aplikatzen dira. Dagoeneko erregistratutakoa eta iraganeko egunak dauden bezala geratzen dira.</string>
     <string name="manual_save">Gorde aldaketak</string>
     <string name="manual_saving">Gordetzen…</string>
     <string name="fb_hint">Aukerakoa. Premium-ekin, TRAZOk zure serieak doitzen ditu erantzunen arabera. Ondoeza adierazteak ez ditu zure ariketak aldatzen.</string>
+    <string name="fb_hint_manual">Aukerakoa. Zure erantzunek ez dituzte zure eskuzko planeko serieak edo ariketak aldatzen.</string>
     <string name="mq_recovery">%1$s: azken aldiaz geroztik errekuperatu zara?</string>
     <string name="mq_fresh">Guztiz</string>
     <string name="mq_ready">Justu</string>
@@ -622,7 +625,7 @@
     <string name="plan_create_auto">Sortu plan automatikoa</string>
     <string name="plan_auto_needs_premium">Plan-sortzaile automatikoa erabiltzeko, Premium erabiltzailea izan behar duzu.</string>
     <string name="plan_premium_includes_title">Zure Premium-ek barne hartzen du</string>
-    <string name="plan_premium_includes">Plan automatikoak sortzeko motorra eta saio bakoitzaren feedbackean oinarritutako planaren egokitzapena.</string>
+    <string name="plan_premium_includes">Sortutako planak eta saio bakoitzaren araberako egokitzapen automatikoa, eta zure eskuzko planetarako gomendioak, zuk onartzen badituzu bakarrik aplikatzen direnak.</string>
     <string name="onb_start">Nondik hasten zaren</string>
     <string name="onb_ready_regular">Erregulartasunez entrenatzen dut</string>
     <string name="onb_ready_new">Berria naiz gimnasioan</string>

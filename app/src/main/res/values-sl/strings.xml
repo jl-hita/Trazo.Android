@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Ogled samo tega bloka</string>
     <string name="adjustments_after">Potem: %1$s</string>
     <string name="adjustments_empty">Še ni prilagoditev. Vsakič, ko zabeležiš trening, ga TRAZO pregleda in tukaj vidiš, kaj se je spremenilo in zakaj, ali da načrt ostaja nespremenjen.</string>
-    <string name="adjustments_empty_manual">Tukaj vidiš treninge, ki jih preskočiš ali premakneš. Samodejne prilagoditve serij, uteži in razbremenitev so del Premiuma.</string>
+    <string name="adjustments_empty_manual">Tukaj vidiš treninge, ki jih preskočiš ali premakneš. TRAZO nikoli sam ne spreminja serij, uteži ali razbremenitev v ročnih načrtih.</string>
     <string name="workout_proposal_estimate">Predlagana obremenitev: %1$s kg (ocenjeno iz tvojih zadnjih treningov s to vajo: %2$d)</string>
     <string name="finish_recalculated">TRAZO je s tem treningom preračunal tvoje prihajajoče treninge: prilagoditev %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO je ta trening pregledal in tvoj načrt ostaja nespremenjen: nič ni bilo treba spremeniti.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Postani Premium</string>
-    <string name="paywall_text">Premium vključuje samodejno ustvarjene načrte in samodejno prilagajanje tvojih treningov, vključno z ročnimi načrti, glede na to, kako je šel vsak trening. Ustvarjanje in uporaba ročnih načrtov je brezplačna.</string>
+    <string name="paywall_text">Brezplačno lahko ustvarjaš ročne načrte, beležiš treninge, jih pregleduješ in analiziraš. Premium doda priporočila in ustvarjene načrte, ki se samodejno prilagajajo. V ročnih načrtih se priporočilo uporabi samo, če ga sprejmeš.</string>
     <string name="paywall_trial">Brezplačno preizkusno obdobje je vključeno. Prekličeš lahko kadar koli v Google Play.</string>
     <string name="paywall_price">%1$s · samodejno obnavljanje</string>
     <string name="paywall_subscribe">Naroči se</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Nakupa ni bilo mogoče dokončati. Nič ti ni bilo zaračunano, razen če vidiš bremenitev Google Play.</string>
     <string name="paywall_close">Ne zdaj</string>
     <string name="premium_get">Pridobi Premium</string>
-    <string name="finish_adaptation_locked">Tvoj trening je shranjen. Samodejno prilagajanje načrta je funkcija Premium.</string>
+    <string name="finish_adaptation_locked">Tvoj ročni načrt ostaja pod tvojim nadzorom. Premium ponuja napredna priporočila, ki se uporabijo samo, če jih sprejmeš.</string>
+    <string name="finish_session_reading">Pregled treninga</string>
+    <string name="finish_suggested_load">Predlagana obremenitev: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRENIRAJ · NAPREDUJ · PRIDOBIVAJ</string>
     <string name="login_email">E-pošta</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Ročni načrt</string>
     <string name="plan_choice_manual_desc">Dneve in vaje sestaviš sam. Brezplačno, vedno.</string>
     <string name="plan_choice_manual_b1">Popoln nadzor nad vsako rutino</string>
-    <string name="plan_choice_manual_b2">S Premiumom TRAZO prilagaja obremenitve in obseg tvojemu napredku</string>
+    <string name="plan_choice_manual_b2">Tvoje teže, serije in počitki se ne spreminjajo sami</string>
     <string name="plan_choice_hint">Nisi prepričan? Samodejni načrt je najkrajša pot do začetka treniranja.</string>
     <string name="manual_start">Ustvari ročni načrt</string>
     <string name="onb_title_auto">Ustvari samodejni načrt</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Ime načrta</string>
     <string name="manual_weeks">Dolžina: %1$d tednov</string>
     <string name="manual_days">Dnevi treninga</string>
-    <string name="manual_days_hint">Vsaka rutina se ponavlja vsak teden. S Premiumom se sama prilagaja, ko beležiš treninge.</string>
+    <string name="manual_days_hint">Vsaka rutina se ponavlja vsak teden. TRAZO je nikoli ne spreminja sam: o težah, serijah in počitkih odločaš ti.</string>
     <string name="manual_routine_title">Ime rutine</string>
     <string name="manual_add_exercise">Dodaj vajo</string>
     <string name="manual_remove">Odstrani</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Odstrani supernizanje z naslednjo</string>
     <string name="plan_edit_button">Uredi načrt</string>
     <string name="manual_edit_title">Uredi načrt</string>
-    <string name="manual_edit_note">Spremembe veljajo od danes. Kar si že zabeležil, in pretekli dnevi ostanejo nespremenjeni; obremenitve, ki jih je TRAZO prilagodil za prihodnje treninge, se ponastavijo.</string>
+    <string name="manual_edit_note">Spremembe veljajo od danes. Kar si že zabeležil, in pretekli dnevi ostanejo nespremenjeni.</string>
     <string name="manual_save">Shrani spremembe</string>
     <string name="manual_saving">Shranjevanje …</string>
     <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore. Prijava nelagodja ne spremeni tvojih vaj.</string>
+    <string name="fb_hint_manual">Neobvezno. Tvoji odgovori ne spreminjajo serij ali vaj v tvojem ročnem načrtu.</string>
     <string name="mq_recovery">%1$s: ste si od zadnjič opomogli?</string>
     <string name="mq_fresh">Popolnoma</string>
     <string name="mq_ready">Ravno prav</string>
@@ -628,7 +631,7 @@
     <string name="plan_create_auto">Ustvari samodejni načrt</string>
     <string name="plan_auto_needs_premium">Za uporabo generatorja samodejnih načrtov moraš biti uporabnik Premium.</string>
     <string name="plan_premium_includes_title">Tvoj Premium vključuje</string>
-    <string name="plan_premium_includes">Mehanizem za ustvarjanje samodejnih načrtov in prilagajanje načrta glede na povratne informacije vsakega treninga.</string>
+    <string name="plan_premium_includes">Ustvarjeni načrti in njihovo samodejno prilagajanje po vsakem treningu ter priporočila za ročne načrte, ki se uporabijo samo, če jih sprejmeš.</string>
     <string name="onb_start">Kje začenjaš</string>
     <string name="onb_ready_regular">Treniram redno</string>
     <string name="onb_ready_new">V telovadnici sem nov</string>

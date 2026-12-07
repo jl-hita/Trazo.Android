@@ -51,7 +51,7 @@
     <string name="adjustments_only_block">Показать только этот блок</string>
     <string name="adjustments_after">После: %1$s</string>
     <string name="adjustments_empty">Корректировок пока нет. Каждый раз, когда вы записываете тренировку, TRAZO проверяет её, и здесь вы увидите, что изменилось и почему, или что план остаётся прежним.</string>
-    <string name="adjustments_empty_manual">Здесь вы увидите пропущенные или перенесённые тренировки. Автоматическая корректировка подходов, весов и разгрузок входит в Premium.</string>
+    <string name="adjustments_empty_manual">Здесь вы увидите пропущенные или перенесённые тренировки. TRAZO никогда не меняет сам подходы, веса и разгрузки в ручных планах.</string>
     <string name="workout_proposal_estimate">Предлагаемый вес: %1$s кг (оценка по вашим последним тренировкам с этим упражнением: %2$d)</string>
     <string name="finish_recalculated">TRAZO пересчитал ваши ближайшие тренировки с учётом этой тренировки: корректировок — %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO проверил эту тренировку, и ваш план остаётся прежним: менять ничего не потребовалось.</string>
@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Перейти на Premium</string>
-    <string name="paywall_text">Premium включает автоматически создаваемые планы и автоматическую подстройку ваших тренировок, в том числе ручных планов, по тому, как прошла каждая тренировка. Создавать и использовать ручные планы бесплатно.</string>
+    <string name="paywall_text">Бесплатно можно создавать ручные планы, записывать тренировки, просматривать и анализировать их. Premium добавляет рекомендации и сгенерированные планы, которые адаптируются автоматически. В ручных планах рекомендация применяется, только если вы её примете.</string>
     <string name="paywall_trial">Бесплатный пробный период включён. Отменить можно в любой момент в Google Play.</string>
     <string name="paywall_price">%1$s · автопродление</string>
     <string name="paywall_subscribe">Подписаться</string>
@@ -282,7 +282,9 @@
     <string name="paywall_failed">Не удалось завершить покупку. Деньги не списаны, если только вы не видите списания от Google Play.</string>
     <string name="paywall_close">Не сейчас</string>
     <string name="premium_get">Получить Premium</string>
-    <string name="finish_adaptation_locked">Тренировка сохранена. Автоматическая подстройка плана — функция Premium.</string>
+    <string name="finish_adaptation_locked">Ваш ручной план остаётся под вашим контролем. Premium предлагает расширенные рекомендации, которые применяются, только если вы их примете.</string>
+    <string name="finish_session_reading">Разбор тренировки</string>
+    <string name="finish_suggested_load">Рекомендуемый вес: %1$s кг</string>
     <!-- Login -->
     <string name="login_tagline">ТРЕНИРУЙСЯ · УЛУЧШАЙСЯ · ДВИГАЙСЯ ВПЕРЁД</string>
     <string name="login_email">Эл. почта</string>
@@ -373,7 +375,7 @@
     <string name="plan_choice_manual_title">Ручной план</string>
     <string name="plan_choice_manual_desc">Составьте дни и упражнения сами. Бесплатно, всегда.</string>
     <string name="plan_choice_manual_b1">Полный контроль над каждой программой</string>
-    <string name="plan_choice_manual_b2">С Premium TRAZO подстраивает веса и объём под ваш прогресс</string>
+    <string name="plan_choice_manual_b2">Ваши веса, подходы и отдых не меняются сами</string>
     <string name="plan_choice_hint">Не уверены? Автоматический план — самый короткий путь к началу тренировок.</string>
     <string name="manual_start">Создать ручной план</string>
     <string name="onb_title_auto">Создать автоматический план</string>
@@ -395,7 +397,7 @@
     <string name="manual_name">Название плана</string>
     <string name="manual_weeks">Длительность: %1$d нед.</string>
     <string name="manual_days">Дни тренировок</string>
-    <string name="manual_days_hint">Каждая программа повторяется каждую неделю. С Premium она подстраивается сама по мере записи тренировок.</string>
+    <string name="manual_days_hint">Каждая программа повторяется каждую неделю. TRAZO никогда не меняет её сам: вы сами решаете, какие веса, подходы и отдых использовать.</string>
     <string name="manual_routine_title">Название программы</string>
     <string name="manual_add_exercise">Добавить упражнение</string>
     <string name="manual_remove">Удалить</string>
@@ -491,10 +493,11 @@
     <string name="manual_unlink">Убрать суперсет со следующим</string>
     <string name="plan_edit_button">Изменить план</string>
     <string name="manual_edit_title">Изменение плана</string>
-    <string name="manual_edit_note">Изменения действуют с сегодняшнего дня. Записанное ранее и прошедшие дни остаются как есть; веса, которые TRAZO подобрал для ближайших тренировок, сбрасываются.</string>
+    <string name="manual_edit_note">Изменения действуют с сегодняшнего дня. Записанное ранее и прошедшие дни остаются как есть.</string>
     <string name="manual_save">Сохранить изменения</string>
     <string name="manual_saving">Сохранение…</string>
     <string name="fb_hint">Необязательно. С Premium TRAZO подстраивает ваши подходы по ответам. Отметка о дискомфорте не меняет ваши упражнения.</string>
+    <string name="fb_hint_manual">Необязательно. Ваши ответы не меняют подходы и упражнения ручного плана.</string>
     <string name="mq_recovery">%1$s: восстановились после прошлого раза?</string>
     <string name="mq_fresh">Полностью</string>
     <string name="mq_ready">Едва</string>
@@ -628,7 +631,7 @@
     <string name="plan_create_auto">Создать автоматический план</string>
     <string name="plan_auto_needs_premium">Чтобы пользоваться автоматическим генератором планов, нужен Premium.</string>
     <string name="plan_premium_includes_title">Ваш Premium включает</string>
-    <string name="plan_premium_includes">Движок автоматического составления планов и подстройку плана по отзывам о каждой тренировке.</string>
+    <string name="plan_premium_includes">Сгенерированные планы и их автоматическая адаптация после каждой тренировки, а также рекомендации для ручных планов, которые применяются, только если вы их примете.</string>
     <string name="onb_start">С чего вы начинаете</string>
     <string name="onb_ready_regular">Я тренируюсь регулярно</string>
     <string name="onb_ready_new">Я новичок в зале</string>
