@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Postani Premium</string>
-    <string name="paywall_text">Premium vključuje samodejno ustvarjene načrte in njihovo samodejno prilagajanje glede na to, kako je šel vsak trening. Ročni načrti se samodejno ne spreminjajo; njihovo ustvarjanje in uporaba je brezplačna.</string>
+    <string name="paywall_text">Brezplačno lahko ustvarjaš ročne načrte, beležiš treninge, jih pregleduješ in analiziraš. Premium doda priporočila in ustvarjene načrte, ki se samodejno prilagajajo. V ročnih načrtih se priporočilo uporabi samo, če ga sprejmeš.</string>
     <string name="paywall_trial">Brezplačno preizkusno obdobje je vključeno. Prekličeš lahko kadar koli v Google Play.</string>
     <string name="paywall_price">%1$s · samodejno obnavljanje</string>
     <string name="paywall_subscribe">Naroči se</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">Ne zdaj</string>
     <string name="premium_get">Pridobi Premium</string>
     <string name="finish_adaptation_locked">Tvoj ročni načrt ostaja pod tvojim nadzorom. Premium ponuja napredna priporočila, ki se uporabijo samo, če jih sprejmeš.</string>
+    <string name="finish_session_reading">Pregled treninga</string>
+    <string name="finish_suggested_load">Predlagana obremenitev: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRENIRAJ · NAPREDUJ · PRIDOBIVAJ</string>
     <string name="login_email">E-pošta</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Odstrani supernizanje z naslednjo</string>
     <string name="plan_edit_button">Uredi načrt</string>
     <string name="manual_edit_title">Uredi načrt</string>
-    <string name="manual_edit_note">Spremembe veljajo od danes. Kar si že zabeležil, in pretekli dnevi ostanejo nespremenjeni; obremenitve, ki jih je TRAZO prilagodil za prihodnje treninge, se ponastavijo.</string>
+    <string name="manual_edit_note">Spremembe veljajo od danes. Kar si že zabeležil, in pretekli dnevi ostanejo nespremenjeni.</string>
     <string name="manual_save">Shrani spremembe</string>
     <string name="manual_saving">Shranjevanje …</string>
     <string name="fb_hint">Izbirno. S Premiumom TRAZO prilagaja tvoje serije glede na odgovore. Prijava nelagodja ne spremeni tvojih vaj.</string>
@@ -628,7 +630,7 @@
     <string name="plan_create_auto">Ustvari samodejni načrt</string>
     <string name="plan_auto_needs_premium">Za uporabo generatorja samodejnih načrtov moraš biti uporabnik Premium.</string>
     <string name="plan_premium_includes_title">Tvoj Premium vključuje</string>
-    <string name="plan_premium_includes">Mehanizem za ustvarjanje samodejnih načrtov in prilagajanje načrta glede na povratne informacije vsakega treninga.</string>
+    <string name="plan_premium_includes">Ustvarjeni načrti in njihovo samodejno prilagajanje po vsakem treningu ter priporočila za ročne načrte, ki se uporabijo samo, če jih sprejmeš.</string>
     <string name="onb_start">Kje začenjaš</string>
     <string name="onb_ready_regular">Treniram redno</string>
     <string name="onb_ready_new">V telovadnici sem nov</string>

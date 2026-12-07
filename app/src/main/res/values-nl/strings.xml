@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Word Premium</string>
-    <string name="paywall_text">Premium bevat automatisch gemaakte plannen en hun automatische aanpassing op basis van hoe elke training aanvoelde. Handmatige plannen worden nooit automatisch aangepast; ze maken en gebruiken is gratis.</string>
+    <string name="paywall_text">Gratis kun je handmatige plannen maken, je trainingen vastleggen, bekijken en analyseren. Premium voegt aanbevelingen en gegenereerde plannen toe, die zich automatisch aanpassen. In je handmatige plannen wordt een aanbeveling alleen toegepast als je die accepteert.</string>
     <string name="paywall_trial">Gratis proefperiode inbegrepen. Op elk moment opzegbaar via Google Play.</string>
     <string name="paywall_price">%1$s · wordt automatisch verlengd</string>
     <string name="paywall_subscribe">Abonneren</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">Nu niet</string>
     <string name="premium_get">Premium nemen</string>
     <string name="finish_adaptation_locked">Je handmatige plan blijft onder jouw controle. Premium biedt geavanceerde aanbevelingen, die alleen worden toegepast als je ze accepteert.</string>
+    <string name="finish_session_reading">Terugblik op de training</string>
+    <string name="finish_suggested_load">Voorgesteld gewicht: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRAIN · VERBETER · KOM VERDER</string>
     <string name="login_email">E-mail</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Superset met de volgende opheffen</string>
     <string name="plan_edit_button">Plan bewerken</string>
     <string name="manual_edit_title">Plan bewerken</string>
-    <string name="manual_edit_note">Wijzigingen gelden vanaf vandaag. Wat je al hebt vastgelegd en vorige dagen blijven zoals ze zijn; gewichten die TRAZO voor de komende trainingen had aangepast, worden teruggezet.</string>
+    <string name="manual_edit_note">Wijzigingen gelden vanaf vandaag. Wat je al hebt vastgelegd en vorige dagen blijven zoals ze zijn.</string>
     <string name="manual_save">Wijzigingen opslaan</string>
     <string name="manual_saving">Opslaan…</string>
     <string name="fb_hint">Optioneel. Met Premium past TRAZO je sets aan op basis van je antwoorden. Ongemak melden verandert je oefeningen niet.</string>
@@ -622,7 +624,7 @@
     <string name="plan_create_auto">Automatisch plan maken</string>
     <string name="plan_auto_needs_premium">Om de automatische plangenerator te gebruiken, moet je Premium-gebruiker zijn.</string>
     <string name="plan_premium_includes_title">Jouw Premium bevat</string>
-    <string name="plan_premium_includes">De engine die automatische plannen maakt en de aanpassing van het plan op basis van de feedback van elke training.</string>
+    <string name="plan_premium_includes">Gegenereerde plannen en hun automatische aanpassing na elke training, en aanbevelingen voor je handmatige plannen, die alleen worden toegepast als je ze accepteert.</string>
     <string name="onb_start">Waar je begint</string>
     <string name="onb_ready_regular">Ik train regelmatig</string>
     <string name="onb_ready_new">Ik ben nieuw in de sportschool</string>

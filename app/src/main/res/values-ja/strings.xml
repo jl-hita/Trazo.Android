@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premiumにアップグレード</string>
-    <string name="paywall_text">Premiumには、自動作成プランと、各トレーニングの感触に基づくそのプランの自動調整が含まれます。手動プランが自動で変更されることはありません。手動プランの作成と利用は無料です。</string>
+    <string name="paywall_text">無料では、手動プランの作成、トレーニングの記録、確認、分析ができます。Premiumではおすすめと、自動で調整される自動生成プランが使えます。手動プランでは、おすすめはあなたが承認した場合にのみ適用されます。</string>
     <string name="paywall_trial">無料トライアル付き。Google Playからいつでも解約できます。</string>
     <string name="paywall_price">%1$s · 自動更新</string>
     <string name="paywall_subscribe">登録する</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">今はしない</string>
     <string name="premium_get">Premiumを入手</string>
     <string name="finish_adaptation_locked">手動プランはあなたの管理下にあります。 Premiumでは高度なおすすめを利用できます。おすすめは、あなたが承認した場合にのみ適用されます。</string>
+    <string name="finish_session_reading">トレーニングの振り返り</string>
+    <string name="finish_suggested_load">おすすめの重量: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">鍛える · 上達する · 前進する</string>
     <string name="login_email">メールアドレス</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">次の種目とのスーパーセットを解除</string>
     <string name="plan_edit_button">プランを編集</string>
     <string name="manual_edit_title">プランを編集</string>
-    <string name="manual_edit_note">変更は今日から適用されます。すでに記録した内容と過去の日はそのままです。TRAZOが今後のトレーニング向けに調整した重量はリセットされます。</string>
+    <string name="manual_edit_note">変更は今日から適用されます。すでに記録した内容と過去の日はそのままです。</string>
     <string name="manual_save">変更を保存</string>
     <string name="manual_saving">保存中…</string>
     <string name="fb_hint">任意です。Premiumなら、TRAZOが回答をもとにセット数を調整します。違和感を記録しても、種目は変わりません。</string>
@@ -619,7 +621,7 @@
     <string name="plan_create_auto">自動プランを作成</string>
     <string name="plan_auto_needs_premium">自動プラン生成を使うには、Premiumが必要です。</string>
     <string name="plan_premium_includes_title">Premiumに含まれるもの</string>
-    <string name="plan_premium_includes">自動プランの生成エンジンと、各トレーニングのフィードバックに基づくプランの調整。</string>
+    <string name="plan_premium_includes">自動生成プランとトレーニングごとの自動調整、そして手動プラン向けのおすすめ（あなたが承認した場合にのみ適用されます）。</string>
     <string name="onb_start">スタート地点</string>
     <string name="onb_ready_regular">定期的にトレーニングしている</string>
     <string name="onb_ready_new">ジムは初めて</string>

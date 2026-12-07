@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Skaff Premium</string>
-    <string name="paywall_text">Premium inkluderer automatisk lagde planer og automatisk tilpasning av dem, ut fra hvordan hver økt føltes. Manuelle planer endres ikke automatisk; det er gratis å lage og bruke dem.</string>
+    <string name="paywall_text">Gratis kan du lage manuelle planer, registrere øktene dine, se dem og analysere dem. Premium legger til anbefalinger og genererte planer, som tilpasses automatisk. I de manuelle planene brukes en anbefaling bare hvis du godtar den.</string>
     <string name="paywall_trial">Gratis prøveperiode inkludert. Si opp når som helst via Google Play.</string>
     <string name="paywall_price">%1$s · fornyes automatisk</string>
     <string name="paywall_subscribe">Abonner</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">Ikke nå</string>
     <string name="premium_get">Skaff Premium</string>
     <string name="finish_adaptation_locked">Den manuelle planen din er fortsatt under din kontroll. Premium tilbyr avanserte anbefalinger, som bare brukes hvis du godtar dem.</string>
+    <string name="finish_session_reading">Gjennomgang av økten</string>
+    <string name="finish_suggested_load">Foreslått vekt: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TREN · BLI BEDRE · KOM VIDERE</string>
     <string name="login_email">E-post</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Fjern supersettet med neste</string>
     <string name="plan_edit_button">Rediger planen</string>
     <string name="manual_edit_title">Rediger plan</string>
-    <string name="manual_edit_note">Endringene gjelder fra i dag. Det du allerede har registrert, og tidligere dager blir som de er; vekter TRAZO hadde justert for de kommende øktene, tilbakestilles.</string>
+    <string name="manual_edit_note">Endringene gjelder fra i dag. Det du allerede har registrert, og tidligere dager blir som de er.</string>
     <string name="manual_save">Lagre endringer</string>
     <string name="manual_saving">Lagrer…</string>
     <string name="fb_hint">Valgfritt. Med Premium justerer TRAZO settene dine ut fra svarene dine. Å melde ubehag endrer ikke øvelsene dine.</string>
@@ -622,7 +624,7 @@
     <string name="plan_create_auto">Lag automatisk plan</string>
     <string name="plan_auto_needs_premium">For å bruke den automatiske plangeneratoren må du være Premium-bruker.</string>
     <string name="plan_premium_includes_title">Premium-abonnementet ditt inkluderer</string>
-    <string name="plan_premium_includes">Motoren som lager automatiske planer og tilpasningen av planen ut fra tilbakemeldingen fra hver økt.</string>
+    <string name="plan_premium_includes">Genererte planer og automatisk tilpasning etter hver økt, og anbefalinger til de manuelle planene dine, som bare brukes hvis du godtar dem.</string>
     <string name="onb_start">Hvor du starter</string>
     <string name="onb_ready_regular">Jeg trener jevnlig</string>
     <string name="onb_ready_new">Jeg er ny på treningssenteret</string>

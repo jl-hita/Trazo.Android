@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Získej Premium</string>
-    <string name="paywall_text">Premium zahrnuje automaticky vytvářené plány a jejich automatické přizpůsobení podle toho, jak se ti každý trénink dařil. Ruční plány se automaticky nemění; jejich vytváření a používání je zdarma.</string>
+    <string name="paywall_text">Zdarma si můžeš vytvářet ruční plány, zapisovat tréninky, prohlížet je a rozebírat. Premium přidává doporučení a generované plány, které se přizpůsobují automaticky. V ručních plánech se doporučení použije, jen pokud ho přijmeš.</string>
     <string name="paywall_trial">Zkušební období zdarma v ceně. Zrušit můžeš kdykoli v Google Play.</string>
     <string name="paywall_price">%1$s · automatické obnovování</string>
     <string name="paywall_subscribe">Předplatit</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">Teď ne</string>
     <string name="premium_get">Získat Premium</string>
     <string name="finish_adaptation_locked">Tvůj ruční plán zůstává pod tvou kontrolou. Premium nabízí pokročilá doporučení, která se použijí, jen pokud je přijmeš.</string>
+    <string name="finish_session_reading">Rozbor tréninku</string>
+    <string name="finish_suggested_load">Navrhovaná zátěž: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRÉNUJ · ZLEPŠUJ SE · POSOUVEJ SE</string>
     <string name="login_email">E-mail</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Zrušit superset s dalším</string>
     <string name="plan_edit_button">Upravit plán</string>
     <string name="manual_edit_title">Upravit plán</string>
-    <string name="manual_edit_note">Změny platí od dneška. Co jsi už zapsal(a), a minulé dny zůstanou beze změny; zátěže, které TRAZO upravilo pro nadcházející tréninky, se vynulují.</string>
+    <string name="manual_edit_note">Změny platí od dneška. Co jsi už zapsal(a), a minulé dny zůstanou beze změny.</string>
     <string name="manual_save">Uložit změny</string>
     <string name="manual_saving">Ukládání…</string>
     <string name="fb_hint">Volitelné. S Premium TRAZO upravuje tvé série podle odpovědí. Nahlášení nepohodlí tvé cviky nezmění.</string>
@@ -628,7 +630,7 @@
     <string name="plan_create_auto">Vytvořit automatický plán</string>
     <string name="plan_auto_needs_premium">K použití generátoru automatických plánů musíš být uživatelem Premium.</string>
     <string name="plan_premium_includes_title">Tvé Premium zahrnuje</string>
-    <string name="plan_premium_includes">Motor pro generování automatických plánů a přizpůsobení plánu podle zpětné vazby z každého tréninku.</string>
+    <string name="plan_premium_includes">Generované plány a jejich automatické přizpůsobení po každém tréninku a doporučení pro ruční plány, která se použijí, jen pokud je přijmeš.</string>
     <string name="onb_start">Odkud začínáš</string>
     <string name="onb_ready_regular">Trénuji pravidelně</string>
     <string name="onb_ready_new">Jsem ve fitku nový(á)</string>

@@ -275,7 +275,7 @@
 
     <!-- Paywall -->
     <string name="paywall_title">Go Premium</string>
-    <string name="paywall_text">Premium includes automatically generated plans and their automatic adaptation based on how each session felt. Manual plans are not changed automatically; creating and using them is free.</string>
+    <string name="paywall_text">For free you can create manual plans, log your workouts, look them up and analyse them. Premium adds recommendations and generated plans, which adapt automatically. In your manual plans, a recommendation is only applied if you accept it.</string>
     <string name="paywall_trial">Free trial included. Cancel any time from Google Play.</string>
     <string name="paywall_price">%1$s · auto-renewing</string>
     <string name="paywall_subscribe">Subscribe</string>
@@ -286,6 +286,8 @@
     <string name="paywall_close">Not now</string>
     <string name="premium_get">Get Premium</string>
     <string name="finish_adaptation_locked">Your manual plan stays under your control. Premium offers advanced recommendations, which are only applied if you accept them.</string>
+    <string name="finish_session_reading">Session reading</string>
+    <string name="finish_suggested_load">Suggested load: %1$s kg</string>
 
     <!-- Login -->
     <string name="login_tagline">TRAIN · IMPROVE · ADVANCE</string>
@@ -505,7 +507,7 @@
     <string name="manual_unlink">Remove the superset with the next one</string>
     <string name="plan_edit_button">Edit the plan</string>
     <string name="manual_edit_title">Edit plan</string>
-    <string name="manual_edit_note">Changes apply from today. What you already logged and past days stay as they are; loads TRAZO had adjusted for the coming sessions are reset.</string>
+    <string name="manual_edit_note">Changes apply from today. What you already logged and past days stay as they are.</string>
     <string name="manual_save">Save changes</string>
     <string name="manual_saving">Saving…</string>
     <string name="fb_hint">Optional. With Premium, TRAZO adjusts your sets from your answers. Reporting discomfort does not change your exercises.</string>
@@ -666,7 +668,7 @@
     <string name="plan_create_auto">Create automatic plan</string>
     <string name="plan_auto_needs_premium">To use the automatic plan generator you need to be a Premium user.</string>
     <string name="plan_premium_includes_title">Your Premium includes</string>
-    <string name="plan_premium_includes">The automatic plan generator engine and plan adaptation based on the feedback from each session.</string>
+    <string name="plan_premium_includes">Generated plans and their automatic adaptation after each session, and recommendations for your manual plans, which are only applied if you accept them.</string>
     <string name="onb_start">Where you are starting from</string>
     <string name="onb_ready_regular">I train regularly</string>
     <string name="onb_ready_new">I’m new to the gym</string>

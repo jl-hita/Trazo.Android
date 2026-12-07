@@ -271,7 +271,7 @@
 
     <!-- Paywall -->
     <string name="paywall_title">Pásate a Premium</string>
-    <string name="paywall_text">Premium incluye los planes generados automáticamente y su adaptación automática según cómo te sienta cada sesión. Los planes manuales no se modifican automáticamente; crearlos y usarlos es gratis.</string>
+    <string name="paywall_text">Gratis puedes crear planes manuales, registrar tus entrenamientos, consultarlos y analizarlos. Premium añade recomendaciones y los planes generados, que se adaptan automáticamente. En tus planes manuales, una recomendación solo se aplica si tú la aceptas.</string>
     <string name="paywall_trial">Prueba gratis incluida. Cancela cuando quieras desde Google Play.</string>
     <string name="paywall_price">%1$s · renovación automática</string>
     <string name="paywall_subscribe">Suscribirme</string>
@@ -282,6 +282,8 @@
     <string name="paywall_close">Ahora no</string>
     <string name="premium_get">Hazte Premium</string>
     <string name="finish_adaptation_locked">Tu plan manual sigue bajo tu control. Premium ofrece recomendaciones avanzadas, que solo se aplican si tú las aceptas.</string>
+    <string name="finish_session_reading">Lectura de la sesión</string>
+    <string name="finish_suggested_load">Carga sugerida: %1$s kg</string>
 
     <!-- Plan finished -->
     <string name="plan_next_plan">Crear el siguiente plan</string>
@@ -508,7 +510,7 @@
     <string name="manual_unlink">Quitar la superserie con el siguiente</string>
     <string name="plan_edit_button">Editar el plan</string>
     <string name="manual_edit_title">Editar plan</string>
-    <string name="manual_edit_note">Los cambios se aplican desde hoy. Lo que ya has registrado y los días pasados no se tocan; las cargas que había ajustado TRAZO en las próximas sesiones se reinician.</string>
+    <string name="manual_edit_note">Los cambios se aplican desde hoy. Lo que ya has registrado y los días pasados no se tocan.</string>
     <string name="manual_save">Guardar cambios</string>
     <string name="manual_saving">Guardando…</string>
     <string name="fb_hint">Opcional. Con Premium, TRAZO ajusta las series a partir de tus respuestas. Marcar molestias no cambia tus ejercicios.</string>
@@ -641,7 +643,7 @@
     <string name="plan_create_auto">Crear plan automático</string>
     <string name="plan_auto_needs_premium">Para usar el generador automático de planes necesitas ser usuario Premium.</string>
     <string name="plan_premium_includes_title">Tu Premium incluye</string>
-    <string name="plan_premium_includes">El motor generador de planes automáticos y la adaptación de tu plan según el feedback de cada sesión.</string>
+    <string name="plan_premium_includes">Los planes generados y su adaptación automática según cada sesión, y recomendaciones para tus planes manuales, que solo se aplican si tú las aceptas.</string>
     <string name="onb_start">Tu punto de partida</string>
     <string name="onb_ready_regular">Entreno con regularidad</string>
     <string name="onb_ready_new">Soy nuevo en el gimnasio</string>

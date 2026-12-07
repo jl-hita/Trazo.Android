@@ -102,7 +102,9 @@ data class LastSetView(val setNumber: Int, val weightKg: Double?, val repetition
  * the best of the last [basedOnSessions] sessions of the exercise).
  */
 data class LastPerformanceView(
-    val date: String, val sets: List<LastSetView>, val suggestedLoadKg: Double?, val suggestionBasis: String?, val basedOnSessions: Int? = null
+    val date: String, val sets: List<LastSetView>, val suggestedLoadKg: Double?, val suggestionBasis: String?, val basedOnSessions: Int? = null,
+    /** Only what was done is given (a manual plan without Premium): nothing is proposed or put in the fields. */
+    val adviceWithheld: Boolean = false
 )
 
 data class ExerciseRefView(val exerciseId: String, val name: String)
@@ -174,7 +176,9 @@ data class AdaptationReport(
     val exercises: List<ExerciseAdviceView>, val sessionAction: String, val sessionExplanation: String?,
     val applied: List<AppliedAdaptationView>, val notes: List<String>,
     /** The session was saved but not adapted: automatic adaptation is a Premium feature. */
-    val locked: Boolean = false
+    val locked: Boolean = false,
+    /** The plan is the user's own: nothing in the report was or will be written into it. */
+    val manual: Boolean = false
 )
 /** [replayed] is true when the session had already been logged with this request: the saved result is returned again. */
 data class LogResult(val session: SessionView, val adaptation: AdaptationReport, val replayed: Boolean = false)

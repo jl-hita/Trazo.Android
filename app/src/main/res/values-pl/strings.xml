@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Przejdź na Premium</string>
-    <string name="paywall_text">Premium obejmuje automatycznie tworzone plany i ich automatyczne dostosowywanie na podstawie tego, jak poszła każda sesja. Plany ręczne nie są zmieniane automatycznie; ich tworzenie i używanie jest bezpłatne.</string>
+    <string name="paywall_text">Za darmo możesz tworzyć plany ręczne, zapisywać treningi, przeglądać je i analizować. Premium dodaje rekomendacje i plany generowane, które dostosowują się automatycznie. W planach ręcznych rekomendacja jest stosowana tylko wtedy, gdy ją zaakceptujesz.</string>
     <string name="paywall_trial">Bezpłatny okres próbny w cenie. Anuluj w dowolnej chwili w Google Play.</string>
     <string name="paywall_price">%1$s · automatyczne odnawianie</string>
     <string name="paywall_subscribe">Subskrybuj</string>
@@ -276,6 +276,8 @@
     <string name="paywall_close">Nie teraz</string>
     <string name="premium_get">Zdobądź Premium</string>
     <string name="finish_adaptation_locked">Twój plan ręczny pozostaje pod Twoją kontrolą. Premium oferuje zaawansowane rekomendacje, które są stosowane tylko wtedy, gdy je zaakceptujesz.</string>
+    <string name="finish_session_reading">Analiza sesji</string>
+    <string name="finish_suggested_load">Sugerowane obciążenie: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRENUJ · POPRAWIAJ SIĘ · IDŹ NAPRZÓD</string>
     <string name="login_email">E-mail</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Usuń superserię z następnym</string>
     <string name="plan_edit_button">Edytuj plan</string>
     <string name="manual_edit_title">Edytuj plan</string>
-    <string name="manual_edit_note">Zmiany obowiązują od dziś. To, co już zapisałeś, i minione dni pozostają bez zmian; obciążenia, które TRAZO dostosowało na nadchodzące sesje, są zerowane.</string>
+    <string name="manual_edit_note">Zmiany obowiązują od dziś. To, co już zapisałeś, i minione dni pozostają bez zmian.</string>
     <string name="manual_save">Zapisz zmiany</string>
     <string name="manual_saving">Zapisywanie…</string>
     <string name="fb_hint">Opcjonalnie. Z Premium TRAZO dostosowuje Twoje serie na podstawie odpowiedzi. Zgłoszenie dyskomfortu nie zmienia Twoich ćwiczeń.</string>
@@ -628,7 +630,7 @@
     <string name="plan_create_auto">Utwórz plan automatyczny</string>
     <string name="plan_auto_needs_premium">Aby korzystać z automatycznego generatora planów, musisz być użytkownikiem Premium.</string>
     <string name="plan_premium_includes_title">Twoje Premium obejmuje</string>
-    <string name="plan_premium_includes">Silnik automatycznego generowania planów i dostosowywanie planu na podstawie opinii o każdej sesji.</string>
+    <string name="plan_premium_includes">Plany generowane i ich automatyczne dostosowanie po każdej sesji oraz rekomendacje do planów ręcznych, stosowane tylko po Twojej akceptacji.</string>
     <string name="onb_start">Skąd zaczynasz</string>
     <string name="onb_ready_regular">Trenuję regularnie</string>
     <string name="onb_ready_new">Jestem nowy na siłowni</string>

@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premium holen</string>
-    <string name="paywall_text">Premium umfasst automatisch erstellte Pläne und deren automatische Anpassung, abhängig davon, wie sich jede Einheit angefühlt hat. Manuelle Pläne werden nie automatisch geändert; sie zu erstellen und zu nutzen ist kostenlos.</string>
+    <string name="paywall_text">Kostenlos kannst du manuelle Pläne erstellen, deine Trainings erfassen, ansehen und auswerten. Premium bringt Empfehlungen und generierte Pläne, die sich automatisch anpassen. In deinen manuellen Plänen wird eine Empfehlung nur angewendet, wenn du sie annimmst.</string>
     <string name="paywall_trial">Kostenlose Testphase inklusive. Jederzeit über Google Play kündbar.</string>
     <string name="paywall_price">%1$s · verlängert sich automatisch</string>
     <string name="paywall_subscribe">Abonnieren</string>
@@ -276,6 +276,8 @@
     <string name="paywall_close">Nicht jetzt</string>
     <string name="premium_get">Premium holen</string>
     <string name="finish_adaptation_locked">Dein manueller Plan bleibt unter deiner Kontrolle. Premium bietet erweiterte Empfehlungen, die nur angewendet werden, wenn du sie annimmst.</string>
+    <string name="finish_session_reading">Auswertung der Einheit</string>
+    <string name="finish_suggested_load">Vorgeschlagenes Gewicht: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRAINIEREN · BESSER WERDEN · VORANKOMMEN</string>
     <string name="login_email">E-Mail</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Supersatz mit der nächsten Übung aufheben</string>
     <string name="plan_edit_button">Plan bearbeiten</string>
     <string name="manual_edit_title">Plan bearbeiten</string>
-    <string name="manual_edit_note">Änderungen gelten ab heute. Bereits Erfasstes und vergangene Tage bleiben unverändert; Gewichte, die TRAZO für die kommenden Einheiten angepasst hatte, werden zurückgesetzt.</string>
+    <string name="manual_edit_note">Änderungen gelten ab heute. Bereits Erfasstes und vergangene Tage bleiben unverändert.</string>
     <string name="manual_save">Änderungen speichern</string>
     <string name="manual_saving">Wird gespeichert…</string>
     <string name="fb_hint">Optional. Mit Premium passt TRAZO deine Sätze anhand deiner Antworten an. Beschwerden anzugeben ändert deine Übungen nicht.</string>
@@ -622,7 +624,7 @@
     <string name="plan_create_auto">Automatischen Plan erstellen</string>
     <string name="plan_auto_needs_premium">Um den automatischen Plangenerator zu nutzen, musst du Premium-Nutzer sein.</string>
     <string name="plan_premium_includes_title">Dein Premium umfasst</string>
-    <string name="plan_premium_includes">Die Engine für automatische Pläne und die Plananpassung anhand des Feedbacks jeder Einheit.</string>
+    <string name="plan_premium_includes">Generierte Pläne und ihre automatische Anpassung nach jeder Einheit sowie Empfehlungen für deine manuellen Pläne, die nur angewendet werden, wenn du sie annimmst.</string>
     <string name="onb_start">Wo du gerade stehst</string>
     <string name="onb_ready_regular">Ich trainiere regelmäßig</string>
     <string name="onb_ready_new">Ich bin neu im Fitnessstudio</string>

@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Premium\'a geç</string>
-    <string name="paywall_text">Premium, otomatik oluşturulan planları ve her seansın nasıl geçtiğine göre bu planların otomatik uyarlanmasını içerir. Elle hazırlanan planlar otomatik olarak değiştirilmez; bunları oluşturmak ve kullanmak ücretsizdir.</string>
+    <string name="paywall_text">Ücretsiz olarak elle plan oluşturabilir, antrenmanlarını kaydedebilir, inceleyebilir ve analiz edebilirsin. Premium, öneriler ve otomatik uyarlanan oluşturulmuş planlar ekler. Elle hazırladığın planlarda bir öneri yalnızca sen kabul edersen uygulanır.</string>
     <string name="paywall_trial">Ücretsiz deneme dahil. İstediğin zaman Google Play\'den iptal et.</string>
     <string name="paywall_price">%1$s · otomatik yenilenir</string>
     <string name="paywall_subscribe">Abone ol</string>
@@ -276,6 +276,8 @@
     <string name="paywall_close">Şimdi değil</string>
     <string name="premium_get">Premium\'u edin</string>
     <string name="finish_adaptation_locked">Elle hazırladığın plan senin kontrolünde kalır. Premium gelişmiş öneriler sunar; bu öneriler yalnızca sen kabul edersen uygulanır.</string>
+    <string name="finish_session_reading">Seans değerlendirmesi</string>
+    <string name="finish_suggested_load">Önerilen yük: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ANTRENMAN YAP · GELİŞ · İLERLE</string>
     <string name="login_email">E-posta</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Sonrakiyle süper seti kaldır</string>
     <string name="plan_edit_button">Planı düzenle</string>
     <string name="manual_edit_title">Planı düzenle</string>
-    <string name="manual_edit_note">Değişiklikler bugünden itibaren geçerli. Daha önce kaydettiklerin ve geçmiş günler olduğu gibi kalır; TRAZO\'nun yaklaşan seanslar için ayarladığı yükler sıfırlanır.</string>
+    <string name="manual_edit_note">Değişiklikler bugünden itibaren geçerli. Daha önce kaydettiklerin ve geçmiş günler olduğu gibi kalır.</string>
     <string name="manual_save">Değişiklikleri kaydet</string>
     <string name="manual_saving">Kaydediliyor…</string>
     <string name="fb_hint">İsteğe bağlı. Premium ile TRAZO setlerini yanıtlarına göre ayarlar. Rahatsızlık bildirmek egzersizlerini değiştirmez.</string>
@@ -622,7 +624,7 @@
     <string name="plan_create_auto">Otomatik plan oluştur</string>
     <string name="plan_auto_needs_premium">Otomatik plan oluşturucuyu kullanmak için Premium kullanıcı olmalısın.</string>
     <string name="plan_premium_includes_title">Premium\'unda şunlar var</string>
-    <string name="plan_premium_includes">Otomatik plan oluşturma motoru ve her seansın geri bildirimine dayalı plan uyarlaması.</string>
+    <string name="plan_premium_includes">Oluşturulan planlar ve her seanstan sonra otomatik uyarlanmaları ile elle hazırladığın planlar için, yalnızca kabul edersen uygulanan öneriler.</string>
     <string name="onb_start">Nereden başlıyorsun</string>
     <string name="onb_ready_regular">Düzenli antrenman yapıyorum</string>
     <string name="onb_ready_new">Spora yeni başlıyorum</string>

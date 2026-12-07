@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">احصل على Premium</string>
-    <string name="paywall_text">يشمل Premium خططًا تُنشأ تلقائيًا وتكييفها تلقائيًا بحسب كيف سارت كل جلسة. لا تتغير الخطط اليدوية تلقائيًا، وإنشاؤها واستخدامها مجاني.</string>
+    <string name="paywall_text">مجانًا يمكنك إنشاء خطط يدوية وتسجيل تمارينك ومراجعتها وتحليلها. يضيف Premium التوصيات والخطط المُولَّدة التي تتكيّف تلقائيًا. في خططك اليدوية لا تُطبَّق أي توصية إلا إذا قبلتها.</string>
     <string name="paywall_trial">تجربة مجانية مشمولة. يمكنك الإلغاء في أي وقت من Google Play.</string>
     <string name="paywall_price">%1$s · تجديد تلقائي</string>
     <string name="paywall_subscribe">اشترك</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">ليس الآن</string>
     <string name="premium_get">احصل على Premium</string>
     <string name="finish_adaptation_locked">تبقى خطتك اليدوية تحت سيطرتك. يقدّم Premium توصيات متقدمة، ولا تُطبَّق إلا إذا قبلتها.</string>
+    <string name="finish_session_reading">قراءة الجلسة</string>
+    <string name="finish_suggested_load">الوزن المقترح: %1$s كغ</string>
     <!-- Login -->
     <string name="login_tagline">تدرّب · تحسّن · تقدّم</string>
     <string name="login_email">البريد الإلكتروني</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">إزالة السوبر سيت مع التالي</string>
     <string name="plan_edit_button">تعديل الخطة</string>
     <string name="manual_edit_title">تعديل الخطة</string>
-    <string name="manual_edit_note">تسري التغييرات من اليوم. ما سجّلته مسبقًا والأيام الماضية يبقيان كما هما؛ وتُعاد تهيئة الأوزان التي عدّلها TRAZO للتمارين القادمة.</string>
+    <string name="manual_edit_note">تسري التغييرات من اليوم. ما سجّلته مسبقًا والأيام الماضية يبقيان كما هما.</string>
     <string name="manual_save">حفظ التغييرات</string>
     <string name="manual_saving">جارٍ الحفظ…</string>
     <string name="fb_hint">اختياري. مع Premium يعدّل TRAZO مجموعاتك بناءً على إجاباتك. الإبلاغ عن انزعاج لا يغيّر تمارينك.</string>
@@ -634,7 +636,7 @@
     <string name="plan_create_auto">إنشاء خطة تلقائية</string>
     <string name="plan_auto_needs_premium">لاستخدام مولّد الخطط التلقائي يجب أن تكون مستخدمًا لـ Premium.</string>
     <string name="plan_premium_includes_title">يشمل Premium الخاص بك</string>
-    <string name="plan_premium_includes">محرّك إنشاء الخطط التلقائية وتكييف الخطة بناءً على ملاحظات كل تمرين.</string>
+    <string name="plan_premium_includes">الخطط المُولَّدة وتكيّفها التلقائي بعد كل جلسة، وتوصيات لخططك اليدوية لا تُطبَّق إلا إذا قبلتها.</string>
     <string name="onb_start">من أين تبدأ</string>
     <string name="onb_ready_regular">أتدرّب بانتظام</string>
     <string name="onb_ready_new">أنا جديد في النادي</string>

@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Passa\'t a Premium</string>
-    <string name="paywall_text">Premium inclou plans generats automàticament i la seva adaptació automàtica segons com t\'ha anat cada sessió. Els plans manuals no es modifiquen automàticament; crear-los i utilitzar-los és gratuït.</string>
+    <string name="paywall_text">Gratis pots crear plans manuals, registrar els entrenaments, consultar-los i analitzar-los. Premium afegeix recomanacions i els plans generats, que s\'adapten automàticament. Als teus plans manuals, una recomanació només s\'aplica si l\'acceptes.</string>
     <string name="paywall_trial">Prova gratuïta inclosa. Cancel·la-la quan vulguis des de Google Play.</string>
     <string name="paywall_price">%1$s · renovació automàtica</string>
     <string name="paywall_subscribe">Subscriu-me</string>
@@ -276,6 +276,8 @@
     <string name="paywall_close">Ara no</string>
     <string name="premium_get">Aconsegueix Premium</string>
     <string name="finish_adaptation_locked">El teu pla manual continua sota el teu control. Premium ofereix recomanacions avançades, que només s\'apliquen si les acceptes.</string>
+    <string name="finish_session_reading">Lectura de la sessió</string>
+    <string name="finish_suggested_load">Càrrega suggerida: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ENTRENA · MILLORA · AVANÇA</string>
     <string name="login_email">Correu electrònic</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Treu la supersèrie amb el següent</string>
     <string name="plan_edit_button">Edita el pla</string>
     <string name="manual_edit_title">Edita el pla</string>
-    <string name="manual_edit_note">Els canvis s\'apliquen des d\'avui. El que ja has registrat i els dies passats es queden com estan; les càrregues que TRAZO havia ajustat per a les properes sessions es restableixen.</string>
+    <string name="manual_edit_note">Els canvis s\'apliquen des d\'avui. El que ja has registrat i els dies passats es queden com estan.</string>
     <string name="manual_save">Desa els canvis</string>
     <string name="manual_saving">Desant…</string>
     <string name="fb_hint">Opcional. Amb Premium, TRAZO ajusta les teves sèries segons les respostes. Marcar molèsties no canvia els teus exercicis.</string>
@@ -625,7 +627,7 @@
     <string name="plan_create_auto">Crea un pla automàtic</string>
     <string name="plan_auto_needs_premium">Per utilitzar el generador de plans automàtic cal ser usuari Premium.</string>
     <string name="plan_premium_includes_title">El teu Premium inclou</string>
-    <string name="plan_premium_includes">El motor generador de plans automàtics i l\'adaptació del pla segons el feedback de cada sessió.</string>
+    <string name="plan_premium_includes">Els plans generats i la seva adaptació automàtica segons cada sessió, i recomanacions per als teus plans manuals, que només s\'apliquen si les acceptes.</string>
     <string name="onb_start">D\'on parteixes</string>
     <string name="onb_ready_regular">Entreno amb regularitat</string>
     <string name="onb_ready_new">Sóc nou al gimnàs</string>

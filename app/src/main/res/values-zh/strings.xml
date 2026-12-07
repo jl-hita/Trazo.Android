@@ -265,7 +265,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">升级 Premium</string>
-    <string name="paywall_text">Premium 包含自动生成的计划，以及根据每次训练的感受对这些计划进行的自动调整。手动计划不会被自动修改；创建和使用手动计划是免费的。</string>
+    <string name="paywall_text">免费即可创建手动计划、记录训练、查看并分析。Premium 增加建议功能和会自动调整的生成计划。在手动计划中，只有你接受后建议才会应用。</string>
     <string name="paywall_trial">包含免费试用。可随时在 Google Play 取消。</string>
     <string name="paywall_price">%1$s · 自动续订</string>
     <string name="paywall_subscribe">订阅</string>
@@ -276,6 +276,8 @@
     <string name="paywall_close">以后再说</string>
     <string name="premium_get">获取 Premium</string>
     <string name="finish_adaptation_locked">你的手动计划始终由你掌控。 Premium 提供高级建议，只有在你接受后才会应用。</string>
+    <string name="finish_session_reading">训练回顾</string>
+    <string name="finish_suggested_load">建议重量：%1$s 公斤</string>
     <!-- Login -->
     <string name="login_tagline">训练 · 进步 · 前行</string>
     <string name="login_email">电子邮箱</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">取消与下一个动作的超级组</string>
     <string name="plan_edit_button">编辑计划</string>
     <string name="manual_edit_title">编辑计划</string>
-    <string name="manual_edit_note">更改从今天起生效。你已记录的内容和过去的日期保持不变；TRAZO 为之后训练调整过的重量会被重置。</string>
+    <string name="manual_edit_note">更改从今天起生效。你已记录的内容和过去的日期保持不变。</string>
     <string name="manual_save">保存更改</string>
     <string name="manual_saving">正在保存…</string>
     <string name="fb_hint">可选。使用 Premium，TRAZO 会根据你的回答调整组数。标记不适不会更换你的动作。</string>
@@ -619,7 +621,7 @@
     <string name="plan_create_auto">创建自动计划</string>
     <string name="plan_auto_needs_premium">使用自动计划生成器需要成为 Premium 用户。</string>
     <string name="plan_premium_includes_title">你的 Premium 包含</string>
-    <string name="plan_premium_includes">自动计划生成引擎，以及根据每次训练的反馈对计划进行的调整。</string>
+    <string name="plan_premium_includes">生成计划及其在每次训练后的自动调整，以及针对手动计划的建议（只有你接受后才会应用）。</string>
     <string name="onb_start">你的起点</string>
     <string name="onb_ready_regular">我经常训练</string>
     <string name="onb_ready_new">我是健身新手</string>

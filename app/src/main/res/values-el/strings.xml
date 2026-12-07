@@ -272,7 +272,7 @@
     <string name="account_signed_as">%1$s · %2$s</string>
     <!-- Paywall -->
     <string name="paywall_title">Απόκτησε Premium</string>
-    <string name="paywall_text">Το Premium περιλαμβάνει αυτόματα δημιουργημένα προγράμματα και την αυτόματη προσαρμογή τους ανάλογα με το πώς πήγε κάθε προπόνηση. Τα χειροκίνητα προγράμματα δεν αλλάζουν αυτόματα· η δημιουργία και η χρήση τους είναι δωρεάν.</string>
+    <string name="paywall_text">Δωρεάν μπορείς να φτιάχνεις χειροκίνητα προγράμματα, να καταγράφεις τις προπονήσεις σου, να τις βλέπεις και να τις αναλύεις. Το Premium προσθέτει συστάσεις και παραγόμενα προγράμματα, που προσαρμόζονται αυτόματα. Στα χειροκίνητα προγράμματά σου μια σύσταση εφαρμόζεται μόνο αν την αποδεχτείς.</string>
     <string name="paywall_trial">Περιλαμβάνεται δωρεάν δοκιμή. Ακύρωσε όποτε θέλεις από το Google Play.</string>
     <string name="paywall_price">%1$s · αυτόματη ανανέωση</string>
     <string name="paywall_subscribe">Συνδρομή</string>
@@ -283,6 +283,8 @@
     <string name="paywall_close">Όχι τώρα</string>
     <string name="premium_get">Απόκτησε Premium</string>
     <string name="finish_adaptation_locked">Το χειροκίνητο πρόγραμμά σου παραμένει υπό τον έλεγχό σου. Το Premium προσφέρει προηγμένες συστάσεις, που εφαρμόζονται μόνο αν τις αποδεχτείς.</string>
+    <string name="finish_session_reading">Ανάγνωση της προπόνησης</string>
+    <string name="finish_suggested_load">Προτεινόμενο βάρος: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ΠΡΟΠΟΝΗΣΟΥ · ΒΕΛΤΙΩΣΟΥ · ΠΡΟΧΩΡΑ</string>
     <string name="login_email">Email</string>
@@ -491,7 +493,7 @@
     <string name="manual_unlink">Αφαίρεση σούπερσετ με την επόμενη</string>
     <string name="plan_edit_button">Επεξεργασία προγράμματος</string>
     <string name="manual_edit_title">Επεξεργασία προγράμματος</string>
-    <string name="manual_edit_note">Οι αλλαγές ισχύουν από σήμερα. Ό,τι έχεις ήδη καταγράψει και οι περασμένες ημέρες μένουν όπως είναι· τα βάρη που είχε προσαρμόσει το TRAZO για τις επόμενες προπονήσεις επανέρχονται.</string>
+    <string name="manual_edit_note">Οι αλλαγές ισχύουν από σήμερα. Ό,τι έχεις ήδη καταγράψει και οι περασμένες ημέρες μένουν όπως είναι.</string>
     <string name="manual_save">Αποθήκευση αλλαγών</string>
     <string name="manual_saving">Αποθήκευση…</string>
     <string name="fb_hint">Προαιρετικό. Με το Premium, το TRAZO προσαρμόζει τα σετ σου με βάση τις απαντήσεις σου. Η αναφορά ενόχλησης δεν αλλάζει τις ασκήσεις σου.</string>
@@ -622,7 +624,7 @@
     <string name="plan_create_auto">Δημιουργία αυτόματου προγράμματος</string>
     <string name="plan_auto_needs_premium">Για να χρησιμοποιήσεις τον αυτόματο δημιουργό προγραμμάτων πρέπει να είσαι χρήστης Premium.</string>
     <string name="plan_premium_includes_title">Το Premium σου περιλαμβάνει</string>
-    <string name="plan_premium_includes">Τη μηχανή αυτόματης δημιουργίας προγραμμάτων και την προσαρμογή του προγράμματος με βάση τα σχόλια κάθε προπόνησης.</string>
+    <string name="plan_premium_includes">Τα παραγόμενα προγράμματα και η αυτόματη προσαρμογή τους μετά από κάθε προπόνηση, καθώς και συστάσεις για τα χειροκίνητα προγράμματά σου, που εφαρμόζονται μόνο αν τις αποδεχτείς.</string>
     <string name="onb_start">Από πού ξεκινάς</string>
     <string name="onb_ready_regular">Προπονούμαι τακτικά</string>
     <string name="onb_ready_new">Είμαι καινούργιος στο γυμναστήριο</string>
