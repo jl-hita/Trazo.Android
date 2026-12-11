@@ -11,6 +11,9 @@ data class PhaseView(
 data class MacrocycleView(val name: String, val notes: String?, val phases: List<PhaseView>)
 data class MesocycleView(val sequence: Int, val phaseType: String, val isDeload: Boolean, val startWeek: Int, val weeks: Int, val weekInBlock: Int)
 
+/** What a plan view answers when the user did not say their goal or level (a plan they wrote). */
+const val NOT_DECLARED = "NotDeclared"
+
 data class PlanView(
     val id: String, val status: String, val timeline: String, val currentWeek: Int, val totalWeeks: Int,
     val startDate: String, val endDate: String?, val goal: String, val experience: String, val split: String,

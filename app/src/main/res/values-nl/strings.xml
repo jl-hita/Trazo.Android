@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Voorstel: minder ondersteuning, %1$s kg</string>
     <string name="adjustments_title_manual">Wijzigingen in je schema</string>
     <string name="adjustments_accepted">Geaccepteerde adviezen: %1$d</string>
+    <string name="block_note_manual">Zo is dit blok ingedeeld. Het is jouw schema: TRAZO verandert de oefeningen, sets en gewichten niet uit zichzelf.</string>
+    <string name="overview_future_note_manual">Je ziet het huidige blok (ongeveer een maand) in detail. Je schema herhaalt zich zoals je het schreef: TRAZO verandert het niet uit zichzelf.</string>
+    <string name="manual_goal_title">Doel (optioneel)</string>
+    <string name="manual_level_title">Niveau (optioneel)</string>
+    <string name="not_declared">Niet opgegeven</string>
 </resources>

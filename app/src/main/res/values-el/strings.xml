@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Πρόταση: λιγότερη υποβοήθηση, %1$s kg</string>
     <string name="adjustments_title_manual">Αλλαγές στο πλάνο σου</string>
     <string name="adjustments_accepted">Συστάσεις που αποδέχτηκες: %1$d</string>
+    <string name="block_note_manual">Έτσι κατανέμεται αυτό το μπλοκ. Είναι το δικό σου πρόγραμμα: το TRAZO δεν αλλάζει από μόνο του τις ασκήσεις, τα σετ ή τα φορτία του.</string>
+    <string name="overview_future_note_manual">Βλέπεις αναλυτικά το τρέχον μπλοκ (περίπου έναν μήνα). Το πρόγραμμά σου επαναλαμβάνεται όπως το έγραψες: το TRAZO δεν το αλλάζει από μόνο του.</string>
+    <string name="manual_goal_title">Στόχος (προαιρετικό)</string>
+    <string name="manual_level_title">Επίπεδο (προαιρετικό)</string>
+    <string name="not_declared">Δεν δηλώθηκε</string>
 </resources>

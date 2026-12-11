@@ -859,4 +859,9 @@
     <string name="workout_proposal_less_help">Proposta: menys ajuda, %1$s kg</string>
     <string name="adjustments_title_manual">Canvis del teu pla</string>
     <string name="adjustments_accepted">Recomanacions que has acceptat: %1$d</string>
+    <string name="block_note_manual">Així es reparteix aquest bloc. És el teu pla: TRAZO no en canvia els exercicis, les sèries ni les càrregues pel seu compte.</string>
+    <string name="overview_future_note_manual">Veus en detall el bloc en curs (més o menys un mes). El teu pla es repeteix tal com el vas escriure: TRAZO no el canvia pel seu compte.</string>
+    <string name="manual_goal_title">Objectiu (opcional)</string>
+    <string name="manual_level_title">Nivell (opcional)</string>
+    <string name="not_declared">Sense indicar</string>
 </resources>

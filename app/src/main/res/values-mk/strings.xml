@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Предлог: помалку помош, %1$s кг</string>
     <string name="adjustments_title_manual">Промени во твојот план</string>
     <string name="adjustments_accepted">Препораки што ги прифати: %1$d</string>
+    <string name="block_note_manual">Вака е распореден овој блок. Тоа е твојот план: TRAZO сам не ги менува неговите вежби, серии ни оптоварувања.</string>
+    <string name="overview_future_note_manual">Тековниот блок (околу еден месец) го гледаш детално. Твојот план се повторува како што си го напишал: TRAZO сам не го менува.</string>
+    <string name="manual_goal_title">Цел (незадолжително)</string>
+    <string name="manual_level_title">Ниво (незадолжително)</string>
+    <string name="not_declared">Не е наведено</string>
 </resources>

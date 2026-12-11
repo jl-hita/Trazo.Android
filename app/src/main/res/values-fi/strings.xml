@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Ehdotus: vähemmän avustusta, %1$s kg</string>
     <string name="adjustments_title_manual">Ohjelmasi muutokset</string>
     <string name="adjustments_accepted">Hyväksymäsi suositukset: %1$d</string>
+    <string name="block_note_manual">Näin tämä jakso jakautuu. Se on sinun ohjelmasi: TRAZO ei muuta sen liikkeitä, sarjoja tai kuormia omin päin.</string>
+    <string name="overview_future_note_manual">Näet nykyisen jakson (noin kuukauden) yksityiskohtaisesti. Ohjelmasi toistuu niin kuin kirjoitit sen: TRAZO ei muuta sitä omin päin.</string>
+    <string name="manual_goal_title">Tavoite (valinnainen)</string>
+    <string name="manual_level_title">Taso (valinnainen)</string>
+    <string name="not_declared">Ei ilmoitettu</string>
 </resources>

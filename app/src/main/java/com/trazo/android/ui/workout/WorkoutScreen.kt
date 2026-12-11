@@ -131,7 +131,7 @@ fun WorkoutScreen(
                             (ex.targetLoadKg?.let { " · " + stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)) } ?: ""),
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
-                    ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode) }
+                    ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode, state.session?.manual == true) }
                     // First time with the exercise and no target: say what to do, since the fields start empty.
                     if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(
                         stringResource(
@@ -243,7 +243,7 @@ fun WorkoutScreen(
 
 /** What the user did last time and, when the engine gave no target, the load proposed for today. */
 @Composable
-private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode: LoadMode = LoadMode.External) {
+private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode: LoadMode = LoadMode.External, manual: Boolean = false) {
     val sets = last.sets.filter { it.repetitions != null }.joinToString(" · ") { set ->
         when {
             // No weight to say: only the repetitions. An added load of zero is "just my body".
@@ -259,7 +259,8 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
         stringResource(R.string.workout_proposal_recalibrate),
         color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
     )
-    val proposed = last.suggestedLoadKg
+    // In a plan the user wrote the card only repeats what was lifted: a change is offered apart, to be accepted.
+    val proposed = last.suggestedLoadKg.takeUnless { manual && last.suggestionBasis != "repeat" }
     if (showProposal && proposed != null) Text(
         when (last.suggestionBasis) {
             "increase" -> stringResource(R.string.workout_proposal_increase, WorkoutViewModel.formatKg(proposed))

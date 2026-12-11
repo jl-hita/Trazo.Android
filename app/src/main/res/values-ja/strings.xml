@@ -849,4 +849,9 @@
     <string name="workout_proposal_less_help">提案：補助を減らして %1$s kg</string>
     <string name="adjustments_title_manual">プランの変更</string>
     <string name="adjustments_accepted">適用したおすすめ：%1$d</string>
+    <string name="block_note_manual">このブロックの構成です。あなたのプランなので、TRAZOが種目・セット・重量を勝手に変えることはありません。</string>
+    <string name="overview_future_note_manual">現在のブロック（約1か月）を詳しく表示します。プランはあなたが作ったとおりに繰り返され、TRAZOが勝手に変えることはありません。</string>
+    <string name="manual_goal_title">目標（任意）</string>
+    <string name="manual_level_title">レベル（任意）</string>
+    <string name="not_declared">未設定</string>
 </resources>

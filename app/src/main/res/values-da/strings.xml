@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Forslag: mindre hjælp, %1$s kg</string>
     <string name="adjustments_title_manual">Ændringer i din plan</string>
     <string name="adjustments_accepted">Anbefalinger du har accepteret: %1$d</string>
+    <string name="block_note_manual">Sådan er denne blok fordelt. Det er din plan: TRAZO ændrer ikke selv dens øvelser, sæt eller belastninger.</string>
+    <string name="overview_future_note_manual">Du ser den aktuelle blok (cirka en måned) i detaljer. Din plan gentages, som du skrev den: TRAZO ændrer den ikke af sig selv.</string>
+    <string name="manual_goal_title">Mål (valgfrit)</string>
+    <string name="manual_level_title">Niveau (valgfrit)</string>
+    <string name="not_declared">Ikke angivet</string>
 </resources>

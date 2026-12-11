@@ -874,4 +874,9 @@
     <string name="workout_proposal_less_help">المقترح: مساعدة أقل، %1$s كجم</string>
     <string name="adjustments_title_manual">تغييرات خطتك</string>
     <string name="adjustments_accepted">التوصيات التي قبلتها: %1$d</string>
+    <string name="block_note_manual">هكذا تتوزّع هذه الكتلة. إنها خطتك: لا يغيّر TRAZO تمارينها أو مجموعاتها أو أحمالها من تلقاء نفسه.</string>
+    <string name="overview_future_note_manual">ترى الكتلة الحالية (نحو شهر) بالتفصيل. تتكرّر خطتك كما كتبتها: لا يغيّرها TRAZO من تلقاء نفسه.</string>
+    <string name="manual_goal_title">الهدف (اختياري)</string>
+    <string name="manual_level_title">المستوى (اختياري)</string>
+    <string name="not_declared">غير محدّد</string>
 </resources>

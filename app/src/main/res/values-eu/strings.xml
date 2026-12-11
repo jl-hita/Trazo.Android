@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Proposamena: laguntza gutxiago, %1$s kg</string>
     <string name="adjustments_title_manual">Zure planaren aldaketak</string>
     <string name="adjustments_accepted">Onartu dituzun gomendioak: %1$d</string>
+    <string name="block_note_manual">Horrela banatzen da bloke hau. Zure plana da: TRAZOk ez ditu bere kasa aldatzen ariketak, serieak edo kargak.</string>
+    <string name="overview_future_note_manual">Uneko blokea (hilabete inguru) xehetasunez ikusten duzu. Zure plana idatzi zenuen bezala errepikatzen da: TRAZOk ez du bere kasa aldatzen.</string>
+    <string name="manual_goal_title">Helburua (aukerakoa)</string>
+    <string name="manual_level_title">Maila (aukerakoa)</string>
+    <string name="not_declared">Adierazi gabe</string>
 </resources>

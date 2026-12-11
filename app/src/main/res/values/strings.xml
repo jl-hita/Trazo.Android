@@ -900,4 +900,9 @@
     <string name="workout_proposal_less_help">Suggested: less assistance, %1$s kg</string>
     <string name="adjustments_title_manual">Plan changes</string>
     <string name="adjustments_accepted">Recommendations you accepted: %1$d</string>
+    <string name="block_note_manual">How this block is laid out. It is your plan: TRAZO does not change its exercises, sets or loads on its own.</string>
+    <string name="overview_future_note_manual">You see the current block (about a month) in detail. Your plan repeats as you wrote it: TRAZO does not change it on its own.</string>
+    <string name="manual_goal_title">Goal (optional)</string>
+    <string name="manual_level_title">Level (optional)</string>
+    <string name="not_declared">Not stated</string>
 </resources>

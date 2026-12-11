@@ -54,6 +54,13 @@ fun ManualPlanScreen(viewModel: ManualPlanViewModel, onBack: () -> Unit, onCreat
             }
 
             if (state.editing && !state.session) Notice(stringResource(R.string.manual_edit_note))
+            if (!state.session) {
+                // Optional: nothing is chosen for the user, and the plan works the same without it.
+                SectionTitle(stringResource(R.string.manual_goal_title))
+                ChipGroup(ManualPlanViewModel.GOALS, setOfNotNull(state.goal), Labels::goal, viewModel::toggleGoal)
+                SectionTitle(stringResource(R.string.manual_level_title))
+                ChipGroup(Labels.experienceLevels, setOfNotNull(state.experience), Labels::experience, viewModel::toggleExperience)
+            }
             if (!state.editing) Text(stringResource(R.string.manual_weeks, state.totalWeeks), modifier = Modifier.padding(top = 8.dp))
             if (!state.editing) Slider(
                 value = state.totalWeeks.toFloat(), onValueChange = { viewModel.setTotalWeeks(it.toInt()) },

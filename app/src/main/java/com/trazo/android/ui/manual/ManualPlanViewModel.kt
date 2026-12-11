@@ -9,6 +9,7 @@ import com.trazo.android.data.model.ExerciseListItem
 import com.trazo.android.data.model.ManualDayRequest
 import com.trazo.android.data.model.ManualExerciseRequest
 import com.trazo.android.data.model.ManualPlanRequest
+import com.trazo.android.data.model.NOT_DECLARED
 import com.trazo.android.data.model.SupersetView
 import com.trazo.android.data.model.TechniqueView
 import com.trazo.android.data.model.Techniques
@@ -77,7 +78,13 @@ data class ManualPlanState(
     /** The lasting changes were just forgotten. */
     val forgotten: Boolean = false,
     /** The plan being edited trains for strength: techniques and supersets get a warning, and stay allowed. */
-    val strengthPlan: Boolean = false
+    val strengthPlan: Boolean = false,
+    /** What the user says the plan is for, and their level. Null when they do not say; nothing is filled in for them. */
+    val goal: String? = null,
+    val experience: String? = null,
+    /** What the plan said when it was opened: taking it away has to be told to the server. */
+    val savedGoal: String? = null,
+    val savedExperience: String? = null
 ) {
     val isSequence: Boolean get() = schedulingMode == "Sequence"
     val canSubmit: Boolean
@@ -143,7 +150,10 @@ class ManualPlanViewModel(
                 is ApiResult.Success -> _state.update {
                     val sequence = plan?.schedulingMode == "Sequence"
                     val routines = routinesOf(week.value.value.sessions, sequence)
+                    val goal = plan?.goal?.takeUnless { g -> g == NOT_DECLARED }
+                    val experience = plan?.experience?.takeUnless { e -> e == NOT_DECLARED }
                     it.copy(
+                        goal = goal, experience = experience, savedGoal = goal, savedExperience = experience,
                         loadingExisting = false, name = plan?.macrocycle?.name.orEmpty(), notes = plan?.macrocycle?.notes,
                         totalWeeks = plan?.totalWeeks ?: it.totalWeeks, days = routines,
                         schedulingMode = if (sequence) "Sequence" else "Calendar", nextRoutine = routines.size + 1,
@@ -155,6 +165,12 @@ class ManualPlanViewModel(
     }
 
     fun setName(value: String) = _state.update { it.copy(name = value.take(80)) }
+    /** Choosing the one already chosen takes it away: saying it is optional. */
+    fun toggleGoal(value: String) = _state.update {
+        val goal = value.takeUnless { v -> v == it.goal }
+        it.copy(goal = goal, strengthPlan = goal == STRENGTH_GOAL)
+    }
+    fun toggleExperience(value: String) = _state.update { it.copy(experience = value.takeUnless { v -> v == it.experience }) }
     fun setTotalWeeks(value: Int) = _state.update { it.copy(totalWeeks = value.coerceIn(MIN_WEEKS, MAX_WEEKS)) }
 
     /** Only when creating: an existing plan keeps its way of scheduling. Changing it starts the routines again. */
@@ -337,6 +353,8 @@ class ManualPlanViewModel(
         const val MAX_SUPERSET = 4
         const val SESSION_KEY = "session"
         private const val STRENGTH_GOAL = "Strength"
+        /** What a plan of the user's may say it is for; the same names the server uses. */
+        val GOALS = listOf("GeneralFitness", "Hypertrophy", "Strength")
 
         /** The routine of a session being edited, as the server takes it. */
         fun buildSessionRequest(s: ManualPlanState): com.trazo.android.data.model.SessionEditRequest {
@@ -428,6 +446,9 @@ class ManualPlanViewModel(
             name = s.name.trim(),
             totalWeeks = s.totalWeeks,
             notes = s.notes,
+            // Only what the user says. Taking away what the plan said is said too; otherwise nothing is sent.
+            goal = s.goal ?: NOT_DECLARED.takeIf { s.savedGoal != null },
+            experience = s.experience ?: NOT_DECLARED.takeIf { s.savedExperience != null },
             schedulingMode = if (s.isSequence) "Sequence" else null,
             days = (if (s.isSequence) s.order.filter { it in s.days } else weekOrder.filter { it in s.days }).mapIndexed { index, day ->
                 val d = s.days.getValue(day)

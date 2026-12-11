@@ -864,4 +864,9 @@
     <string name="workout_proposal_less_help">Propozycja: mniej wspomagania, %1$s kg</string>
     <string name="adjustments_title_manual">Zmiany w twoim planie</string>
     <string name="adjustments_accepted">Przyjęte zalecenia: %1$d</string>
+    <string name="block_note_manual">Tak rozłożony jest ten blok. To Twój plan: TRAZO samo nie zmienia jego ćwiczeń, serii ani obciążeń.</string>
+    <string name="overview_future_note_manual">Bieżący blok (mniej więcej miesiąc) widzisz szczegółowo. Twój plan powtarza się tak, jak go zapisałeś: TRAZO samo go nie zmienia.</string>
+    <string name="manual_goal_title">Cel (opcjonalnie)</string>
+    <string name="manual_level_title">Poziom (opcjonalnie)</string>
+    <string name="not_declared">Nie podano</string>
 </resources>
