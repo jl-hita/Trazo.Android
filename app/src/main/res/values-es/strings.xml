@@ -877,4 +877,9 @@
     <string name="workout_proposal_less_help">Propuesta: menos ayuda, %1$s kg</string>
     <string name="adjustments_title_manual">Cambios de tu plan</string>
     <string name="adjustments_accepted">Recomendaciones que aceptaste: %1$d</string>
+    <string name="block_note_manual">Así se reparte este bloque. Es tu plan: TRAZO no cambia sus ejercicios, series ni cargas por su cuenta.</string>
+    <string name="overview_future_note_manual">Ves en detalle el bloque en curso (más o menos un mes). Tu plan se repite como lo escribiste: TRAZO no lo cambia por su cuenta.</string>
+    <string name="manual_goal_title">Objetivo (opcional)</string>
+    <string name="manual_level_title">Nivel (opcional)</string>
+    <string name="not_declared">Sin indicar</string>
 </resources>

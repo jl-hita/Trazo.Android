@@ -849,4 +849,9 @@
     <string name="workout_proposal_less_help">建议：减少辅助，%1$s 公斤</string>
     <string name="adjustments_title_manual">计划变更</string>
     <string name="adjustments_accepted">你采纳的建议：%1$d</string>
+    <string name="block_note_manual">本训练块的安排如下。这是你的计划：TRAZO 不会自行更改其中的动作、组数或重量。</string>
+    <string name="overview_future_note_manual">你可以详细查看当前训练块（约一个月）。计划按你编写的内容重复：TRAZO 不会自行更改。</string>
+    <string name="manual_goal_title">目标（可选）</string>
+    <string name="manual_level_title">水平（可选）</string>
+    <string name="not_declared">未填写</string>
 </resources>

@@ -859,4 +859,9 @@
     <string name="workout_proposal_less_help">Proposition : moins d\'assistance, %1$s kg</string>
     <string name="adjustments_title_manual">Changements de ton programme</string>
     <string name="adjustments_accepted">Recommandations acceptées : %1$d</string>
+    <string name="block_note_manual">Voici la répartition de ce bloc. C’est ton programme : TRAZO ne change pas de lui-même ses exercices, ses séries ni ses charges.</string>
+    <string name="overview_future_note_manual">Tu vois en détail le bloc en cours (environ un mois). Ton programme se répète tel que tu l’as écrit : TRAZO ne le modifie pas de lui-même.</string>
+    <string name="manual_goal_title">Objectif (facultatif)</string>
+    <string name="manual_level_title">Niveau (facultatif)</string>
+    <string name="not_declared">Non précisé</string>
 </resources>

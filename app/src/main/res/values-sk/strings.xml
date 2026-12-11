@@ -864,4 +864,9 @@
     <string name="workout_proposal_less_help">Návrh: menej dopomoci, %1$s kg</string>
     <string name="adjustments_title_manual">Zmeny tvojho plánu</string>
     <string name="adjustments_accepted">Prijaté odporúčania: %1$d</string>
+    <string name="block_note_manual">Takto je tento blok rozvrhnutý. Je to tvoj plán: TRAZO sám nemení jeho cviky, série ani záťaže.</string>
+    <string name="overview_future_note_manual">Aktuálny blok (približne mesiac) vidíš podrobne. Tvoj plán sa opakuje tak, ako si ho napísal: TRAZO ho sám nemení.</string>
+    <string name="manual_goal_title">Cieľ (nepovinné)</string>
+    <string name="manual_level_title">Úroveň (nepovinné)</string>
+    <string name="not_declared">Neuvedené</string>
 </resources>

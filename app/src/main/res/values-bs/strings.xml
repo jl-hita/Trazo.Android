@@ -859,4 +859,9 @@
     <string name="workout_proposal_less_help">Prijedlog: manje pomoći, %1$s kg</string>
     <string name="adjustments_title_manual">Promjene tvog plana</string>
     <string name="adjustments_accepted">Preporuke koje si prihvatio: %1$d</string>
+    <string name="block_note_manual">Ovako je raspoređen ovaj blok. To je tvoj plan: TRAZO sam ne mijenja njegove vježbe, serije ni opterećenja.</string>
+    <string name="overview_future_note_manual">Tekući blok (otprilike mjesec dana) vidiš detaljno. Tvoj plan se ponavlja kako si ga napisao: TRAZO ga ne mijenja sam.</string>
+    <string name="manual_goal_title">Cilj (neobavezno)</string>
+    <string name="manual_level_title">Nivo (neobavezno)</string>
+    <string name="not_declared">Nije navedeno</string>
 </resources>

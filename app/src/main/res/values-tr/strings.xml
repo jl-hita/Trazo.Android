@@ -854,4 +854,9 @@
     <string name="workout_proposal_less_help">Öneri: daha az yardım, %1$s kg</string>
     <string name="adjustments_title_manual">Planındaki değişiklikler</string>
     <string name="adjustments_accepted">Kabul ettiğin öneriler: %1$d</string>
+    <string name="block_note_manual">Bu blok böyle dağılıyor. Bu senin planın: TRAZO egzersizlerini, setlerini veya ağırlıklarını kendiliğinden değiştirmez.</string>
+    <string name="overview_future_note_manual">Mevcut bloğu (yaklaşık bir ay) ayrıntılı görürsün. Planın yazdığın gibi tekrarlanır: TRAZO onu kendiliğinden değiştirmez.</string>
+    <string name="manual_goal_title">Hedef (isteğe bağlı)</string>
+    <string name="manual_level_title">Seviye (isteğe bağlı)</string>
+    <string name="not_declared">Belirtilmedi</string>
 </resources>

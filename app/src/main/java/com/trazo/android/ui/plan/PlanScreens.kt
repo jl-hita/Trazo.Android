@@ -449,12 +449,12 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                         Text(phase.objective)
                     }
                 }
-                item { Notice(stringResource(R.string.overview_future_note)) }
+                item { Notice(stringResource(if (plan.origin == "Manual") R.string.overview_future_note_manual else R.string.overview_future_note)) }
                 item { SectionTitle(stringResource(R.string.overview_profile)) }
                 item {
                     TrazoCard {
-                        Text(stringResource(R.string.overview_goal, Labels.goal(plan.goal)))
-                        Text(stringResource(R.string.overview_level, Labels.experience(plan.experience)))
+                        Text(stringResource(R.string.overview_goal, if (plan.goal == NOT_DECLARED) stringResource(R.string.not_declared) else Labels.goal(plan.goal)))
+                        Text(stringResource(R.string.overview_level, if (plan.experience == NOT_DECLARED) stringResource(R.string.not_declared) else Labels.experience(plan.experience)))
                         if (plan.schedulingMode == "Sequence") Text(stringResource(R.string.overview_sessions_per_cycle, plan.sessionsPerPeriod))
                         else Text(stringResource(R.string.overview_days, Labels.inWeekOrder(plan.trainingDays).joinToString(", ") { Labels.day(it) }))
                         if (plan.canChangeTrainingDays) TrazoLink(onClick = onChangeDays, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.days_change_title)) }

@@ -66,7 +66,12 @@ fun BlockScreen(viewModel: BlockViewModel, onBack: () -> Unit) {
                         val sequence = block.weeks.firstOrNull()?.weekStart == null
                         Text(stringResource(if (sequence) R.string.plan_block_cycle else R.string.plan_block, m.sequence, phase, m.weekInBlock, m.weeks), color = TrazoPalette.TextSecondary)
                         if (m.phaseType == "preparation") Text(stringResource(R.string.plan_prep_note), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                        Text(stringResource(R.string.block_note), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+                        // A plan the user wrote is not adjusted to how they train: the note does not say it is.
+                        val manual = block.weeks.any { week -> week.sessions.any { it.manual } }
+                        Text(
+                            stringResource(if (manual) R.string.block_note_manual else R.string.block_note),
+                            color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall
+                        )
                     }
                 }
                 items(block.weeks, key = { it.weekNumber }) { WeekSection(it) }

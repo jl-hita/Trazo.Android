@@ -849,4 +849,9 @@
     <string name="workout_proposal_less_help">제안: 보조 줄이기, %1$s kg</string>
     <string name="adjustments_title_manual">플랜 변경 내역</string>
     <string name="adjustments_accepted">수락한 권장 사항: %1$d</string>
+    <string name="block_note_manual">이 블록은 이렇게 구성됩니다. 회원님의 플랜이므로 TRAZO가 임의로 운동, 세트, 중량을 바꾸지 않습니다.</string>
+    <string name="overview_future_note_manual">현재 블록(약 한 달)을 자세히 볼 수 있습니다. 플랜은 작성한 그대로 반복되며 TRAZO가 임의로 바꾸지 않습니다.</string>
+    <string name="manual_goal_title">목표 (선택)</string>
+    <string name="manual_level_title">수준 (선택)</string>
+    <string name="not_declared">미지정</string>
 </resources>

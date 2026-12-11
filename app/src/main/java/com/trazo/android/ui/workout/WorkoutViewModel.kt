@@ -343,7 +343,7 @@ class WorkoutViewModel(
                         val keep = s.entries.associateBy { it.exercise.exerciseId }
                         s.copy(
                             session = r.value, adding = null,
-                            entries = r.value.exercises.map { ex -> keep[ex.exerciseId]?.copy(exercise = ex) ?: freshEntry(ex) }
+                            entries = r.value.exercises.map { ex -> keep[ex.exerciseId]?.copy(exercise = ex) ?: freshEntry(ex, r.value.manual) }
                         )
                     }
                     saveDraft()
@@ -365,7 +365,7 @@ class WorkoutViewModel(
                     val keep = s.entries.associateBy { it.exercise.exerciseId }
                     s.copy(
                         session = r.value, alternatives = null, swapError = null,
-                        entries = r.value.exercises.map { ex -> keep[ex.exerciseId]?.copy(exercise = ex) ?: freshEntry(ex) }
+                        entries = r.value.exercises.map { ex -> keep[ex.exerciseId]?.copy(exercise = ex) ?: freshEntry(ex, r.value.manual) }
                     )
                 }
                 is ApiResult.Failure -> _state.update { it.copy(alternatives = it.alternatives?.copy(swapping = false), swapError = r.error) }
@@ -435,16 +435,23 @@ class WorkoutViewModel(
             return SetEntry(weight = Techniques.segmentLoad(technique, previous)?.let(::formatKg).orEmpty())
         }
 
-        fun freshEntry(ex: ExerciseView) = ExerciseEntry(
-            ex, List(ex.sets) { SetEntry(weight = proposedLoad(ex)?.let(::formatKg).orEmpty()) }
+        /** [manual]: a session of a plan the user wrote. */
+        fun freshEntry(ex: ExerciseView, manual: Boolean = false) = ExerciseEntry(
+            ex, List(ex.sets) { SetEntry(weight = proposedLoad(ex, manual)?.let(::formatKg).orEmpty()) }
         )
 
         /**
          * The load to start with: the engine's target when it has one, else the proposal made from the last time (repeat the
          * heaviest load, or one increment more when every set reached the top of the range), else the last load used.
+         *
+         * In a plan the user wrote ([manual]) a change of load is only theirs once they accept it, so the fields take nothing but
+         * their target (written when they accepted it) or a repetition the server states as such: no proposal, nothing taken from
+         * another exercise, nothing guessed from the sets.
          */
-        fun proposedLoad(ex: ExerciseView): Double? =
+        fun proposedLoad(ex: ExerciseView, manual: Boolean = false): Double? =
             if (!ex.mode.asksForWeight) null
+            else if (manual) ex.targetLoadKg
+                ?: ex.lastPerformance?.takeIf { !it.adviceWithheld && it.suggestionBasis == "repeat" }?.suggestedLoadKg
             // After a long break the old load is not put in the fields: the user finds it again.
             else ex.targetLoadKg ?: ex.lastPerformance?.takeIf { !it.adviceWithheld && it.suggestionBasis != "recalibrate" }?.let { last ->
                 last.suggestedLoadKg ?: last.sets.mapNotNull { it.weightKg }.maxOrNull()
@@ -525,7 +532,7 @@ class WorkoutViewModel(
         fun buildEntries(session: SessionView, draft: List<DraftSet>): List<ExerciseEntry> = session.exercises.map { ex ->
             val mine = draft.filter { it.exerciseId == ex.exerciseId }
             val saved = mine.filter { it.segment == 0 }.associateBy { it.setNumber }
-            val base = freshEntry(ex)
+            val base = freshEntry(ex, session.manual)
             base.copy(sets = base.sets.mapIndexed { i, set ->
                 saved[i + 1]?.let { main ->
                     val segments = mine.filter { it.setNumber == i + 1 && it.segment > 0 }.sortedBy { it.segment }
