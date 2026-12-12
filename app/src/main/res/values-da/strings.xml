@@ -859,4 +859,14 @@
     <string name="manual_goal_title">Mål (valgfrit)</string>
     <string name="manual_level_title">Niveau (valgfrit)</string>
     <string name="not_declared">Ikke angivet</string>
+    <string name="onb_lifts">Løft du vil blive stærkere i</string>
+    <string name="onb_lifts_hint">Valgfrit. Vælg op til %1$d. Hvert løft leder op til to træningspas om ugen (dødløft ét) med tungere sæt. I korte pas kan andre øvelser få færre sæt. Det kræver selve løftet eller en variant med stang: tillader dit udstyr eller niveau det ikke, fortæller planen dig det. En plan beholder sine løft; en ny plan kan vælge andre.</string>
+    <string name="overview_lifts">Løft du vil blive stærkere i: %1$s</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_deadlift">Dødløft</string>
+    <string name="lift_bench">Bænkpres</string>
+    <string name="lift_ohp">Skulderpres</string>
+    <string name="overview_lift_applied">%1$s: %2$s, pas om ugen: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variant): %2$s, pas om ugen: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: ikke muligt med dit udstyr, niveau eller dine fravalg, så planen tilføjer intet specifikt arbejde</string>
 </resources>

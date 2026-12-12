@@ -15,6 +15,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.plan.MusclePriorities
+import com.trazo.android.ui.plan.PriorityLifts
 import com.trazo.android.ui.plan.MusclePriorityEditor
 import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoLink
@@ -237,6 +238,18 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                     SectionTitle(stringResource(R.string.onb_priorities))
                     Text(stringResource(R.string.onb_priorities_hint, MusclePriorities.MAX_EMPHASIZED), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                     MusclePriorityEditor(state.musclePriorities, viewModel::setMusclePriority)
+                }
+
+                if (PriorityLifts.offered(state.goal, options.priorityLifts, program = program != null)) {
+                    SectionTitle(stringResource(R.string.onb_lifts))
+                    Text(
+                        stringResource(R.string.onb_lifts_hint, options.priorityLifts!!.maximum),
+                        color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                    )
+                    val names = options.priorityLifts.families.associateWith { family ->
+                        PriorityLifts.label(family)?.let { stringResource(it) } ?: Labels.pattern(family)
+                    }
+                    ChipGroup(options.priorityLifts.families, state.priorityLifts.toSet(), { names.getValue(it) }, viewModel::togglePriorityLift)
                 }
 
                 state.error?.let { InlineError(it, Modifier.padding(top = 8.dp)) }

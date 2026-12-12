@@ -854,4 +854,14 @@
     <string name="manual_goal_title">목표 (선택)</string>
     <string name="manual_level_title">수준 (선택)</string>
     <string name="not_declared">미지정</string>
+    <string name="onb_lifts">더 강해지고 싶은 리프트</string>
+    <string name="onb_lifts_hint">선택 사항입니다. 최대 %1$d개까지 고르세요. 각 리프트는 주 최대 두 번(데드리프트는 한 번)의 세션을 이끌며, 더 무거운 세트로 진행합니다. 짧은 세션에서는 다른 운동의 세트가 줄어들 수 있습니다. 해당 리프트나 바벨 변형 동작이 필요하며, 장비나 수준 때문에 불가능하면 플랜에 표시됩니다. 플랜은 고른 리프트를 유지하며 새 플랜에서는 다른 것을 고를 수 있습니다.</string>
+    <string name="overview_lifts">더 강해지고 싶은 리프트: %1$s</string>
+    <string name="lift_squat">스쿼트</string>
+    <string name="lift_deadlift">데드리프트</string>
+    <string name="lift_bench">벤치프레스</string>
+    <string name="lift_ohp">오버헤드프레스</string>
+    <string name="overview_lift_applied">%1$s: %2$s, 주당 세션 수: %3$d</string>
+    <string name="overview_lift_variation">%1$s(변형): %2$s, 주당 세션 수: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: 장비, 수준 또는 제외 설정으로는 불가능하여 별도의 운동을 추가하지 않습니다</string>
 </resources>

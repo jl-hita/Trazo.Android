@@ -882,4 +882,14 @@
     <string name="manual_goal_title">Objetivo (opcional)</string>
     <string name="manual_level_title">Nivel (opcional)</string>
     <string name="not_declared">Sin indicar</string>
+    <string name="onb_lifts">Levantamientos en los que quieres ser más fuerte</string>
+    <string name="onb_lifts_hint">Opcional. Elige hasta %1$d. Cada uno será el ejercicio principal de hasta dos sesiones a la semana (el peso muerto, una), con series más pesadas. En sesiones cortas, otros ejercicios pueden quedar con menos series. Hace falta el propio levantamiento o una variante con barra: si tu material o tu nivel no lo permiten, el plan te lo dice. Un plan conserva sus levantamientos; un plan nuevo puede elegir otros.</string>
+    <string name="overview_lifts">Levantamientos en los que quieres ser más fuerte: %1$s</string>
+    <string name="lift_squat">Sentadilla</string>
+    <string name="lift_deadlift">Peso muerto</string>
+    <string name="lift_bench">Press de banca</string>
+    <string name="lift_ohp">Press militar</string>
+    <string name="overview_lift_applied">%1$s: %2$s, sesiones por semana: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variante): %2$s, sesiones por semana: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: no es posible con tu material, nivel o exclusiones, así que el plan no le añade trabajo específico</string>
 </resources>

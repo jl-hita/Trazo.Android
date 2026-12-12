@@ -905,4 +905,14 @@
     <string name="manual_goal_title">Goal (optional)</string>
     <string name="manual_level_title">Level (optional)</string>
     <string name="not_declared">Not stated</string>
+    <string name="onb_lifts">Lifts to get stronger at</string>
+    <string name="onb_lifts_hint">Optional. Choose up to %1$d. Each one leads up to two sessions a week (the deadlift, one) with heavier sets. In short sessions, other exercises may get fewer sets. It takes the lift itself or a barbell variation: if your equipment or level do not allow it, the plan tells you. A plan keeps its lifts; a new plan can choose others.</string>
+    <string name="overview_lifts">Lifts to get stronger at: %1$s</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_deadlift">Deadlift</string>
+    <string name="lift_bench">Bench press</string>
+    <string name="lift_ohp">Overhead press</string>
+    <string name="overview_lift_applied">%1$s: %2$s, sessions per week: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variation): %2$s, sessions per week: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: not possible with your equipment, level or exclusions, so the plan adds no specific work for it</string>
 </resources>

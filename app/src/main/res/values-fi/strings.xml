@@ -859,4 +859,14 @@
     <string name="manual_goal_title">Tavoite (valinnainen)</string>
     <string name="manual_level_title">Taso (valinnainen)</string>
     <string name="not_declared">Ei ilmoitettu</string>
+    <string name="onb_lifts">Liikkeet, joissa haluat vahvistua</string>
+    <string name="onb_lifts_hint">Valinnainen. Valitse enintään %1$d. Kukin johtaa enintään kahta treeniä viikossa (maastaveto yhtä), raskaammilla sarjoilla. Lyhyissä treeneissä muut liikkeet voivat saada vähemmän sarjoja. Tarvitaan itse liike tai sen tankovariaatio: jos välineesi tai tasosi eivät salli sitä, ohjelma kertoo sen. Ohjelma pitää liikkeensä; uusi ohjelma voi valita muita.</string>
+    <string name="overview_lifts">Liikkeet, joissa haluat vahvistua: %1$s</string>
+    <string name="lift_squat">Kyykky</string>
+    <string name="lift_deadlift">Maastaveto</string>
+    <string name="lift_bench">Penkkipunnerrus</string>
+    <string name="lift_ohp">Pystypunnerrus</string>
+    <string name="overview_lift_applied">%1$s: %2$s, treenejä viikossa: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variaatio): %2$s, treenejä viikossa: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: ei onnistu välineilläsi, tasollasi tai poissuljennoillasi, joten ohjelma ei lisää erityistä työtä</string>
 </resources>

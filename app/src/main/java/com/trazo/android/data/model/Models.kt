@@ -27,10 +27,18 @@ data class PlanView(
     /** The first day a workout of this plan can be dated; null when an older server does not send it. */
     val earliestLogDate: String? = null,
     /** Whether the training days and split can be changed; false when an older server does not say. */
-    val canChangeTrainingDays: Boolean = false
+    val canChangeTrainingDays: Boolean = false,
+    /** Families of lift the plan was created to get stronger at ("Squat", "Hinge", "HorizontalPush", "VerticalPush"); null or empty when none were declared. It never changes. */
+    val priorityLifts: List<String>? = null,
+    /** What the block in progress does for each declared lift; null on an older server or when there is nothing to look at yet. */
+    val priorityLiftDelivery: List<PriorityLiftDelivery>? = null
 ) {
     val priorities: Map<String, String> get() = musclePriorities.orEmpty()
+    val lifts: List<String> get() = priorityLifts.orEmpty()
 }
+
+/** For one declared family: [status] is "Lift", "Variation" or "NotApplied"; [exercises] are the ones that lead [sessionsPerWeek] sessions. */
+data class PriorityLiftDelivery(val family: String, val status: String, val exercises: List<String>, val sessionsPerWeek: Int)
 
 /** A null [split] keeps the current one when the days allow it. */
 data class TrainingDaysRequest(val days: List<String>, val split: String? = null)
@@ -242,8 +250,13 @@ data class PlanOptions(
     val defaultTotalWeeks: Int,
     val schedulingModes: List<String> = listOf("Calendar"), val minimumSessionsPerPeriod: Int = 2, val maximumSessionsPerPeriod: Int = 6,
     /** Null on a server that does not offer the preparation: the wizard then does not show the choice. */
-    val preparation: PreparationOptions? = null
+    val preparation: PreparationOptions? = null,
+    /** Null on a server that does not know priority lifts: the wizard then does not ask for them. */
+    val priorityLifts: PriorityLiftOptions? = null
 )
+
+/** The families of lift a person can declare as the ones they want to get stronger at, how many at most, and the goals that accept them. */
+data class PriorityLiftOptions(val families: List<String>, val maximum: Int, val goals: List<String>)
 
 /** The starting points a plan can declare and the weeks of preparation each one suggests; the user may change them within the limits. */
 data class PreparationOptions(
@@ -279,7 +292,9 @@ data class PlanProfileRequest(
     /** "New" or "Returning" start the plan with a few weeks of preparation, counted inside [totalWeeks]; null for a regular plan. */
     val readiness: String? = null, val preparationWeeks: Int? = null,
     /** Only for "Returning", and only sent when true: the break lasted months. For somebody with experience it also makes the preparation lighter or heavier. */
-    val longBreak: Boolean? = null
+    val longBreak: Boolean? = null,
+    /** Strength and hypertrophy only. The families of lift the person wants to get stronger at (at most two); null when none is chosen. */
+    val priorityLifts: List<String>? = null
 )
 
 /** A ready-made program; [locked] says Premium is needed to start it. */

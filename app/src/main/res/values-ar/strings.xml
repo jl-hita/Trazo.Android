@@ -879,4 +879,14 @@
     <string name="manual_goal_title">الهدف (اختياري)</string>
     <string name="manual_level_title">المستوى (اختياري)</string>
     <string name="not_declared">غير محدّد</string>
+    <string name="onb_lifts">حركات تريد أن تصبح أقوى فيها</string>
+    <string name="onb_lifts_hint">اختياري. اختر حتى %1$d. تقود كل رفعة ما يصل إلى جلستين أسبوعيًا (الرفعة المميتة جلسة واحدة) بمجموعات أثقل. في الجلسات القصيرة قد تحصل تمارين أخرى على مجموعات أقل. يتطلب ذلك الرفعة نفسها أو تنويعًا لها بالبار: إذا لم تسمح معداتك أو مستواك بذلك فستخبرك الخطة. تحتفظ الخطة برفعاتها؛ ويمكن لخطة جديدة اختيار غيرها.</string>
+    <string name="overview_lifts">حركات تريد أن تصبح أقوى فيها: %1$s</string>
+    <string name="lift_squat">القرفصاء</string>
+    <string name="lift_deadlift">الرفعة المميتة</string>
+    <string name="lift_bench">ضغط الصدر</string>
+    <string name="lift_ohp">الضغط العلوي</string>
+    <string name="overview_lift_applied">%1$s: %2$s، الجلسات أسبوعيًا: %3$d</string>
+    <string name="overview_lift_variation">%1$s (تنويع): %2$s، الجلسات أسبوعيًا: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: غير ممكن بمعداتك أو مستواك أو استثناءاتك، لذا لا تضيف الخطة عملًا خاصًا له</string>
 </resources>

@@ -864,4 +864,14 @@
     <string name="manual_goal_title">Cilj (neobavezno)</string>
     <string name="manual_level_title">Razina (neobavezno)</string>
     <string name="not_declared">Nije navedeno</string>
+    <string name="onb_lifts">Vježbe u kojima želiš biti jači</string>
+    <string name="onb_lifts_hint">Neobavezno. Odaberi do %1$d. Svaka vodi najviše dva treninga tjedno (mrtvo dizanje jedan), s težim serijama. U kratkim treninzima druge vježbe mogu dobiti manje serija. Potrebna je sama vježba ili njezina varijanta sa šipkom: ako tvoja oprema ili razina to ne dopuštaju, plan će ti to reći. Plan zadržava svoje vježbe; novi plan može odabrati druge.</string>
+    <string name="overview_lifts">Vježbe u kojima želiš biti jači: %1$s</string>
+    <string name="lift_squat">Čučanj</string>
+    <string name="lift_deadlift">Mrtvo dizanje</string>
+    <string name="lift_bench">Potisak s klupe</string>
+    <string name="lift_ohp">Potisak iznad glave</string>
+    <string name="overview_lift_applied">%1$s: %2$s, treninga tjedno: %3$d</string>
+    <string name="overview_lift_variation">%1$s (varijanta): %2$s, treninga tjedno: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: nije moguće s tvojom opremom, razinom ili isključenjima, pa plan ne dodaje poseban rad za to</string>
 </resources>
