@@ -869,4 +869,7 @@
     <string name="manual_goal_title">Cíl (nepovinné)</string>
     <string name="manual_level_title">Úroveň (nepovinné)</string>
     <string name="not_declared">Neuvedeno</string>
+    <string name="onb_lifts">Cviky, ve kterých chceš být silnější</string>
+    <string name="onb_lifts_hint">Nepovinné. Vyber až %1$d. Každý se stane hlavním cvikem až dvou tréninků týdně, s těžšími sériemi a delší pauzou, bez zvýšení celkového objemu. Nech prázdné pro vyvážený plán. Plán si své cviky ponechá; nový plán může vybrat jiné.</string>
+    <string name="overview_lifts">Cviky, ve kterých chceš být silnější: %1$s</string>
 </resources>

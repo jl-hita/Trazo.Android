@@ -869,4 +869,7 @@
     <string name="manual_goal_title">Cilj (neobvezno)</string>
     <string name="manual_level_title">Raven (neobvezno)</string>
     <string name="not_declared">Ni navedeno</string>
+    <string name="onb_lifts">Vaje, pri katerih želiš postati močnejši</string>
+    <string name="onb_lifts_hint">Neobvezno. Izberi do %1$d. Vsaka postane glavna vaja v največ dveh treningih na teden, s težjimi serijami in daljšim odmorom, brez povečanja skupnega obsega. Pusti prazno za uravnotežen načrt. Načrt obdrži svoje vaje; nov načrt lahko izbere druge.</string>
+    <string name="overview_lifts">Vaje, pri katerih želiš postati močnejši: %1$s</string>
 </resources>

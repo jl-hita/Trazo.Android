@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Helburua (aukerakoa)</string>
     <string name="manual_level_title">Maila (aukerakoa)</string>
     <string name="not_declared">Adierazi gabe</string>
+    <string name="onb_lifts">Indartsuago izan nahi duzun altxaldiak</string>
+    <string name="onb_lifts_hint">Aukerakoa. Aukeratu %1$d arte. Bakoitza astean bi saio arteko altxaldi nagusia izango da, serie astunagoekin eta atseden luzeagoarekin, bolumen osoa handitu gabe. Utzi hutsik plan orekatu bat izateko. Planak bere altxaldiak mantentzen ditu; plan berri batek beste batzuk aukera ditzake.</string>
+    <string name="overview_lifts">Indartsuago izan nahi duzun altxaldiak: %1$s</string>
 </resources>

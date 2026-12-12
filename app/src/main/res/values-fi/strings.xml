@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Tavoite (valinnainen)</string>
     <string name="manual_level_title">Taso (valinnainen)</string>
     <string name="not_declared">Ei ilmoitettu</string>
+    <string name="onb_lifts">Liikkeet, joissa haluat vahvistua</string>
+    <string name="onb_lifts_hint">Valinnainen. Valitse enintään %1$d. Jokaisesta tulee jopa kahden viikoittaisen treenin pääliike, raskaammilla sarjoilla ja pidemmällä levolla, kokonaismäärää lisäämättä. Jätä tyhjäksi tasapainoista ohjelmaa varten. Ohjelma pitää liikkeensä; uusi ohjelma voi valita muita.</string>
+    <string name="overview_lifts">Liikkeet, joissa haluat vahvistua: %1$s</string>
 </resources>

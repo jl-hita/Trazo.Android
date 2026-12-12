@@ -854,4 +854,7 @@
     <string name="manual_goal_title">目標（任意）</string>
     <string name="manual_level_title">レベル（任意）</string>
     <string name="not_declared">未設定</string>
+    <string name="onb_lifts">強くなりたい種目</string>
+    <string name="onb_lifts_hint">任意です。最大%1$d個まで選べます。選んだ種目は、総ボリュームを増やさずに、より重いセットと長めの休憩で、週に最大2回のセッションの主種目になります。バランスの取れたプランにするには空のままにしてください。プランは選んだ種目を保持します。新しいプランでは別の種目を選べます。</string>
+    <string name="overview_lifts">強くなりたい種目：%1$s</string>
 </resources>

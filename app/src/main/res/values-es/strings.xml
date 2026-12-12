@@ -882,4 +882,7 @@
     <string name="manual_goal_title">Objetivo (opcional)</string>
     <string name="manual_level_title">Nivel (opcional)</string>
     <string name="not_declared">Sin indicar</string>
+    <string name="onb_lifts">Levantamientos en los que quieres ser más fuerte</string>
+    <string name="onb_lifts_hint">Opcional. Elige hasta %1$d. Cada uno será el levantamiento principal de hasta dos sesiones a la semana, con series más pesadas y más descanso, sin añadir volumen total. Déjalo vacío para un plan equilibrado. Un plan conserva sus levantamientos; un plan nuevo puede elegir otros.</string>
+    <string name="overview_lifts">Levantamientos en los que quieres ser más fuerte: %1$s</string>
 </resources>

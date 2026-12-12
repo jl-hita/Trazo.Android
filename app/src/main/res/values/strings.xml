@@ -905,4 +905,7 @@
     <string name="manual_goal_title">Goal (optional)</string>
     <string name="manual_level_title">Level (optional)</string>
     <string name="not_declared">Not stated</string>
+    <string name="onb_lifts">Lifts to get stronger at</string>
+    <string name="onb_lifts_hint">Optional. Choose up to %1$d. Each becomes the main lift of up to two sessions a week, with heavier sets and longer rest, without adding total volume. Leave it empty for a balanced plan. A plan keeps its lifts; a new plan can choose others.</string>
+    <string name="overview_lifts">Lifts to get stronger at: %1$s</string>
 </resources>

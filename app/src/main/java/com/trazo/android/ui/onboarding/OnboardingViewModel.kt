@@ -12,6 +12,7 @@ import com.trazo.android.data.net.ApiError
 import com.trazo.android.data.net.ApiResult
 import com.trazo.android.data.repo.PlanRepository
 import com.trazo.android.ui.plan.MusclePriorities
+import com.trazo.android.ui.plan.PriorityLifts
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -39,6 +40,8 @@ data class OnboardingState(
     val split: String = "Automatic",
     /** Muscle to "Emphasize" / "Maintain"; a muscle that is absent is "Grow". Only sent for a hypertrophy plan. */
     val musclePriorities: Map<String, String> = emptyMap(),
+    /** The families of lift the person wants to get stronger at, in the order chosen. Only sent for the goals the server accepts them for. */
+    val priorityLifts: List<String> = emptyList(),
     /** "Regular", "New" or "Returning": the last two start the plan with a few weeks of preparation. */
     val readiness: String = PreparationChoice.REGULAR,
     /** Only for "Returning": the break lasted the months the server marks as long, which suggests a longer preparation. */
@@ -168,6 +171,9 @@ class OnboardingViewModel(
     fun setPreparationWeeks(value: Int) = _state.update { applyPreparation(it, it.readiness, it.longBreak, value) }
     fun setSchedulingMode(value: String) = _state.update { it.copy(schedulingMode = value) }
     fun setSessionsPerPeriod(value: Int) = _state.update { it.copy(sessionsPerPeriod = value) }
+    fun togglePriorityLift(family: String) = _state.update { s ->
+        s.copy(priorityLifts = PriorityLifts.toggle(s.priorityLifts, family, s.options?.priorityLifts))
+    }
     fun setMusclePriority(muscle: String, priority: String) =
         _state.update { it.copy(musclePriorities = MusclePriorities.with(it.musclePriorities, muscle, priority)) }
     /** The muscles a program lets the person emphasise: choosing one more than it takes changes nothing. */
@@ -254,6 +260,7 @@ class OnboardingViewModel(
             // Null lets the server spread the deloads so the training blocks stay full.
             deloadEveryTrainingWeeks = s.deloadEvery.takeIf { s.includeDeload },
             musclePriorities = MusclePriorities.forRequest(s.goal, s.musclePriorities),
+            priorityLifts = PriorityLifts.forRequest(s.goal, s.priorityLifts, options.priorityLifts, program = s.program != null),
             // Only a server that offers the preparation understands it; a regular plan sends nothing.
             readiness = s.readiness.takeIf { options.preparation != null && s.preparationWeeks > 0 },
             preparationWeeks = s.preparationWeeks.takeIf { options.preparation != null && it > 0 },

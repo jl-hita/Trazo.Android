@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Mål (valgfrit)</string>
     <string name="manual_level_title">Niveau (valgfrit)</string>
     <string name="not_declared">Ikke angivet</string>
+    <string name="onb_lifts">Løft du vil blive stærkere i</string>
+    <string name="onb_lifts_hint">Valgfrit. Vælg op til %1$d. Hvert løft bliver hovedløftet i op til to træningspas om ugen, med tungere sæt og længere hvile, uden at øge den samlede mængde. Lad feltet stå tomt for en afbalanceret plan. En plan beholder sine løft; en ny plan kan vælge andre.</string>
+    <string name="overview_lifts">Løft du vil blive stærkere i: %1$s</string>
 </resources>

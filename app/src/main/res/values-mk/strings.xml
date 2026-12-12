@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Цел (незадолжително)</string>
     <string name="manual_level_title">Ниво (незадолжително)</string>
     <string name="not_declared">Не е наведено</string>
+    <string name="onb_lifts">Вежби во кои сакаш да бидеш посилен</string>
+    <string name="onb_lifts_hint">Опционално. Избери до %1$d. Секоја станува главна вежба во до две тренинзи неделно, со потешки серии и подолг одмор, без зголемување на вкупниот волумен. Остави празно за избалансиран план. Планот ги задржува своите вежби; нов план може да избере други.</string>
+    <string name="overview_lifts">Вежби во кои сакаш да бидеш посилен: %1$s</string>
 </resources>

@@ -468,6 +468,9 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                             TrazoLink(onClick = { editInjuries = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.injury_report)) }
                             state.error?.let { ErrorBox(it, null) }
                         }
+                        if (plan.origin == "Generated" && plan.lifts.isNotEmpty()) {
+                            Text(stringResource(R.string.overview_lifts, plan.lifts.joinToString(", ") { Labels.pattern(it) }))
+                        }
                         if (plan.origin == "Generated" && plan.goal == "Hypertrophy") {
                             val chosen = plan.priorities
                             Text(

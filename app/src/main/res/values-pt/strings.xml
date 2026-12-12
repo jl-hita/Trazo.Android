@@ -864,4 +864,7 @@
     <string name="manual_goal_title">Objetivo (opcional)</string>
     <string name="manual_level_title">Nível (opcional)</string>
     <string name="not_declared">Não indicado</string>
+    <string name="onb_lifts">Exercícios em que queres ficar mais forte</string>
+    <string name="onb_lifts_hint">Opcional. Escolhe até %1$d. Cada um passa a ser o exercício principal de até duas sessões por semana, com séries mais pesadas e mais descanso, sem aumentar o volume total. Deixa em branco para um plano equilibrado. Um plano mantém os seus exercícios; um plano novo pode escolher outros.</string>
+    <string name="overview_lifts">Exercícios em que queres ficar mais forte: %1$s</string>
 </resources>

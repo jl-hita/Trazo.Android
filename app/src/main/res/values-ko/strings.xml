@@ -854,4 +854,7 @@
     <string name="manual_goal_title">목표 (선택)</string>
     <string name="manual_level_title">수준 (선택)</string>
     <string name="not_declared">미지정</string>
+    <string name="onb_lifts">더 강해지고 싶은 리프트</string>
+    <string name="onb_lifts_hint">선택 사항입니다. 최대 %1$d개까지 고르세요. 각 리프트는 총 볼륨을 늘리지 않고, 더 무거운 세트와 더 긴 휴식으로 주 최대 두 번의 세션에서 메인 운동이 됩니다. 균형 잡힌 플랜을 원하면 비워 두세요. 플랜은 고른 리프트를 유지하며, 새 플랜에서는 다른 리프트를 고를 수 있습니다.</string>
+    <string name="overview_lifts">더 강해지고 싶은 리프트: %1$s</string>
 </resources>

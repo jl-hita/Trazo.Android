@@ -854,4 +854,7 @@
     <string name="manual_goal_title">目标（可选）</string>
     <string name="manual_level_title">水平（可选）</string>
     <string name="not_declared">未填写</string>
+    <string name="onb_lifts">想要变得更强的动作</string>
+    <string name="onb_lifts_hint">可选。最多选择 %1$d 个。每个动作将成为每周最多两次训练的主要动作，使用更重的组数和更长的休息，但不增加总训练量。留空则为均衡计划。计划会保留所选动作；新计划可以选择其他动作。</string>
+    <string name="overview_lifts">想要变得更强的动作：%1$s</string>
 </resources>

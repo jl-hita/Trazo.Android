@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Ziel (optional)</string>
     <string name="manual_level_title">Niveau (optional)</string>
     <string name="not_declared">Nicht angegeben</string>
+    <string name="onb_lifts">Übungen, in denen du stärker werden willst</string>
+    <string name="onb_lifts_hint">Optional. Wähle bis zu %1$d. Jede wird zur Hauptübung von bis zu zwei Einheiten pro Woche, mit schwereren Sätzen und längerer Pause, ohne das Gesamtvolumen zu erhöhen. Leer lassen für einen ausgewogenen Plan. Ein Plan behält seine Übungen; ein neuer Plan kann andere wählen.</string>
+    <string name="overview_lifts">Übungen, in denen du stärker werden willst: %1$s</string>
 </resources>

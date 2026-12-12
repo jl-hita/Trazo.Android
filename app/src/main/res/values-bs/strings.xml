@@ -864,4 +864,7 @@
     <string name="manual_goal_title">Cilj (neobavezno)</string>
     <string name="manual_level_title">Nivo (neobavezno)</string>
     <string name="not_declared">Nije navedeno</string>
+    <string name="onb_lifts">Vježbe u kojima želiš biti jači</string>
+    <string name="onb_lifts_hint">Opcionalno. Odaberi do %1$d. Svaka postaje glavna vježba u do dva treninga sedmično, s težim serijama i dužim odmorom, bez povećanja ukupnog volumena. Ostavi prazno za uravnotežen plan. Plan zadržava svoje vježbe; novi plan može odabrati druge.</string>
+    <string name="overview_lifts">Vježbe u kojima želiš biti jači: %1$s</string>
 </resources>

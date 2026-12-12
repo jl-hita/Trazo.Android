@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Doel (optioneel)</string>
     <string name="manual_level_title">Niveau (optioneel)</string>
     <string name="not_declared">Niet opgegeven</string>
+    <string name="onb_lifts">Oefeningen waarin je sterker wilt worden</string>
+    <string name="onb_lifts_hint">Optioneel. Kies er maximaal %1$d. Elke oefening wordt de hoofdoefening van maximaal twee trainingen per week, met zwaardere sets en meer rust, zonder het totale volume te verhogen. Laat leeg voor een evenwichtig plan. Een plan behoudt zijn oefeningen; een nieuw plan kan andere kiezen.</string>
+    <string name="overview_lifts">Oefeningen waarin je sterker wilt worden: %1$s</string>
 </resources>

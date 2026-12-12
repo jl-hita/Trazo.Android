@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Hedef (isteğe bağlı)</string>
     <string name="manual_level_title">Seviye (isteğe bağlı)</string>
     <string name="not_declared">Belirtilmedi</string>
+    <string name="onb_lifts">Daha güçlü olmak istediğin hareketler</string>
+    <string name="onb_lifts_hint">İsteğe bağlı. En fazla %1$d seç. Her biri, toplam hacmi artırmadan, daha ağır setler ve daha uzun dinlenmeyle haftada en fazla iki antrenmanın ana hareketi olur. Dengeli bir plan için boş bırak. Bir plan hareketlerini korur; yeni bir plan başkalarını seçebilir.</string>
+    <string name="overview_lifts">Daha güçlü olmak istediğin hareketler: %1$s</string>
 </resources>

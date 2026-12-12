@@ -859,4 +859,7 @@
     <string name="manual_goal_title">Mål (valgfritt)</string>
     <string name="manual_level_title">Nivå (valgfritt)</string>
     <string name="not_declared">Ikke oppgitt</string>
+    <string name="onb_lifts">Løft du vil bli sterkere i</string>
+    <string name="onb_lifts_hint">Valgfritt. Velg opptil %1$d. Hvert løft blir hovedløftet i opptil to økter i uken, med tyngre sett og lengre hvile, uten å øke det totale volumet. La stå tomt for en balansert plan. En plan beholder løftene sine; en ny plan kan velge andre.</string>
+    <string name="overview_lifts">Løft du vil bli sterkere i: %1$s</string>
 </resources>

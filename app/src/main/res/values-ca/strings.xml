@@ -864,4 +864,7 @@
     <string name="manual_goal_title">Objectiu (opcional)</string>
     <string name="manual_level_title">Nivell (opcional)</string>
     <string name="not_declared">Sense indicar</string>
+    <string name="onb_lifts">Exercicis en què vols ser més fort</string>
+    <string name="onb_lifts_hint">Opcional. Tria fins a %1$d. Cadascun serà l\'exercici principal de fins a dues sessions per setmana, amb sèries més pesades i més descans, sense afegir volum total. Deixa-ho buit per a un pla equilibrat. Un pla conserva els seus exercicis; un pla nou en pot triar d\'altres.</string>
+    <string name="overview_lifts">Exercicis en què vols ser més fort: %1$s</string>
 </resources>
