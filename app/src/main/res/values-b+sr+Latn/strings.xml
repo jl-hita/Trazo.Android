@@ -865,6 +865,13 @@
     <string name="manual_level_title">Nivo (neobavezno)</string>
     <string name="not_declared">Nije navedeno</string>
     <string name="onb_lifts">Vežbe u kojima želiš da budeš jači</string>
-    <string name="onb_lifts_hint">Opciono. Izaberi do %1$d. Svaka postaje glavna vežba u do dva treninga nedeljno, sa težim serijama i dužim odmorom, bez povećanja ukupnog volumena. Ostavi prazno za uravnotežen plan. Plan zadržava svoje vežbe; novi plan može da izabere druge.</string>
+    <string name="onb_lifts_hint">Opciono. Izaberi do %1$d. Svaka vodi najviše dva treninga nedeljno (mrtvo dizanje jedan), sa težim serijama i dužim odmorom, uz sličan nedeljni volumen. Potrebna je sama vežba ili njena varijanta sa šipkom: ako tvoja oprema ili nivo to ne dozvoljavaju, plan će ti to reći. Plan zadržava svoje vežbe; novi plan može da izabere druge.</string>
     <string name="overview_lifts">Vežbe u kojima želiš da budeš jači: %1$s</string>
+    <string name="lift_squat">Čučanj</string>
+    <string name="lift_deadlift">Mrtvo dizanje</string>
+    <string name="lift_bench">Potisak sa klupe</string>
+    <string name="lift_ohp">Potisak iznad glave</string>
+    <string name="overview_lift_applied">%1$s: %2$s, treninga nedeljno: %3$d</string>
+    <string name="overview_lift_variation">%1$s (varijanta): %2$s, treninga nedeljno: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: nije moguće sa tvojom opremom, nivoom ili isključenjima, pa plan ne dodaje poseban rad za to</string>
 </resources>

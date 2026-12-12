@@ -865,6 +865,13 @@
     <string name="manual_level_title">Niveau (facultatif)</string>
     <string name="not_declared">Non précisé</string>
     <string name="onb_lifts">Mouvements où tu veux gagner en force</string>
-    <string name="onb_lifts_hint">Facultatif. Choisis-en jusqu\'à %1$d. Chacun devient le mouvement principal de deux séances par semaine au plus, avec des séries plus lourdes et plus de repos, sans augmenter le volume total. Laisse vide pour un plan équilibré. Un plan garde ses mouvements ; un nouveau plan peut en choisir d\'autres.</string>
+    <string name="onb_lifts_hint">Facultatif. Choisis-en jusqu\'à %1$d. Chacun mène jusqu\'à deux séances par semaine (le soulevé de terre, une), avec des séries plus lourdes et plus de repos, à volume hebdomadaire comparable. Il faut le mouvement lui-même ou une variante à la barre : si ton matériel ou ton niveau ne le permettent pas, le plan te le dit. Un plan garde ses mouvements ; un nouveau plan peut en choisir d\'autres.</string>
     <string name="overview_lifts">Mouvements où tu veux gagner en force : %1$s</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_deadlift">Soulevé de terre</string>
+    <string name="lift_bench">Développé couché</string>
+    <string name="lift_ohp">Développé militaire</string>
+    <string name="overview_lift_applied">%1$s : %2$s, séances par semaine : %3$d</string>
+    <string name="overview_lift_variation">%1$s (variante) : %2$s, séances par semaine : %3$d</string>
+    <string name="overview_lift_not_applied">%1$s : impossible avec ton matériel, ton niveau ou tes exclusions, le plan n\'ajoute donc aucun travail spécifique</string>
 </resources>

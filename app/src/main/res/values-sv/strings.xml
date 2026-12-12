@@ -860,6 +860,13 @@
     <string name="manual_level_title">Nivå (valfritt)</string>
     <string name="not_declared">Inte angivet</string>
     <string name="onb_lifts">Lyft du vill bli starkare i</string>
-    <string name="onb_lifts_hint">Valfritt. Välj upp till %1$d. Varje lyft blir huvudlyftet i upp till två pass i veckan, med tyngre set och längre vila, utan att öka den totala mängden. Lämna tomt för en balanserad plan. En plan behåller sina lyft; en ny plan kan välja andra.</string>
+    <string name="onb_lifts_hint">Valfritt. Välj upp till %1$d. Varje lyft leder upp till två pass i veckan (marklyft ett) med tyngre set och längre vila, med ungefär samma veckovolym. Det krävs själva lyftet eller en variant med skivstång: om din utrustning eller nivå inte tillåter det säger planen till. En plan behåller sina lyft; en ny plan kan välja andra.</string>
     <string name="overview_lifts">Lyft du vill bli starkare i: %1$s</string>
+    <string name="lift_squat">Knäböj</string>
+    <string name="lift_deadlift">Marklyft</string>
+    <string name="lift_bench">Bänkpress</string>
+    <string name="lift_ohp">Axelpress</string>
+    <string name="overview_lift_applied">%1$s: %2$s, pass per vecka: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variant): %2$s, pass per vecka: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: inte möjligt med din utrustning, nivå eller dina uteslutningar, så planen lägger inte till något särskilt arbete</string>
 </resources>

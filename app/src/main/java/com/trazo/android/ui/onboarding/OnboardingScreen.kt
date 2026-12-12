@@ -246,7 +246,10 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                         stringResource(R.string.onb_lifts_hint, options.priorityLifts!!.maximum),
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
-                    ChipGroup(options.priorityLifts.families, state.priorityLifts.toSet(), Labels::pattern, viewModel::togglePriorityLift)
+                    val names = options.priorityLifts.families.associateWith { family ->
+                        PriorityLifts.label(family)?.let { stringResource(it) } ?: Labels.pattern(family)
+                    }
+                    ChipGroup(options.priorityLifts.families, state.priorityLifts.toSet(), { names.getValue(it) }, viewModel::togglePriorityLift)
                 }
 
                 state.error?.let { InlineError(it, Modifier.padding(top = 8.dp)) }

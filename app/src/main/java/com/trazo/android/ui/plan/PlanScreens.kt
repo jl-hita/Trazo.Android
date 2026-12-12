@@ -468,9 +468,7 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                             TrazoLink(onClick = { editInjuries = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.injury_report)) }
                             state.error?.let { ErrorBox(it, null) }
                         }
-                        if (plan.origin == "Generated" && plan.lifts.isNotEmpty()) {
-                            Text(stringResource(R.string.overview_lifts, plan.lifts.joinToString(", ") { Labels.pattern(it) }))
-                        }
+                        if (plan.origin == "Generated" && plan.lifts.isNotEmpty()) PriorityLiftSummary(plan)
                         if (plan.origin == "Generated" && plan.goal == "Hypertrophy") {
                             val chosen = plan.priorities
                             Text(
@@ -553,5 +551,27 @@ fun HistoryScreen(viewModel: HistoryViewModel, onBack: () -> Unit, onOpen: (Stri
                 }
             }
         }
+    }
+}
+
+/** The declared lifts and, when the server says it, what the plan really does for each: including that one could not be applied. */
+@Composable
+private fun PriorityLiftSummary(plan: PlanView) {
+    @Composable fun name(family: String) = PriorityLifts.label(family)?.let { stringResource(it) } ?: Labels.pattern(family)
+    val delivery = plan.priorityLiftDelivery
+    if (delivery == null) {
+        val names = plan.lifts.map { name(it) }
+        Text(stringResource(R.string.overview_lifts, names.joinToString(", ")))
+        return
+    }
+    delivery.forEach { item ->
+        val exercises = item.exercises.joinToString(", ")
+        Text(
+            when (item.status) {
+                PriorityLifts.NOT_APPLIED -> stringResource(R.string.overview_lift_not_applied, name(item.family))
+                PriorityLifts.VARIATION -> stringResource(R.string.overview_lift_variation, name(item.family), exercises, item.sessionsPerWeek)
+                else -> stringResource(R.string.overview_lift_applied, name(item.family), exercises, item.sessionsPerWeek)
+            }
+        )
     }
 }

@@ -870,6 +870,13 @@
     <string name="manual_level_title">Raven (neobvezno)</string>
     <string name="not_declared">Ni navedeno</string>
     <string name="onb_lifts">Vaje, pri katerih želiš postati močnejši</string>
-    <string name="onb_lifts_hint">Neobvezno. Izberi do %1$d. Vsaka postane glavna vaja v največ dveh treningih na teden, s težjimi serijami in daljšim odmorom, brez povečanja skupnega obsega. Pusti prazno za uravnotežen načrt. Načrt obdrži svoje vaje; nov načrt lahko izbere druge.</string>
+    <string name="onb_lifts_hint">Neobvezno. Izberi do %1$d. Vsaka vodi največ dva treninga na teden (mrtvi dvig enega), s težjimi serijami in daljšim odmorom, ob podobnem tedenskem obsegu. Potrebna je vaja sama ali njena različica z drogom: če oprema ali raven tega ne dopuščata, ti načrt to pove. Načrt obdrži svoje vaje; nov načrt lahko izbere druge.</string>
     <string name="overview_lifts">Vaje, pri katerih želiš postati močnejši: %1$s</string>
+    <string name="lift_squat">Počep</string>
+    <string name="lift_deadlift">Mrtvi dvig</string>
+    <string name="lift_bench">Potisk s prsi</string>
+    <string name="lift_ohp">Potisk nad glavo</string>
+    <string name="overview_lift_applied">%1$s: %2$s, treningov na teden: %3$d</string>
+    <string name="overview_lift_variation">%1$s (različica): %2$s, treningov na teden: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: s tvojo opremo, ravnjo ali izključitvami ni mogoče, zato načrt ne dodaja posebnega dela</string>
 </resources>

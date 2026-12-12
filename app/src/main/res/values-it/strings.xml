@@ -865,6 +865,13 @@
     <string name="manual_level_title">Livello (facoltativo)</string>
     <string name="not_declared">Non indicato</string>
     <string name="onb_lifts">Esercizi in cui vuoi diventare più forte</string>
-    <string name="onb_lifts_hint">Facoltativo. Scegline fino a %1$d. Ognuno diventa l\'esercizio principale di al massimo due sessioni a settimana, con serie più pesanti e più recupero, senza aumentare il volume totale. Lascia vuoto per un piano equilibrato. Un piano mantiene i suoi esercizi; un nuovo piano può sceglierne altri.</string>
+    <string name="onb_lifts_hint">Facoltativo. Scegline fino a %1$d. Ognuno guida al massimo due sessioni a settimana (lo stacco, una), con serie più pesanti e più recupero, a volume settimanale simile. Serve l\'esercizio stesso o una variante con bilanciere: se la tua attrezzatura o il tuo livello non lo permettono, il piano te lo dice. Un piano mantiene i suoi esercizi; un nuovo piano può sceglierne altri.</string>
     <string name="overview_lifts">Esercizi in cui vuoi diventare più forte: %1$s</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_deadlift">Stacco da terra</string>
+    <string name="lift_bench">Panca piana</string>
+    <string name="lift_ohp">Lento avanti</string>
+    <string name="overview_lift_applied">%1$s: %2$s, sessioni a settimana: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variante): %2$s, sessioni a settimana: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: non è possibile con la tua attrezzatura, il tuo livello o le tue esclusioni, quindi il piano non aggiunge lavoro specifico</string>
 </resources>

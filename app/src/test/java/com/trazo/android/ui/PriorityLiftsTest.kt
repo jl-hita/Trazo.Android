@@ -4,6 +4,7 @@ import com.google.gson.Gson
 import com.trazo.android.data.model.PlanOptions
 import com.trazo.android.data.model.PlanProfileRequest
 import com.trazo.android.data.model.PlanView
+import com.trazo.android.data.model.PriorityLiftDelivery
 import com.trazo.android.data.model.PriorityLiftOptions
 import com.trazo.android.testing.*
 import com.trazo.android.ui.onboarding.OnboardingViewModel
@@ -92,5 +93,22 @@ class PriorityLiftsTest : ViewModelTestBase() {
         assertNull(gson.fromJson(json, PlanOptions::class.java).priorityLifts)
         json.add("priorityLifts", gson.toJsonTree(offered))
         assertEquals(offered, gson.fromJson(json, PlanOptions::class.java).priorityLifts)
+    }
+
+    @Test fun `every family the server can offer is named as a lift, and an unknown one falls back`() {
+        val labels = offered.families.map { PriorityLifts.label(it) }
+        assertTrue(labels.all { it != null })
+        assertEquals(labels.size, labels.distinct().size)
+        assertNull(PriorityLifts.label("Lunge"))
+    }
+
+    @Test fun `what the plan does for each lift is read, and an older server without it gives none`() {
+        val gson = Gson()
+        val base = gson.toJsonTree(samplePlan()).asJsonObject
+        base.remove("priorityLiftDelivery")
+        assertNull(gson.fromJson(base, PlanView::class.java).priorityLiftDelivery)
+        val delivery = listOf(PriorityLiftDelivery("Squat", "Lift", listOf("Back squat"), 2), PriorityLiftDelivery("Hinge", PriorityLifts.NOT_APPLIED, emptyList(), 0))
+        base.add("priorityLiftDelivery", gson.toJsonTree(delivery))
+        assertEquals(delivery, gson.fromJson(base, PlanView::class.java).priorityLiftDelivery)
     }
 }

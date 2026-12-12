@@ -870,6 +870,13 @@
     <string name="manual_level_title">Poziom (opcjonalnie)</string>
     <string name="not_declared">Nie podano</string>
     <string name="onb_lifts">Ćwiczenia, w których chcesz być silniejszy</string>
-    <string name="onb_lifts_hint">Opcjonalne. Wybierz do %1$d. Każde zostaje głównym ćwiczeniem w maksymalnie dwóch treningach tygodniowo, z cięższymi seriami i dłuższą przerwą, bez zwiększania całkowitej objętości. Zostaw puste, aby uzyskać zrównoważony plan. Plan zachowuje swoje ćwiczenia; nowy plan może wybrać inne.</string>
+    <string name="onb_lifts_hint">Opcjonalne. Wybierz do %1$d. Każde prowadzi maksymalnie dwa treningi w tygodniu (martwy ciąg jeden), z cięższymi seriami i dłuższą przerwą, przy podobnej objętości tygodniowej. Potrzebne jest samo ćwiczenie lub jego wariant ze sztangą: jeśli sprzęt lub poziom na to nie pozwalają, plan o tym poinformuje. Plan zachowuje swoje ćwiczenia; nowy plan może wybrać inne.</string>
     <string name="overview_lifts">Ćwiczenia, w których chcesz być silniejszy: %1$s</string>
+    <string name="lift_squat">Przysiad</string>
+    <string name="lift_deadlift">Martwy ciąg</string>
+    <string name="lift_bench">Wyciskanie leżąc</string>
+    <string name="lift_ohp">Wyciskanie nad głowę</string>
+    <string name="overview_lift_applied">%1$s: %2$s, treningów w tygodniu: %3$d</string>
+    <string name="overview_lift_variation">%1$s (wariant): %2$s, treningów w tygodniu: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: niemożliwe przy twoim sprzęcie, poziomie lub wykluczeniach, więc plan nie dodaje specjalnej pracy</string>
 </resources>

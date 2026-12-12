@@ -860,6 +860,13 @@
     <string name="manual_level_title">Seviye (isteğe bağlı)</string>
     <string name="not_declared">Belirtilmedi</string>
     <string name="onb_lifts">Daha güçlü olmak istediğin hareketler</string>
-    <string name="onb_lifts_hint">İsteğe bağlı. En fazla %1$d seç. Her biri, toplam hacmi artırmadan, daha ağır setler ve daha uzun dinlenmeyle haftada en fazla iki antrenmanın ana hareketi olur. Dengeli bir plan için boş bırak. Bir plan hareketlerini korur; yeni bir plan başkalarını seçebilir.</string>
+    <string name="onb_lifts_hint">İsteğe bağlı. En fazla %1$d seç. Her biri haftada en fazla iki antrenmanı yönlendirir (deadlift bir), daha ağır setler ve daha uzun dinlenmeyle, haftalık hacim benzer kalır. Hareketin kendisi veya barlı bir varyasyonu gerekir: ekipmanın veya seviyen buna izin vermiyorsa plan bunu söyler. Bir plan hareketlerini korur; yeni bir plan başkalarını seçebilir.</string>
     <string name="overview_lifts">Daha güçlü olmak istediğin hareketler: %1$s</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_deadlift">Deadlift</string>
+    <string name="lift_bench">Bench press</string>
+    <string name="lift_ohp">Omuz presi</string>
+    <string name="overview_lift_applied">%1$s: %2$s, haftalık antrenman: %3$d</string>
+    <string name="overview_lift_variation">%1$s (varyasyon): %2$s, haftalık antrenman: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: ekipmanın, seviyen veya hariç tuttukların nedeniyle mümkün değil; plan bunun için özel çalışma eklemiyor</string>
 </resources>

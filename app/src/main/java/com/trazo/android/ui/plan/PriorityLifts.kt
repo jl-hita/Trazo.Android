@@ -1,5 +1,6 @@
 package com.trazo.android.ui.plan
 
+import com.trazo.android.R
 import com.trazo.android.data.model.PriorityLiftOptions
 
 /**
@@ -8,6 +9,18 @@ import com.trazo.android.data.model.PriorityLiftOptions
  * default: a person who chooses none gets the plan without specific work, and a server that does not say anything is not asked.
  */
 object PriorityLifts {
+    const val NOT_APPLIED = "NotApplied"
+    const val VARIATION = "Variation"
+
+    /** The lift people mean by a family; a family the app does not know is shown with its movement-pattern name. */
+    fun label(family: String): Int? = when (family) {
+        "Squat" -> R.string.lift_squat
+        "Hinge" -> R.string.lift_deadlift
+        "HorizontalPush" -> R.string.lift_bench
+        "VerticalPush" -> R.string.lift_ohp
+        else -> null
+    }
+
     /** Whether the section is shown: the server offers it, the goal accepts it, and the plan is not a ready-made program. */
     fun offered(goal: String, options: PriorityLiftOptions?, program: Boolean): Boolean =
         !program && options != null && goal in options.goals

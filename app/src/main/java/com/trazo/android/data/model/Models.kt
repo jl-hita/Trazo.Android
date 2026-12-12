@@ -29,11 +29,16 @@ data class PlanView(
     /** Whether the training days and split can be changed; false when an older server does not say. */
     val canChangeTrainingDays: Boolean = false,
     /** Families of lift the plan was created to get stronger at ("Squat", "Hinge", "HorizontalPush", "VerticalPush"); null or empty when none were declared. It never changes. */
-    val priorityLifts: List<String>? = null
+    val priorityLifts: List<String>? = null,
+    /** What the block in progress does for each declared lift; null on an older server or when there is nothing to look at yet. */
+    val priorityLiftDelivery: List<PriorityLiftDelivery>? = null
 ) {
     val priorities: Map<String, String> get() = musclePriorities.orEmpty()
     val lifts: List<String> get() = priorityLifts.orEmpty()
 }
+
+/** For one declared family: [status] is "Lift", "Variation" or "NotApplied"; [exercises] are the ones that lead [sessionsPerWeek] sessions. */
+data class PriorityLiftDelivery(val family: String, val status: String, val exercises: List<String>, val sessionsPerWeek: Int)
 
 /** A null [split] keeps the current one when the days allow it. */
 data class TrainingDaysRequest(val days: List<String>, val split: String? = null)

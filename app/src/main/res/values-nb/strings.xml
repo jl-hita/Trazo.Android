@@ -860,6 +860,13 @@
     <string name="manual_level_title">Nivå (valgfritt)</string>
     <string name="not_declared">Ikke oppgitt</string>
     <string name="onb_lifts">Løft du vil bli sterkere i</string>
-    <string name="onb_lifts_hint">Valgfritt. Velg opptil %1$d. Hvert løft blir hovedløftet i opptil to økter i uken, med tyngre sett og lengre hvile, uten å øke det totale volumet. La stå tomt for en balansert plan. En plan beholder løftene sine; en ny plan kan velge andre.</string>
+    <string name="onb_lifts_hint">Valgfritt. Velg opptil %1$d. Hvert løft leder opptil to økter i uken (markløft én) med tyngre sett og lengre hvile, med omtrent samme ukentlige volum. Det krever selve løftet eller en variant med stang: tillater ikke utstyret eller nivået det, sier planen fra. En plan beholder løftene sine; en ny plan kan velge andre.</string>
     <string name="overview_lifts">Løft du vil bli sterkere i: %1$s</string>
+    <string name="lift_squat">Knebøy</string>
+    <string name="lift_deadlift">Markløft</string>
+    <string name="lift_bench">Benkpress</string>
+    <string name="lift_ohp">Skulderpress</string>
+    <string name="overview_lift_applied">%1$s: %2$s, økter per uke: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variant): %2$s, økter per uke: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: ikke mulig med utstyret, nivået eller utelukkelsene dine, så planen legger ikke til spesifikt arbeid</string>
 </resources>

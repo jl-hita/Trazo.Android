@@ -860,6 +860,13 @@
     <string name="manual_level_title">Niveau (optioneel)</string>
     <string name="not_declared">Niet opgegeven</string>
     <string name="onb_lifts">Oefeningen waarin je sterker wilt worden</string>
-    <string name="onb_lifts_hint">Optioneel. Kies er maximaal %1$d. Elke oefening wordt de hoofdoefening van maximaal twee trainingen per week, met zwaardere sets en meer rust, zonder het totale volume te verhogen. Laat leeg voor een evenwichtig plan. Een plan behoudt zijn oefeningen; een nieuw plan kan andere kiezen.</string>
+    <string name="onb_lifts_hint">Optioneel. Kies er maximaal %1$d. Elke oefening leidt maximaal twee trainingen per week (deadlift één), met zwaardere sets en meer rust, bij ongeveer hetzelfde weekvolume. Nodig is de oefening zelf of een variant met een halterstang: als je materiaal of niveau dat niet toelaat, meldt het plan dat. Een plan behoudt zijn oefeningen; een nieuw plan kan andere kiezen.</string>
     <string name="overview_lifts">Oefeningen waarin je sterker wilt worden: %1$s</string>
+    <string name="lift_squat">Squat</string>
+    <string name="lift_deadlift">Deadlift</string>
+    <string name="lift_bench">Bankdrukken</string>
+    <string name="lift_ohp">Schouderdrukken</string>
+    <string name="overview_lift_applied">%1$s: %2$s, trainingen per week: %3$d</string>
+    <string name="overview_lift_variation">%1$s (variant): %2$s, trainingen per week: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: niet mogelijk met je materiaal, niveau of uitsluitingen, dus het plan voegt geen gericht werk toe</string>
 </resources>
