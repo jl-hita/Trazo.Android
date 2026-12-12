@@ -100,7 +100,9 @@ data class ExerciseView(
     /** What the weight of a set means (see [LoadMode]); null from an older server. */
     val loadMode: String? = null,
     /** Pain, a strong discomfort, a pause or a deload: no more load than last lifted is proposed. False from an older server. */
-    val increaseOnHold: Boolean = false
+    val increaseOnHold: Boolean = false,
+    /** The step the server read from the loads used on this equipment; null when it has too few to say (or is an older server). */
+    val loadStepKg: Double? = null
 ) {
     val mode: LoadMode get() = LoadMode.of(loadMode)
 }

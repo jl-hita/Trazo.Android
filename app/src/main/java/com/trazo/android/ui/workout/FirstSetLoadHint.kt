@@ -10,7 +10,8 @@ data class LoadHint(val weightKg: Double, val heavier: Boolean)
 /**
  * Autoregulation inside the session. Only the first set is read: the server judges an exercise by the load most of its sets used and
  * tolerates one that differs, so changing the load later would leave the session out of the progression. The step is about 5 % (never
- * less than the smallest usual one, and nothing when that step is more than 10 % of the load). The figures are a product choice.
+ * less than the step of the equipment, and nothing when that step is more than 10 % of the load). The step of the equipment is the
+ * server's when it sends one, else the general default. The figures are a product choice.
  */
 object FirstSetLoadHint {
     private const val RESERVE_GAP = 2.0
@@ -31,7 +32,7 @@ object FirstSetLoadHint {
         if (!tooHeavy && !tooLight) return null
         // The server holds the increase: only a lighter load may still be proposed.
         if (!tooHeavy && ex.increaseOnHold) return null
-        val increment = if (weight < 20.0) 1.0 else 2.5
+        val increment = ex.loadStepKg?.takeIf { it > 0 } ?: if (weight < 20.0) 1.0 else 2.5
         val step = max(increment, (weight * 0.05 / increment).roundToInt() * increment)
         if (step > weight * 0.10) return null
         val next = if (tooHeavy) weight - step else weight + step

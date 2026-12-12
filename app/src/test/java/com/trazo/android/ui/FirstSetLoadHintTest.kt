@@ -51,6 +51,16 @@ class FirstSetLoadHintTest {
     }
 
     @Test
+    fun theStepOfTheEquipmentSentByTheServerIsTheOneUsed() {
+        fun machine(weight: String, step: Double) =
+            entry(weight, "2", "0").let { it.copy(exercise = it.exercise.copy(loadStepKg = step)) }
+        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(machine("100", 5.0), false))
+        assertEquals(LoadHint(94.0, false), FirstSetLoadHint.of(machine("100", 2.0), false))
+        // A step of more than 10 % of the load is not proposed.
+        assertNull(FirstSetLoadHint.of(machine("40", 5.0), false))
+    }
+
+    @Test
     fun onlyTheFirstSetIsRead() {
         val second = entry("100", "2", "0").let { it.copy(sets = listOf(it.sets[0], it.sets[0], it.sets[2])) }
         assertNull(FirstSetLoadHint.of(second, false))
