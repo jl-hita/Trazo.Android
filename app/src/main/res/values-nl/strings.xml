@@ -860,7 +860,7 @@
     <string name="manual_level_title">Niveau (optioneel)</string>
     <string name="not_declared">Niet opgegeven</string>
     <string name="onb_lifts">Oefeningen waarin je sterker wilt worden</string>
-    <string name="onb_lifts_hint">Optioneel. Kies er maximaal %1$d. Elke oefening leidt maximaal twee trainingen per week (deadlift één), met zwaardere sets en meer rust, bij ongeveer hetzelfde weekvolume. Nodig is de oefening zelf of een variant met een halterstang: als je materiaal of niveau dat niet toelaat, meldt het plan dat. Een plan behoudt zijn oefeningen; een nieuw plan kan andere kiezen.</string>
+    <string name="onb_lifts_hint">Optioneel. Kies er maximaal %1$d. Elke oefening leidt maximaal twee trainingen per week (deadlift één), met zwaardere sets. In korte trainingen kunnen andere oefeningen minder sets krijgen. Nodig is de oefening zelf of een variant met een halterstang: als je materiaal of niveau dat niet toelaat, meldt het plan dat. Een plan behoudt zijn oefeningen; een nieuw plan kan andere kiezen.</string>
     <string name="overview_lifts">Oefeningen waarin je sterker wilt worden: %1$s</string>
     <string name="lift_squat">Squat</string>
     <string name="lift_deadlift">Deadlift</string>

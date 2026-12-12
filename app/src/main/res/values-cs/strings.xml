@@ -870,7 +870,7 @@
     <string name="manual_level_title">Úroveň (nepovinné)</string>
     <string name="not_declared">Neuvedeno</string>
     <string name="onb_lifts">Cviky, ve kterých chceš být silnější</string>
-    <string name="onb_lifts_hint">Nepovinné. Vyber až %1$d. Každý povede až dva tréninky týdně (mrtvý tah jeden), s těžšími sériemi a delší pauzou, při podobném týdenním objemu. Je potřeba samotný cvik nebo jeho varianta s velkou činkou: pokud to vybavení nebo úroveň nedovolí, plán ti to řekne. Plán si své cviky ponechá; nový plán může vybrat jiné.</string>
+    <string name="onb_lifts_hint">Nepovinné. Vyber až %1$d. Každý povede až dva tréninky týdně (mrtvý tah jeden), s těžšími sériemi. V krátkých trénincích mohou jiné cviky dostat méně sérií. Je potřeba samotný cvik nebo jeho varianta s velkou činkou: pokud to vybavení nebo úroveň nedovolí, plán ti to řekne. Plán si své cviky ponechá; nový plán může vybrat jiné.</string>
     <string name="overview_lifts">Cviky, ve kterých chceš být silnější: %1$s</string>
     <string name="lift_squat">Dřep</string>
     <string name="lift_deadlift">Mrtvý tah</string>

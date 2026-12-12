@@ -865,7 +865,7 @@
     <string name="manual_level_title">Niveau (facultatif)</string>
     <string name="not_declared">Non précisé</string>
     <string name="onb_lifts">Mouvements où tu veux gagner en force</string>
-    <string name="onb_lifts_hint">Facultatif. Choisis-en jusqu\'à %1$d. Chacun mène jusqu\'à deux séances par semaine (le soulevé de terre, une), avec des séries plus lourdes et plus de repos, à volume hebdomadaire comparable. Il faut le mouvement lui-même ou une variante à la barre : si ton matériel ou ton niveau ne le permettent pas, le plan te le dit. Un plan garde ses mouvements ; un nouveau plan peut en choisir d\'autres.</string>
+    <string name="onb_lifts_hint">Facultatif. Choisis-en jusqu\'à %1$d. Chacun mène jusqu\'à deux séances par semaine (le soulevé de terre, une), avec des séries plus lourdes. Dans les séances courtes, d\'autres exercices peuvent avoir moins de séries. Il faut le mouvement lui-même ou une variante à la barre : si ton matériel ou ton niveau ne le permettent pas, le plan te le dit. Un plan garde ses mouvements ; un nouveau plan peut en choisir d\'autres.</string>
     <string name="overview_lifts">Mouvements où tu veux gagner en force : %1$s</string>
     <string name="lift_squat">Squat</string>
     <string name="lift_deadlift">Soulevé de terre</string>

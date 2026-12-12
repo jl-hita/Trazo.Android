@@ -865,7 +865,7 @@
     <string name="manual_level_title">Nivell (opcional)</string>
     <string name="not_declared">Sense indicar</string>
     <string name="onb_lifts">Exercicis en què vols ser més fort</string>
-    <string name="onb_lifts_hint">Opcional. Tria fins a %1$d. Cadascun serà l\'exercici principal de fins a dues sessions per setmana (el pes mort, una), amb sèries més pesades i més descans, amb un volum setmanal semblant. Cal l\'exercici mateix o una variant amb barra: si el teu material o nivell no ho permeten, el pla t\'ho diu. Un pla conserva els seus exercicis; un pla nou en pot triar d\'altres.</string>
+    <string name="onb_lifts_hint">Opcional. Tria fins a %1$d. Cadascun serà l\'exercici principal de fins a dues sessions per setmana (el pes mort, una), amb sèries més pesades. En sessions curtes, altres exercicis poden quedar amb menys sèries. Cal l\'exercici mateix o una variant amb barra: si el teu material o nivell no ho permeten, el pla t\'ho diu. Un pla conserva els seus exercicis; un pla nou en pot triar d\'altres.</string>
     <string name="overview_lifts">Exercicis en què vols ser més fort: %1$s</string>
     <string name="lift_squat">Esquat</string>
     <string name="lift_deadlift">Pes mort</string>

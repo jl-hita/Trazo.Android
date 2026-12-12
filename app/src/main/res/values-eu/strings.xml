@@ -860,7 +860,7 @@
     <string name="manual_level_title">Maila (aukerakoa)</string>
     <string name="not_declared">Adierazi gabe</string>
     <string name="onb_lifts">Indartsuago izan nahi duzun altxaldiak</string>
-    <string name="onb_lifts_hint">Aukerakoa. Aukeratu %1$d arte. Bakoitzak astean bi saio gehienez gidatzen ditu (pisu hilak bat), serie astunagoekin eta atseden luzeagoarekin, asteko antzeko bolumenarekin. Altxaldia bera edo barradun aldaera bat behar da: zure materialak edo mailak uzten ez badu, planak esango dizu. Planak bere altxaldiak mantentzen ditu; plan berri batek beste batzuk aukera ditzake.</string>
+    <string name="onb_lifts_hint">Aukerakoa. Aukeratu %1$d arte. Bakoitzak astean bi saio gehienez gidatzen ditu (pisu hilak bat), serie astunagoekin. Saio laburretan, beste ariketek serie gutxiago izan ditzakete. Altxaldia bera edo barradun aldaera bat behar da: zure materialak edo mailak uzten ez badu, planak esango dizu. Planak bere altxaldiak mantentzen ditu; plan berri batek beste batzuk aukera ditzake.</string>
     <string name="overview_lifts">Indartsuago izan nahi duzun altxaldiak: %1$s</string>
     <string name="lift_squat">Sentadilla</string>
     <string name="lift_deadlift">Pisu hila</string>

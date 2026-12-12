@@ -865,7 +865,7 @@
     <string name="manual_level_title">Razina (neobavezno)</string>
     <string name="not_declared">Nije navedeno</string>
     <string name="onb_lifts">Vježbe u kojima želiš biti jači</string>
-    <string name="onb_lifts_hint">Neobavezno. Odaberi do %1$d. Svaka vodi najviše dva treninga tjedno (mrtvo dizanje jedan), s težim serijama i duljim odmorom, uz sličan tjedni volumen. Potrebna je sama vježba ili njezina varijanta sa šipkom: ako tvoja oprema ili razina to ne dopuštaju, plan će ti to reći. Plan zadržava svoje vježbe; novi plan može odabrati druge.</string>
+    <string name="onb_lifts_hint">Neobavezno. Odaberi do %1$d. Svaka vodi najviše dva treninga tjedno (mrtvo dizanje jedan), s težim serijama. U kratkim treninzima druge vježbe mogu dobiti manje serija. Potrebna je sama vježba ili njezina varijanta sa šipkom: ako tvoja oprema ili razina to ne dopuštaju, plan će ti to reći. Plan zadržava svoje vježbe; novi plan može odabrati druge.</string>
     <string name="overview_lifts">Vježbe u kojima želiš biti jači: %1$s</string>
     <string name="lift_squat">Čučanj</string>
     <string name="lift_deadlift">Mrtvo dizanje</string>

@@ -860,7 +860,7 @@
     <string name="manual_level_title">Niveau (optional)</string>
     <string name="not_declared">Nicht angegeben</string>
     <string name="onb_lifts">Übungen, in denen du stärker werden willst</string>
-    <string name="onb_lifts_hint">Optional. Wähle bis zu %1$d. Jede führt bis zu zwei Einheiten pro Woche an (Kreuzheben eine), mit schwereren Sätzen und längerer Pause, bei etwa gleichem Wochenvolumen. Nötig ist die Übung selbst oder eine Langhantelvariante: Wenn Ausrüstung oder Niveau das nicht erlauben, sagt es dir der Plan. Ein Plan behält seine Übungen; ein neuer Plan kann andere wählen.</string>
+    <string name="onb_lifts_hint">Optional. Wähle bis zu %1$d. Jede führt bis zu zwei Einheiten pro Woche an (Kreuzheben eine), mit schwereren Sätzen. In kurzen Einheiten bekommen andere Übungen möglicherweise weniger Sätze. Nötig ist die Übung selbst oder eine Langhantelvariante: Wenn Ausrüstung oder Niveau das nicht erlauben, sagt es dir der Plan. Ein Plan behält seine Übungen; ein neuer Plan kann andere wählen.</string>
     <string name="overview_lifts">Übungen, in denen du stärker werden willst: %1$s</string>
     <string name="lift_squat">Kniebeuge</string>
     <string name="lift_deadlift">Kreuzheben</string>

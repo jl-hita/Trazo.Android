@@ -855,7 +855,7 @@
     <string name="manual_level_title">レベル（任意）</string>
     <string name="not_declared">未設定</string>
     <string name="onb_lifts">強くなりたい種目</string>
-    <string name="onb_lifts_hint">任意です。最大%1$d個まで選べます。選んだ種目は週に最大2回（デッドリフトは1回）のセッションの主種目になり、週の総ボリュームはほぼ変えずに、より重いセットと長めの休憩で行います。その種目自体かバーベルの派生種目が必要です。器具やレベルで行えない場合はプランに表示されます。プランは選んだ種目を保持します。新しいプランでは別の種目を選べます。</string>
+    <string name="onb_lifts_hint">任意です。最大%1$d個まで選べます。選んだ種目は週に最大2回（デッドリフトは1回）のセッションの主種目になり、より重いセットで行います。短いセッションでは、ほかの種目のセット数が少なくなることがあります。その種目自体かバーベルの派生種目が必要です。器具やレベルで行えない場合はプランに表示されます。プランは選んだ種目を保持します。新しいプランでは別の種目を選べます。</string>
     <string name="overview_lifts">強くなりたい種目：%1$s</string>
     <string name="lift_squat">スクワット</string>
     <string name="lift_deadlift">デッドリフト</string>

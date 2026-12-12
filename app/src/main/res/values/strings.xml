@@ -906,7 +906,7 @@
     <string name="manual_level_title">Level (optional)</string>
     <string name="not_declared">Not stated</string>
     <string name="onb_lifts">Lifts to get stronger at</string>
-    <string name="onb_lifts_hint">Optional. Choose up to %1$d. Each one leads up to two sessions a week (the deadlift, one) with heavier sets and longer rest, at about the same weekly volume. It takes the lift itself or a barbell variation: if your equipment or level do not allow it, the plan tells you. A plan keeps its lifts; a new plan can choose others.</string>
+    <string name="onb_lifts_hint">Optional. Choose up to %1$d. Each one leads up to two sessions a week (the deadlift, one) with heavier sets. In short sessions, other exercises may get fewer sets. It takes the lift itself or a barbell variation: if your equipment or level do not allow it, the plan tells you. A plan keeps its lifts; a new plan can choose others.</string>
     <string name="overview_lifts">Lifts to get stronger at: %1$s</string>
     <string name="lift_squat">Squat</string>
     <string name="lift_deadlift">Deadlift</string>

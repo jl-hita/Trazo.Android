@@ -865,7 +865,7 @@
     <string name="manual_level_title">Nível (opcional)</string>
     <string name="not_declared">Não indicado</string>
     <string name="onb_lifts">Exercícios em que queres ficar mais forte</string>
-    <string name="onb_lifts_hint">Opcional. Escolhe até %1$d. Cada um lidera até duas sessões por semana (o peso morto, uma), com séries mais pesadas e mais descanso, com um volume semanal semelhante. É preciso o próprio exercício ou uma variante com barra: se o teu material ou nível não o permitirem, o plano avisa. Um plano mantém os seus exercícios; um plano novo pode escolher outros.</string>
+    <string name="onb_lifts_hint">Opcional. Escolhe até %1$d. Cada um lidera até duas sessões por semana (o peso morto, uma), com séries mais pesadas. Em sessões curtas, outros exercícios podem ficar com menos séries. É preciso o próprio exercício ou uma variante com barra: se o teu material ou nível não o permitirem, o plano avisa. Um plano mantém os seus exercícios; um plano novo pode escolher outros.</string>
     <string name="overview_lifts">Exercícios em que queres ficar mais forte: %1$s</string>
     <string name="lift_squat">Agachamento</string>
     <string name="lift_deadlift">Peso morto</string>
