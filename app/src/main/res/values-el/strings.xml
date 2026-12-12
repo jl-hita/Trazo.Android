@@ -859,4 +859,14 @@
     <string name="manual_goal_title">Στόχος (προαιρετικό)</string>
     <string name="manual_level_title">Επίπεδο (προαιρετικό)</string>
     <string name="not_declared">Δεν δηλώθηκε</string>
+    <string name="onb_lifts">Ασκήσεις στις οποίες θέλεις να γίνεις πιο δυνατός</string>
+    <string name="onb_lifts_hint">Προαιρετικό. Επίλεξε έως %1$d. Καθεμία ηγείται έως δύο προπονήσεων την εβδομάδα (οι άρσεις θανάτου μίας), με βαρύτερα σετ. Σε σύντομες προπονήσεις, άλλες ασκήσεις μπορεί να πάρουν λιγότερα σετ. Χρειάζεται η ίδια η άσκηση ή παραλλαγή της με μπάρα: αν ο εξοπλισμός ή το επίπεδό σου δεν το επιτρέπουν, το πρόγραμμα σου το λέει. Ένα πρόγραμμα κρατά τις ασκήσεις του· ένα νέο μπορεί να επιλέξει άλλες.</string>
+    <string name="overview_lifts">Ασκήσεις στις οποίες θέλεις να γίνεις πιο δυνατός: %1$s</string>
+    <string name="lift_squat">Καθίσματα</string>
+    <string name="lift_deadlift">Άρσεις θανάτου</string>
+    <string name="lift_bench">Πιέσεις στήθους</string>
+    <string name="lift_ohp">Πιέσεις ώμων</string>
+    <string name="overview_lift_applied">%1$s: %2$s, προπονήσεις την εβδομάδα: %3$d</string>
+    <string name="overview_lift_variation">%1$s (παραλλαγή): %2$s, προπονήσεις την εβδομάδα: %3$d</string>
+    <string name="overview_lift_not_applied">%1$s: δεν γίνεται με τον εξοπλισμό, το επίπεδο ή τις εξαιρέσεις σου, οπότε το πρόγραμμα δεν προσθέτει ειδική δουλειά</string>
 </resources>
