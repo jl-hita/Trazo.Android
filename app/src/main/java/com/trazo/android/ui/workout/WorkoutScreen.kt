@@ -188,14 +188,10 @@ fun WorkoutScreen(
                         }
                     }
                     FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null, state.session?.adviceWithheld == true)?.let { hint ->
-                        val kg = WorkoutViewModel.formatKg(hint.weightKg)
                         Text(
-                            stringResource(if (hint.heavier) R.string.workout_next_heavier else R.string.workout_next_lighter, kg),
+                            stringResource(if (hint == LoadHint.Heavier) R.string.workout_next_heavier else R.string.workout_next_lighter),
                             color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
                         )
-                        TrazoLink(onClick = { viewModel.useLoad(ex.exerciseId, hint.weightKg) }, modifier = Modifier.heightIn(min = MinTouch)) {
-                            Text(stringResource(R.string.workout_use_load, kg))
-                        }
                     }
                     WorkoutViewModel.workloadQuestions(state.entries, position).forEach { muscle ->
                         MuscleQuestion(
@@ -259,6 +255,16 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
         stringResource(R.string.workout_proposal_recalibrate),
         color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
     )
+    // Which way to go without saying to what: the loads the user has are not known.
+    val guidance = if (last.adviceWithheld || !mode.asksForWeight) null else when (last.loadGuidance) {
+        "next_available" -> if (mode == LoadMode.Assisted) R.string.workout_guidance_next_help else R.string.workout_guidance_next
+        "lower_available" -> R.string.workout_guidance_lower
+        else -> null
+    }
+    if (guidance != null) {
+        Text(stringResource(guidance), color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall)
+        return
+    }
     // In a plan the user wrote the card only repeats what was lifted: a change is offered apart, to be accepted.
     val proposed = last.suggestedLoadKg.takeUnless { manual && last.suggestionBasis != "repeat" }
     if (showProposal && proposed != null) Text(

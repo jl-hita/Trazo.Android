@@ -131,9 +131,11 @@
     <string name="session_warmup">Uppvärmningsset: %1$d</string>
     <string name="session_first_load">Ingen målvikt ännu: du väljer den själv i första setet.</string>
     <string name="workout_first_load">Första gången med den här övningen: välj en vikt du klarar %1$d–%2$d repetitioner med och har ett par kvar i reserv.</string>
-    <string name="workout_next_lighter">Första setet var tyngre än planerat: testa %1$s kg i resten.</string>
-    <string name="workout_next_heavier">Första setet var mycket lättare än planerat: testa %1$s kg i resten.</string>
-    <string name="workout_use_load">Använd %1$s kg</string>
+    <string name="workout_next_lighter">Första setet var tyngre än planerat: använd den närmast lättare vikten du har i resten.</string>
+    <string name="workout_next_heavier">Första setet var mycket lättare än planerat: använd nästa tyngre vikt i resten, om hoppet inte är stort.</string>
+    <string name="workout_guidance_next">Nästa gång kan du öka: använd nästa tyngre vikt du har. Är hoppet stort, behåll belastningen och lägg till repetitioner.</string>
+    <string name="workout_guidance_next_help">Nästa gång kan du använda mindre hjälp: gå ner ett steg på maskinen.</string>
+    <string name="workout_guidance_lower">Gå ner i vikt: använd den närmast lättare vikten du har.</string>
     <string name="workout_weight_added">Extra vikt (kg)</string>
     <string name="workout_weight_assist">Hjälp (kg)</string>
     <string name="exercise_mode_bodyweight">Kroppsvikt</string>

@@ -19,13 +19,13 @@ class FirstSetLoadHintTest {
 
     @Test
     fun aHardFirstSetProposesLessLoad() {
-        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(entry("100", "4", "0"), false))
-        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(entry("100", "2", ""), false))
+        assertEquals(LoadHint.Lighter, FirstSetLoadHint.of(entry("100", "4", "0"), false))
+        assertEquals(LoadHint.Lighter, FirstSetLoadHint.of(entry("100", "2", ""), false))
     }
 
     @Test
     fun aVeryEasyFirstSetProposesMore_unlessSomethingHurts() {
-        assertEquals(LoadHint(105.0, true), FirstSetLoadHint.of(entry("100", "6", "4"), false))
+        assertEquals(LoadHint.Heavier, FirstSetLoadHint.of(entry("100", "6", "4"), false))
         assertNull(FirstSetLoadHint.of(entry("100", "6", "4"), true))
     }
 
@@ -34,14 +34,25 @@ class FirstSetLoadHintTest {
         val held = entry("100", "6", "4").let { it.copy(exercise = it.exercise.copy(increaseOnHold = true)) }
         assertNull(FirstSetLoadHint.of(held, false))
         val hard = entry("100", "2", "0").let { it.copy(exercise = it.exercise.copy(increaseOnHold = true)) }
-        assertEquals(LoadHint(95.0, false), FirstSetLoadHint.of(hard, false))
+        assertEquals(LoadHint.Lighter, FirstSetLoadHint.of(hard, false))
     }
 
     @Test
-    fun nothingIsProposedWhenAsPlanned_notDone_orTheStepIsTooBig() {
+    fun nothingIsSaidWhenAsPlanned_orNotDone() {
         assertNull(FirstSetLoadHint.of(entry("100", "5", "2"), false))
         assertNull(FirstSetLoadHint.of(entry("100", "2", "0", done = false), false))
-        assertNull(FirstSetLoadHint.of(entry("6", "2", "0"), false))
+    }
+
+    /** No weight is named, so a light load is told which way too: there is no step to be too big. */
+    @Test
+    fun aLightLoadIsToldWhichWayWithoutANumber() {
+        assertEquals(LoadHint.Lighter, FirstSetLoadHint.of(entry("6", "2", "0"), false))
+    }
+
+    @Test
+    fun nothingLeftToSayOnceTheOtherSetsWereChangedThatWay() {
+        val changed = entry("100", "2", "0").let { it.copy(sets = listOf(it.sets[0], SetEntry("90"), SetEntry("90"))) }
+        assertNull(FirstSetLoadHint.of(changed, false))
     }
 
     @Test

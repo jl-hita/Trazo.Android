@@ -136,9 +136,11 @@
     <string name="session_warmup">Series de calentamiento: %1$d</string>
     <string name="session_first_load">Aún sin peso objetivo: lo eliges tú en la primera serie.</string>
     <string name="workout_first_load">Primera vez con este ejercicio: elige un peso con el que hagas %1$d–%2$d repeticiones dejando un par en reserva.</string>
-    <string name="workout_next_lighter">La primera serie costó más de lo previsto: prueba con %1$s kg en las demás.</string>
-    <string name="workout_next_heavier">La primera serie fue mucho más fácil de lo previsto: prueba con %1$s kg en las demás.</string>
-    <string name="workout_use_load">Usar %1$s kg</string>
+    <string name="workout_next_lighter">La primera serie costó más de lo previsto: usa en las demás el siguiente peso más ligero que tengas.</string>
+    <string name="workout_next_heavier">La primera serie fue mucho más fácil de lo previsto: usa en las demás el siguiente peso que tengas, si el salto no es grande.</string>
+    <string name="workout_guidance_next">La próxima vez puedes subir: usa el siguiente peso que tengas. Si el salto es grande, mantén la carga y suma repeticiones.</string>
+    <string name="workout_guidance_next_help">La próxima vez puedes usar menos ayuda: baja al siguiente nivel de la máquina.</string>
+    <string name="workout_guidance_lower">Baja el peso: usa el siguiente más ligero que tengas.</string>
     <string name="workout_weight_added">Lastre (kg)</string>
     <string name="workout_weight_assist">Ayuda (kg)</string>
     <string name="exercise_mode_bodyweight">Peso corporal</string>

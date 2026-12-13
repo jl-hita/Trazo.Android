@@ -115,7 +115,12 @@ data class LastSetView(val setNumber: Int, val weightKg: Double?, val repetition
 data class LastPerformanceView(
     val date: String, val sets: List<LastSetView>, val suggestedLoadKg: Double?, val suggestionBasis: String?, val basedOnSessions: Int? = null,
     /** Only what was done is given (a manual plan without Premium): nothing is proposed or put in the fields. */
-    val adviceWithheld: Boolean = false
+    val adviceWithheld: Boolean = false,
+    /**
+     * The load should change but which one the user has is not known: "next_available" or "lower_available". No number comes with it.
+     * Null with an older server.
+     */
+    val loadGuidance: String? = null
 )
 
 data class ExerciseRefView(val exerciseId: String, val name: String)

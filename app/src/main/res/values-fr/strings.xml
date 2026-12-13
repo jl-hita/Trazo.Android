@@ -131,9 +131,11 @@
     <string name="session_warmup">Séries d\'échauffement : %1$d</string>
     <string name="session_first_load">Pas encore de charge cible : tu la choisis à la première série.</string>
     <string name="workout_first_load">Première fois avec cet exercice : choisis une charge qui te permet de faire %1$d–%2$d répétitions avec deux en réserve.</string>
-    <string name="workout_next_lighter">La première série a été plus dure que prévu : essaie %1$s kg pour les suivantes.</string>
-    <string name="workout_next_heavier">La première série a été bien plus facile que prévu : essaie %1$s kg pour les suivantes.</string>
-    <string name="workout_use_load">Utiliser %1$s kg</string>
+    <string name="workout_next_lighter">La première série a été plus dure que prévu : pour les autres, prenez la charge immédiatement inférieure dont vous disposez.</string>
+    <string name="workout_next_heavier">La première série a été bien plus facile que prévu : pour les autres, prenez la charge supérieure suivante, si le saut n\'est pas grand.</string>
+    <string name="workout_guidance_next">La prochaine fois, vous pouvez monter : prenez la charge supérieure suivante dont vous disposez. Si le saut est grand, gardez la charge et ajoutez des répétitions.</string>
+    <string name="workout_guidance_next_help">La prochaine fois, vous pouvez utiliser moins d\'aide : descendez d\'un cran sur la machine.</string>
+    <string name="workout_guidance_lower">Allégez : prenez la charge immédiatement inférieure dont vous disposez.</string>
     <string name="workout_weight_added">Charge ajoutée (kg)</string>
     <string name="workout_weight_assist">Assistance (kg)</string>
     <string name="exercise_mode_bodyweight">Poids du corps</string>

@@ -1,16 +1,14 @@
 package com.trazo.android.ui.workout
 
 import com.trazo.android.data.model.LoadMode
-import kotlin.math.max
-import kotlin.math.roundToInt
 
-/** A load proposed for the rest of the sets of an exercise, from how the first one went. */
-data class LoadHint(val weightKg: Double, val heavier: Boolean)
+/** Which way to move the load for the rest of the sets of an exercise, from how the first one went. */
+enum class LoadHint { Heavier, Lighter }
 
 /**
  * Autoregulation inside the session. Only the first set is read: the server judges an exercise by the load most of its sets used and
- * tolerates one that differs, so changing the load later would leave the session out of the progression. The step is about 5 % (never
- * less than the smallest usual one, and nothing when that step is more than 10 % of the load). The figures are a product choice.
+ * tolerates one that differs, so changing the load later would leave the session out of the progression. No weight is named: which
+ * ones the user has is not known. The thresholds are a product choice.
  */
 object FirstSetLoadHint {
     private const val RESERVE_GAP = 2.0
@@ -31,12 +29,9 @@ object FirstSetLoadHint {
         if (!tooHeavy && !tooLight) return null
         // The server holds the increase: only a lighter load may still be proposed.
         if (!tooHeavy && ex.increaseOnHold) return null
-        val increment = if (weight < 20.0) 1.0 else 2.5
-        val step = max(increment, (weight * 0.05 / increment).roundToInt() * increment)
-        if (step > weight * 0.10) return null
-        val next = if (tooHeavy) weight - step else weight + step
-        // Already written in the remaining sets: nothing left to propose.
-        if (entry.sets.drop(1).all { WorkoutViewModel.parseWeight(it.weight) == next }) return null
-        return LoadHint(next, heavier = !tooHeavy)
+        // Already changed that way in the remaining sets: nothing left to say.
+        val rest = entry.sets.drop(1).map { WorkoutViewModel.parseWeight(it.weight) }
+        if (rest.all { it != null && if (tooHeavy) it < weight else it > weight }) return null
+        return if (tooHeavy) LoadHint.Lighter else LoadHint.Heavier
     }
 }

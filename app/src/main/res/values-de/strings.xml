@@ -131,9 +131,11 @@
     <string name="session_warmup">Aufwärmsätze: %1$d</string>
     <string name="session_first_load">Noch kein Zielgewicht: Du wählst es im ersten Satz selbst.</string>
     <string name="workout_first_load">Erstes Mal bei dieser Übung: Wähle ein Gewicht, mit dem du %1$d–%2$d Wiederholungen schaffst und noch zwei in Reserve hast.</string>
-    <string name="workout_next_lighter">Der erste Satz war schwerer als geplant: Versuche bei den übrigen %1$s kg.</string>
-    <string name="workout_next_heavier">Der erste Satz war viel leichter als geplant: Versuche bei den übrigen %1$s kg.</string>
-    <string name="workout_use_load">%1$s kg verwenden</string>
+    <string name="workout_next_lighter">Der erste Satz war schwerer als geplant: nimm für die übrigen das nächstleichtere Gewicht, das du hast.</string>
+    <string name="workout_next_heavier">Der erste Satz war viel leichter als geplant: nimm für die übrigen das nächstschwerere Gewicht, das du hast, wenn der Sprung nicht groß ist.</string>
+    <string name="workout_guidance_next">Beim nächsten Mal kannst du steigern: nimm das nächstschwerere Gewicht, das du hast. Ist der Sprung groß, behalte die Last und steigere die Wiederholungen.</string>
+    <string name="workout_guidance_next_help">Beim nächsten Mal kannst du weniger Unterstützung nehmen: geh an der Maschine eine Stufe zurück.</string>
+    <string name="workout_guidance_lower">Geh runter: nimm das nächstleichtere Gewicht, das du hast.</string>
     <string name="workout_weight_added">Zusatzgewicht (kg)</string>
     <string name="workout_weight_assist">Unterstützung (kg)</string>
     <string name="exercise_mode_bodyweight">Körpergewicht</string>

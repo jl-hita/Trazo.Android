@@ -138,9 +138,11 @@
     <string name="session_warmup">Opwarmsets: %1$d</string>
     <string name="session_first_load">Nog geen streefgewicht: dat kies je zelf in je eerste set.</string>
     <string name="workout_first_load">Eerste keer met deze oefening: kies een gewicht waarmee je %1$d–%2$d herhalingen haalt met er nog twee in reserve.</string>
-    <string name="workout_next_lighter">De eerste set was zwaarder dan gepland: probeer %1$s kg voor de rest.</string>
-    <string name="workout_next_heavier">De eerste set was veel lichter dan gepland: probeer %1$s kg voor de rest.</string>
-    <string name="workout_use_load">%1$s kg gebruiken</string>
+    <string name="workout_next_lighter">De eerste set was zwaarder dan gepland: gebruik voor de rest het eerstvolgende lichtere gewicht dat je hebt.</string>
+    <string name="workout_next_heavier">De eerste set was veel makkelijker dan gepland: gebruik voor de rest het eerstvolgende zwaardere gewicht, als de sprong niet groot is.</string>
+    <string name="workout_guidance_next">De volgende keer kun je omhoog: gebruik het eerstvolgende zwaardere gewicht dat je hebt. Is de sprong groot, houd de belasting aan en voeg herhalingen toe.</string>
+    <string name="workout_guidance_next_help">De volgende keer kun je minder ondersteuning gebruiken: ga op de machine een stand lager.</string>
+    <string name="workout_guidance_lower">Ga omlaag: gebruik het eerstvolgende lichtere gewicht dat je hebt.</string>
     <string name="workout_weight_added">Extra gewicht (kg)</string>
     <string name="workout_weight_assist">Hulp (kg)</string>
     <string name="exercise_mode_bodyweight">Lichaamsgewicht</string>
