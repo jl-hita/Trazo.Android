@@ -443,6 +443,7 @@
     <string name="feature_session">вход</string>
     <string name="feature_analytics">статистика использования</string>
     <string name="workout_last_time">В прошлый раз (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">В прошлый раз в упражнении «%1$s», которое заменено этим (%2$s): %3$s. Только для сравнения.</string>
     <string name="workout_proposal_increase">Предлагаемый вес: %1$s кг (вы достигли верхней границы диапазона: добавьте немного веса)</string>
     <string name="workout_proposal_repeat">Предлагаемый вес: %1$s кг (повторите вес и постарайтесь сделать больше повторений)</string>
     <string name="workout_proposal_recalibrate">Прошло много времени: начните с лёгкого веса и подберите сегодняшний по запасу повторений</string>

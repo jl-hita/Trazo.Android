@@ -443,6 +443,7 @@
     <string name="feature_session">kirjautuminen</string>
     <string name="feature_analytics">käyttötilastot</string>
     <string name="workout_last_time">Viime kerralla (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Viime kerta liikkeellä %1$s, jonka tämä korvaa (%2$s): %3$s. Vain viitteeksi.</string>
     <string name="workout_proposal_increase">Ehdotettu paino: %1$s kg (saavutit vaihteluvälin ylärajan: nosta painoa hieman)</string>
     <string name="workout_proposal_repeat">Ehdotettu paino: %1$s kg (toista paino ja tavoittele enemmän toistoja)</string>
     <string name="workout_proposal_recalibrate">Edellisestä on aikaa: aloita kevyesti ja etsi päivän paino varalle jäävien toistojen mukaan</string>

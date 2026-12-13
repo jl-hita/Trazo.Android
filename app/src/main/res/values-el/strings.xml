@@ -443,6 +443,7 @@
     <string name="feature_session">σύνδεση</string>
     <string name="feature_analytics">στατιστικά χρήσης</string>
     <string name="workout_last_time">Την τελευταία φορά (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Την τελευταία φορά με %1$s, την άσκηση που αντικαθιστά αυτή (%2$s): %3$s. Μόνο ενδεικτικά.</string>
     <string name="workout_proposal_increase">Προτεινόμενο βάρος: %1$s kg (έφτασες στο ανώτατο όριο του εύρους: ανέβα λίγο σε βάρος)</string>
     <string name="workout_proposal_repeat">Προτεινόμενο βάρος: %1$s kg (επανάλαβε το βάρος και στόχευσε σε περισσότερες επαναλήψεις)</string>
     <string name="workout_proposal_recalibrate">Πέρασε καιρός: ξεκίνα ελαφριά και βρες το σημερινό βάρος από τις επαναλήψεις που σου μένουν</string>

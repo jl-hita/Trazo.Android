@@ -443,6 +443,7 @@
     <string name="feature_session">inloggen</string>
     <string name="feature_analytics">gebruiksstatistieken</string>
     <string name="workout_last_time">Vorige keer (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Vorige keer met %1$s, de oefening die deze vervangt (%2$s): %3$s. Alleen ter referentie.</string>
     <string name="workout_proposal_increase">Voorgesteld gewicht: %1$s kg (je haalde de bovenkant van het bereik: ga iets zwaarder)</string>
     <string name="workout_proposal_repeat">Voorgesteld gewicht: %1$s kg (herhaal het gewicht en mik op meer herhalingen)</string>
     <string name="workout_proposal_recalibrate">Het is een tijd geleden: begin licht en bepaal het gewicht van vandaag op basis van de herhalingen die je overhoudt</string>

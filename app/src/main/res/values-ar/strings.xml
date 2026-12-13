@@ -443,6 +443,7 @@
     <string name="feature_session">تسجيل الدخول</string>
     <string name="feature_analytics">إحصاءات الاستخدام</string>
     <string name="workout_last_time">المرة الماضية (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">آخر مرة في تمرين %1$s الذي حلّ هذا محله (%2$s): %3$s. للاسترشاد فقط.</string>
     <string name="workout_proposal_increase">الوزن المقترح: %1$s كغ (وصلت إلى الحد الأعلى للنطاق: ارفع الوزن قليلًا)</string>
     <string name="workout_proposal_repeat">الوزن المقترح: %1$s كغ (كرّر الوزن واستهدف تكرارات أكثر)</string>
     <string name="workout_proposal_recalibrate">مرّ وقت طويل: ابدأ بوزن خفيف وحدّد وزن اليوم حسب التكرارات المتبقية لديك</string>

@@ -91,6 +91,11 @@ data class ExerciseView(
     val swappedFromExerciseId: String?,
     /** What the user did the last time (any plan), with a proposed load; null when never logged. */
     val lastPerformance: LastPerformanceView? = null,
+    /**
+     * A swapped exercise never done before: what was done last with the exercise it replaced ([swappedFromExerciseId]). Only to be
+     * read: it is another exercise, so nothing of it is proposed or put in the fields.
+     */
+    val replacedPerformance: LastPerformanceView? = null,
     /** Letter of the superset this exercise belongs to (consecutive exercises with the same letter), or null. */
     val supersetGroup: String? = null,
     /** True when the user added it to this session on top of the program (it is not repeated in other sessions). */

@@ -443,6 +443,7 @@
     <string name="feature_session">saio-hasiera</string>
     <string name="feature_analytics">erabilera-estatistikak</string>
     <string name="workout_last_time">Azken aldian (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Honek ordezkatzen duen %1$s ariketan, azken aldia (%2$s): %3$s. Erreferentzia gisa soilik.</string>
     <string name="workout_proposal_increase">Proposatutako karga: %1$s kg (barrutiaren goiko muturrera iritsi zara: igo pixka bat pisua)</string>
     <string name="workout_proposal_repeat">Proposatutako karga: %1$s kg (errepikatu karga eta saiatu errepikapen gehiago egiten)</string>
     <string name="workout_proposal_recalibrate">Denbora asko igaro da: hasi arin eta bilatu gaurko karga erreserban dituzun errepikapenen arabera</string>

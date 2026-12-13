@@ -66,6 +66,9 @@ class ExerciseRepository(
         )
     }
 
+    /** An exercise of the phone's copy of the catalog, or null while there is no copy of it. */
+    suspend fun cataloged(id: String): CatalogExercise? = catalog?.let { disk { it.read() } }?.items?.firstOrNull { it.id == id }
+
     /** The set techniques a manual plan may use on an exercise. */
     suspend fun allowedTechniques(id: String): ApiResult<List<String>> {
         val saved = catalog?.let { disk { it.read() } }?.items?.firstOrNull { it.id == id }

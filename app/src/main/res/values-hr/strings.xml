@@ -443,6 +443,7 @@
     <string name="feature_session">prijava</string>
     <string name="feature_analytics">statistika korištenja</string>
     <string name="workout_last_time">Prošli put (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Zadnji put s vježbom %1$s, koju ova zamjenjuje (%2$s): %3$s. Samo za usporedbu.</string>
     <string name="workout_proposal_increase">Predložena težina: %1$s kg (došao si do gornje granice raspona: dodaj malo težine)</string>
     <string name="workout_proposal_repeat">Predložena težina: %1$s kg (ponovi težinu i ciljaj na više ponavljanja)</string>
     <string name="workout_proposal_recalibrate">Prošlo je dosta vremena: počni lagano i nađi današnju težinu prema ponavljanjima u rezervi</string>
