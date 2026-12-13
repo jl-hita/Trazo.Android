@@ -173,3 +173,17 @@ segundos, p. ej. 3 × 20–40 s; subir el tiempo en pasos de unos 5 s hasta un t
 aporta como estímulo de fuerza, y cercano a las normas de 100–120 s hasta el fallo menos un margen de RIR); al tope, pasar a una
 variante más difícil, y si no existe, mantener. Para usuarios con molestias lumbares, un modo opcional de tenidas cortas (≈10 s, varias
 series) como en la propuesta de McGill. La cadena de variantes depende del catálogo y hay que curarla; hoy solo hay `plank` y `side-plank`.
+
+## Qué pesos se nombran (INC-089)
+
+La app no calcula ningún peso. Muestra los que vienen del servidor o los que la persona anotó.
+
+`lastPerformance.loadGuidance` es un campo opcional de la semana:
+
+| Valor | Significado | En la app |
+|---|---|---|
+| `next_available` | Toca subir (con asistencia, menos ayuda) y no se sabe qué peso hay | Texto sin cifra; los campos parten de la última carga |
+| `lower_available` | La última carga fue demasiado alta | Texto sin cifra; los campos no se rellenan con esa carga |
+| ausente | Servidor antiguo, sin cambio que proponer o sin Premium | Como antes |
+
+El aviso tras la primera serie solo dice en qué dirección cambiar (`FirstSetLoadHint`), sin peso ni botón para aplicarlo.
