@@ -138,9 +138,11 @@
     <string name="session_warmup">Opvarmningssæt: %1$d</string>
     <string name="session_first_load">Ingen målvægt endnu: du vælger den selv i første sæt.</string>
     <string name="workout_first_load">Første gang med denne øvelse: vælg en vægt, du kan løfte %1$d–%2$d gange med et par gentagelser i reserve.</string>
-    <string name="workout_next_lighter">Første sæt var hårdere end planlagt: prøv %1$s kg i resten.</string>
-    <string name="workout_next_heavier">Første sæt var meget lettere end planlagt: prøv %1$s kg i resten.</string>
-    <string name="workout_use_load">Brug %1$s kg</string>
+    <string name="workout_next_lighter">Første sæt var hårdere end planlagt: brug den nærmeste lettere vægt, du har, i resten.</string>
+    <string name="workout_next_heavier">Første sæt var meget lettere end planlagt: brug den næste tungere vægt, du har, i resten, hvis springet ikke er stort.</string>
+    <string name="workout_guidance_next">Næste gang kan du gå op: brug den næste tungere vægt, du har. Hvis springet er stort, så behold belastningen og tilføj gentagelser.</string>
+    <string name="workout_guidance_next_help">Næste gang kan du bruge mindre hjælp: gå et trin ned på maskinen.</string>
+    <string name="workout_guidance_lower">Gå ned i vægt: brug den nærmeste lettere vægt, du har.</string>
     <string name="workout_weight_added">Ekstra vægt (kg)</string>
     <string name="workout_weight_assist">Hjælp (kg)</string>
     <string name="exercise_mode_bodyweight">Kropsvægt</string>
@@ -869,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, pas om ugen: %3$d</string>
     <string name="overview_lift_variation">%1$s (variant): %2$s, pas om ugen: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: ikke muligt med dit udstyr, niveau eller dine fravalg, så planen tilføjer intet specifikt arbejde</string>
+    <string name="load_q_heavier">Hvad er den næste tungere vægt, du har?</string>
+    <string name="load_q_lighter">Hvad er den næste lettere vægt, du har?</string>
+    <string name="load_q_less_help">Hvad er det næste niveau med mindre hjælp?</string>
+    <string name="load_q_current">Nu: %1$s kg. Skriv den, som du noterer dine sæt.</string>
+    <string name="load_q_field">Næste vægt (kg)</string>
+    <string name="load_q_save">Gem</string>
+    <string name="load_q_unknown">Det ved jeg ikke</string>
+    <string name="load_q_change">Skift</string>
+    <string name="load_q_err_heavier">Den skal være over %1$s kg.</string>
+    <string name="load_q_err_lighter">Den skal være under %1$s kg.</string>
+    <string name="load_q_err_far">Det er meget langt fra %1$s kg: tjek, at det er i kg.</string>
+    <string name="load_q_done">Noteret: din næste vægt er %1$s kg.</string>
+    <string name="load_q_big">Noteret: %1$s kg er et stort spring. Bliv ved %2$s kg indtil videre, og tag flere gentagelser.</string>
+    <string name="load_q_manual">Noteret: %1$s kg. Hvis ændringen stadig er relevant, anbefaler din plan den, så du kan acceptere.</string>
+    <string name="load_q_dunno">Fint: brug den næste, du finder.</string>
 </resources>

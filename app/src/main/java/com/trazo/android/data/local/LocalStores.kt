@@ -291,11 +291,13 @@ class WorkoutDraft(
     /** The session as it was being trained, so it can be taken up again without the server or the cached week. */
     val session: SessionView? = null,
     /** What was answered when finishing, for a workout taken back to be corrected. */
-    val form: DraftForm? = null
+    val form: DraftForm? = null,
+    /** The next weights answered in this workout. */
+    val loadAnswers: List<com.trazo.android.data.model.LoadAnswerRequest>? = null
 ) {
     /** Something was noted. A weight alone does not count: it comes filled in with the target. */
     val started: Boolean
-        get() = sets.any { it.done || it.reps.isNotBlank() || it.rir.isNotBlank() } || muscles != null || discomfort != null || form != null
+        get() = sets.any { it.done || it.reps.isNotBlank() || it.rir.isNotBlank() } || muscles != null || discomfort != null || form != null || loadAnswers != null
 }
 
 /** The answers of the finish dialog; all optional. */
@@ -311,8 +313,12 @@ class WorkoutDraftStore(private val store: JsonFileStore, private val now: () ->
     fun save(
         sessionId: String, sets: List<DraftSet>,
         muscles: Map<String, com.trazo.android.data.model.MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap(),
-        session: SessionView? = null, form: DraftForm? = null
-    ) = store.write(name(sessionId), WorkoutDraft(sessionId, sets, now(), muscles.ifEmpty { null }, discomfort.ifEmpty { null }, session, form))
+        session: SessionView? = null, form: DraftForm? = null,
+        loadAnswers: List<com.trazo.android.data.model.LoadAnswerRequest> = emptyList()
+    ) = store.write(
+        name(sessionId),
+        WorkoutDraft(sessionId, sets, now(), muscles.ifEmpty { null }, discomfort.ifEmpty { null }, session, form, loadAnswers.ifEmpty { null })
+    )
 
     /** The sessions started in the last [maxAgeMillis] and never finished, the latest first. */
     fun unfinished(maxAgeMillis: Long = PlanCache.DEFAULT_TTL_MILLIS): List<SessionView> =
@@ -326,7 +332,7 @@ class WorkoutDraftStore(private val store: JsonFileStore, private val now: () ->
     fun forgetHealthData() = store.names().filter { it.startsWith("draft_") }.forEach { file ->
         val draft = store.read<WorkoutDraft>(file, WorkoutDraft::class.java) ?: return@forEach
         if (draft.discomfort != null || draft.form != null) {
-            store.write(file, WorkoutDraft(draft.sessionId, draft.sets, draft.savedAtMillis, draft.muscles, session = draft.session, form = draft.form?.withoutHealthData()))
+            store.write(file, WorkoutDraft(draft.sessionId, draft.sets, draft.savedAtMillis, draft.muscles, session = draft.session, form = draft.form?.withoutHealthData(), loadAnswers = draft.loadAnswers))
         }
     }
     /** A draft written by a build whose fields were renamed (or that is damaged) is dropped instead of crashing the session. */

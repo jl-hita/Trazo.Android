@@ -131,9 +131,11 @@
     <string name="session_warmup">Sèries d\'escalfament: %1$d</string>
     <string name="session_first_load">Encara sense pes objectiu: el tries tu a la primera sèrie.</string>
     <string name="workout_first_load">Primera vegada amb aquest exercici: tria un pes amb què facis %1$d–%2$d repeticions deixant-ne un parell de reserva.</string>
-    <string name="workout_next_lighter">La primera sèrie ha costat més del previst: prova %1$s kg a la resta.</string>
-    <string name="workout_next_heavier">La primera sèrie ha estat molt més fàcil del previst: prova %1$s kg a la resta.</string>
-    <string name="workout_use_load">Fer servir %1$s kg</string>
+    <string name="workout_next_lighter">La primera sèrie ha costat més del previst: fes servir a la resta el pes més lleuger següent que tinguis.</string>
+    <string name="workout_next_heavier">La primera sèrie ha estat molt més fàcil del previst: fes servir a la resta el pes següent que tinguis, si el salt no és gran.</string>
+    <string name="workout_guidance_next">La pròxima vegada pots pujar: fes servir el pes següent que tinguis. Si el salt és gran, mantén la càrrega i suma repeticions.</string>
+    <string name="workout_guidance_next_help">La pròxima vegada pots fer servir menys ajuda: baixa al següent nivell de la màquina.</string>
+    <string name="workout_guidance_lower">Baixa el pes: fes servir el següent més lleuger que tinguis.</string>
     <string name="workout_weight_added">Llast (kg)</string>
     <string name="workout_weight_assist">Ajuda (kg)</string>
     <string name="exercise_mode_bodyweight">Pes corporal</string>
@@ -874,4 +876,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, sessions per setmana: %3$d</string>
     <string name="overview_lift_variation">%1$s (variant): %2$s, sessions per setmana: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: no és possible amb el teu material, nivell o exclusions, així que el pla no hi afegeix treball específic</string>
+    <string name="load_q_heavier">Quin és el pes superior següent que tens?</string>
+    <string name="load_q_lighter">Quin és el pes més lleuger següent que tens?</string>
+    <string name="load_q_less_help">Quin és el nivell següent amb menys ajuda que tens?</string>
+    <string name="load_q_current">Ara: %1$s kg. Escriu-lo com anotes les teves sèries.</string>
+    <string name="load_q_field">Pes següent (kg)</string>
+    <string name="load_q_save">Desa</string>
+    <string name="load_q_unknown">No ho sé</string>
+    <string name="load_q_change">Canvia</string>
+    <string name="load_q_err_heavier">Ha de ser més de %1$s kg.</string>
+    <string name="load_q_err_lighter">Ha de ser menys de %1$s kg.</string>
+    <string name="load_q_err_far">Queda molt lluny de %1$s kg: comprova que sigui en kg.</string>
+    <string name="load_q_done">Anotat: el teu pes següent és %1$s kg.</string>
+    <string name="load_q_big">Anotat: %1$s kg és un salt gran. De moment mantén %2$s kg i suma repeticions.</string>
+    <string name="load_q_manual">Anotat: %1$s kg. Si el canvi encara toca, el teu pla te\'l recomanarà perquè l\'acceptis.</string>
+    <string name="load_q_dunno">D\'acord: fes servir el següent que trobis.</string>
 </resources>

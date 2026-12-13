@@ -138,9 +138,11 @@
     <string name="session_warmup">Serije zagrevanja: %1$d</string>
     <string name="session_first_load">Još nema ciljne težine: biraš je sam u prvoj seriji.</string>
     <string name="workout_first_load">Prvi put s ovom vežbom: izaberi težinu uz koju radiš %1$d–%2$d ponavljanja, a da ti ostanu dva u rezervi.</string>
-    <string name="workout_next_lighter">Prva serija bila je teža od planiranog: probaj %1$s kg za ostale.</string>
-    <string name="workout_next_heavier">Prva serija bila je mnogo lakša od planiranog: probaj %1$s kg za ostale.</string>
-    <string name="workout_use_load">Koristi %1$s kg</string>
+    <string name="workout_next_lighter">Prva serija je bila teža od planirane: za ostale uzmi prvu lakšu težinu koju imaš.</string>
+    <string name="workout_next_heavier">Prva serija je bila mnogo lakša od planirane: za ostale uzmi prvu težu težinu, ako skok nije veliki.</string>
+    <string name="workout_guidance_next">Sledeći put možeš da povećaš: uzmi prvu težu težinu koju imaš. Ako je skok veliki, zadrži opterećenje i dodaj ponavljanja.</string>
+    <string name="workout_guidance_next_help">Sledeći put možeš da koristiš manje pomoći: spusti se na sledeći nivo na spravi.</string>
+    <string name="workout_guidance_lower">Smanji težinu: uzmi prvu lakšu koju imaš.</string>
     <string name="workout_weight_added">Dodatna težina (kg)</string>
     <string name="workout_weight_assist">Pomoć (kg)</string>
     <string name="exercise_mode_bodyweight">Telesna težina</string>
@@ -874,4 +876,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treninga nedeljno: %3$d</string>
     <string name="overview_lift_variation">%1$s (varijanta): %2$s, treninga nedeljno: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: nije moguće sa tvojom opremom, nivoom ili isključenjima, pa plan ne dodaje poseban rad za to</string>
+    <string name="load_q_heavier">Koja je sledeća veća težina koju imaš?</string>
+    <string name="load_q_lighter">Koja je sledeća manja težina koju imaš?</string>
+    <string name="load_q_less_help">Koji je sledeći nivo sa manje pomoći?</string>
+    <string name="load_q_current">Sada: %1$s kg. Upiši je onako kako beležiš serije.</string>
+    <string name="load_q_field">Sledeća težina (kg)</string>
+    <string name="load_q_save">Sačuvaj</string>
+    <string name="load_q_unknown">Ne znam</string>
+    <string name="load_q_change">Promeni</string>
+    <string name="load_q_err_heavier">Mora biti više od %1$s kg.</string>
+    <string name="load_q_err_lighter">Mora biti manje od %1$s kg.</string>
+    <string name="load_q_err_far">To je veoma daleko od %1$s kg: proveri da li je u kg.</string>
+    <string name="load_q_done">Zabeleženo: tvoja sledeća težina je %1$s kg.</string>
+    <string name="load_q_big">Zabeleženo: %1$s kg je veliki skok. Za sada zadrži %2$s kg i dodaj ponavljanja.</string>
+    <string name="load_q_manual">Zabeleženo: %1$s kg. Ako promena i dalje bude opravdana, plan će ti je preporučiti da je prihvatiš.</string>
+    <string name="load_q_dunno">U redu: uzmi sledeću koju nađeš.</string>
 </resources>

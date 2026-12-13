@@ -115,8 +115,27 @@ data class LastSetView(val setNumber: Int, val weightKg: Double?, val repetition
 data class LastPerformanceView(
     val date: String, val sets: List<LastSetView>, val suggestedLoadKg: Double?, val suggestionBasis: String?, val basedOnSessions: Int? = null,
     /** Only what was done is given (a manual plan without Premium): nothing is proposed or put in the fields. */
-    val adviceWithheld: Boolean = false
+    val adviceWithheld: Boolean = false,
+    /**
+     * The load should change but which one the user has is not known: "next_available" or "lower_available". No number comes with it.
+     * Null with an older server.
+     */
+    val loadGuidance: String? = null,
+    /** The next weight may be asked for. Null with an older server or when there is nothing to ask. */
+    val loadQuestion: LoadQuestionView? = null
 )
+
+/**
+ * The server asks for the next weight above ("heavier") or below ("lighter") [fromKg], in kilograms and counted as the sets are
+ * logged. [recommendableKg] is the heaviest answer that can be used at once (null going down) and [plausibleKg] the furthest one
+ * taken as an answer at all.
+ */
+data class LoadQuestionView(val fromKg: Double, val direction: String, val recommendableKg: Double?, val plausibleKg: Double) {
+    val heavier: Boolean get() = direction == "heavier"
+}
+
+/** What was answered, sent with the log of the workout. No [nextKg]: the person does not know it. */
+data class LoadAnswerRequest(val exerciseId: String, val fromKg: Double, val direction: String, val nextKg: Double? = null)
 
 data class ExerciseRefView(val exerciseId: String, val name: String)
 
@@ -344,7 +363,9 @@ data class LogSessionRequest(
     /** Identifies this request: sending it again (lost answer, queue, second device) returns the saved result. */
     val clientRequestId: String? = null,
     /** The questions about each muscle trained, by the muscle name of the prescription; only answered ones are sent. */
-    val muscleFeedback: Map<String, MuscleFeedbackRequest>? = null
+    val muscleFeedback: Map<String, MuscleFeedbackRequest>? = null,
+    /** The next weights answered during the workout. An older server ignores them. */
+    val loadAnswers: List<LoadAnswerRequest>? = null
 )
 
 fun LogSessionRequest.withoutHealthData() = copy(

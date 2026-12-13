@@ -138,9 +138,11 @@
     <string name="session_warmup">Zahřívací série: %1$d</string>
     <string name="session_first_load">Zatím bez cílové váhy: zvolíš si ji v první sérii.</string>
     <string name="workout_first_load">Poprvé s tímto cvikem: zvol váhu, se kterou zvládneš %1$d–%2$d opakování a ještě ti zbudou dvě v rezervě.</string>
-    <string name="workout_next_lighter">První série byla těžší, než se plánovalo: u dalších zkus %1$s kg.</string>
-    <string name="workout_next_heavier">První série byla mnohem lehčí, než se plánovalo: u dalších zkus %1$s kg.</string>
-    <string name="workout_use_load">Použít %1$s kg</string>
+    <string name="workout_next_lighter">První série byla těžší, než se čekalo: na zbytek použij nejbližší lehčí váhu, kterou máš.</string>
+    <string name="workout_next_heavier">První série byla mnohem lehčí, než se čekalo: na zbytek použij nejbližší těžší váhu, pokud to není velký skok.</string>
+    <string name="workout_guidance_next">Příště můžeš přidat: použij nejbližší těžší váhu, kterou máš. Pokud je skok velký, nech zátěž a přidej opakování.</string>
+    <string name="workout_guidance_next_help">Příště můžeš použít menší dopomoc: sniž ji na stroji o jeden stupeň.</string>
+    <string name="workout_guidance_lower">Uber: použij nejbližší lehčí váhu, kterou máš.</string>
     <string name="workout_weight_added">Přídavná zátěž (kg)</string>
     <string name="workout_weight_assist">Pomoc (kg)</string>
     <string name="exercise_mode_bodyweight">Vlastní váha</string>
@@ -879,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, tréninků týdně: %3$d</string>
     <string name="overview_lift_variation">%1$s (varianta): %2$s, tréninků týdně: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: s tvým vybavením, úrovní nebo vyloučeními to nejde, plán proto nepřidává zvláštní práci</string>
+    <string name="load_q_heavier">Jaká je nejbližší těžší váha, kterou máš?</string>
+    <string name="load_q_lighter">Jaká je nejbližší lehčí váha, kterou máš?</string>
+    <string name="load_q_less_help">Jaký je další stupeň s menší dopomocí?</string>
+    <string name="load_q_current">Teď: %1$s kg. Zapiš ji tak, jak zapisuješ série.</string>
+    <string name="load_q_field">Další váha (kg)</string>
+    <string name="load_q_save">Uložit</string>
+    <string name="load_q_unknown">Nevím</string>
+    <string name="load_q_change">Změnit</string>
+    <string name="load_q_err_heavier">Musí to být víc než %1$s kg.</string>
+    <string name="load_q_err_lighter">Musí to být méně než %1$s kg.</string>
+    <string name="load_q_err_far">To je hodně daleko od %1$s kg: zkontroluj, že je to v kg.</string>
+    <string name="load_q_done">Zapsáno: tvá další váha je %1$s kg.</string>
+    <string name="load_q_big">Zapsáno: %1$s kg je velký skok. Zatím nech %2$s kg a přidávej opakování.</string>
+    <string name="load_q_manual">Zapsáno: %1$s kg. Pokud bude změna stále na místě, plán ti ji doporučí k přijetí.</string>
+    <string name="load_q_dunno">Dobře: použij další, kterou najdeš.</string>
 </resources>

@@ -138,9 +138,11 @@
     <string name="session_warmup">Lämmittelysetit: %1$d</string>
     <string name="session_first_load">Tavoitepainoa ei vielä ole: valitset sen itse ensimmäisessä sarjassa.</string>
     <string name="workout_first_load">Ensimmäinen kerta tällä liikkeellä: valitse paino, jolla jaksat %1$d–%2$d toistoa ja jolla jää pari toistoa varaan.</string>
-    <string name="workout_next_lighter">Ensimmäinen sarja oli suunniteltua raskaampi: kokeile lopuissa %1$s kg.</string>
-    <string name="workout_next_heavier">Ensimmäinen sarja oli suunniteltua paljon kevyempi: kokeile lopuissa %1$s kg.</string>
-    <string name="workout_use_load">Käytä %1$s kg</string>
+    <string name="workout_next_lighter">Ensimmäinen sarja oli suunniteltua raskaampi: käytä lopuissa seuraavaksi kevyempää painoa, joka sinulla on.</string>
+    <string name="workout_next_heavier">Ensimmäinen sarja oli paljon suunniteltua kevyempi: käytä lopuissa seuraavaksi raskaampaa painoa, jos hyppy ei ole suuri.</string>
+    <string name="workout_guidance_next">Ensi kerralla voit lisätä: käytä seuraavaksi raskaampaa painoa, joka sinulla on. Jos hyppy on suuri, pidä kuorma ja lisää toistoja.</string>
+    <string name="workout_guidance_next_help">Ensi kerralla voit käyttää vähemmän avustusta: siirry laitteessa yksi taso alemmas.</string>
+    <string name="workout_guidance_lower">Kevennä: käytä seuraavaksi kevyempää painoa, joka sinulla on.</string>
     <string name="workout_weight_added">Lisäpaino (kg)</string>
     <string name="workout_weight_assist">Apu (kg)</string>
     <string name="exercise_mode_bodyweight">Kehonpaino</string>
@@ -869,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treenejä viikossa: %3$d</string>
     <string name="overview_lift_variation">%1$s (variaatio): %2$s, treenejä viikossa: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: ei onnistu välineilläsi, tasollasi tai poissuljennoillasi, joten ohjelma ei lisää erityistä työtä</string>
+    <string name="load_q_heavier">Mikä on seuraava raskaampi paino, joka sinulla on?</string>
+    <string name="load_q_lighter">Mikä on seuraava kevyempi paino, joka sinulla on?</string>
+    <string name="load_q_less_help">Mikä on seuraava taso, jossa on vähemmän avustusta?</string>
+    <string name="load_q_current">Nyt: %1$s kg. Kirjaa se samalla tavalla kuin sarjasi.</string>
+    <string name="load_q_field">Seuraava paino (kg)</string>
+    <string name="load_q_save">Tallenna</string>
+    <string name="load_q_unknown">En tiedä</string>
+    <string name="load_q_change">Muuta</string>
+    <string name="load_q_err_heavier">Sen täytyy olla yli %1$s kg.</string>
+    <string name="load_q_err_lighter">Sen täytyy olla alle %1$s kg.</string>
+    <string name="load_q_err_far">Se on kaukana arvosta %1$s kg: tarkista, että se on kiloina.</string>
+    <string name="load_q_done">Kirjattu: seuraava painosi on %1$s kg.</string>
+    <string name="load_q_big">Kirjattu: %1$s kg on iso hyppy. Pidä toistaiseksi %2$s kg ja lisää toistoja.</string>
+    <string name="load_q_manual">Kirjattu: %1$s kg. Jos muutos on yhä ajankohtainen, ohjelmasi suosittelee sitä hyväksyttäväksi.</string>
+    <string name="load_q_dunno">Selvä: käytä seuraavaa, jonka löydät.</string>
 </resources>

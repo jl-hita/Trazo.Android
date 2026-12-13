@@ -138,9 +138,11 @@
     <string name="session_warmup">ウォームアップセット：%1$d</string>
     <string name="session_first_load">目標重量はまだありません。最初のセットで自分で決めましょう。</string>
     <string name="workout_first_load">この種目は初めてです。余力を2回ほど残して%1$d〜%2$d回できる重さを選んでください。</string>
-    <string name="workout_next_lighter">1セット目が想定よりきつめでした。残りは%1$s kgを試してください。</string>
-    <string name="workout_next_heavier">1セット目が想定よりかなり楽でした。残りは%1$s kgを試してください。</string>
-    <string name="workout_use_load">%1$s kgにする</string>
+    <string name="workout_next_lighter">1セット目が予定よりきつめでした。残りは手元にある一段軽い重量を使ってください。</string>
+    <string name="workout_next_heavier">1セット目が予定よりかなり楽でした。増え幅が大きくなければ、残りは一段重い重量を使ってください。</string>
+    <string name="workout_guidance_next">次回は重量を上げられます。手元にある一段重いものを使ってください。増え幅が大きい場合は、そのまま回数を増やしてください。</string>
+    <string name="workout_guidance_next_help">次回は補助を減らせます。マシンの補助を一段下げてください。</string>
+    <string name="workout_guidance_lower">重量を下げます。手元にある一段軽いものを使ってください。</string>
     <string name="workout_weight_added">追加重量 (kg)</string>
     <string name="workout_weight_assist">補助 (kg)</string>
     <string name="exercise_mode_bodyweight">自重</string>
@@ -864,4 +866,19 @@
     <string name="overview_lift_applied">%1$s：%2$s（週あたりのセッション数：%3$d）</string>
     <string name="overview_lift_variation">%1$s（派生種目）：%2$s（週あたりのセッション数：%3$d）</string>
     <string name="overview_lift_not_applied">%1$s：器具、レベル、除外設定のため実施できません。専用のトレーニングは追加されません</string>
+    <string name="load_q_heavier">次に重い重量はいくつですか？</string>
+    <string name="load_q_lighter">次に軽い重量はいくつですか？</string>
+    <string name="load_q_less_help">次に補助が少ないレベルはいくつですか？</string>
+    <string name="load_q_current">現在：%1$s kg。セットを記録するときと同じ書き方で入力してください。</string>
+    <string name="load_q_field">次の重量 (kg)</string>
+    <string name="load_q_save">保存</string>
+    <string name="load_q_unknown">わからない</string>
+    <string name="load_q_change">変更</string>
+    <string name="load_q_err_heavier">%1$s kgより大きい値にしてください。</string>
+    <string name="load_q_err_lighter">%1$s kgより小さい値にしてください。</string>
+    <string name="load_q_err_far">%1$s kgから離れすぎています。kgで入力したか確認してください。</string>
+    <string name="load_q_done">記録しました：次の重量は%1$s kgです。</string>
+    <string name="load_q_big">記録しました：%1$s kgは大きな増量です。今は%2$s kgのまま回数を増やしましょう。</string>
+    <string name="load_q_manual">記録しました：%1$s kg。変更が引き続き適切なら、プランが提案するので承認してください。</string>
+    <string name="load_q_dunno">わかりました。次に見つかるものを使ってください。</string>
 </resources>

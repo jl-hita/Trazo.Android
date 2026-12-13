@@ -138,9 +138,11 @@
     <string name="session_warmup">워밍업 세트: %1$d</string>
     <string name="session_first_load">아직 목표 중량이 없습니다. 첫 세트에서 직접 정하세요.</string>
     <string name="workout_first_load">이 운동은 처음입니다. 2회 정도 여유를 남기고 %1$d–%2$d회 할 수 있는 무게를 고르세요.</string>
-    <string name="workout_next_lighter">첫 세트가 예상보다 힘들었습니다. 남은 세트는 %1$s kg으로 해 보세요.</string>
-    <string name="workout_next_heavier">첫 세트가 예상보다 훨씬 쉬웠습니다. 남은 세트는 %1$s kg으로 해 보세요.</string>
-    <string name="workout_use_load">%1$s kg 사용</string>
+    <string name="workout_next_lighter">첫 세트가 계획보다 힘들었습니다. 남은 세트에는 가지고 있는 바로 아래 무게를 사용하세요.</string>
+    <string name="workout_next_heavier">첫 세트가 계획보다 훨씬 쉬웠습니다. 증가 폭이 크지 않다면 남은 세트에는 바로 위 무게를 사용하세요.</string>
+    <string name="workout_guidance_next">다음에는 올릴 수 있습니다. 가지고 있는 바로 위 무게를 사용하세요. 증가 폭이 크면 무게를 유지하고 반복 횟수를 늘리세요.</string>
+    <string name="workout_guidance_next_help">다음에는 보조를 줄일 수 있습니다. 머신에서 한 단계 낮추세요.</string>
+    <string name="workout_guidance_lower">무게를 낮추세요. 가지고 있는 바로 아래 무게를 사용하세요.</string>
     <string name="workout_weight_added">추가 중량 (kg)</string>
     <string name="workout_weight_assist">보조 (kg)</string>
     <string name="exercise_mode_bodyweight">맨몸</string>
@@ -864,4 +866,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, 주당 세션 수: %3$d</string>
     <string name="overview_lift_variation">%1$s(변형): %2$s, 주당 세션 수: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: 장비, 수준 또는 제외 설정으로는 불가능하여 별도의 운동을 추가하지 않습니다</string>
+    <string name="load_q_heavier">다음으로 무거운 중량은 얼마인가요?</string>
+    <string name="load_q_lighter">다음으로 가벼운 중량은 얼마인가요?</string>
+    <string name="load_q_less_help">보조가 더 적은 다음 단계는 얼마인가요?</string>
+    <string name="load_q_current">현재: %1$s kg. 세트를 기록하는 방식 그대로 입력하세요.</string>
+    <string name="load_q_field">다음 중량 (kg)</string>
+    <string name="load_q_save">저장</string>
+    <string name="load_q_unknown">모르겠어요</string>
+    <string name="load_q_change">변경</string>
+    <string name="load_q_err_heavier">%1$s kg보다 커야 합니다.</string>
+    <string name="load_q_err_lighter">%1$s kg보다 작아야 합니다.</string>
+    <string name="load_q_err_far">%1$s kg와 차이가 너무 큽니다. kg 단위인지 확인하세요.</string>
+    <string name="load_q_done">기록했어요: 다음 중량은 %1$s kg입니다.</string>
+    <string name="load_q_big">기록했어요: %1$s kg는 큰 폭의 증량입니다. 당분간 %2$s kg를 유지하고 반복 횟수를 늘리세요.</string>
+    <string name="load_q_manual">기록했어요: %1$s kg. 변경이 여전히 필요하면 플랜이 추천하니 수락하세요.</string>
+    <string name="load_q_dunno">좋아요: 다음에 찾는 것을 사용하세요.</string>
 </resources>

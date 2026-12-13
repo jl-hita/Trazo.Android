@@ -102,7 +102,7 @@ class AppContainer(context: Context) {
             if (drafts.load(log.sessionId) == null) drafts.save(
                 log.sessionId, com.trazo.android.ui.workout.WorkoutViewModel.draftOf(log.request),
                 log.request.muscleFeedback.orEmpty(), com.trazo.android.ui.workout.WorkoutViewModel.discomfortOf(log.request),
-                form = com.trazo.android.ui.workout.WorkoutViewModel.formOf(log.request)
+                form = com.trazo.android.ui.workout.WorkoutViewModel.formOf(log.request), loadAnswers = log.request.loadAnswers.orEmpty()
             )
         },
         restoreSets = { session, log ->

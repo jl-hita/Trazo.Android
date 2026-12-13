@@ -138,9 +138,11 @@
     <string name="session_warmup">Warm-up sets: %1$d</string>
     <string name="session_first_load">No weight target yet: you choose it on your first set.</string>
     <string name="workout_first_load">First time with this exercise: choose a weight that lets you do %1$d–%2$d repetitions with a couple left in reserve.</string>
-    <string name="workout_next_lighter">The first set was harder than planned: try %1$s kg for the rest.</string>
-    <string name="workout_next_heavier">The first set was much easier than planned: try %1$s kg for the rest.</string>
-    <string name="workout_use_load">Use %1$s kg</string>
+    <string name="workout_next_lighter">The first set was harder than planned: use the next lighter weight you have for the rest.</string>
+    <string name="workout_next_heavier">The first set was much easier than planned: use the next heavier weight you have for the rest, if it is not a big jump.</string>
+    <string name="workout_guidance_next">Next time you can go up: use the next heavier weight you have. If it is a big jump, keep the load and add repetitions.</string>
+    <string name="workout_guidance_next_help">Next time you can use less help: take the next level down on the machine.</string>
+    <string name="workout_guidance_lower">Go lighter: use the next lighter weight you have.</string>
     <string name="workout_weight_added">Added weight (kg)</string>
     <string name="workout_weight_assist">Assistance (kg)</string>
     <string name="exercise_mode_bodyweight">Bodyweight</string>
@@ -915,4 +917,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, sessions per week: %3$d</string>
     <string name="overview_lift_variation">%1$s (variation): %2$s, sessions per week: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: not possible with your equipment, level or exclusions, so the plan adds no specific work for it</string>
+    <string name="load_q_heavier">What is the next heavier weight you have?</string>
+    <string name="load_q_lighter">What is the next lighter weight you have?</string>
+    <string name="load_q_less_help">What is the next level with less help you have?</string>
+    <string name="load_q_current">Now: %1$s kg. Write it the way you log your sets.</string>
+    <string name="load_q_field">Next weight (kg)</string>
+    <string name="load_q_save">Save</string>
+    <string name="load_q_unknown">I don\'t know</string>
+    <string name="load_q_change">Change</string>
+    <string name="load_q_err_heavier">It has to be more than %1$s kg.</string>
+    <string name="load_q_err_lighter">It has to be less than %1$s kg.</string>
+    <string name="load_q_err_far">That is very far from %1$s kg: check that it is in kg.</string>
+    <string name="load_q_done">Noted: your next weight is %1$s kg.</string>
+    <string name="load_q_big">Noted: %1$s kg is a big jump. Keep %2$s kg for now and add repetitions.</string>
+    <string name="load_q_manual">Noted: %1$s kg. If the change is still called for, your plan will recommend it for you to accept.</string>
+    <string name="load_q_dunno">All right: use the next one you find.</string>
 </resources>

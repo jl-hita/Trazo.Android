@@ -138,9 +138,11 @@
     <string name="session_warmup">Разминочные подходы: %1$d</string>
     <string name="session_first_load">Целевого веса пока нет: ты выбираешь его сам в первом подходе.</string>
     <string name="workout_first_load">Первый раз с этим упражнением: выбери вес, с которым сделаешь %1$d–%2$d повторений, оставив два в запасе.</string>
-    <string name="workout_next_lighter">Первый подход оказался тяжелее запланированного: в остальных попробуйте %1$s кг.</string>
-    <string name="workout_next_heavier">Первый подход оказался намного легче запланированного: в остальных попробуйте %1$s кг.</string>
-    <string name="workout_use_load">Взять %1$s кг</string>
+    <string name="workout_next_lighter">Первый подход оказался тяжелее запланированного: в остальных возьмите ближайший меньший вес.</string>
+    <string name="workout_next_heavier">Первый подход оказался намного легче запланированного: в остальных возьмите ближайший больший вес, если скачок невелик.</string>
+    <string name="workout_guidance_next">В следующий раз можно прибавить: возьмите ближайший больший вес из имеющихся. Если скачок большой, оставьте нагрузку и добавьте повторения.</string>
+    <string name="workout_guidance_next_help">В следующий раз можно взять меньше помощи: опуститесь на один уровень на тренажёре.</string>
+    <string name="workout_guidance_lower">Снизьте вес: возьмите ближайший меньший из имеющихся.</string>
     <string name="workout_weight_added">Доп. вес (кг)</string>
     <string name="workout_weight_assist">Помощь (кг)</string>
     <string name="exercise_mode_bodyweight">Собственный вес</string>
@@ -879,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, тренировок в неделю: %3$d</string>
     <string name="overview_lift_variation">%1$s (вариант): %2$s, тренировок в неделю: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: невозможно с твоим оборудованием, уровнем или исключениями, поэтому план не добавляет отдельной работы</string>
+    <string name="load_q_heavier">Какой следующий больший вес у тебя есть?</string>
+    <string name="load_q_lighter">Какой следующий меньший вес у тебя есть?</string>
+    <string name="load_q_less_help">Какой следующий уровень с меньшей помощью?</string>
+    <string name="load_q_current">Сейчас: %1$s кг. Запиши так же, как записываешь подходы.</string>
+    <string name="load_q_field">Следующий вес (кг)</string>
+    <string name="load_q_save">Сохранить</string>
+    <string name="load_q_unknown">Не знаю</string>
+    <string name="load_q_change">Изменить</string>
+    <string name="load_q_err_heavier">Должно быть больше %1$s кг.</string>
+    <string name="load_q_err_lighter">Должно быть меньше %1$s кг.</string>
+    <string name="load_q_err_far">Это очень далеко от %1$s кг: проверь, что указано в кг.</string>
+    <string name="load_q_done">Записано: твой следующий вес — %1$s кг.</string>
+    <string name="load_q_big">Записано: %1$s кг — большой скачок. Пока оставь %2$s кг и добавляй повторения.</string>
+    <string name="load_q_manual">Записано: %1$s кг. Если изменение всё ещё будет уместно, план предложит его для подтверждения.</string>
+    <string name="load_q_dunno">Хорошо: возьми следующий, какой найдёшь.</string>
 </resources>

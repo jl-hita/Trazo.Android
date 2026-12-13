@@ -138,9 +138,11 @@
     <string name="session_warmup">Berotze-serieak: %1$d</string>
     <string name="session_first_load">Oraindik ez dago helburuko pisurik: zuk aukeratzen duzu lehen seriean.</string>
     <string name="workout_first_load">Ariketa honekin lehen aldia: aukeratu %1$d–%2$d errepikapen egiteko pisua, bi erreserban utzita.</string>
-    <string name="workout_next_lighter">Lehen seriea uste baino gogorragoa izan da: probatu %1$s kg gainerakoetan.</string>
-    <string name="workout_next_heavier">Lehen seriea uste baino askoz errazagoa izan da: probatu %1$s kg gainerakoetan.</string>
-    <string name="workout_use_load">Erabili %1$s kg</string>
+    <string name="workout_next_lighter">Lehen seriea uste baino gogorragoa izan da: gainerakoetan erabili daukazun hurrengo pisu arinagoa.</string>
+    <string name="workout_next_heavier">Lehen seriea uste baino askoz errazagoa izan da: gainerakoetan erabili daukazun hurrengo pisu astunagoa, jauzia handia ez bada.</string>
+    <string name="workout_guidance_next">Hurrengoan igo dezakezu: erabili daukazun hurrengo pisu astunagoa. Jauzia handia bada, mantendu karga eta gehitu errepikapenak.</string>
+    <string name="workout_guidance_next_help">Hurrengoan laguntza gutxiago erabil dezakezu: jaitsi makinaren hurrengo mailara.</string>
+    <string name="workout_guidance_lower">Jaitsi pisua: erabili daukazun hurrengo arinagoa.</string>
     <string name="workout_weight_added">Gehigarrizko pisua (kg)</string>
     <string name="workout_weight_assist">Laguntza (kg)</string>
     <string name="exercise_mode_bodyweight">Gorputz-pisua</string>
@@ -869,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, asteko saioak: %3$d</string>
     <string name="overview_lift_variation">%1$s (aldaera): %2$s, asteko saioak: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: ezin da zure material, maila edo baztertzeekin, beraz planak ez du lan berezirik gehitzen</string>
+    <string name="load_q_heavier">Zein da daukazun hurrengo pisu astunagoa?</string>
+    <string name="load_q_lighter">Zein da daukazun hurrengo pisu arinagoa?</string>
+    <string name="load_q_less_help">Zein da daukazun laguntza gutxiagoko hurrengo maila?</string>
+    <string name="load_q_current">Orain: %1$s kg. Idatzi serieak apuntatzen dituzun bezala.</string>
+    <string name="load_q_field">Hurrengo pisua (kg)</string>
+    <string name="load_q_save">Gorde</string>
+    <string name="load_q_unknown">Ez dakit</string>
+    <string name="load_q_change">Aldatu</string>
+    <string name="load_q_err_heavier">%1$s kg baino gehiago izan behar du.</string>
+    <string name="load_q_err_lighter">%1$s kg baino gutxiago izan behar du.</string>
+    <string name="load_q_err_far">Oso urrun dago %1$s kg-tik: egiaztatu kg-tan dagoela.</string>
+    <string name="load_q_done">Apuntatuta: zure hurrengo pisua %1$s kg da.</string>
+    <string name="load_q_big">Apuntatuta: %1$s kg jauzi handia da. Oraingoz eutsi %2$s kg-ri eta gehitu errepikapenak.</string>
+    <string name="load_q_manual">Apuntatuta: %1$s kg. Aldaketa oraindik egokia bada, zure planak gomendatuko dizu onar dezazun.</string>
+    <string name="load_q_dunno">Ados: erabili aurkitzen duzun hurrengoa.</string>
 </resources>

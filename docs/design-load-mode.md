@@ -173,3 +173,31 @@ segundos, p. ej. 3 × 20–40 s; subir el tiempo en pasos de unos 5 s hasta un t
 aporta como estímulo de fuerza, y cercano a las normas de 100–120 s hasta el fallo menos un margen de RIR); al tope, pasar a una
 variante más difícil, y si no existe, mantener. Para usuarios con molestias lumbares, un modo opcional de tenidas cortas (≈10 s, varias
 series) como en la propuesta de McGill. La cadena de variantes depende del catálogo y hay que curarla; hoy solo hay `plank` y `side-plank`.
+
+## Qué pesos se nombran (INC-089)
+
+La app no calcula ningún peso. Muestra los que vienen del servidor o los que la persona anotó.
+
+`lastPerformance.loadGuidance` es un campo opcional de la semana:
+
+| Valor | Significado | En la app |
+|---|---|---|
+| `next_available` | Toca subir (con asistencia, menos ayuda) y no se sabe qué peso hay | Texto sin cifra; los campos parten de la última carga |
+| `lower_available` | La última carga fue demasiado alta | Texto sin cifra; los campos no se rellenan con esa carga |
+| ausente | Servidor antiguo, sin cambio que proponer o sin Premium | Como antes |
+
+El aviso tras la primera serie solo dice en qué dirección cambiar (`FirstSetLoadHint`), sin peso ni botón para aplicarlo.
+
+## La pregunta del siguiente peso (D-P14)
+
+La semana puede traer `lastPerformance.loadQuestion` = `{fromKg, direction: "heavier"|"lighter", recommendableKg, plausibleKg}`. La app
+pregunta dentro de la tarjeta del ejercicio («¿Cuál es el siguiente peso que tienes?»), sin diálogo y sin bloquear nada: se puede
+contestar, decir «No lo sé» o ignorar. Los límites son los del servidor.
+
+- Respuesta válida: va en `loadAnswers` con el registro (`{exerciseId, fromKg, direction, nextKg}`; sin `nextKg` = no lo sabe) y se guarda
+  en el borrador, así que sobrevive a cerrar la app y a la cola sin conexión.
+- Se pone en las series pendientes solo si ninguna está hecha, el campo no lo ha escrito la persona, el plan no es manual, no supera
+  `recommendableKg` y, si pide más, no hay dolor ni molestias marcadas.
+- En un plan manual no se rellena nada: el cambio llega como recomendación para aceptar.
+- Solo kilogramos, y «como anotas tus series» (por mancuerna o total, según lo anote la persona).
+- Un servidor antiguo no envía `loadQuestion` y la app no pregunta.

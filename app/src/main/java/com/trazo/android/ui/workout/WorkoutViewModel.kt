@@ -83,6 +83,8 @@ data class WorkoutState(
     val muscles: Map<String, MuscleFeedbackRequest> = emptyMap(),
     /** What was marked on each exercise, by id: "mild" or "strong" discomfort, or "pain". */
     val discomfort: Map<String, String> = emptyMap(),
+    /** The next weights answered in this workout, by exercise id. */
+    val loadAnswers: Map<String, LoadAnswerRequest> = emptyMap(),
     /** What was answered the last time this workout was finished, when it came back to be corrected. */
     val savedForm: com.trazo.android.data.local.DraftForm? = null,
     /** The first day this workout can be dated (the start of the plan); null while unknown. */
@@ -146,7 +148,8 @@ class WorkoutViewModel(
         val draft = drafts.load(sessionId)
         _state.value = WorkoutState(
             session, entries = buildEntries(session, draft?.sets.orEmpty()),
-            muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty(), savedForm = draft?.form
+            muscles = draft?.muscles.orEmpty(), discomfort = draft?.discomfort.orEmpty(), savedForm = draft?.form,
+            loadAnswers = draft?.loadAnswers.orEmpty().associateBy { it.exerciseId }
         )
         keepExercises(session)
         findFirstDay()
@@ -184,9 +187,35 @@ class WorkoutViewModel(
 
     fun toggleDiscomfort(exerciseId: String, value: String) {
         _state.update { s ->
-            s.copy(discomfort = if (s.discomfort[exerciseId] == value) s.discomfort - exerciseId else s.discomfort + (exerciseId to value))
+            val marks = if (s.discomfort[exerciseId] == value) s.discomfort - exerciseId else s.discomfort + (exerciseId to value)
+            // A mark on the exercise takes back a heavier weight already put in the fields; removing it puts it again.
+            val answer = s.loadAnswers[exerciseId]
+            s.copy(discomfort = marks, entries = s.entries.map { e ->
+                if (e.exercise.exerciseId != exerciseId || answer == null) e
+                else NextLoad.applied(e, s.session?.manual == true, marks[exerciseId] != null, answer, answer)
+            })
         }
         saveDraft()
+    }
+
+    /**
+     * Keeps what was answered about the next weight ([nextKg] null: not known) and, where it can be used today, puts it in the sets
+     * still to do. An answer that does not go the way asked is not kept. Nothing waits for an answer: the workout goes on without it.
+     */
+    fun answerNextLoad(exerciseId: String, nextKg: Double?): NextLoadCheck {
+        val entry = _state.value.entries.firstOrNull { it.exercise.exerciseId == exerciseId } ?: return NextLoadCheck.NotAsked
+        val question = entry.exercise.lastPerformance?.loadQuestion ?: return NextLoadCheck.NotAsked
+        val check = if (nextKg == null) NextLoadCheck.Ok else NextLoad.check(question, nextKg)
+        if (check != NextLoadCheck.Ok) return check
+        val answer = LoadAnswerRequest(exerciseId, question.fromKg, question.direction, nextKg)
+        _state.update { s ->
+            s.copy(loadAnswers = s.loadAnswers + (exerciseId to answer), entries = s.entries.map { e ->
+                if (e.exercise.exerciseId != exerciseId) e
+                else NextLoad.applied(e, s.session?.manual == true, s.discomfort[exerciseId] != null, s.loadAnswers[exerciseId], answer)
+            })
+        }
+        saveDraft()
+        return check
     }
 
     fun updateSet(exerciseId: String, index: Int, transform: (SetEntry) -> SetEntry) {
@@ -202,12 +231,6 @@ class WorkoutViewModel(
     }
 
     /** Marks a set done (it needs repetitions, as the API requires) and starts the rest timer of that exercise. */
-    /** Writes the proposed load in the sets still to do. */
-    fun useLoad(exerciseId: String, weightKg: Double) {
-        val entry = _state.value.entries.firstOrNull { it.exercise.exerciseId == exerciseId } ?: return
-        entry.sets.forEachIndexed { index, set -> if (!set.done) updateSet(exerciseId, index) { it.copy(weight = formatKg(weightKg)) } }
-    }
-
     fun toggleDone(exerciseId: String, index: Int) {
         val entry = _state.value.entries.firstOrNull { it.exercise.exerciseId == exerciseId } ?: return
         val set = entry.sets.getOrNull(index) ?: return
@@ -385,7 +408,7 @@ class WorkoutViewModel(
         if (s.finish is FinishState.Sending) return
         _state.update { it.copy(finish = FinishState.Sending) }
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { it.copy(finish = FinishState.Failed(ApiError(ErrorKind.Unknown))) } }) {
-            val request = buildLogRequest(s.entries, form, muscles = s.muscles, discomfort = s.discomfort)
+            val request = buildLogRequest(s.entries, form, muscles = s.muscles, discomfort = s.discomfort, loadAnswers = s.loadAnswers)
             val outcome = plans.submitLog(session.id, request)
             val next = when (outcome) {
                 is LogOutcome.Sent -> FinishState.Done(outcome.result, queued = false)
@@ -408,7 +431,7 @@ class WorkoutViewModel(
             }
         }
         // Not tied to viewModelScope: leaving the screen right after typing must still persist the last edit.
-        CoroutineScope(draftWriter).launchGuarded(R.string.feature_workout) { drafts.save(sessionId, sets, state.muscles, state.discomfort, state.session, state.savedForm) }
+        CoroutineScope(draftWriter).launchGuarded(R.string.feature_workout) { drafts.save(sessionId, sets, state.muscles, state.discomfort, state.session, state.savedForm, state.loadAnswers.values.toList()) }
     }
 
     override fun onCleared() { timer?.cancel(); alarms.cancel() }
@@ -453,7 +476,10 @@ class WorkoutViewModel(
             else if (manual) ex.targetLoadKg
                 ?: ex.lastPerformance?.takeIf { !it.adviceWithheld && it.suggestionBasis == "repeat" }?.suggestedLoadKg
             // After a long break the old load is not put in the fields: the user finds it again.
-            else ex.targetLoadKg ?: ex.lastPerformance?.takeIf { !it.adviceWithheld && it.suggestionBasis != "recalibrate" }?.let { last ->
+            // Nor when a lighter load is called for and which one is not known: the last one would be the heavy one.
+            else ex.targetLoadKg ?: ex.lastPerformance?.takeIf {
+                !it.adviceWithheld && it.suggestionBasis != "recalibrate" && it.loadGuidance != "lower_available"
+            }?.let { last ->
                 last.suggestedLoadKg ?: last.sets.mapNotNull { it.weightKg }.maxOrNull()
             }
 
@@ -580,7 +606,8 @@ class WorkoutViewModel(
 
         fun buildLogRequest(
             entries: List<ExerciseEntry>, form: FinishForm, now: java.time.ZonedDateTime = java.time.ZonedDateTime.now(),
-            muscles: Map<String, MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap()
+            muscles: Map<String, MuscleFeedbackRequest> = emptyMap(), discomfort: Map<String, String> = emptyMap(),
+            loadAnswers: Map<String, LoadAnswerRequest> = emptyMap()
         ): LogSessionRequest {
             val total = entries.sumOf { it.sets.size }
             val done = entries.sumOf { e -> e.sets.count { it.counts } }
@@ -620,7 +647,9 @@ class WorkoutViewModel(
                 performedAt = performedAtFor(form.performedOn, now),
                 // Only what was really trained is told about, and only answered questions are sent.
                 exerciseFeedback = feedbackFor(entries, discomfort),
-                muscleFeedback = muscleFeedbackFor(entries, muscles)
+                muscleFeedback = muscleFeedbackFor(entries, muscles),
+                // Only about exercises still in the session: the server keeps nothing about one that was swapped out.
+                loadAnswers = loadAnswers.values.filter { a -> entries.any { it.exercise.exerciseId == a.exerciseId } }.ifEmpty { null }
             )
         }
     }

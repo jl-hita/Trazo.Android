@@ -131,9 +131,11 @@
     <string name="session_warmup">Serie rozgrzewkowe: %1$d</string>
     <string name="session_first_load">Brak jeszcze docelowego ciężaru: wybierasz go sam w pierwszej serii.</string>
     <string name="workout_first_load">Pierwszy raz z tym ćwiczeniem: wybierz ciężar, z którym zrobisz %1$d–%2$d powtórzeń, zostawiając dwa w zapasie.</string>
-    <string name="workout_next_lighter">Pierwsza seria była cięższa niż planowano: w kolejnych spróbuj %1$s kg.</string>
-    <string name="workout_next_heavier">Pierwsza seria była dużo lżejsza niż planowano: w kolejnych spróbuj %1$s kg.</string>
-    <string name="workout_use_load">Użyj %1$s kg</string>
+    <string name="workout_next_lighter">Pierwsza seria była trudniejsza niż planowano: w pozostałych użyj najbliższego lżejszego ciężaru, jaki masz.</string>
+    <string name="workout_next_heavier">Pierwsza seria była dużo łatwiejsza niż planowano: w pozostałych użyj najbliższego cięższego ciężaru, jeśli skok nie jest duży.</string>
+    <string name="workout_guidance_next">Następnym razem możesz dołożyć: użyj najbliższego cięższego ciężaru, jaki masz. Jeśli skok jest duży, zostaw obciążenie i dodaj powtórzenia.</string>
+    <string name="workout_guidance_next_help">Następnym razem możesz użyć mniejszej pomocy: zejdź na maszynie o jeden poziom.</string>
+    <string name="workout_guidance_lower">Zmniejsz ciężar: użyj najbliższego lżejszego, jaki masz.</string>
     <string name="workout_weight_added">Dodatkowy ciężar (kg)</string>
     <string name="workout_weight_assist">Pomoc (kg)</string>
     <string name="exercise_mode_bodyweight">Masa ciała</string>
@@ -879,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treningów w tygodniu: %3$d</string>
     <string name="overview_lift_variation">%1$s (wariant): %2$s, treningów w tygodniu: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: niemożliwe przy twoim sprzęcie, poziomie lub wykluczeniach, więc plan nie dodaje specjalnej pracy</string>
+    <string name="load_q_heavier">Jaki jest następny większy ciężar, który masz?</string>
+    <string name="load_q_lighter">Jaki jest następny mniejszy ciężar, który masz?</string>
+    <string name="load_q_less_help">Jaki jest następny poziom z mniejszą pomocą?</string>
+    <string name="load_q_current">Teraz: %1$s kg. Wpisz tak, jak zapisujesz serie.</string>
+    <string name="load_q_field">Następny ciężar (kg)</string>
+    <string name="load_q_save">Zapisz</string>
+    <string name="load_q_unknown">Nie wiem</string>
+    <string name="load_q_change">Zmień</string>
+    <string name="load_q_err_heavier">Musi być więcej niż %1$s kg.</string>
+    <string name="load_q_err_lighter">Musi być mniej niż %1$s kg.</string>
+    <string name="load_q_err_far">To bardzo daleko od %1$s kg: sprawdź, czy to kilogramy.</string>
+    <string name="load_q_done">Zapisane: twój następny ciężar to %1$s kg.</string>
+    <string name="load_q_big">Zapisane: %1$s kg to duży skok. Na razie zostań przy %2$s kg i dodawaj powtórzenia.</string>
+    <string name="load_q_manual">Zapisane: %1$s kg. Jeśli zmiana nadal będzie wskazana, plan zaproponuje ją do akceptacji.</string>
+    <string name="load_q_dunno">Dobrze: użyj następnego, który znajdziesz.</string>
 </resources>
