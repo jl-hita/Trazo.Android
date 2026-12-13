@@ -1,5 +1,9 @@
 package com.trazo.android.ui.workout
 
+import com.trazo.android.data.model.CatalogExercise
+import com.trazo.android.data.model.ExerciseView
+import com.trazo.android.data.model.LastSetView
+import com.trazo.android.data.repo.ExerciseRepository
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -132,6 +136,7 @@ fun WorkoutScreen(
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
                     ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode, state.session?.manual == true) }
+                    ex.replacedPerformance?.let { ReplacedInfo(ex, it, viewModel.catalog) }
                     ex.lastPerformance?.loadQuestion?.let { question ->
                         val hold = state.discomfort[ex.exerciseId] != null
                         // With pain or discomfort marked, nothing is asked about doing more.
@@ -249,13 +254,7 @@ fun WorkoutScreen(
 /** What the user did last time and, when the engine gave no target, the load proposed for today. */
 @Composable
 private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode: LoadMode = LoadMode.External, manual: Boolean = false) {
-    val sets = last.sets.filter { it.repetitions != null }.joinToString(" · ") { set ->
-        when {
-            // No weight to say: only the repetitions. An added load of zero is "just my body".
-            !mode.asksForWeight || (mode == LoadMode.BodyweightLoadable && (set.weightKg ?: 0.0) <= 0.0) -> set.repetitions.toString()
-            else -> (set.weightKg?.let { WorkoutViewModel.formatKg(it) + " kg" } ?: "–") + " × " + set.repetitions
-        }
-    }
+    val sets = doneSetsText(last.sets, mode)
     if (sets.isNotEmpty()) Text(
         stringResource(R.string.workout_last_time, formatDate(last.date), sets),
         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
@@ -287,6 +286,41 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
             else -> stringResource(R.string.workout_proposal_repeat, WorkoutViewModel.formatKg(proposed))
         },
         color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
+    )
+}
+
+/** The sets of a last time, as they are written on a card. */
+internal fun doneSetsText(sets: List<LastSetView>, mode: LoadMode): String =
+    sets.filter { it.repetitions != null }.joinToString(" · ") { set ->
+        when {
+            // No weight to say: only the repetitions. An added load of zero is "just my body".
+            !mode.asksForWeight || (mode == LoadMode.BodyweightLoadable && (set.weightKg ?: 0.0) <= 0.0) -> set.repetitions.toString()
+            else -> (set.weightKg?.let { WorkoutViewModel.formatKg(it) + " kg" } ?: "–") + " × " + set.repetitions
+        }
+    }
+
+/**
+ * The sets done with a replaced exercise. The kilos of an assisted machine are help, not load: written like the others they would
+ * be read as a weight, so only the repetitions are said.
+ */
+internal fun replacedSetsText(sets: List<LastSetView>, mode: LoadMode): String =
+    doneSetsText(sets, if (mode == LoadMode.Assisted) LoadMode.Bodyweight else mode)
+
+/**
+ * What was done with the exercise this one replaces, named so that it is not taken for this one. Without its name (no copy of the
+ * catalog yet) nothing is shown.
+ */
+@Composable
+private fun ReplacedInfo(exercise: ExerciseView, last: LastPerformanceView, exercises: ExerciseRepository?) {
+    val id = exercise.swappedFromExerciseId ?: return
+    val replaced by produceState<CatalogExercise?>(null, id, exercises) { value = exercises?.cataloged(id) }
+    val found = replaced ?: return
+    val sets = replacedSetsText(last.sets, LoadMode.of(found.loadMode))
+    if (sets.isEmpty()) return
+    val name = found.localizedName?.takeIf { it.isNotBlank() } ?: Labels.localName(found.nameEs.ifBlank { found.nameEn }, found.nameEn)
+    Text(
+        stringResource(R.string.workout_replaced_reference, name, formatDate(last.date), sets),
+        color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
     )
 }
 

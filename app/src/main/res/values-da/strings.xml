@@ -443,6 +443,7 @@
     <string name="feature_session">login</string>
     <string name="feature_analytics">brugsstatistik</string>
     <string name="workout_last_time">Sidste gang (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Sidste gang med %1$s, øvelsen som denne erstatter (%2$s): %3$s. Kun til reference.</string>
     <string name="workout_proposal_increase">Foreslået vægt: %1$s kg (du nåede toppen af intervallet: gå lidt tungere)</string>
     <string name="workout_proposal_repeat">Foreslået vægt: %1$s kg (gentag vægten, og sigt efter flere gentagelser)</string>
     <string name="workout_proposal_recalibrate">Det er længe siden: start let, og find dagens vægt ud fra, hvor mange gentagelser du har tilbage</string>

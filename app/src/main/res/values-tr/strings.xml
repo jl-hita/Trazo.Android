@@ -443,6 +443,7 @@
     <string name="feature_session">giriş</string>
     <string name="feature_analytics">kullanım istatistikleri</string>
     <string name="workout_last_time">Geçen sefer (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Bunun yerini aldığı %1$s egzersizinde son sefer (%2$s): %3$s. Yalnızca bilgi için.</string>
     <string name="workout_proposal_increase">Önerilen yük: %1$s kg (aralığın üst sınırına ulaştın: biraz daha ağır git)</string>
     <string name="workout_proposal_repeat">Önerilen yük: %1$s kg (yükü tekrarla ve daha fazla tekrar hedefle)</string>
     <string name="workout_proposal_recalibrate">Uzun zaman oldu: hafif başla ve bugünün yükünü yedekte kalan tekrarlara göre bul</string>

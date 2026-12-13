@@ -443,6 +443,7 @@
     <string name="feature_session">přihlášení</string>
     <string name="feature_analytics">statistiky používání</string>
     <string name="workout_last_time">Minule (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Naposledy u cviku %1$s, který tento nahrazuje (%2$s): %3$s. Jen pro srovnání.</string>
     <string name="workout_proposal_increase">Navržená zátěž: %1$s kg (dosáhl(a) jsi horní hranice rozsahu: přidej trochu váhy)</string>
     <string name="workout_proposal_repeat">Navržená zátěž: %1$s kg (zopakuj zátěž a zkus víc opakování)</string>
     <string name="workout_proposal_recalibrate">Už je to dlouho: začni zlehka a najdi dnešní zátěž podle opakování v zásobě</string>

@@ -443,6 +443,7 @@
     <string name="feature_session">login</string>
     <string name="feature_analytics">estatísticas de uso</string>
     <string name="workout_last_time">Da última vez (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Última vez com %1$s, o exercício que este substitui (%2$s): %3$s. Apenas como referência.</string>
     <string name="workout_proposal_increase">Carga proposta: %1$s kg (você chegou ao topo da faixa: suba um pouco o peso)</string>
     <string name="workout_proposal_repeat">Carga proposta: %1$s kg (repita a carga e busque mais repetições)</string>
     <string name="workout_proposal_recalibrate">Já faz algum tempo: comece leve e encontre a carga de hoje pelas repetições em reserva</string>

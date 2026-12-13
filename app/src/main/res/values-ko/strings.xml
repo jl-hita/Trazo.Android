@@ -443,6 +443,7 @@
     <string name="feature_session">로그인</string>
     <string name="feature_analytics">사용 통계</string>
     <string name="workout_last_time">지난번(%1$s): %2$s</string>
+    <string name="workout_replaced_reference">이 운동으로 바꾸기 전 %1$s의 지난 기록(%2$s): %3$s. 참고용입니다.</string>
     <string name="workout_proposal_increase">제안 중량: %1$s kg (횟수 범위의 상한에 도달했습니다. 중량을 조금 올려 보세요)</string>
     <string name="workout_proposal_repeat">제안 중량: %1$s kg (같은 중량으로 더 많은 횟수를 목표로 하세요)</string>
     <string name="workout_proposal_recalibrate">오랜만입니다. 가볍게 시작해 남은 반복 여유로 오늘의 중량을 찾으세요</string>

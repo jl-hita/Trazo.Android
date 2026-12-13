@@ -443,6 +443,7 @@
     <string name="feature_session">inloggning</string>
     <string name="feature_analytics">användningsstatistik</string>
     <string name="workout_last_time">Förra gången (%1$s): %2$s</string>
+    <string name="workout_replaced_reference">Förra gången med %1$s, övningen som den här ersätter (%2$s): %3$s. Endast som referens.</string>
     <string name="workout_proposal_increase">Föreslagen vikt: %1$s kg (du nådde toppen av intervallet: gå upp lite i vikt)</string>
     <string name="workout_proposal_repeat">Föreslagen vikt: %1$s kg (upprepa vikten och sikta på fler reps)</string>
     <string name="workout_proposal_recalibrate">Det var ett tag sedan: börja lätt och hitta dagens vikt utifrån hur många reps du har kvar</string>

@@ -443,6 +443,7 @@
     <string name="feature_session">ログイン</string>
     <string name="feature_analytics">利用統計</string>
     <string name="workout_last_time">前回（%1$s）：%2$s</string>
+    <string name="workout_replaced_reference">この種目に置き換える前の%1$sの前回の記録（%2$s）：%3$s。参考用です。</string>
     <string name="workout_proposal_increase">提案重量：%1$s kg（回数の上限に達しました。少し重くしましょう）</string>
     <string name="workout_proposal_repeat">提案重量：%1$s kg（同じ重量で、より多くの回数を目指しましょう）</string>
     <string name="workout_proposal_recalibrate">久しぶりの種目です。軽めから始め、余力の回数を目安に今日の重量を探しましょう</string>

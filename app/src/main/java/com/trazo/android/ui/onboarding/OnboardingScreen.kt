@@ -1,5 +1,6 @@
 package com.trazo.android.ui.onboarding
 
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -46,13 +47,14 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 ) {
                     equipmentOptions.forEach { item ->
                         Row(
-                            Modifier.fillMaxWidth().heightIn(min = MinTouch),
+                            // The whole row ticks it: a tap on the name is how most people choose.
+                            Modifier.fillMaxWidth().heightIn(min = MinTouch).toggleable(
+                                value = item in state.equipment, role = androidx.compose.ui.semantics.Role.Checkbox,
+                                onValueChange = { viewModel.toggleEquipment(item) }
+                            ),
                             verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
                         ) {
-                            Checkbox(
-                                checked = item in state.equipment,
-                                onCheckedChange = { viewModel.toggleEquipment(item) }
-                            )
+                            Checkbox(checked = item in state.equipment, onCheckedChange = null, modifier = Modifier.padding(horizontal = 12.dp))
                             Text(
                                 Labels.equipment(item),
                                 modifier = Modifier.weight(1f),
