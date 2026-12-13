@@ -876,4 +876,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, sessões por semana: %3$d</string>
     <string name="overview_lift_variation">%1$s (variante): %2$s, sessões por semana: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: não é possível com o teu material, nível ou exclusões, por isso o plano não acrescenta trabalho específico</string>
+    <string name="load_q_heavier">Qual é o peso acima seguinte que você tem?</string>
+    <string name="load_q_lighter">Qual é o peso mais leve seguinte que você tem?</string>
+    <string name="load_q_less_help">Qual é o nível seguinte com menos ajuda que você tem?</string>
+    <string name="load_q_current">Agora: %1$s kg. Escreva como você anota as séries.</string>
+    <string name="load_q_field">Próximo peso (kg)</string>
+    <string name="load_q_save">Salvar</string>
+    <string name="load_q_unknown">Não sei</string>
+    <string name="load_q_change">Alterar</string>
+    <string name="load_q_err_heavier">Tem que ser mais de %1$s kg.</string>
+    <string name="load_q_err_lighter">Tem que ser menos de %1$s kg.</string>
+    <string name="load_q_err_far">Fica muito longe de %1$s kg: confira se está em kg.</string>
+    <string name="load_q_done">Anotado: seu próximo peso é %1$s kg.</string>
+    <string name="load_q_big">Anotado: %1$s kg é um salto grande. Por enquanto mantenha %2$s kg e some repetições.</string>
+    <string name="load_q_manual">Anotado: %1$s kg. Se a mudança ainda for indicada, seu plano vai recomendá-la para você aceitar.</string>
+    <string name="load_q_dunno">Certo: use o próximo que encontrar.</string>
 </resources>

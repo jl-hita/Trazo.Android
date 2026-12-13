@@ -871,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, προπονήσεις την εβδομάδα: %3$d</string>
     <string name="overview_lift_variation">%1$s (παραλλαγή): %2$s, προπονήσεις την εβδομάδα: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: δεν γίνεται με τον εξοπλισμό, το επίπεδο ή τις εξαιρέσεις σου, οπότε το πρόγραμμα δεν προσθέτει ειδική δουλειά</string>
+    <string name="load_q_heavier">Ποιο είναι το αμέσως βαρύτερο βάρος που έχεις;</string>
+    <string name="load_q_lighter">Ποιο είναι το αμέσως ελαφρύτερο βάρος που έχεις;</string>
+    <string name="load_q_less_help">Ποιο είναι το επόμενο επίπεδο με λιγότερη βοήθεια;</string>
+    <string name="load_q_current">Τώρα: %1$s kg. Γράψ\' το όπως καταγράφεις τα σετ σου.</string>
+    <string name="load_q_field">Επόμενο βάρος (kg)</string>
+    <string name="load_q_save">Αποθήκευση</string>
+    <string name="load_q_unknown">Δεν ξέρω</string>
+    <string name="load_q_change">Αλλαγή</string>
+    <string name="load_q_err_heavier">Πρέπει να είναι πάνω από %1$s kg.</string>
+    <string name="load_q_err_lighter">Πρέπει να είναι κάτω από %1$s kg.</string>
+    <string name="load_q_err_far">Απέχει πολύ από τα %1$s kg: έλεγξε ότι είναι σε kg.</string>
+    <string name="load_q_done">Σημειώθηκε: το επόμενο βάρος σου είναι %1$s kg.</string>
+    <string name="load_q_big">Σημειώθηκε: τα %1$s kg είναι μεγάλο άλμα. Προς το παρόν μείνε στα %2$s kg και πρόσθεσε επαναλήψεις.</string>
+    <string name="load_q_manual">Σημειώθηκε: %1$s kg. Αν η αλλαγή ενδείκνυται ακόμη, το πρόγραμμα θα τη προτείνει για να την αποδεχτείς.</string>
+    <string name="load_q_dunno">Εντάξει: χρησιμοποίησε το επόμενο που θα βρεις.</string>
 </resources>

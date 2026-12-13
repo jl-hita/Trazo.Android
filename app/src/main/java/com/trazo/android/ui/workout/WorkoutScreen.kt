@@ -132,6 +132,15 @@ fun WorkoutScreen(
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
                     ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode, state.session?.manual == true) }
+                    ex.lastPerformance?.loadQuestion?.let { question ->
+                        val hold = state.discomfort[ex.exerciseId] != null
+                        // With pain or discomfort marked, nothing is asked about doing more.
+                        if (ex.mode.asksForWeight && ex.lastPerformance?.adviceWithheld != true && !(hold && NextLoad.asksForMore(question, ex.mode)))
+                            NextLoadQuestion(
+                                question, ex.mode, state.loadAnswers[ex.exerciseId]?.takeIf { NextLoad.answers(it, question) },
+                                state.session?.manual == true, onAnswer = { viewModel.answerNextLoad(ex.exerciseId, it) }
+                            )
+                    }
                     // First time with the exercise and no target: say what to do, since the fields start empty.
                     if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(
                         stringResource(

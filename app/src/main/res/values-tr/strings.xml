@@ -871,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, haftalık antrenman: %3$d</string>
     <string name="overview_lift_variation">%1$s (varyasyon): %2$s, haftalık antrenman: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: ekipmanın, seviyen veya hariç tuttukların nedeniyle mümkün değil; plan bunun için özel çalışma eklemiyor</string>
+    <string name="load_q_heavier">Elindeki bir sonraki daha ağır ağırlık kaç?</string>
+    <string name="load_q_lighter">Elindeki bir sonraki daha hafif ağırlık kaç?</string>
+    <string name="load_q_less_help">Daha az desteğin olduğu bir sonraki seviye kaç?</string>
+    <string name="load_q_current">Şu an: %1$s kg. Setlerini nasıl yazıyorsan öyle yaz.</string>
+    <string name="load_q_field">Sonraki ağırlık (kg)</string>
+    <string name="load_q_save">Kaydet</string>
+    <string name="load_q_unknown">Bilmiyorum</string>
+    <string name="load_q_change">Değiştir</string>
+    <string name="load_q_err_heavier">%1$s kg\'dan fazla olmalı.</string>
+    <string name="load_q_err_lighter">%1$s kg\'dan az olmalı.</string>
+    <string name="load_q_err_far">%1$s kg\'dan çok uzak: kg cinsinden olduğunu kontrol et.</string>
+    <string name="load_q_done">Not edildi: sonraki ağırlığın %1$s kg.</string>
+    <string name="load_q_big">Not edildi: %1$s kg büyük bir sıçrama. Şimdilik %2$s kg\'da kal ve tekrar ekle.</string>
+    <string name="load_q_manual">Not edildi: %1$s kg. Değişiklik hâlâ uygunsa planın onaylaman için önerecek.</string>
+    <string name="load_q_dunno">Tamam: bulduğun bir sonrakini kullan.</string>
 </resources>

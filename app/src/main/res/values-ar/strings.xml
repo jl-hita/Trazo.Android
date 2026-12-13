@@ -891,4 +891,19 @@
     <string name="overview_lift_applied">%1$s: %2$s، الجلسات أسبوعيًا: %3$d</string>
     <string name="overview_lift_variation">%1$s (تنويع): %2$s، الجلسات أسبوعيًا: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: غير ممكن بمعداتك أو مستواك أو استثناءاتك، لذا لا تضيف الخطة عملًا خاصًا له</string>
+    <string name="load_q_heavier">ما الوزن الأثقل التالي المتوفر لديك؟</string>
+    <string name="load_q_lighter">ما الوزن الأخف التالي المتوفر لديك؟</string>
+    <string name="load_q_less_help">ما المستوى التالي بمساعدة أقل؟</string>
+    <string name="load_q_current">الآن: %1$s كغ. اكتبه بالطريقة التي تسجل بها مجموعاتك.</string>
+    <string name="load_q_field">الوزن التالي (كغ)</string>
+    <string name="load_q_save">حفظ</string>
+    <string name="load_q_unknown">لا أعرف</string>
+    <string name="load_q_change">تغيير</string>
+    <string name="load_q_err_heavier">يجب أن يكون أكثر من %1$s كغ.</string>
+    <string name="load_q_err_lighter">يجب أن يكون أقل من %1$s كغ.</string>
+    <string name="load_q_err_far">هذا بعيد جدًا عن %1$s كغ: تأكد أنه بالكيلوغرام.</string>
+    <string name="load_q_done">تم التسجيل: وزنك التالي %1$s كغ.</string>
+    <string name="load_q_big">تم التسجيل: %1$s كغ قفزة كبيرة. ابقَ على %2$s كغ حاليًا وأضف تكرارات.</string>
+    <string name="load_q_manual">تم التسجيل: %1$s كغ. إذا ظل التغيير مناسبًا، فستقترحه خطتك لتقبله.</string>
+    <string name="load_q_dunno">حسنًا: استخدم التالي الذي تجده.</string>
 </resources>

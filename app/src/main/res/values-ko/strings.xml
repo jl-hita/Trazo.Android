@@ -866,4 +866,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, 주당 세션 수: %3$d</string>
     <string name="overview_lift_variation">%1$s(변형): %2$s, 주당 세션 수: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: 장비, 수준 또는 제외 설정으로는 불가능하여 별도의 운동을 추가하지 않습니다</string>
+    <string name="load_q_heavier">다음으로 무거운 중량은 얼마인가요?</string>
+    <string name="load_q_lighter">다음으로 가벼운 중량은 얼마인가요?</string>
+    <string name="load_q_less_help">보조가 더 적은 다음 단계는 얼마인가요?</string>
+    <string name="load_q_current">현재: %1$s kg. 세트를 기록하는 방식 그대로 입력하세요.</string>
+    <string name="load_q_field">다음 중량 (kg)</string>
+    <string name="load_q_save">저장</string>
+    <string name="load_q_unknown">모르겠어요</string>
+    <string name="load_q_change">변경</string>
+    <string name="load_q_err_heavier">%1$s kg보다 커야 합니다.</string>
+    <string name="load_q_err_lighter">%1$s kg보다 작아야 합니다.</string>
+    <string name="load_q_err_far">%1$s kg와 차이가 너무 큽니다. kg 단위인지 확인하세요.</string>
+    <string name="load_q_done">기록했어요: 다음 중량은 %1$s kg입니다.</string>
+    <string name="load_q_big">기록했어요: %1$s kg는 큰 폭의 증량입니다. 당분간 %2$s kg를 유지하고 반복 횟수를 늘리세요.</string>
+    <string name="load_q_manual">기록했어요: %1$s kg. 변경이 여전히 필요하면 플랜이 추천하니 수락하세요.</string>
+    <string name="load_q_dunno">좋아요: 다음에 찾는 것을 사용하세요.</string>
 </resources>

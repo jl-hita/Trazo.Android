@@ -187,3 +187,17 @@ La app no calcula ningún peso. Muestra los que vienen del servidor o los que la
 | ausente | Servidor antiguo, sin cambio que proponer o sin Premium | Como antes |
 
 El aviso tras la primera serie solo dice en qué dirección cambiar (`FirstSetLoadHint`), sin peso ni botón para aplicarlo.
+
+## La pregunta del siguiente peso (D-P14)
+
+La semana puede traer `lastPerformance.loadQuestion` = `{fromKg, direction: "heavier"|"lighter", recommendableKg, plausibleKg}`. La app
+pregunta dentro de la tarjeta del ejercicio («¿Cuál es el siguiente peso que tienes?»), sin diálogo y sin bloquear nada: se puede
+contestar, decir «No lo sé» o ignorar. Los límites son los del servidor.
+
+- Respuesta válida: va en `loadAnswers` con el registro (`{exerciseId, fromKg, direction, nextKg}`; sin `nextKg` = no lo sabe) y se guarda
+  en el borrador, así que sobrevive a cerrar la app y a la cola sin conexión.
+- Se pone en las series pendientes solo si ninguna está hecha, el campo no lo ha escrito la persona, el plan no es manual, no supera
+  `recommendableKg` y, si pide más, no hay dolor ni molestias marcadas.
+- En un plan manual no se rellena nada: el cambio llega como recomendación para aceptar.
+- Solo kilogramos, y «como anotas tus series» (por mancuerna o total, según lo anote la persona).
+- Un servidor antiguo no envía `loadQuestion` y la app no pregunta.

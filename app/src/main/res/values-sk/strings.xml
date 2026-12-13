@@ -881,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, tréningov týždenne: %3$d</string>
     <string name="overview_lift_variation">%1$s (variant): %2$s, tréningov týždenne: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: s tvojím vybavením, úrovňou alebo vylúčeniami to nejde, plán preto nepridáva osobitnú prácu</string>
+    <string name="load_q_heavier">Aká je najbližšia ťažšia váha, ktorú máš?</string>
+    <string name="load_q_lighter">Aká je najbližšia ľahšia váha, ktorú máš?</string>
+    <string name="load_q_less_help">Aký je ďalší stupeň s menšou dopomocou?</string>
+    <string name="load_q_current">Teraz: %1$s kg. Zapíš ju tak, ako zapisuješ série.</string>
+    <string name="load_q_field">Ďalšia váha (kg)</string>
+    <string name="load_q_save">Uložiť</string>
+    <string name="load_q_unknown">Neviem</string>
+    <string name="load_q_change">Zmeniť</string>
+    <string name="load_q_err_heavier">Musí to byť viac než %1$s kg.</string>
+    <string name="load_q_err_lighter">Musí to byť menej než %1$s kg.</string>
+    <string name="load_q_err_far">To je veľmi ďaleko od %1$s kg: skontroluj, či je to v kg.</string>
+    <string name="load_q_done">Zapísané: tvoja ďalšia váha je %1$s kg.</string>
+    <string name="load_q_big">Zapísané: %1$s kg je veľký skok. Zatiaľ nechaj %2$s kg a pridávaj opakovania.</string>
+    <string name="load_q_manual">Zapísané: %1$s kg. Ak bude zmena stále na mieste, plán ti ju odporučí na prijatie.</string>
+    <string name="load_q_dunno">Dobre: použi ďalšiu, ktorú nájdeš.</string>
 </resources>

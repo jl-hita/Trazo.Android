@@ -866,4 +866,19 @@
     <string name="overview_lift_applied">%1$s：%2$s，每周训练次数：%3$d</string>
     <string name="overview_lift_variation">%1$s（变式）：%2$s，每周训练次数：%3$d</string>
     <string name="overview_lift_not_applied">%1$s：以你的器械、水平或排除项无法进行，计划不会为其增加专项训练</string>
+    <string name="load_q_heavier">你有的下一个更重的重量是多少？</string>
+    <string name="load_q_lighter">你有的下一个更轻的重量是多少？</string>
+    <string name="load_q_less_help">辅助更少的下一档是多少？</string>
+    <string name="load_q_current">当前：%1$s kg。按你记录组数的方式填写。</string>
+    <string name="load_q_field">下一个重量 (kg)</string>
+    <string name="load_q_save">保存</string>
+    <string name="load_q_unknown">我不知道</string>
+    <string name="load_q_change">修改</string>
+    <string name="load_q_err_heavier">必须大于 %1$s kg。</string>
+    <string name="load_q_err_lighter">必须小于 %1$s kg。</string>
+    <string name="load_q_err_far">与 %1$s kg 相差太大：请确认单位是 kg。</string>
+    <string name="load_q_done">已记录：你的下一个重量是 %1$s kg。</string>
+    <string name="load_q_big">已记录：%1$s kg 跨度较大。暂时保持 %2$s kg 并增加次数。</string>
+    <string name="load_q_manual">已记录：%1$s kg。如果仍需调整，你的计划会推荐给你确认。</string>
+    <string name="load_q_dunno">好的：用你找到的下一个即可。</string>
 </resources>

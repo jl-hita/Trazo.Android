@@ -876,4 +876,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, sessions per setmana: %3$d</string>
     <string name="overview_lift_variation">%1$s (variant): %2$s, sessions per setmana: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: no és possible amb el teu material, nivell o exclusions, així que el pla no hi afegeix treball específic</string>
+    <string name="load_q_heavier">Quin és el pes superior següent que tens?</string>
+    <string name="load_q_lighter">Quin és el pes més lleuger següent que tens?</string>
+    <string name="load_q_less_help">Quin és el nivell següent amb menys ajuda que tens?</string>
+    <string name="load_q_current">Ara: %1$s kg. Escriu-lo com anotes les teves sèries.</string>
+    <string name="load_q_field">Pes següent (kg)</string>
+    <string name="load_q_save">Desa</string>
+    <string name="load_q_unknown">No ho sé</string>
+    <string name="load_q_change">Canvia</string>
+    <string name="load_q_err_heavier">Ha de ser més de %1$s kg.</string>
+    <string name="load_q_err_lighter">Ha de ser menys de %1$s kg.</string>
+    <string name="load_q_err_far">Queda molt lluny de %1$s kg: comprova que sigui en kg.</string>
+    <string name="load_q_done">Anotat: el teu pes següent és %1$s kg.</string>
+    <string name="load_q_big">Anotat: %1$s kg és un salt gran. De moment mantén %2$s kg i suma repeticions.</string>
+    <string name="load_q_manual">Anotat: %1$s kg. Si el canvi encara toca, el teu pla te\'l recomanarà perquè l\'acceptis.</string>
+    <string name="load_q_dunno">D\'acord: fes servir el següent que trobis.</string>
 </resources>

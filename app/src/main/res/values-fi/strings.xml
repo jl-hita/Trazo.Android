@@ -871,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treenejä viikossa: %3$d</string>
     <string name="overview_lift_variation">%1$s (variaatio): %2$s, treenejä viikossa: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: ei onnistu välineilläsi, tasollasi tai poissuljennoillasi, joten ohjelma ei lisää erityistä työtä</string>
+    <string name="load_q_heavier">Mikä on seuraava raskaampi paino, joka sinulla on?</string>
+    <string name="load_q_lighter">Mikä on seuraava kevyempi paino, joka sinulla on?</string>
+    <string name="load_q_less_help">Mikä on seuraava taso, jossa on vähemmän avustusta?</string>
+    <string name="load_q_current">Nyt: %1$s kg. Kirjaa se samalla tavalla kuin sarjasi.</string>
+    <string name="load_q_field">Seuraava paino (kg)</string>
+    <string name="load_q_save">Tallenna</string>
+    <string name="load_q_unknown">En tiedä</string>
+    <string name="load_q_change">Muuta</string>
+    <string name="load_q_err_heavier">Sen täytyy olla yli %1$s kg.</string>
+    <string name="load_q_err_lighter">Sen täytyy olla alle %1$s kg.</string>
+    <string name="load_q_err_far">Se on kaukana arvosta %1$s kg: tarkista, että se on kiloina.</string>
+    <string name="load_q_done">Kirjattu: seuraava painosi on %1$s kg.</string>
+    <string name="load_q_big">Kirjattu: %1$s kg on iso hyppy. Pidä toistaiseksi %2$s kg ja lisää toistoja.</string>
+    <string name="load_q_manual">Kirjattu: %1$s kg. Jos muutos on yhä ajankohtainen, ohjelmasi suosittelee sitä hyväksyttäväksi.</string>
+    <string name="load_q_dunno">Selvä: käytä seuraavaa, jonka löydät.</string>
 </resources>

@@ -871,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, Einheiten pro Woche: %3$d</string>
     <string name="overview_lift_variation">%1$s (Variante): %2$s, Einheiten pro Woche: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: mit deiner Ausrüstung, deinem Niveau oder deinen Ausschlüssen nicht möglich, der Plan ergänzt dafür keine gezielte Arbeit</string>
+    <string name="load_q_heavier">Was ist das nächstschwerere Gewicht, das du hast?</string>
+    <string name="load_q_lighter">Was ist das nächstleichtere Gewicht, das du hast?</string>
+    <string name="load_q_less_help">Was ist die nächste Stufe mit weniger Unterstützung?</string>
+    <string name="load_q_current">Jetzt: %1$s kg. Gib es so ein, wie du deine Sätze notierst.</string>
+    <string name="load_q_field">Nächstes Gewicht (kg)</string>
+    <string name="load_q_save">Speichern</string>
+    <string name="load_q_unknown">Weiß ich nicht</string>
+    <string name="load_q_change">Ändern</string>
+    <string name="load_q_err_heavier">Es muss mehr als %1$s kg sein.</string>
+    <string name="load_q_err_lighter">Es muss weniger als %1$s kg sein.</string>
+    <string name="load_q_err_far">Das ist sehr weit von %1$s kg entfernt: Prüfe, ob es in kg ist.</string>
+    <string name="load_q_done">Notiert: Dein nächstes Gewicht ist %1$s kg.</string>
+    <string name="load_q_big">Notiert: %1$s kg ist ein großer Sprung. Bleib vorerst bei %2$s kg und mach mehr Wiederholungen.</string>
+    <string name="load_q_manual">Notiert: %1$s kg. Wenn die Änderung weiter ansteht, empfiehlt dein Plan sie dir zum Annehmen.</string>
+    <string name="load_q_dunno">In Ordnung: Nimm das nächste, das du findest.</string>
 </resources>

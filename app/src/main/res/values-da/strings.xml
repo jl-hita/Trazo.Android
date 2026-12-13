@@ -871,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, pas om ugen: %3$d</string>
     <string name="overview_lift_variation">%1$s (variant): %2$s, pas om ugen: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: ikke muligt med dit udstyr, niveau eller dine fravalg, så planen tilføjer intet specifikt arbejde</string>
+    <string name="load_q_heavier">Hvad er den næste tungere vægt, du har?</string>
+    <string name="load_q_lighter">Hvad er den næste lettere vægt, du har?</string>
+    <string name="load_q_less_help">Hvad er det næste niveau med mindre hjælp?</string>
+    <string name="load_q_current">Nu: %1$s kg. Skriv den, som du noterer dine sæt.</string>
+    <string name="load_q_field">Næste vægt (kg)</string>
+    <string name="load_q_save">Gem</string>
+    <string name="load_q_unknown">Det ved jeg ikke</string>
+    <string name="load_q_change">Skift</string>
+    <string name="load_q_err_heavier">Den skal være over %1$s kg.</string>
+    <string name="load_q_err_lighter">Den skal være under %1$s kg.</string>
+    <string name="load_q_err_far">Det er meget langt fra %1$s kg: tjek, at det er i kg.</string>
+    <string name="load_q_done">Noteret: din næste vægt er %1$s kg.</string>
+    <string name="load_q_big">Noteret: %1$s kg er et stort spring. Bliv ved %2$s kg indtil videre, og tag flere gentagelser.</string>
+    <string name="load_q_manual">Noteret: %1$s kg. Hvis ændringen stadig er relevant, anbefaler din plan den, så du kan acceptere.</string>
+    <string name="load_q_dunno">Fint: brug den næste, du finder.</string>
 </resources>

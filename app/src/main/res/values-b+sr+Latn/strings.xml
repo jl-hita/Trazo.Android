@@ -876,4 +876,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treninga nedeljno: %3$d</string>
     <string name="overview_lift_variation">%1$s (varijanta): %2$s, treninga nedeljno: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: nije moguće sa tvojom opremom, nivoom ili isključenjima, pa plan ne dodaje poseban rad za to</string>
+    <string name="load_q_heavier">Koja je sledeća veća težina koju imaš?</string>
+    <string name="load_q_lighter">Koja je sledeća manja težina koju imaš?</string>
+    <string name="load_q_less_help">Koji je sledeći nivo sa manje pomoći?</string>
+    <string name="load_q_current">Sada: %1$s kg. Upiši je onako kako beležiš serije.</string>
+    <string name="load_q_field">Sledeća težina (kg)</string>
+    <string name="load_q_save">Sačuvaj</string>
+    <string name="load_q_unknown">Ne znam</string>
+    <string name="load_q_change">Promeni</string>
+    <string name="load_q_err_heavier">Mora biti više od %1$s kg.</string>
+    <string name="load_q_err_lighter">Mora biti manje od %1$s kg.</string>
+    <string name="load_q_err_far">To je veoma daleko od %1$s kg: proveri da li je u kg.</string>
+    <string name="load_q_done">Zabeleženo: tvoja sledeća težina je %1$s kg.</string>
+    <string name="load_q_big">Zabeleženo: %1$s kg je veliki skok. Za sada zadrži %2$s kg i dodaj ponavljanja.</string>
+    <string name="load_q_manual">Zabeleženo: %1$s kg. Ako promena i dalje bude opravdana, plan će ti je preporučiti da je prihvatiš.</string>
+    <string name="load_q_dunno">U redu: uzmi sledeću koju nađeš.</string>
 </resources>

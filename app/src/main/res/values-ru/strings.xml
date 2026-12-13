@@ -881,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, тренировок в неделю: %3$d</string>
     <string name="overview_lift_variation">%1$s (вариант): %2$s, тренировок в неделю: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: невозможно с твоим оборудованием, уровнем или исключениями, поэтому план не добавляет отдельной работы</string>
+    <string name="load_q_heavier">Какой следующий больший вес у тебя есть?</string>
+    <string name="load_q_lighter">Какой следующий меньший вес у тебя есть?</string>
+    <string name="load_q_less_help">Какой следующий уровень с меньшей помощью?</string>
+    <string name="load_q_current">Сейчас: %1$s кг. Запиши так же, как записываешь подходы.</string>
+    <string name="load_q_field">Следующий вес (кг)</string>
+    <string name="load_q_save">Сохранить</string>
+    <string name="load_q_unknown">Не знаю</string>
+    <string name="load_q_change">Изменить</string>
+    <string name="load_q_err_heavier">Должно быть больше %1$s кг.</string>
+    <string name="load_q_err_lighter">Должно быть меньше %1$s кг.</string>
+    <string name="load_q_err_far">Это очень далеко от %1$s кг: проверь, что указано в кг.</string>
+    <string name="load_q_done">Записано: твой следующий вес — %1$s кг.</string>
+    <string name="load_q_big">Записано: %1$s кг — большой скачок. Пока оставь %2$s кг и добавляй повторения.</string>
+    <string name="load_q_manual">Записано: %1$s кг. Если изменение всё ещё будет уместно, план предложит его для подтверждения.</string>
+    <string name="load_q_dunno">Хорошо: возьми следующий, какой найдёшь.</string>
 </resources>

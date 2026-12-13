@@ -881,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treningów w tygodniu: %3$d</string>
     <string name="overview_lift_variation">%1$s (wariant): %2$s, treningów w tygodniu: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: niemożliwe przy twoim sprzęcie, poziomie lub wykluczeniach, więc plan nie dodaje specjalnej pracy</string>
+    <string name="load_q_heavier">Jaki jest następny większy ciężar, który masz?</string>
+    <string name="load_q_lighter">Jaki jest następny mniejszy ciężar, który masz?</string>
+    <string name="load_q_less_help">Jaki jest następny poziom z mniejszą pomocą?</string>
+    <string name="load_q_current">Teraz: %1$s kg. Wpisz tak, jak zapisujesz serie.</string>
+    <string name="load_q_field">Następny ciężar (kg)</string>
+    <string name="load_q_save">Zapisz</string>
+    <string name="load_q_unknown">Nie wiem</string>
+    <string name="load_q_change">Zmień</string>
+    <string name="load_q_err_heavier">Musi być więcej niż %1$s kg.</string>
+    <string name="load_q_err_lighter">Musi być mniej niż %1$s kg.</string>
+    <string name="load_q_err_far">To bardzo daleko od %1$s kg: sprawdź, czy to kilogramy.</string>
+    <string name="load_q_done">Zapisane: twój następny ciężar to %1$s kg.</string>
+    <string name="load_q_big">Zapisane: %1$s kg to duży skok. Na razie zostań przy %2$s kg i dodawaj powtórzenia.</string>
+    <string name="load_q_manual">Zapisane: %1$s kg. Jeśli zmiana nadal będzie wskazana, plan zaproponuje ją do akceptacji.</string>
+    <string name="load_q_dunno">Dobrze: użyj następnego, który znajdziesz.</string>
 </resources>

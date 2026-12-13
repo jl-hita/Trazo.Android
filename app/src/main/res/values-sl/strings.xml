@@ -881,4 +881,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, treningov na teden: %3$d</string>
     <string name="overview_lift_variation">%1$s (različica): %2$s, treningov na teden: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: s tvojo opremo, ravnjo ali izključitvami ni mogoče, zato načrt ne dodaja posebnega dela</string>
+    <string name="load_q_heavier">Katera je naslednja težja utež, ki jo imaš?</string>
+    <string name="load_q_lighter">Katera je naslednja lažja utež, ki jo imaš?</string>
+    <string name="load_q_less_help">Katera je naslednja stopnja z manj pomoči?</string>
+    <string name="load_q_current">Zdaj: %1$s kg. Vpiši jo tako, kot beležiš serije.</string>
+    <string name="load_q_field">Naslednja teža (kg)</string>
+    <string name="load_q_save">Shrani</string>
+    <string name="load_q_unknown">Ne vem</string>
+    <string name="load_q_change">Spremeni</string>
+    <string name="load_q_err_heavier">Mora biti več kot %1$s kg.</string>
+    <string name="load_q_err_lighter">Mora biti manj kot %1$s kg.</string>
+    <string name="load_q_err_far">To je zelo daleč od %1$s kg: preveri, ali je v kg.</string>
+    <string name="load_q_done">Zabeleženo: tvoja naslednja teža je %1$s kg.</string>
+    <string name="load_q_big">Zabeleženo: %1$s kg je velik skok. Za zdaj ostani pri %2$s kg in dodajaj ponovitve.</string>
+    <string name="load_q_manual">Zabeleženo: %1$s kg. Če bo sprememba še smiselna, ti jo bo načrt priporočil v potrditev.</string>
+    <string name="load_q_dunno">Prav: uporabi naslednjo, ki jo najdeš.</string>
 </resources>

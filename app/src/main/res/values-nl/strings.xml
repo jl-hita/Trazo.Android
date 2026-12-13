@@ -871,4 +871,19 @@
     <string name="overview_lift_applied">%1$s: %2$s, trainingen per week: %3$d</string>
     <string name="overview_lift_variation">%1$s (variant): %2$s, trainingen per week: %3$d</string>
     <string name="overview_lift_not_applied">%1$s: niet mogelijk met je materiaal, niveau of uitsluitingen, dus het plan voegt geen gericht werk toe</string>
+    <string name="load_q_heavier">Wat is het eerstvolgende zwaardere gewicht dat je hebt?</string>
+    <string name="load_q_lighter">Wat is het eerstvolgende lichtere gewicht dat je hebt?</string>
+    <string name="load_q_less_help">Wat is het volgende niveau met minder hulp?</string>
+    <string name="load_q_current">Nu: %1$s kg. Noteer het zoals je je sets invult.</string>
+    <string name="load_q_field">Volgend gewicht (kg)</string>
+    <string name="load_q_save">Opslaan</string>
+    <string name="load_q_unknown">Weet ik niet</string>
+    <string name="load_q_change">Wijzigen</string>
+    <string name="load_q_err_heavier">Het moet meer dan %1$s kg zijn.</string>
+    <string name="load_q_err_lighter">Het moet minder dan %1$s kg zijn.</string>
+    <string name="load_q_err_far">Dat ligt ver van %1$s kg: controleer of het in kg is.</string>
+    <string name="load_q_done">Genoteerd: je volgende gewicht is %1$s kg.</string>
+    <string name="load_q_big">Genoteerd: %1$s kg is een grote sprong. Houd voorlopig %2$s kg aan en doe meer herhalingen.</string>
+    <string name="load_q_manual">Genoteerd: %1$s kg. Als de wijziging nog nodig is, raadt je plan die aan zodat je kunt accepteren.</string>
+    <string name="load_q_dunno">Goed: gebruik het volgende dat je vindt.</string>
 </resources>
