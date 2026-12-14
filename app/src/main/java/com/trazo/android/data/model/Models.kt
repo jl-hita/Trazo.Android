@@ -248,7 +248,10 @@ data class LogResult(val session: SessionView, val adaptation: AdaptationReport,
 
 data class AlternativeView(
     val exerciseId: String, val name: String, val movementPattern: String, val primaryMuscles: List<String>,
-    val requiredEquipment: List<String>, val matchLevel: String
+    val requiredEquipment: List<String>, val matchLevel: String,
+    // How it compares with the replaced exercise: "same", "similar" or "different". Nullable: an older server sends none of these.
+    val similarity: String? = null, val lostMuscles: List<String>? = null, val lostFunctions: List<String>? = null,
+    val lessLoadable: Boolean = false
 )
 data class AlternativesResult(val exerciseId: String, val alternatives: List<AlternativeView>, val message: String?)
 

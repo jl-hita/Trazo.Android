@@ -48,7 +48,7 @@ class SwapScopeScreensTest {
     private val files = File(context.cacheDir, "swap-scope-${UUID.randomUUID()}")
     private val api = FakePlansApi().apply {
         alternativesResponse = { exerciseId ->
-            Response.success(AlternativesResult(exerciseId, listOf(AlternativeView(REPLACEMENT_ID, REPLACEMENT, "HorizontalPush", listOf("Chest"), emptyList(), "Pattern")), null))
+            Response.success(AlternativesResult(exerciseId, listOf(AlternativeView(REPLACEMENT_ID, REPLACEMENT, "HorizontalPush", listOf("Chest"), emptyList(), "Pattern", "different", listOf("Triceps"), emptyList(), true)), null))
         }
     }
     private val plans = PlanRepository(
@@ -107,6 +107,15 @@ class SwapScopeScreensTest {
         compose.waitForIdle()
         compose.onNodeWithText(text(R.string.workout_alternatives_title)).assertDoesNotExist()
         assertTrue(api.swaps.isEmpty())
+    }
+
+    @Test fun anAlternativeSaysWhatItChanges() {
+        showWorkout()
+        waitFor(text(R.string.workout_swap))
+        compose.onNodeWithText(text(R.string.workout_swap)).performScrollTo().performClick()
+        waitFor(REPLACEMENT)
+        compose.onNodeWithText(text(R.string.swap_different)).assertExists()
+        compose.onNodeWithText(text(R.string.swap_less_load)).assertExists()
     }
 
     @Test fun workoutSwapsThisSessionOnly() { showWorkout(); chooseReplacement(); answer(R.string.workout_swap_scope_session); sent(false) }
