@@ -525,6 +525,7 @@ fun AlternativesDialog(
                             TrazoCard(onClick = { chosen = alt }) {
                                 Text(alt.name, style = MaterialTheme.typography.titleSmall)
                                 Text(Labels.muscles(alt.primaryMuscles) + " · " + Labels.pattern(alt.movementPattern), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                                AlternativeDifference(alt)
                                 TrazoLink(onClick = { onInfo(alt.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.exercise_see_detail)) }
                             }
                         }
@@ -535,6 +536,43 @@ fun AlternativesDialog(
         },
         confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
     )
+}
+
+/** How a replacement compares with what it replaces, and what is lost with it; nothing when the server does not say. */
+@Composable
+private fun AlternativeDifference(alt: AlternativeView) {
+    val headline = when (alt.similarity) {
+        "same" -> R.string.swap_same
+        "similar" -> R.string.swap_similar
+        "different" -> R.string.swap_different
+        else -> return
+    }
+    Text(stringResource(headline), style = MaterialTheme.typography.labelMedium)
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val lost = lostWork(alt, Labels::muscle) { context.getString(it) }
+    if (lost.isNotEmpty())
+        Text(stringResource(R.string.swap_loses, lost.joinToString(", ")), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+    if (alt.lessLoadable)
+        Text(stringResource(R.string.swap_less_load), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+}
+
+/** The muscles a replacement stops training as primary, plus the functions lost of the muscles that stay (a side delt for a rear one). */
+internal fun lostWork(alt: AlternativeView, muscle: (String) -> String, text: (Int) -> String): List<String> {
+    val muscles = alt.lostMuscles.orEmpty()
+    val functions = alt.lostFunctions.orEmpty().mapNotNull { function ->
+        val (group, label) = when (function) {
+            "AnteriorDeltoid" -> "Deltoids" to R.string.muscle_function_anterior_delt
+            "LateralDeltoid" -> "Deltoids" to R.string.muscle_function_lateral_delt
+            "PosteriorDeltoid" -> "Deltoids" to R.string.muscle_function_posterior_delt
+            "GluteHipExtension" -> "Glutes" to R.string.muscle_function_glute_extension
+            "HipAbduction" -> "Abductors" to R.string.muscle_function_hip_abduction
+            "HamstringHipExtension" -> "Hamstrings" to R.string.muscle_function_hamstring_extension
+            "KneeFlexion" -> "Hamstrings" to R.string.muscle_function_knee_flexion
+            else -> return@mapNotNull null
+        }
+        if (group in muscles) null else text(label)
+    }
+    return muscles.map(muscle) + functions
 }
 
 /** Asks whether a replacement is for this session only or also for the pending ones that follow it in the block. */
