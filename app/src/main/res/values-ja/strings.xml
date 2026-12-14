@@ -106,6 +106,8 @@
     <string name="onb_weeks">プランの長さ：%1$d週間</string>
     <string name="onb_equipment">使える器具</string>
     <string name="onb_equipment_hint">何も選ばない場合は、すべて揃っているものとして扱います。</string>
+    <string name="onb_equipment_none">器具がまったくない</string>
+    <string name="onb_equipment_none_hint">自重の種目のみになります。引く動作に使えるものがないため、背中と上腕二頭筋の刺激は少なくなります。</string>
     <string name="onb_equipment_select">器具を選ぶ</string>
     <string name="onb_equipment_selected_count">%1$d件を選択中</string>
     <string name="onb_priorities">筋肉ごとの優先度</string>
@@ -708,7 +710,13 @@
     <string name="session_edit_forgotten">完了しました。新しいブロックはプラン通りになります。</string>
     <string name="session_customised">あなたが変更</string>
     <string name="overview_minutes_edit">1回の時間を変更</string>
-    <string name="overview_minutes_note">次のブロックから適用されます。作成済みのセッションは変わりません。</string>
+    <string name="overview_minutes_note">作成済みの週が変わる場合は、変更前に内容を確認できます。</string>
+    <string name="overview_minutes_apply_title">残りの週を更新しますか？</string>
+    <string name="overview_minutes_apply_summary">第%1$d週から。書き直すセッション: %2$d。そのまま残すセッション: %3$d。</string>
+    <string name="overview_minutes_apply_detail">第%1$d週は、最長のセッションが%2$d分から%3$d分に、週の合計が%4$dセットから%5$dセットになります。</string>
+    <string name="overview_minutes_apply_history">開始済みの週と記録済みのトレーニングは変わりません。</string>
+    <string name="overview_minutes_apply_yes">その週を更新</string>
+    <string name="overview_minutes_apply_no">新しいブロックのみ</string>
     <string name="programs_title">用意されたプログラム</string>
     <string name="programs_link">用意されたプログラムから始める</string>
     <string name="program_days">週%1$d日</string>

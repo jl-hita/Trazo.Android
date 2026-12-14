@@ -63,6 +63,17 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                         Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
+                        // Always offered, whatever is searched for: it is an answer, not one more piece of equipment.
+                        Row(
+                            Modifier.fillMaxWidth().heightIn(min = MinTouch).toggleable(
+                                value = NO_EQUIPMENT in state.equipment, role = androidx.compose.ui.semantics.Role.Checkbox,
+                                onValueChange = { viewModel.toggleEquipment(NO_EQUIPMENT) }
+                            ),
+                            verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
+                        ) {
+                            Checkbox(checked = NO_EQUIPMENT in state.equipment, onCheckedChange = null, modifier = Modifier.padding(horizontal = 12.dp))
+                            Text(stringResource(R.string.onb_equipment_none), modifier = Modifier.weight(1f), color = TrazoPalette.Text)
+                        }
                         if (shown.isEmpty()) {
                             Text(stringResource(R.string.onb_equipment_no_match), color = TrazoPalette.TextSecondary, modifier = Modifier.padding(12.dp))
                         }
@@ -239,10 +250,17 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                     onClick = { showEquipmentDialog = true },
                     modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)
                 ) {
-                    Text(if (state.equipment.isEmpty()) stringResource(R.string.onb_equipment_select)
-                        else stringResource(R.string.onb_equipment_selected_count, state.equipment.size))
+                    Text(
+                        when {
+                            NO_EQUIPMENT in state.equipment -> stringResource(R.string.onb_equipment_none)
+                            state.equipment.isEmpty() -> stringResource(R.string.onb_equipment_select)
+                            else -> stringResource(R.string.onb_equipment_selected_count, state.equipment.size)
+                        }
+                    )
                 }
-                if (state.equipment.isNotEmpty()) {
+                if (NO_EQUIPMENT in state.equipment) {
+                    Text(stringResource(R.string.onb_equipment_none_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                } else if (state.equipment.isNotEmpty()) {
                     Text(
                         state.equipment.sorted().take(4).joinToString(" · ", transform = Labels::equipment) +
                             if (state.equipment.size > 4) " · +${state.equipment.size - 4}" else "",

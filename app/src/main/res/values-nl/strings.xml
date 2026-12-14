@@ -106,6 +106,8 @@
     <string name="onb_weeks">Lengte van het plan: %1$d weken</string>
     <string name="onb_equipment">Beschikbaar materiaal</string>
     <string name="onb_equipment_hint">Als je niets kiest, gaan we ervan uit dat je alles hebt.</string>
+    <string name="onb_equipment_none">Ik heb geen materiaal</string>
+    <string name="onb_equipment_none_hint">Alleen oefeningen met lichaamsgewicht. Zonder iets om aan te trekken krijgen rug en biceps weinig werk.</string>
     <string name="onb_equipment_select">Kies materiaal</string>
     <string name="onb_equipment_selected_count">%1$d items geselecteerd</string>
     <string name="onb_priorities">Prioriteit per spier</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Klaar: nieuwe blokken volgen weer het schema.</string>
     <string name="session_customised">Door jou gewijzigd</string>
     <string name="overview_minutes_edit">Tijd per training wijzigen</string>
-    <string name="overview_minutes_note">Geldt vanaf het volgende blok; al gemaakte trainingen blijven zoals ze zijn.</string>
+    <string name="overview_minutes_note">Als al geschreven weken zouden veranderen, zie je eerst wat er verandert.</string>
+    <string name="overview_minutes_apply_title">Resterende weken bijwerken?</string>
+    <string name="overview_minutes_apply_summary">Vanaf week %1$d. Herschreven trainingen: %2$d. Ongewijzigde trainingen: %3$d.</string>
+    <string name="overview_minutes_apply_detail">In week %1$d gaat de langste training van %2$d naar %3$d min en de week van %4$d naar %5$d sets.</string>
+    <string name="overview_minutes_apply_history">Begonnen weken en geregistreerde trainingen veranderen niet.</string>
+    <string name="overview_minutes_apply_yes">Die weken bijwerken</string>
+    <string name="overview_minutes_apply_no">Alleen nieuwe blokken</string>
     <string name="programs_title">Kant-en-klare schema\'s</string>
     <string name="programs_link">Begin met een kant-en-klaar schema</string>
     <string name="program_days">%1$d dagen per week</string>

@@ -99,6 +99,8 @@
     <string name="onb_weeks">计划时长：%1$d 周</string>
     <string name="onb_equipment">可用器材</string>
     <string name="onb_equipment_hint">如果什么都不选，我们会假定你拥有全部器材。</string>
+    <string name="onb_equipment_none">我没有任何器械</string>
+    <string name="onb_equipment_none_hint">仅安排自重动作。由于没有可以做拉类动作的器材，背部和肱二头肌的训练量较少。</string>
     <string name="onb_equipment_select">选择器材</string>
     <string name="onb_equipment_selected_count">已选择 %1$d 项</string>
     <string name="onb_priorities">各肌群优先级</string>
@@ -708,7 +710,13 @@
     <string name="session_edit_forgotten">完成：新的训练阶段将重新按计划进行。</string>
     <string name="session_customised">你已修改</string>
     <string name="overview_minutes_edit">更改单次训练时长</string>
-    <string name="overview_minutes_note">从下一阶段开始生效；已生成的训练保持不变。</string>
+    <string name="overview_minutes_note">如果会改动已经写好的周，会先让你看到改动内容。</string>
+    <string name="overview_minutes_apply_title">更新剩余的周吗？</string>
+    <string name="overview_minutes_apply_summary">从第%1$d周起。将重写的训练：%2$d。保持不变的训练：%3$d。</string>
+    <string name="overview_minutes_apply_detail">第%1$d周最长的一次训练从%2$d分钟变为%3$d分钟，全周从%4$d组变为%5$d组。</string>
+    <string name="overview_minutes_apply_history">已开始的周和已记录的训练不会改变。</string>
+    <string name="overview_minutes_apply_yes">更新这些周</string>
+    <string name="overview_minutes_apply_no">仅新训练块</string>
     <string name="programs_title">现成计划</string>
     <string name="programs_link">从现成计划开始</string>
     <string name="program_days">每周 %1$d 天</string>

@@ -106,6 +106,8 @@
     <string name="onb_weeks">Planaren iraupena: %1$d aste</string>
     <string name="onb_equipment">Eskuragarri dagoen materiala</string>
     <string name="onb_equipment_hint">Ezer aukeratzen ez baduzu, dena duzula suposatuko dugu.</string>
+    <string name="onb_equipment_none">Ez dut materialik</string>
+    <string name="onb_equipment_none_hint">Gorputzaren pisuarekin egiten diren ariketak soilik. Tiratzeko ezer gabe, bizkarrak eta bizepsek lan gutxi egiten dute.</string>
     <string name="onb_equipment_select">Hautatu materiala</string>
     <string name="onb_equipment_selected_count">%1$d elementu hautatuta</string>
     <string name="onb_priorities">Lehentasuna giharreko</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Eginda: blok berriek planari jarraituko diote berriro.</string>
     <string name="session_customised">Zuk aldatua</string>
     <string name="overview_minutes_edit">Aldatu saioko denbora</string>
-    <string name="overview_minutes_note">Hurrengo bloketik aplikatzen da; idatzitako saioak ez dira aldatzen.</string>
+    <string name="overview_minutes_note">Idatzita dauden asteak aldatuko balira, lehenago ikusiko duzu zer aldatzen den.</string>
+    <string name="overview_minutes_apply_title">Falta diren asteak eguneratu?</string>
+    <string name="overview_minutes_apply_summary">%1$d. astetik aurrera. Berridazten diren saioak: %2$d. Bere horretan geratzen direnak: %3$d.</string>
+    <string name="overview_minutes_apply_detail">%1$d. astean saio luzeena %2$d min izatetik %3$d min izatera pasatzen da, eta astea %4$d serie izatetik %5$d izatera.</string>
+    <string name="overview_minutes_apply_history">Hasitako asteak eta erregistratutako entrenamenduak ez dira aldatzen.</string>
+    <string name="overview_minutes_apply_yes">Eguneratu aste horiek</string>
+    <string name="overview_minutes_apply_no">Blok berriak soilik</string>
     <string name="programs_title">Prestatutako programak</string>
     <string name="programs_link">Hasi prestatutako programa batekin</string>
     <string name="program_days">%1$d egun astean</string>

@@ -48,6 +48,8 @@ class PlanRepository(
     private val restoreSets: (SessionView, LogView) -> Unit = { _, _ -> },
     private val deleteDraft: (String) -> Unit = {},
     private val forgetDraftHealthData: () -> Unit = {},
+    /** The sessions with a workout begun and not finished. */
+    private val startedDrafts: () -> List<String> = { emptyList() },
     /**
      * Runs before anything that may carry health data is sent: a consent given without a connection must reach the server first,
      * or the server leaves that data out.
@@ -146,12 +148,28 @@ class PlanRepository(
         return result
     }
 
-    /** Changes the time per session from the next block on, so the cached plan is refreshed and the week is kept. */
-    suspend fun updateSessionMinutes(minutes: Int): ApiResult<PlanView> {
-        val result = apiCall { api.sessionMinutes(SessionMinutesRequest(minutes)) }
-        if (result is ApiResult.Success) disk { cache.savePlan(result.value) }
+    /** What a new time per session would change in the weeks not started. Nothing is stored. */
+    suspend fun previewSessionMinutes(minutes: Int): ApiResult<SessionMinutesPreview> {
+        val started = startedSessionIds()
+        return apiCall { api.previewSessionMinutes(SessionMinutesRequest(minutes, startedSessionIds = started)) }
+    }
+
+    /**
+     * Changes the time per session. From the next block on by default; with [applyToPendingWeeks] also in the weeks written
+     * that have not started, so the cached week is dropped and read again.
+     */
+    suspend fun updateSessionMinutes(minutes: Int, applyToPendingWeeks: Boolean = false): ApiResult<PlanView> {
+        val request = if (applyToPendingWeeks) SessionMinutesRequest(minutes, true, startedSessionIds()) else SessionMinutesRequest(minutes)
+        val result = apiCall { api.sessionMinutes(request) }
+        if (result is ApiResult.Success) {
+            if (applyToPendingWeeks) { _week.value = null; carried = null; disk { cache.clear() } }
+            disk { cache.savePlan(result.value) }
+        }
         return result
     }
+
+    /** A workout begun on this phone, or finished and not sent yet, has already started its week. */
+    private suspend fun startedSessionIds(): List<String> = disk { (startedDrafts() + queue.all().map { it.sessionId }).distinct() }
 
     suspend fun previewTrainingDays(days: List<String>, split: String?): ApiResult<TrainingDaysPreview> =
         apiCall { api.previewTrainingDays(TrainingDaysRequest(days, split)) }

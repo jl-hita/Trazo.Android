@@ -111,7 +111,7 @@ class OnboardingViewModel(
         val options = s.options ?: return
         val request = PlanProfileRequest(
             goal = s.program?.program?.goal ?: "Hypertrophy", experience = s.experience, maxSessionMinutes = s.sessionMinutes.takeUnless { first },
-            availableEquipment = options.equipment.filter { it in s.equipment },
+            availableEquipment = equipmentSent(options.equipment, s.equipment),
             limitations = options.limitations.filter { it in s.limitations },
             musclePriorities = s.musclePriorities.takeIf { s.muscleChoices > 0 && it.isNotEmpty() }
         )
@@ -190,7 +190,11 @@ class OnboardingViewModel(
     }
 
     fun toggleDay(day: String) = _state.update { it.copy(days = it.days.toggle(day)) }
-    fun toggleEquipment(item: String) = _state.update { it.copy(equipment = it.equipment.toggle(item)) }
+    /** "I have nothing" and any piece of equipment exclude each other. */
+    fun toggleEquipment(item: String) = _state.update {
+        val next = if (item == NO_EQUIPMENT) if (item in it.equipment) emptySet() else setOf(item) else (it.equipment - NO_EQUIPMENT).toggle(item)
+        it.copy(equipment = next)
+    }
     fun toggleLimitation(area: String) = _state.update { it.copy(limitations = it.limitations.toggle(area)) }
 
     fun submit() {
@@ -254,7 +258,7 @@ class OnboardingViewModel(
             sessionsPerPeriod = if (s.isSequence) s.sessionsPerPeriod else null,
             maxSessionMinutes = s.sessionMinutes,
             // Empty means "everything is available" for the server, so an untouched list needs no special case.
-            availableEquipment = options.equipment.filter { it in s.equipment },
+            availableEquipment = equipmentSent(options.equipment, s.equipment),
             limitations = options.limitations.filter { it in s.limitations },
             includeDeloadPhases = s.includeDeload,
             // Null lets the server spread the deloads so the training blocks stay full.
@@ -276,3 +280,10 @@ class OnboardingViewModel(
 }
 
 private fun Set<String>.toggle(value: String) = if (value in this) this - value else this + value
+
+/** Sent in place of an equipment list by someone with nothing at all; an empty list means "everything". */
+const val NO_EQUIPMENT = "none"
+
+/** The server does not list [NO_EQUIPMENT] among its options, so it is added back here. */
+internal fun equipmentSent(offered: List<String>, chosen: Set<String>): List<String> =
+    if (NO_EQUIPMENT in chosen) listOf(NO_EQUIPMENT) else offered.filter { it in chosen }

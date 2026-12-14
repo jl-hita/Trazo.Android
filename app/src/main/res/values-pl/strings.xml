@@ -99,6 +99,8 @@
     <string name="onb_weeks">Długość planu: %1$d tyg.</string>
     <string name="onb_equipment">Dostępny sprzęt</string>
     <string name="onb_equipment_hint">Jeśli nic nie wybierzesz, przyjmiemy, że masz wszystko.</string>
+    <string name="onb_equipment_none">Nie mam żadnego sprzętu</string>
+    <string name="onb_equipment_none_hint">Tylko ćwiczenia z masą ciała. Bez czegoś do przyciągania plecy i bicepsy pracują niewiele.</string>
     <string name="onb_equipment_select">Wybierz sprzęt</string>
     <string name="onb_equipment_selected_count">Wybrane elementy: %1$d</string>
     <string name="onb_priorities">Priorytet dla mięśnia</string>
@@ -723,7 +725,13 @@
     <string name="session_edit_forgotten">Gotowe: nowe bloki znów idą zgodnie z planem.</string>
     <string name="session_customised">Zmienione przez ciebie</string>
     <string name="overview_minutes_edit">Zmień czas na trening</string>
-    <string name="overview_minutes_note">Obowiązuje od następnego bloku; zapisane już treningi się nie zmieniają.</string>
+    <string name="overview_minutes_note">Jeśli zmieniłyby się już zapisane tygodnie, najpierw zobaczysz, co się zmieni.</string>
+    <string name="overview_minutes_apply_title">Zaktualizować pozostałe tygodnie?</string>
+    <string name="overview_minutes_apply_summary">Od tygodnia %1$d. Treningi do przepisania: %2$d. Treningi bez zmian: %3$d.</string>
+    <string name="overview_minutes_apply_detail">W tygodniu %1$d najdłuższy trening zmieni się z %2$d na %3$d min, a tydzień z %4$d na %5$d serii.</string>
+    <string name="overview_minutes_apply_history">Rozpoczęte tygodnie i zapisane treningi się nie zmieniają.</string>
+    <string name="overview_minutes_apply_yes">Zaktualizuj te tygodnie</string>
+    <string name="overview_minutes_apply_no">Tylko nowe bloki</string>
     <string name="programs_title">Gotowe programy</string>
     <string name="programs_link">Zacznij od gotowego programu</string>
     <string name="program_days">%1$d dni w tygodniu</string>

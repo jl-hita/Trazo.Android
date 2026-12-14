@@ -36,6 +36,8 @@ data class PlanUiState(
     val savingPriorities: Boolean = false,
     /** Saving the time per session is in progress. */
     val savingMinutes: Boolean = false,
+    /** What a new time per session would change in the weeks already written, waiting for the person to decide. */
+    val minutesPreview: SessionMinutesPreview? = null,
     /** Saving the injured areas is in progress. */
     val savingLimitations: Boolean = false,
     /** Archiving the plan is in progress. */
@@ -154,13 +156,37 @@ class PlanViewModel(
         }
     }
 
-    /** Changes the time per session of a generated plan; it applies from the next block on. */
-    fun updateSessionMinutes(minutes: Int) {
+    /**
+     * Asks what the new time would change in the weeks not started. When it would change something the person decides;
+     * otherwise it is saved for the blocks to come.
+     */
+    fun chooseSessionMinutes(minutes: Int) {
         if (_state.value.savingMinutes) return
         _state.update { it.copy(savingMinutes = true, error = null) }
         viewModelScope.launchGuarded(R.string.feature_plan, onFailure = { _state.update { it.copy(savingMinutes = false, error = ApiError(ErrorKind.Unknown)) } }) {
-            when (val result = plans.updateSessionMinutes(minutes)) {
-                is ApiResult.Success -> _state.update { it.copy(savingMinutes = false, plan = result.value) }
+            when (val result = plans.previewSessionMinutes(minutes)) {
+                is ApiResult.Success -> {
+                    val preview = result.value
+                    _state.update { it.copy(savingMinutes = false, minutesPreview = preview.takeIf { p -> p.fromWeek != null && p.updatedSessions > 0 }) }
+                    if (preview.fromWeek == null || preview.updatedSessions == 0) updateSessionMinutes(minutes)
+                }
+                is ApiResult.Failure -> _state.update { it.copy(savingMinutes = false, error = result.error) }
+            }
+        }
+    }
+
+    fun dismissMinutesPreview() = _state.update { it.copy(minutesPreview = null) }
+
+    /** Saves the time per session of a generated plan; with [applyToPendingWeeks] the weeks not started are rewritten too. */
+    fun updateSessionMinutes(minutes: Int, applyToPendingWeeks: Boolean = false) {
+        if (_state.value.savingMinutes) return
+        _state.update { it.copy(savingMinutes = true, minutesPreview = null, error = null) }
+        viewModelScope.launchGuarded(R.string.feature_plan, onFailure = { _state.update { it.copy(savingMinutes = false, error = ApiError(ErrorKind.Unknown)) } }) {
+            when (val result = plans.updateSessionMinutes(minutes, applyToPendingWeeks)) {
+                is ApiResult.Success -> {
+                    _state.update { it.copy(savingMinutes = false, plan = result.value) }
+                    if (applyToPendingWeeks) load()
+                }
                 is ApiResult.Failure -> _state.update { it.copy(savingMinutes = false, error = result.error) }
             }
         }

@@ -99,6 +99,8 @@
     <string name="onb_weeks">Planens längd: %1$d veckor</string>
     <string name="onb_equipment">Tillgänglig utrustning</string>
     <string name="onb_equipment_hint">Om du inte väljer något antar vi att du har allt.</string>
+    <string name="onb_equipment_none">Jag har ingen utrustning</string>
+    <string name="onb_equipment_none_hint">Bara övningar med kroppsvikt. Utan något att dra i får rygg och biceps lite arbete.</string>
     <string name="onb_equipment_select">Välj utrustning</string>
     <string name="onb_equipment_selected_count">%1$d valda</string>
     <string name="onb_priorities">Prioritet per muskel</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Klart: nya block följer programmet igen.</string>
     <string name="session_customised">Ändrat av dig</string>
     <string name="overview_minutes_edit">Ändra tid per pass</string>
-    <string name="overview_minutes_note">Gäller från nästa block; redan skapade pass ändras inte.</string>
+    <string name="overview_minutes_note">Om redan skrivna veckor skulle ändras ser du först hur.</string>
+    <string name="overview_minutes_apply_title">Uppdatera återstående veckor?</string>
+    <string name="overview_minutes_apply_summary">Från vecka %1$d. Pass som skrivs om: %2$d. Pass som behålls: %3$d.</string>
+    <string name="overview_minutes_apply_detail">Vecka %1$d går det längsta passet från %2$d till %3$d min och veckan från %4$d till %5$d set.</string>
+    <string name="overview_minutes_apply_history">Påbörjade veckor och loggade pass ändras inte.</string>
+    <string name="overview_minutes_apply_yes">Uppdatera de veckorna</string>
+    <string name="overview_minutes_apply_no">Bara nya block</string>
     <string name="programs_title">Färdiga program</string>
     <string name="programs_link">Börja med ett färdigt program</string>
     <string name="program_days">%1$d dagar i veckan</string>

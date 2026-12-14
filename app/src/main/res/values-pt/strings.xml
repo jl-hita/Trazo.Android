@@ -99,6 +99,8 @@
     <string name="onb_weeks">Duração do plano: %1$d semanas</string>
     <string name="onb_equipment">Equipamentos disponíveis</string>
     <string name="onb_equipment_hint">Se você não escolher nada, assumimos que tem tudo.</string>
+    <string name="onb_equipment_none">Não tenho nenhum equipamento</string>
+    <string name="onb_equipment_none_hint">Apenas exercícios com o peso do corpo. Sem nada para puxar, as costas e os bíceps ficam pouco trabalhados.</string>
     <string name="onb_equipment_select">Selecionar equipamentos</string>
     <string name="onb_equipment_selected_count">%1$d itens selecionados</string>
     <string name="onb_priorities">Prioridade por músculo</string>
@@ -718,7 +720,13 @@
     <string name="session_edit_forgotten">Feito: os novos blocos voltam a seguir o plano.</string>
     <string name="session_customised">Alterada por si</string>
     <string name="overview_minutes_edit">Alterar o tempo por sessão</string>
-    <string name="overview_minutes_note">Aplica-se a partir do próximo bloco; as sessões já escritas não mudam.</string>
+    <string name="overview_minutes_note">Se mudassem semanas já escritas, antes verá o que é alterado.</string>
+    <string name="overview_minutes_apply_title">Atualizar as semanas pendentes?</string>
+    <string name="overview_minutes_apply_summary">A partir da semana %1$d. Sessões reescritas: %2$d. Sessões mantidas como estão: %3$d.</string>
+    <string name="overview_minutes_apply_detail">Na semana %1$d a sessão mais longa passa de %2$d para %3$d min, e a semana de %4$d para %5$d séries.</string>
+    <string name="overview_minutes_apply_history">As semanas iniciadas e os treinos registados não mudam.</string>
+    <string name="overview_minutes_apply_yes">Atualizar essas semanas</string>
+    <string name="overview_minutes_apply_no">Só os blocos novos</string>
     <string name="programs_title">Programas prontos</string>
     <string name="programs_link">Começar com um programa pronto</string>
     <string name="program_days">%1$d dias por semana</string>

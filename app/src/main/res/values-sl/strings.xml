@@ -106,6 +106,8 @@
     <string name="onb_weeks">Dolžina načrta: %1$d tednov</string>
     <string name="onb_equipment">Razpoložljiva oprema</string>
     <string name="onb_equipment_hint">Če ne izbereš ničesar, predpostavimo, da imaš vse.</string>
+    <string name="onb_equipment_none">Nimam nobene opreme</string>
+    <string name="onb_equipment_none_hint">Samo vaje z lastno težo. Brez česa za poteg hrbet in bicepsi dobijo malo dela.</string>
     <string name="onb_equipment_select">Izberi opremo</string>
     <string name="onb_equipment_selected_count">Izbranih elementov: %1$d</string>
     <string name="onb_priorities">Prioriteta po mišici</string>
@@ -723,7 +725,13 @@
     <string name="session_edit_forgotten">Končano: novi bloki spet sledijo načrtu.</string>
     <string name="session_customised">Spremenili ste vi</string>
     <string name="overview_minutes_edit">Spremeni čas na vadbo</string>
-    <string name="overview_minutes_note">Velja od naslednjega bloka; že zapisane vadbe ostanejo enake.</string>
+    <string name="overview_minutes_note">Če bi se spremenili že napisani tedni, boš najprej videl, kaj se spremeni.</string>
+    <string name="overview_minutes_apply_title">Posodobim preostale tedne?</string>
+    <string name="overview_minutes_apply_summary">Od %1$d. tedna. Vadbe, ki se prepišejo: %2$d. Vadbe, ki ostanejo enake: %3$d.</string>
+    <string name="overview_minutes_apply_detail">V %1$d. tednu gre najdaljša vadba z %2$d na %3$d min, teden pa s %4$d na %5$d serij.</string>
+    <string name="overview_minutes_apply_history">Začeti tedni in zabeležene vadbe se ne spremenijo.</string>
+    <string name="overview_minutes_apply_yes">Posodobi te tedne</string>
+    <string name="overview_minutes_apply_no">Samo novi bloki</string>
     <string name="programs_title">Pripravljeni programi</string>
     <string name="programs_link">Začni s pripravljenim programom</string>
     <string name="program_days">%1$d dni na teden</string>

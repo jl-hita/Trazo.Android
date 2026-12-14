@@ -255,6 +255,33 @@ class TechniquesTest : ViewModelTestBase() {
         assertEquals(75, vm.state.value.plan!!.maxSessionMinutes)
     }
 
+    @Test fun `a new time that would change written weeks waits for the person to decide`() = runTest(dispatcher) {
+        val api = FakePlansApi()
+        api.minutesPreview = com.trazo.android.data.model.SessionMinutesPreview(0, 3, "2026-01-19", 6, 1, 75, 45, 90, 60)
+        val vm = com.trazo.android.ui.plan.PlanViewModel(plansRepo(api))
+        advanceUntilIdle()
+        vm.chooseSessionMinutes(45)
+        advanceUntilIdle()
+        assertEquals(null, api.minutesSent)
+        assertEquals(3, vm.state.value.minutesPreview!!.fromWeek)
+
+        vm.updateSessionMinutes(45, applyToPendingWeeks = true)
+        advanceUntilIdle()
+        assertEquals(true, api.minutesRequest!!.applyToPendingWeeks)
+        assertEquals(emptyList<String>(), api.minutesRequest!!.startedSessionIds)
+        assertEquals(null, vm.state.value.minutesPreview)
+    }
+
+    @Test fun `a new time that changes no written week is saved at once`() = runTest(dispatcher) {
+        val api = FakePlansApi()
+        val vm = com.trazo.android.ui.plan.PlanViewModel(plansRepo(api))
+        advanceUntilIdle()
+        vm.chooseSessionMinutes(75)
+        advanceUntilIdle()
+        assertEquals(75, api.minutesSent)
+        assertEquals(null, api.minutesRequest!!.applyToPendingWeeks)
+    }
+
     @Test fun `editing a strength plan or one of its sessions is marked so it can be warned about`() = runTest(dispatcher) {
         for ((goal, warned) in listOf("Strength" to true, "Hypertrophy" to false)) {
             val api = FakePlansApi()

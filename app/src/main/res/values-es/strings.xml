@@ -103,6 +103,8 @@
     <string name="onb_weeks">Duración del plan: %1$d semanas</string>
     <string name="onb_equipment">Material disponible</string>
     <string name="onb_equipment_hint">Si no marcas nada, se supone que tienes de todo.</string>
+    <string name="onb_equipment_none">No tengo ningún material</string>
+    <string name="onb_equipment_none_hint">Solo ejercicios con el peso corporal. Sin nada con lo que tirar, la espalda y los bíceps quedan poco trabajados.</string>
     <string name="onb_equipment_select">Seleccionar material</string>
     <string name="onb_equipment_selected_count">%1$d materiales seleccionados</string>
     <string name="onb_priorities">Prioridad por músculo</string>
@@ -734,7 +736,13 @@
     <string name="session_edit_forgotten">Hecho: los bloques nuevos vuelven a seguir el plan.</string>
     <string name="session_customised">Cambiada por ti</string>
     <string name="overview_minutes_edit">Cambiar el tiempo por sesión</string>
-    <string name="overview_minutes_note">Se aplica desde el próximo bloque; las sesiones ya escritas no cambian.</string>
+    <string name="overview_minutes_note">Si cambiarían semanas ya escritas, antes verás qué se modifica.</string>
+    <string name="overview_minutes_apply_title">¿Actualizar las semanas pendientes?</string>
+    <string name="overview_minutes_apply_summary">Desde la semana %1$d. Sesiones que se reescriben: %2$d. Sesiones que se quedan como están: %3$d.</string>
+    <string name="overview_minutes_apply_detail">En la semana %1$d la sesión más larga pasa de %2$d a %3$d min, y la semana de %4$d a %5$d series.</string>
+    <string name="overview_minutes_apply_history">Las semanas empezadas y los entrenos registrados no cambian.</string>
+    <string name="overview_minutes_apply_yes">Actualizar esas semanas</string>
+    <string name="overview_minutes_apply_no">Solo los bloques nuevos</string>
     <string name="programs_title">Programas preparados</string>
     <string name="programs_link">Empezar con un programa preparado</string>
     <string name="program_days">%1$d días por semana</string>

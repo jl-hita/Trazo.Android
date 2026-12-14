@@ -113,6 +113,7 @@ class AppContainer(context: Context) {
             )
         },
         forgetDraftHealthData = drafts::forgetHealthData,
+        startedDrafts = { drafts.unfinished().map { it.id } },
         deleteDraft = drafts::delete, beforeHealthData = { healthConsent.sync() },
         pendingPlanStore = com.trazo.android.data.local.PendingPlanStore(
             JsonFileStore(File(appContext.filesDir, "pending-plan"), network.gson, localCipher, keepUnreadable = true)

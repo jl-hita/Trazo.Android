@@ -106,6 +106,8 @@
     <string name="onb_weeks">Ohjelman pituus: %1$d viikkoa</string>
     <string name="onb_equipment">Käytettävissä olevat välineet</string>
     <string name="onb_equipment_hint">Jos et valitse mitään, oletamme sinulla olevan kaiken.</string>
+    <string name="onb_equipment_none">Minulla ei ole välineitä</string>
+    <string name="onb_equipment_none_hint">Vain kehonpainoliikkeitä. Ilman mitään vedettävää selkä ja hauikset jäävät vähälle työlle.</string>
     <string name="onb_equipment_select">Valitse välineet</string>
     <string name="onb_equipment_selected_count">%1$d valittu</string>
     <string name="onb_priorities">Lihaskohtainen prioriteetti</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Valmis: uudet jaksot noudattavat taas ohjelmaa.</string>
     <string name="session_customised">Sinun muokkaamasi</string>
     <string name="overview_minutes_edit">Muuta harjoituksen kestoa</string>
-    <string name="overview_minutes_note">Tulee voimaan seuraavasta jaksosta; jo laaditut harjoitukset eivät muutu.</string>
+    <string name="overview_minutes_note">Jos jo kirjoitetut viikot muuttuisivat, näet ensin, mitä muuttuu.</string>
+    <string name="overview_minutes_apply_title">Päivitetäänkö jäljellä olevat viikot?</string>
+    <string name="overview_minutes_apply_summary">Viikosta %1$d alkaen. Uudelleen kirjoitettavia treenejä: %2$d. Ennalleen jääviä: %3$d.</string>
+    <string name="overview_minutes_apply_detail">Viikolla %1$d pisin treeni muuttuu %2$d minuutista %3$d minuuttiin ja viikko %4$d sarjasta %5$d sarjaan.</string>
+    <string name="overview_minutes_apply_history">Aloitetut viikot ja kirjatut treenit eivät muutu.</string>
+    <string name="overview_minutes_apply_yes">Päivitä nuo viikot</string>
+    <string name="overview_minutes_apply_no">Vain uudet jaksot</string>
     <string name="programs_title">Valmiit ohjelmat</string>
     <string name="programs_link">Aloita valmiista ohjelmasta</string>
     <string name="program_days">%1$d päivää viikossa</string>

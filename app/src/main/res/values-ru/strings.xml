@@ -106,6 +106,8 @@
     <string name="onb_weeks">Длительность плана: %1$d нед.</string>
     <string name="onb_equipment">Доступное оборудование</string>
     <string name="onb_equipment_hint">Если ничего не выбрать, мы считаем, что у вас есть всё.</string>
+    <string name="onb_equipment_none">У меня нет никакого оборудования</string>
+    <string name="onb_equipment_none_hint">Только упражнения с собственным весом. Без того, за что тянуть, спина и бицепсы почти не нагружаются.</string>
     <string name="onb_equipment_select">Выбрать оборудование</string>
     <string name="onb_equipment_selected_count">Выбрано: %1$d</string>
     <string name="onb_priorities">Приоритет по мышцам</string>
@@ -723,7 +725,13 @@
     <string name="session_edit_forgotten">Готово: новые блоки снова следуют плану.</string>
     <string name="session_customised">Изменено вами</string>
     <string name="overview_minutes_edit">Изменить время тренировки</string>
-    <string name="overview_minutes_note">Действует со следующего блока; уже составленные тренировки не меняются.</string>
+    <string name="overview_minutes_note">Если уже составленные недели изменятся, сначала вы увидите, что именно.</string>
+    <string name="overview_minutes_apply_title">Обновить оставшиеся недели?</string>
+    <string name="overview_minutes_apply_summary">С недели %1$d. Тренировок будет переписано: %2$d. Останутся без изменений: %3$d.</string>
+    <string name="overview_minutes_apply_detail">На неделе %1$d самая длинная тренировка изменится с %2$d до %3$d мин, а объём недели — с %4$d до %5$d подходов.</string>
+    <string name="overview_minutes_apply_history">Начатые недели и записанные тренировки не меняются.</string>
+    <string name="overview_minutes_apply_yes">Обновить эти недели</string>
+    <string name="overview_minutes_apply_no">Только новые блоки</string>
     <string name="programs_title">Готовые программы</string>
     <string name="programs_link">Начать с готовой программы</string>
     <string name="program_days">Дней в неделю: %1$d</string>

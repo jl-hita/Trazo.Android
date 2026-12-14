@@ -105,6 +105,8 @@
     <string name="onb_weeks">Plan length: %1$d weeks</string>
     <string name="onb_equipment">Available equipment</string>
     <string name="onb_equipment_hint">If you pick nothing, we assume you have everything.</string>
+    <string name="onb_equipment_none">I have no equipment</string>
+    <string name="onb_equipment_none_hint">Only bodyweight exercises. With nothing to pull with, back and biceps get little work.</string>
     <string name="onb_equipment_select">Select equipment</string>
     <string name="onb_equipment_selected_count">%1$d items selected</string>
     <string name="onb_priorities">Priority per muscle</string>
@@ -757,7 +759,13 @@
     <string name="session_edit_forgotten">Done: new blocks will follow the plan again.</string>
     <string name="session_customised">Changed by you</string>
     <string name="overview_minutes_edit">Change the time per session</string>
-    <string name="overview_minutes_note">It applies from the next block; the sessions already written stay as they are.</string>
+    <string name="overview_minutes_note">If weeks already written would change, you will see how before anything changes.</string>
+    <string name="overview_minutes_apply_title">Update the pending weeks?</string>
+    <string name="overview_minutes_apply_summary">From week %1$d. Sessions rewritten: %2$d. Sessions kept as they are: %3$d.</string>
+    <string name="overview_minutes_apply_detail">In week %1$d the longest session goes from %2$d to %3$d min, and the week from %4$d to %5$d sets.</string>
+    <string name="overview_minutes_apply_history">Weeks already started and logged workouts do not change.</string>
+    <string name="overview_minutes_apply_yes">Update those weeks</string>
+    <string name="overview_minutes_apply_no">Only new blocks</string>
     <string name="programs_title">Ready-made programs</string>
     <string name="programs_link">Start from a ready-made program</string>
     <string name="program_days">%1$d days a week</string>
