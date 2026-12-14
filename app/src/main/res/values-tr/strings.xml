@@ -99,6 +99,8 @@
     <string name="onb_weeks">Plan süresi: %1$d hafta</string>
     <string name="onb_equipment">Mevcut ekipman</string>
     <string name="onb_equipment_hint">Hiçbir şey seçmezsen her şeye sahip olduğunu varsayarız.</string>
+    <string name="onb_equipment_none">Hiç ekipmanım yok</string>
+    <string name="onb_equipment_none_hint">Yalnızca vücut ağırlığı egzersizleri. Çekecek bir şey olmadan sırt ve biceps az çalışır.</string>
     <string name="onb_equipment_select">Ekipman seç</string>
     <string name="onb_equipment_selected_count">%1$d öğe seçildi</string>
     <string name="onb_priorities">Kas başına öncelik</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Tamam: yeni bloklar yeniden planı izleyecek.</string>
     <string name="session_customised">Sizin değiştirdiğiniz</string>
     <string name="overview_minutes_edit">Antrenman süresini değiştir</string>
-    <string name="overview_minutes_note">Sonraki bloktan itibaren geçerlidir; yazılmış antrenmanlar değişmez.</string>
+    <string name="overview_minutes_note">Önceden yazılmış haftalar değişecekse, önce neyin değişeceğini görürsün.</string>
+    <string name="overview_minutes_apply_title">Kalan haftalar güncellensin mi?</string>
+    <string name="overview_minutes_apply_summary">%1$d. haftadan itibaren. Yeniden yazılan antrenman: %2$d. Olduğu gibi kalan: %3$d.</string>
+    <string name="overview_minutes_apply_detail">%1$d. haftada en uzun antrenman %2$d dakikadan %3$d dakikaya, haftalık set sayısı %4$d setten %5$d sete çıkar veya iner.</string>
+    <string name="overview_minutes_apply_history">Başlanan haftalar ve kaydedilen antrenmanlar değişmez.</string>
+    <string name="overview_minutes_apply_yes">O haftaları güncelle</string>
+    <string name="overview_minutes_apply_no">Yalnızca yeni bloklar</string>
     <string name="programs_title">Hazır programlar</string>
     <string name="programs_link">Hazır bir programla başlayın</string>
     <string name="program_days">Haftada %1$d gün</string>

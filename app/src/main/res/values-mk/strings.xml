@@ -106,6 +106,8 @@
     <string name="onb_weeks">Должина на планот: %1$d недели</string>
     <string name="onb_equipment">Достапна опрема</string>
     <string name="onb_equipment_hint">Ако не избереш ништо, претпоставуваме дека имаш сѐ.</string>
+    <string name="onb_equipment_none">Немам никаква опрема</string>
+    <string name="onb_equipment_none_hint">Само вежби со сопствена тежина. Без ништо за влечење, грбот и бицепсите добиваат малку работа.</string>
     <string name="onb_equipment_select">Избери опрема</string>
     <string name="onb_equipment_selected_count">Избрани ставки: %1$d</string>
     <string name="onb_priorities">Приоритет по мускул</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Готово: новите блокови повторно го следат планот.</string>
     <string name="session_customised">Изменето од вас</string>
     <string name="overview_minutes_edit">Смени време по тренинг</string>
-    <string name="overview_minutes_note">Важи од следниот блок; веќе напишаните тренинзи остануваат.</string>
+    <string name="overview_minutes_note">Ако би се смениле веќе напишани недели, прво ќе видиш што се менува.</string>
+    <string name="overview_minutes_apply_title">Да се ажурираат преостанатите недели?</string>
+    <string name="overview_minutes_apply_summary">Од недела %1$d. Тренинзи што се препишуваат: %2$d. Тренинзи што остануваат исти: %3$d.</string>
+    <string name="overview_minutes_apply_detail">Во недела %1$d најдолгиот тренинг оди од %2$d на %3$d мин, а неделата од %4$d на %5$d серии.</string>
+    <string name="overview_minutes_apply_history">Започнатите недели и запишаните тренинзи не се менуваат.</string>
+    <string name="overview_minutes_apply_yes">Ажурирај ги тие недели</string>
+    <string name="overview_minutes_apply_no">Само новите блокови</string>
     <string name="programs_title">Готови програми</string>
     <string name="programs_link">Почнете со готова програма</string>
     <string name="program_days">%1$d дена неделно</string>

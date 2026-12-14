@@ -106,6 +106,8 @@
     <string name="onb_weeks">Délka plánu: %1$d týdnů</string>
     <string name="onb_equipment">Dostupné vybavení</string>
     <string name="onb_equipment_hint">Když nevybereš nic, předpokládáme, že máš všechno.</string>
+    <string name="onb_equipment_none">Nemám žádné vybavení</string>
+    <string name="onb_equipment_none_hint">Jen cviky s vlastní vahou. Bez čeho tahat dostanou záda a bicepsy jen málo práce.</string>
     <string name="onb_equipment_select">Vybrat vybavení</string>
     <string name="onb_equipment_selected_count">Vybráno položek: %1$d</string>
     <string name="onb_priorities">Priorita podle svalu</string>
@@ -723,7 +725,13 @@
     <string name="session_edit_forgotten">Hotovo: nové bloky se znovu řídí plánem.</string>
     <string name="session_customised">Upraveno vámi</string>
     <string name="overview_minutes_edit">Změnit délku tréninku</string>
-    <string name="overview_minutes_note">Platí od dalšího bloku; už sepsané tréninky zůstávají.</string>
+    <string name="overview_minutes_note">Pokud by se měnily už napsané týdny, nejdřív uvidíš, co se změní.</string>
+    <string name="overview_minutes_apply_title">Aktualizovat zbývající týdny?</string>
+    <string name="overview_minutes_apply_summary">Od %1$d. týdne. Přepsané tréninky: %2$d. Tréninky beze změny: %3$d.</string>
+    <string name="overview_minutes_apply_detail">V %1$d. týdnu se nejdelší trénink změní z %2$d na %3$d min a týden z %4$d na %5$d sérií.</string>
+    <string name="overview_minutes_apply_history">Započaté týdny a zapsané tréninky se nemění.</string>
+    <string name="overview_minutes_apply_yes">Aktualizovat tyto týdny</string>
+    <string name="overview_minutes_apply_no">Jen nové bloky</string>
     <string name="programs_title">Hotové programy</string>
     <string name="programs_link">Začít s hotovým programem</string>
     <string name="program_days">%1$d dny týdně</string>

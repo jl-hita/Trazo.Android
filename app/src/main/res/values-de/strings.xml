@@ -99,6 +99,8 @@
     <string name="onb_weeks">Planlänge: %1$d Wochen</string>
     <string name="onb_equipment">Verfügbare Ausrüstung</string>
     <string name="onb_equipment_hint">Wenn du nichts auswählst, gehen wir davon aus, dass du alles hast.</string>
+    <string name="onb_equipment_none">Ich habe keine Geräte</string>
+    <string name="onb_equipment_none_hint">Nur Übungen mit dem eigenen Körpergewicht. Ohne etwas zum Ziehen werden Rücken und Bizeps wenig trainiert.</string>
     <string name="onb_equipment_select">Ausrüstung auswählen</string>
     <string name="onb_equipment_selected_count">%1$d Elemente ausgewählt</string>
     <string name="onb_priorities">Priorität pro Muskel</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Erledigt: Neue Blöcke folgen wieder dem Plan.</string>
     <string name="session_customised">Von dir geändert</string>
     <string name="overview_minutes_edit">Zeit pro Einheit ändern</string>
-    <string name="overview_minutes_note">Gilt ab dem nächsten Block; bereits erstellte Einheiten bleiben.</string>
+    <string name="overview_minutes_note">Würden sich bereits geschriebene Wochen ändern, siehst du vorher, was sich ändert.</string>
+    <string name="overview_minutes_apply_title">Offene Wochen aktualisieren?</string>
+    <string name="overview_minutes_apply_summary">Ab Woche %1$d. Neu geschriebene Einheiten: %2$d. Unveränderte Einheiten: %3$d.</string>
+    <string name="overview_minutes_apply_detail">In Woche %1$d ändert sich die längste Einheit von %2$d auf %3$d Min. und die Woche von %4$d auf %5$d Sätze.</string>
+    <string name="overview_minutes_apply_history">Begonnene Wochen und erfasste Trainings ändern sich nicht.</string>
+    <string name="overview_minutes_apply_yes">Diese Wochen aktualisieren</string>
+    <string name="overview_minutes_apply_no">Nur neue Blöcke</string>
     <string name="programs_title">Fertige Programme</string>
     <string name="programs_link">Mit einem fertigen Programm starten</string>
     <string name="program_days">%1$d Tage pro Woche</string>

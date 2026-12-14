@@ -99,6 +99,8 @@
     <string name="onb_weeks">Durada del pla: %1$d setmanes</string>
     <string name="onb_equipment">Material disponible</string>
     <string name="onb_equipment_hint">Si no tries res, suposem que ho tens tot.</string>
+    <string name="onb_equipment_none">No tinc cap material</string>
+    <string name="onb_equipment_none_hint">Només exercicis amb el pes corporal. Sense res amb què estirar, l\'esquena i els bíceps queden poc treballats.</string>
     <string name="onb_equipment_select">Selecciona el material</string>
     <string name="onb_equipment_selected_count">%1$d elements seleccionats</string>
     <string name="onb_priorities">Prioritat per múscul</string>
@@ -718,7 +720,13 @@
     <string name="session_edit_forgotten">Fet: els blocs nous tornen a seguir el pla.</string>
     <string name="session_customised">Canviada per tu</string>
     <string name="overview_minutes_edit">Canviar el temps per sessió</string>
-    <string name="overview_minutes_note">S\'aplica a partir del bloc següent; les sessions ja escrites no canvien.</string>
+    <string name="overview_minutes_note">Si canviessin setmanes ja escrites, abans veuràs què es modifica.</string>
+    <string name="overview_minutes_apply_title">Vols actualitzar les setmanes pendents?</string>
+    <string name="overview_minutes_apply_summary">Des de la setmana %1$d. Sessions que es reescriuen: %2$d. Sessions que es queden com estan: %3$d.</string>
+    <string name="overview_minutes_apply_detail">La setmana %1$d la sessió més llarga passa de %2$d a %3$d min, i la setmana de %4$d a %5$d sèries.</string>
+    <string name="overview_minutes_apply_history">Les setmanes començades i els entrenos registrats no canvien.</string>
+    <string name="overview_minutes_apply_yes">Actualitzar aquestes setmanes</string>
+    <string name="overview_minutes_apply_no">Només els blocs nous</string>
     <string name="programs_title">Programes preparats</string>
     <string name="programs_link">Comença amb un programa preparat</string>
     <string name="program_days">%1$d dies per setmana</string>

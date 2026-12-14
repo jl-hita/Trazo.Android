@@ -99,6 +99,8 @@
     <string name="onb_weeks">Durata del piano: %1$d settimane</string>
     <string name="onb_equipment">Attrezzatura disponibile</string>
     <string name="onb_equipment_hint">Se non scegli nulla, supponiamo che tu abbia tutto.</string>
+    <string name="onb_equipment_none">Non ho nessun attrezzo</string>
+    <string name="onb_equipment_none_hint">Solo esercizi a corpo libero. Senza nulla con cui tirare, schiena e bicipiti lavorano poco.</string>
     <string name="onb_equipment_select">Seleziona l\'attrezzatura</string>
     <string name="onb_equipment_selected_count">%1$d elementi selezionati</string>
     <string name="onb_priorities">Priorità per muscolo</string>
@@ -718,7 +720,13 @@
     <string name="session_edit_forgotten">Fatto: i nuovi blocchi seguono di nuovo il piano.</string>
     <string name="session_customised">Modificata da te</string>
     <string name="overview_minutes_edit">Cambia il tempo per seduta</string>
-    <string name="overview_minutes_note">Vale dal blocco successivo; le sedute già scritte non cambiano.</string>
+    <string name="overview_minutes_note">Se cambiassero settimane già scritte, prima vedrai che cosa si modifica.</string>
+    <string name="overview_minutes_apply_title">Aggiornare le settimane rimanenti?</string>
+    <string name="overview_minutes_apply_summary">Dalla settimana %1$d. Sessioni riscritte: %2$d. Sessioni lasciate come sono: %3$d.</string>
+    <string name="overview_minutes_apply_detail">Nella settimana %1$d la sessione più lunga passa da %2$d a %3$d min e la settimana da %4$d a %5$d serie.</string>
+    <string name="overview_minutes_apply_history">Le settimane iniziate e gli allenamenti registrati non cambiano.</string>
+    <string name="overview_minutes_apply_yes">Aggiorna quelle settimane</string>
+    <string name="overview_minutes_apply_no">Solo i nuovi blocchi</string>
     <string name="programs_title">Programmi pronti</string>
     <string name="programs_link">Inizia da un programma pronto</string>
     <string name="program_days">%1$d giorni a settimana</string>

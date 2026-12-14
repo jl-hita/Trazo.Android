@@ -31,7 +31,9 @@ data class PlanView(
     /** Families of lift the plan was created to get stronger at ("Squat", "Hinge", "HorizontalPush", "VerticalPush"); null or empty when none were declared. It never changes. */
     val priorityLifts: List<String>? = null,
     /** What the block in progress does for each declared lift; null on an older server or when there is nothing to look at yet. */
-    val priorityLiftDelivery: List<PriorityLiftDelivery>? = null
+    val priorityLiftDelivery: List<PriorityLiftDelivery>? = null,
+    /** What to know about the plan as a whole (a material that allows no pulling); null on an older server or when there is nothing. */
+    val notices: List<String>? = null
 ) {
     val priorities: Map<String, String> get() = musclePriorities.orEmpty()
     val lifts: List<String> get() = priorityLifts.orEmpty()
@@ -536,7 +538,19 @@ data class Recommendation(
 )
 
 data class Recommendations(val items: List<Recommendation>, val locked: Boolean = false)
-data class SessionMinutesRequest(val minutes: Int)
+data class SessionMinutesRequest(
+    val minutes: Int,
+    /** Also rewrite the weeks already written that have not started. Absent: only the blocks generated from now on. */
+    val applyToPendingWeeks: Boolean? = null,
+    /** Sessions being trained or waiting to be sent: their weeks count as started. */
+    val startedSessionIds: List<String>? = null
+)
+
+/** What a new time per session would change; [fromWeek] is null when no written session would. */
+data class SessionMinutesPreview(
+    val minutes: Int, val fromWeek: Int?, val fromDate: String?, val updatedSessions: Int, val keptSessions: Int,
+    val longestBefore: Int, val longestAfter: Int, val setsBefore: Int, val setsAfter: Int
+)
 data class ProgressView(val summary: ProgressSummary, val weekStarts: List<String>, val muscles: List<MuscleVolume>, val exercises: List<ExerciseProgress>)
 
 // Next session (GET api/v1/plans/current/next): the backend decides which session comes next and whether the muscles are recovered.

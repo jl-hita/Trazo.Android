@@ -100,6 +100,7 @@ fun PlanScreen(
             ) {
                 waitingPlan?.let { waiting -> item { PendingPlanCard(waiting, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan) } }
                 item { WeekHeader(state.plan, week) }
+                state.plan?.notices?.forEach { notice -> item { Notice(notice) } }
                 item { painHolds() }
                 // Only what is still to be logged: not what the server already has, nor what waits to be sent.
                 val halfDone = state.unfinished.filter { draft ->
@@ -349,11 +350,36 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
             },
             confirmButton = {
                 TextButton(
-                    onClick = { viewModel.updateSessionMinutes(draft); editMinutes = false },
+                    onClick = { viewModel.chooseSessionMinutes(draft); editMinutes = false },
                     enabled = !state.savingMinutes, modifier = Modifier.heightIn(min = MinTouch)
                 ) { Text(stringResource(R.string.overview_priorities_save)) }
             },
             dismissButton = { TextButton(onClick = { editMinutes = false }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.cancel)) } }
+        )
+    }
+    state.minutesPreview?.let { preview ->
+        AlertDialog(
+            onDismissRequest = viewModel::dismissMinutesPreview,
+            title = { Text(stringResource(R.string.overview_minutes_apply_title)) },
+            text = {
+                Column(Modifier.heightIn(max = 420.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    val from = preview.fromWeek ?: 0
+                    Text(stringResource(R.string.overview_minutes_apply_summary, from, preview.updatedSessions, preview.keptSessions))
+                    Text(stringResource(R.string.overview_minutes_apply_detail, from, preview.longestBefore, preview.longestAfter, preview.setsBefore, preview.setsAfter))
+                    Text(stringResource(R.string.overview_minutes_apply_history), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                }
+            },
+            confirmButton = {
+                Column(horizontalAlignment = Alignment.End) {
+                    TextButton(onClick = { viewModel.updateSessionMinutes(preview.minutes, applyToPendingWeeks = true) }, modifier = Modifier.heightIn(min = MinTouch)) {
+                        Text(stringResource(R.string.overview_minutes_apply_yes))
+                    }
+                    TextButton(onClick = { viewModel.updateSessionMinutes(preview.minutes) }, modifier = Modifier.heightIn(min = MinTouch)) {
+                        Text(stringResource(R.string.overview_minutes_apply_no))
+                    }
+                    TextButton(onClick = viewModel::dismissMinutesPreview, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.cancel)) }
+                }
+            }
         )
     }
     state.plan?.takeIf { editInjuries }?.let { plan ->
@@ -483,6 +509,7 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                         }
                     }
                 }
+                plan.notices?.forEach { notice -> item { Notice(notice) } }
                 item { Text(plan.disclaimer, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
             }
         }

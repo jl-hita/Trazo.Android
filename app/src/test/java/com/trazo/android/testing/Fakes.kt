@@ -81,7 +81,12 @@ class FakePlansApi : PlansApi {
     var adjustmentsCleared = 0
     override suspend fun recommendations(): Response<Recommendations> = Response.success(Recommendations(emptyList()))
     var minutesSent: Int? = null
+    var minutesRequest: SessionMinutesRequest? = null
+    var minutesPreview = SessionMinutesPreview(0, null, null, 0, 0, 0, 0, 0, 0)
+    override suspend fun previewSessionMinutes(request: SessionMinutesRequest): Response<SessionMinutesPreview> =
+        Response.success(minutesPreview.copy(minutes = request.minutes))
     override suspend fun sessionMinutes(request: SessionMinutesRequest): Response<PlanView> {
+        minutesRequest = request
         minutesSent = request.minutes
         return Response.success(samplePlan().copy(maxSessionMinutes = request.minutes))
     }

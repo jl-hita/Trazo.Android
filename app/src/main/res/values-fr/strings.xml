@@ -99,6 +99,8 @@
     <string name="onb_weeks">Durée du plan : %1$d semaines</string>
     <string name="onb_equipment">Matériel disponible</string>
     <string name="onb_equipment_hint">Si tu ne choisis rien, nous supposons que tu as tout.</string>
+    <string name="onb_equipment_none">Je n\'ai aucun matériel</string>
+    <string name="onb_equipment_none_hint">Uniquement des exercices au poids du corps. Sans rien pour tirer, le dos et les biceps travaillent peu.</string>
     <string name="onb_equipment_select">Choisir le matériel</string>
     <string name="onb_equipment_selected_count">%1$d éléments sélectionnés</string>
     <string name="onb_priorities">Priorité par muscle</string>
@@ -718,7 +720,13 @@
     <string name="session_edit_forgotten">C’est fait : les nouveaux blocs suivent à nouveau le programme.</string>
     <string name="session_customised">Modifiée par vous</string>
     <string name="overview_minutes_edit">Changer le temps par séance</string>
-    <string name="overview_minutes_note">S’applique à partir du bloc suivant ; les séances déjà écrites ne changent pas.</string>
+    <string name="overview_minutes_note">Si des semaines déjà écrites devaient changer, tu verras d\'abord ce qui change.</string>
+    <string name="overview_minutes_apply_title">Mettre à jour les semaines restantes ?</string>
+    <string name="overview_minutes_apply_summary">À partir de la semaine %1$d. Séances réécrites : %2$d. Séances conservées telles quelles : %3$d.</string>
+    <string name="overview_minutes_apply_detail">En semaine %1$d, la séance la plus longue passe de %2$d à %3$d min, et la semaine de %4$d à %5$d séries.</string>
+    <string name="overview_minutes_apply_history">Les semaines commencées et les entraînements enregistrés ne changent pas.</string>
+    <string name="overview_minutes_apply_yes">Mettre à jour ces semaines</string>
+    <string name="overview_minutes_apply_no">Seulement les nouveaux blocs</string>
     <string name="programs_title">Programmes prêts à l’emploi</string>
     <string name="programs_link">Commencer avec un programme prêt à l’emploi</string>
     <string name="program_days">%1$d jours par semaine</string>

@@ -106,6 +106,8 @@
     <string name="onb_weeks">Διάρκεια προγράμματος: %1$d εβδομάδες</string>
     <string name="onb_equipment">Διαθέσιμος εξοπλισμός</string>
     <string name="onb_equipment_hint">Αν δεν επιλέξεις τίποτα, υποθέτουμε ότι έχεις τα πάντα.</string>
+    <string name="onb_equipment_none">Δεν έχω κανέναν εξοπλισμό</string>
+    <string name="onb_equipment_none_hint">Μόνο ασκήσεις με το βάρος του σώματος. Χωρίς κάτι για έλξεις, η πλάτη και οι δικέφαλοι δουλεύουν λίγο.</string>
     <string name="onb_equipment_select">Επιλογή εξοπλισμού</string>
     <string name="onb_equipment_selected_count">%1$d στοιχεία επιλέχθηκαν</string>
     <string name="onb_priorities">Προτεραιότητα ανά μυ</string>
@@ -713,7 +715,13 @@
     <string name="session_edit_forgotten">Έγινε: τα νέα μπλοκ ακολουθούν ξανά το πρόγραμμα.</string>
     <string name="session_customised">Αλλαγμένη από εσάς</string>
     <string name="overview_minutes_edit">Αλλαγή χρόνου ανά προπόνηση</string>
-    <string name="overview_minutes_note">Ισχύει από το επόμενο μπλοκ· οι ήδη γραμμένες προπονήσεις δεν αλλάζουν.</string>
+    <string name="overview_minutes_note">Αν άλλαζαν ήδη γραμμένες εβδομάδες, θα δεις πρώτα τι αλλάζει.</string>
+    <string name="overview_minutes_apply_title">Ενημέρωση των υπόλοιπων εβδομάδων;</string>
+    <string name="overview_minutes_apply_summary">Από την εβδομάδα %1$d. Προπονήσεις που ξαναγράφονται: %2$d. Προπονήσεις που μένουν ως έχουν: %3$d.</string>
+    <string name="overview_minutes_apply_detail">Στην εβδομάδα %1$d η μεγαλύτερη προπόνηση πάει από %2$d σε %3$d λεπτά και η εβδομάδα από %4$d σε %5$d σετ.</string>
+    <string name="overview_minutes_apply_history">Οι εβδομάδες που έχουν αρχίσει και οι καταγεγραμμένες προπονήσεις δεν αλλάζουν.</string>
+    <string name="overview_minutes_apply_yes">Ενημέρωση αυτών των εβδομάδων</string>
+    <string name="overview_minutes_apply_no">Μόνο τα νέα μπλοκ</string>
     <string name="programs_title">Έτοιμα προγράμματα</string>
     <string name="programs_link">Ξεκινήστε από έτοιμο πρόγραμμα</string>
     <string name="program_days">%1$d ημέρες την εβδομάδα</string>
