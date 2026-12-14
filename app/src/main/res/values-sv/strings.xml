@@ -899,4 +899,9 @@
     <string name="load_q_big">Noterat: %1$s kg är ett stort hopp. Ligg kvar på %2$s kg tills vidare och lägg till repetitioner.</string>
     <string name="load_q_manual">Noterat: %1$s kg. Om ändringen fortfarande är aktuell rekommenderar din plan den så att du kan godkänna.</string>
     <string name="load_q_dunno">Okej: använd nästa du hittar.</string>
+    <string name="program_minutes_flexible">Planerat max %1$d min; passen kan bli längre</string>
+    <string name="program_session_over">Längre än ditt max på %1$d min: det här är den uppskattade verkliga längden. Träningen kortas inte för att passa.</string>
+    <string name="onb_equipment_search">Sök utrustning</string>
+    <string name="onb_equipment_no_match">Ingen utrustning matchar</string>
+    <string name="onb_equipment_search_clear">Rensa sökningen</string>
 </resources>

@@ -899,4 +899,9 @@
     <string name="load_q_big">Σημειώθηκε: τα %1$s kg είναι μεγάλο άλμα. Προς το παρόν μείνε στα %2$s kg και πρόσθεσε επαναλήψεις.</string>
     <string name="load_q_manual">Σημειώθηκε: %1$s kg. Αν η αλλαγή ενδείκνυται ακόμη, το πρόγραμμα θα τη προτείνει για να την αποδεχτείς.</string>
     <string name="load_q_dunno">Εντάξει: χρησιμοποίησε το επόμενο που θα βρεις.</string>
+    <string name="program_minutes_flexible">Προβλεπόμενο μέγιστο %1$d λ.· οι προπονήσεις μπορεί να κρατούν περισσότερο</string>
+    <string name="program_session_over">Πάνω από το μέγιστό σου των %1$d λ.: αυτή είναι η εκτιμώμενη πραγματική διάρκεια. Η προπόνηση δεν κόβεται για να χωρέσει.</string>
+    <string name="onb_equipment_search">Αναζήτηση εξοπλισμού</string>
+    <string name="onb_equipment_no_match">Κανένας εξοπλισμός δεν ταιριάζει</string>
+    <string name="onb_equipment_search_clear">Καθαρισμός αναζήτησης</string>
 </resources>

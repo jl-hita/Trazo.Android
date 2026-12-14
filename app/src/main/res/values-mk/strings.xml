@@ -899,4 +899,9 @@
     <string name="load_q_big">Забележано: %1$s kg е голем скок. Засега задржи %2$s kg и додавај повторувања.</string>
     <string name="load_q_manual">Забележано: %1$s kg. Ако промената и натаму е потребна, планот ќе ти ја препорача за да ја прифатиш.</string>
     <string name="load_q_dunno">Во ред: користи ја следната што ќе ја најдеш.</string>
+    <string name="program_minutes_flexible">Планиран максимум %1$d мин; тренинзите може да траат подолго</string>
+    <string name="program_session_over">Подолго од твојот максимум од %1$d мин: ова е проценетото вистинско траење. Тренингот не се скратува за да се вклопи.</string>
+    <string name="onb_equipment_search">Пребарај опрема</string>
+    <string name="onb_equipment_no_match">Нема таква опрема</string>
+    <string name="onb_equipment_search_clear">Избриши пребарување</string>
 </resources>

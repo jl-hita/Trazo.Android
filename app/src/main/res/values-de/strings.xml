@@ -899,4 +899,9 @@
     <string name="load_q_big">Notiert: %1$s kg ist ein großer Sprung. Bleib vorerst bei %2$s kg und mach mehr Wiederholungen.</string>
     <string name="load_q_manual">Notiert: %1$s kg. Wenn die Änderung weiter ansteht, empfiehlt dein Plan sie dir zum Annehmen.</string>
     <string name="load_q_dunno">In Ordnung: Nimm das nächste, das du findest.</string>
+    <string name="program_minutes_flexible">Geplantes Maximum %1$d Min.; Einheiten können länger dauern</string>
+    <string name="program_session_over">Länger als dein Maximum von %1$d Min.: Das ist die geschätzte tatsächliche Dauer. Das Training wird dafür nicht gekürzt.</string>
+    <string name="onb_equipment_search">Ausrüstung suchen</string>
+    <string name="onb_equipment_no_match">Keine passende Ausrüstung</string>
+    <string name="onb_equipment_search_clear">Suche löschen</string>
 </resources>

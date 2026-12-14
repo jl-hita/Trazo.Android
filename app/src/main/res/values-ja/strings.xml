@@ -894,4 +894,9 @@
     <string name="load_q_big">記録しました：%1$s kgは大きな増量です。今は%2$s kgのまま回数を増やしましょう。</string>
     <string name="load_q_manual">記録しました：%1$s kg。変更が引き続き適切なら、プランが提案するので承認してください。</string>
     <string name="load_q_dunno">わかりました。次に見つかるものを使ってください。</string>
+    <string name="program_minutes_flexible">予定の上限は%1$d分。超える場合があります</string>
+    <string name="program_session_over">設定した上限%1$d分を超えます。これは実際の推定時間です。合わせるためにメニューを削ることはありません。</string>
+    <string name="onb_equipment_search">器具を検索</string>
+    <string name="onb_equipment_no_match">該当する器具はありません</string>
+    <string name="onb_equipment_search_clear">検索を消去</string>
 </resources>

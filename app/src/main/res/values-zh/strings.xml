@@ -894,4 +894,9 @@
     <string name="load_q_big">已记录：%1$s kg 跨度较大。暂时保持 %2$s kg 并增加次数。</string>
     <string name="load_q_manual">已记录：%1$s kg。如果仍需调整，你的计划会推荐给你确认。</string>
     <string name="load_q_dunno">好的：用你找到的下一个即可。</string>
+    <string name="program_minutes_flexible">预定上限 %1$d 分钟，实际可能更长</string>
+    <string name="program_session_over">超过你设定的 %1$d 分钟上限：这是预计的实际时长。训练不会为了凑时间而删减。</string>
+    <string name="onb_equipment_search">搜索器械</string>
+    <string name="onb_equipment_no_match">没有匹配的器械</string>
+    <string name="onb_equipment_search_clear">清除搜索</string>
 </resources>

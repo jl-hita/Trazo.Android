@@ -909,4 +909,9 @@
     <string name="load_q_big">Zapisane: %1$s kg to duży skok. Na razie zostań przy %2$s kg i dodawaj powtórzenia.</string>
     <string name="load_q_manual">Zapisane: %1$s kg. Jeśli zmiana nadal będzie wskazana, plan zaproponuje ją do akceptacji.</string>
     <string name="load_q_dunno">Dobrze: użyj następnego, który znajdziesz.</string>
+    <string name="program_minutes_flexible">Planowane maksimum %1$d min; sesje mogą trwać dłużej</string>
+    <string name="program_session_over">Dłużej niż twoje maksimum %1$d min: to szacowany rzeczywisty czas. Trening nie jest skracany, żeby się zmieścił.</string>
+    <string name="onb_equipment_search">Szukaj sprzętu</string>
+    <string name="onb_equipment_no_match">Brak pasującego sprzętu</string>
+    <string name="onb_equipment_search_clear">Wyczyść wyszukiwanie</string>
 </resources>

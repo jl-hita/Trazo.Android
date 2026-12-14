@@ -904,4 +904,9 @@
     <string name="load_q_big">Anotat: %1$s kg és un salt gran. De moment mantén %2$s kg i suma repeticions.</string>
     <string name="load_q_manual">Anotat: %1$s kg. Si el canvi encara toca, el teu pla te\'l recomanarà perquè l\'acceptis.</string>
     <string name="load_q_dunno">D\'acord: fes servir el següent que trobis.</string>
+    <string name="program_minutes_flexible">Màxim previst %1$d min; les sessions el poden superar</string>
+    <string name="program_session_over">Supera el teu màxim de %1$d min: és la durada real estimada. L\'entrenament no es retalla per ajustar-lo.</string>
+    <string name="onb_equipment_search">Cerca material</string>
+    <string name="onb_equipment_no_match">Cap material coincideix</string>
+    <string name="onb_equipment_search_clear">Esborra la cerca</string>
 </resources>

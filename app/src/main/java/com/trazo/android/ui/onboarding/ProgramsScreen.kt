@@ -74,7 +74,8 @@ fun ProgramsScreen(viewModel: ProgramsViewModel, onBack: () -> Unit, onOpen: (St
 @Composable
 private fun programFacts(program: ProgramView): String = buildList {
     add(stringResource(R.string.program_days, program.sessionsPerWeek))
-    add(stringResource(R.string.program_minutes, program.sessionMinutes))
+    // A dense program is not cut to fit: its maximum is never shown as how long a session takes.
+    add(stringResource(if (program.sessionsMayExceedMaximum == true) R.string.program_minutes_flexible else R.string.program_minutes, program.sessionMinutes))
     add(stringResource(R.string.program_level, Labels.experience(program.minimumExperience)))
     if (program.locked) add("Premium")
 }.joinToString(" · ")
@@ -92,6 +93,9 @@ fun ProgramSheet(sheet: ProgramSheetView) {
         val longest = sheet.longestSessionMinutes
         if (shortest != null && longest != null && longest > 0) {
             Text(stringResource(R.string.program_session_range, shortest, longest), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            if (longest > sheet.program.sessionMinutes) {
+                Text(stringResource(R.string.program_session_over, sheet.program.sessionMinutes), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            }
         }
         val untrained = sheet.untrainedMuscles.orEmpty()
         if (untrained.isNotEmpty()) {

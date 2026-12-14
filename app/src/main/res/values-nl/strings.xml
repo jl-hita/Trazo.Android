@@ -899,4 +899,9 @@
     <string name="load_q_big">Genoteerd: %1$s kg is een grote sprong. Houd voorlopig %2$s kg aan en doe meer herhalingen.</string>
     <string name="load_q_manual">Genoteerd: %1$s kg. Als de wijziging nog nodig is, raadt je plan die aan zodat je kunt accepteren.</string>
     <string name="load_q_dunno">Goed: gebruik het volgende dat je vindt.</string>
+    <string name="program_minutes_flexible">Gepland maximum %1$d min; sessies kunnen langer duren</string>
+    <string name="program_session_over">Langer dan je maximum van %1$d min: dit is de geschatte echte duur. De training wordt er niet voor ingekort.</string>
+    <string name="onb_equipment_search">Materiaal zoeken</string>
+    <string name="onb_equipment_no_match">Geen materiaal gevonden</string>
+    <string name="onb_equipment_search_clear">Zoekopdracht wissen</string>
 </resources>

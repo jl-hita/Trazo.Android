@@ -909,4 +909,9 @@
     <string name="load_q_big">Zabeleženo: %1$s kg je velik skok. Za zdaj ostani pri %2$s kg in dodajaj ponovitve.</string>
     <string name="load_q_manual">Zabeleženo: %1$s kg. Če bo sprememba še smiselna, ti jo bo načrt priporočil v potrditev.</string>
     <string name="load_q_dunno">Prav: uporabi naslednjo, ki jo najdeš.</string>
+    <string name="program_minutes_flexible">Predvideni maksimum %1$d min; vadbe so lahko daljše</string>
+    <string name="program_session_over">Dlje od tvojega maksimuma %1$d min: to je ocenjeno dejansko trajanje. Vadbe zaradi tega ne krajšamo.</string>
+    <string name="onb_equipment_search">Išči opremo</string>
+    <string name="onb_equipment_no_match">Nobena oprema se ne ujema</string>
+    <string name="onb_equipment_search_clear">Počisti iskanje</string>
 </resources>
