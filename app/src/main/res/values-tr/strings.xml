@@ -899,4 +899,9 @@
     <string name="load_q_big">Not edildi: %1$s kg büyük bir sıçrama. Şimdilik %2$s kg\'da kal ve tekrar ekle.</string>
     <string name="load_q_manual">Not edildi: %1$s kg. Değişiklik hâlâ uygunsa planın onaylaman için önerecek.</string>
     <string name="load_q_dunno">Tamam: bulduğun bir sonrakini kullan.</string>
+    <string name="program_minutes_flexible">Planlanan üst sınır %1$d dk; antrenmanlar daha uzun sürebilir</string>
+    <string name="program_session_over">%1$d dk üst sınırından uzun: bu tahmini gerçek süredir. Antrenman sığdırmak için kısaltılmaz.</string>
+    <string name="onb_equipment_search">Ekipman ara</string>
+    <string name="onb_equipment_no_match">Eşleşen ekipman yok</string>
+    <string name="onb_equipment_search_clear">Aramayı temizle</string>
 </resources>

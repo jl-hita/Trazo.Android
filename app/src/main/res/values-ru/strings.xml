@@ -909,4 +909,9 @@
     <string name="load_q_big">Записано: %1$s кг — большой скачок. Пока оставь %2$s кг и добавляй повторения.</string>
     <string name="load_q_manual">Записано: %1$s кг. Если изменение всё ещё будет уместно, план предложит его для подтверждения.</string>
     <string name="load_q_dunno">Хорошо: возьми следующий, какой найдёшь.</string>
+    <string name="program_minutes_flexible">Плановый максимум %1$d мин; тренировки могут быть дольше</string>
+    <string name="program_session_over">Дольше вашего максимума %1$d мин: это расчётная реальная длительность. Тренировка ради него не урезается.</string>
+    <string name="onb_equipment_search">Поиск инвентаря</string>
+    <string name="onb_equipment_no_match">Такого инвентаря нет</string>
+    <string name="onb_equipment_search_clear">Очистить поиск</string>
 </resources>

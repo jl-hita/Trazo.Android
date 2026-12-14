@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -41,25 +42,46 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
             onDismissRequest = { showEquipmentDialog = false; viewModel.refreshProgram() },
             title = { Text(stringResource(R.string.onb_equipment)) },
             text = {
-                Column(
-                    Modifier.heightIn(max = 420.dp).verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(2.dp)
-                ) {
-                    equipmentOptions.forEach { item ->
-                        Row(
-                            // The whole row ticks it: a tap on the name is how most people choose.
-                            Modifier.fillMaxWidth().heightIn(min = MinTouch).toggleable(
-                                value = item in state.equipment, role = androidx.compose.ui.semantics.Role.Checkbox,
-                                onValueChange = { viewModel.toggleEquipment(item) }
-                            ),
-                            verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
-                        ) {
-                            Checkbox(checked = item in state.equipment, onCheckedChange = null, modifier = Modifier.padding(horizontal = 12.dp))
-                            Text(
-                                Labels.equipment(item),
-                                modifier = Modifier.weight(1f),
-                                color = TrazoPalette.Text
-                            )
+                var query by rememberSaveable { mutableStateOf("") }
+                // Looked up by the names shown; what is ticked stays ticked while it is filtered out of sight.
+                val labels = equipmentOptions.associateWith { Labels.equipment(it) }
+                val shown = filterEquipment(equipmentOptions, query) { labels.getValue(it) }
+                Column {
+                    OutlinedTextField(
+                        value = query,
+                        onValueChange = { query = it },
+                        label = { Text(stringResource(R.string.onb_equipment_search)) },
+                        singleLine = true,
+                        trailingIcon = {
+                            if (query.isNotEmpty()) IconButton(onClick = { query = "" }) {
+                                Icon(Icons.Filled.Close, contentDescription = stringResource(R.string.onb_equipment_search_clear))
+                            }
+                        },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    Column(
+                        Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(2.dp)
+                    ) {
+                        if (shown.isEmpty()) {
+                            Text(stringResource(R.string.onb_equipment_no_match), color = TrazoPalette.TextSecondary, modifier = Modifier.padding(12.dp))
+                        }
+                        shown.forEach { item ->
+                            Row(
+                                // The whole row ticks it: a tap on the name is how most people choose.
+                                Modifier.fillMaxWidth().heightIn(min = MinTouch).toggleable(
+                                    value = item in state.equipment, role = androidx.compose.ui.semantics.Role.Checkbox,
+                                    onValueChange = { viewModel.toggleEquipment(item) }
+                                ),
+                                verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
+                            ) {
+                                Checkbox(checked = item in state.equipment, onCheckedChange = null, modifier = Modifier.padding(horizontal = 12.dp))
+                                Text(
+                                    Labels.equipment(item),
+                                    modifier = Modifier.weight(1f),
+                                    color = TrazoPalette.Text
+                                )
+                            }
                         }
                     }
                 }
@@ -364,4 +386,14 @@ private fun ResearchQuestion(onAccept: () -> Unit, onDecline: () -> Unit) {
             }
         }
     )
+}
+
+private val Accents = Regex("\\p{Mn}+")
+
+private fun plain(text: String) = java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFD).replace(Accents, "").lowercase()
+
+/** The options whose shown name contains [query], whatever the accents and capitals; all of them for a blank query. */
+internal fun filterEquipment(options: List<String>, query: String, label: (String) -> String): List<String> {
+    val wanted = plain(query.trim())
+    return if (wanted.isEmpty()) options else options.filter { wanted in plain(label(it)) }
 }

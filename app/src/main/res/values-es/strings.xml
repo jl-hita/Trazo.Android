@@ -922,4 +922,9 @@
     <string name="load_q_big">Anotado: %1$s kg es un salto grande. De momento mantén %2$s kg y suma repeticiones.</string>
     <string name="load_q_manual">Anotado: %1$s kg. Si sigue tocando el cambio, tu plan te lo recomendará para que lo aceptes.</string>
     <string name="load_q_dunno">De acuerdo: usa el siguiente que encuentres.</string>
+    <string name="program_minutes_flexible">Máximo previsto %1$d min; las sesiones pueden pasarlo</string>
+    <string name="program_session_over">Supera tu máximo de %1$d min: es la duración real estimada. El entrenamiento no se recorta para ajustarlo.</string>
+    <string name="onb_equipment_search">Buscar material</string>
+    <string name="onb_equipment_no_match">Ningún material coincide</string>
+    <string name="onb_equipment_search_clear">Borrar búsqueda</string>
 </resources>

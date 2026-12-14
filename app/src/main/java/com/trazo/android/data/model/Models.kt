@@ -333,7 +333,9 @@ data class ProgramView(
     /** "Hypertrophy" or "Strength"; absent from an older server, whose programs are all of hypertrophy. */
     val goal: String? = null,
     /** Above zero, the person chooses which muscles (one to this many) the program emphasises. */
-    val maximumChosenMuscles: Int? = null
+    val maximumChosenMuscles: Int? = null,
+    /** Its sessions can be estimated longer than [sessionMinutes]; absent from an older server. */
+    val sessionsMayExceedMaximum: Boolean? = null
 )
 
 data class ProgramMuscleSets(val muscle: String, val weeklySets: Double)

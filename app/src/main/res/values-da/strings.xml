@@ -899,4 +899,9 @@
     <string name="load_q_big">Noteret: %1$s kg er et stort spring. Bliv ved %2$s kg indtil videre, og tag flere gentagelser.</string>
     <string name="load_q_manual">Noteret: %1$s kg. Hvis ændringen stadig er relevant, anbefaler din plan den, så du kan acceptere.</string>
     <string name="load_q_dunno">Fint: brug den næste, du finder.</string>
+    <string name="program_minutes_flexible">Planlagt maksimum %1$d min; passene kan vare længere</string>
+    <string name="program_session_over">Længere end dit maksimum på %1$d min: dette er den anslåede reelle varighed. Træningen skæres ikke ned for at passe.</string>
+    <string name="onb_equipment_search">Søg udstyr</string>
+    <string name="onb_equipment_no_match">Intet udstyr matcher</string>
+    <string name="onb_equipment_search_clear">Ryd søgning</string>
 </resources>

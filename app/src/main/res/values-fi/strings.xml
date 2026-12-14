@@ -899,4 +899,9 @@
     <string name="load_q_big">Kirjattu: %1$s kg on iso hyppy. Pidä toistaiseksi %2$s kg ja lisää toistoja.</string>
     <string name="load_q_manual">Kirjattu: %1$s kg. Jos muutos on yhä ajankohtainen, ohjelmasi suosittelee sitä hyväksyttäväksi.</string>
     <string name="load_q_dunno">Selvä: käytä seuraavaa, jonka löydät.</string>
+    <string name="program_minutes_flexible">Suunniteltu enimmäiskesto %1$d min; harjoitukset voivat kestää pidempään</string>
+    <string name="program_session_over">Pidempi kuin %1$d minuutin enimmäiskestosi: tämä on arvioitu todellinen kesto. Harjoitusta ei lyhennetä sen vuoksi.</string>
+    <string name="onb_equipment_search">Hae välineitä</string>
+    <string name="onb_equipment_no_match">Yksikään väline ei vastaa hakua</string>
+    <string name="onb_equipment_search_clear">Tyhjennä haku</string>
 </resources>

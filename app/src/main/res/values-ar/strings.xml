@@ -919,4 +919,9 @@
     <string name="load_q_big">تم التسجيل: %1$s كغ قفزة كبيرة. ابقَ على %2$s كغ حاليًا وأضف تكرارات.</string>
     <string name="load_q_manual">تم التسجيل: %1$s كغ. إذا ظل التغيير مناسبًا، فستقترحه خطتك لتقبله.</string>
     <string name="load_q_dunno">حسنًا: استخدم التالي الذي تجده.</string>
+    <string name="program_minutes_flexible">الحد الأقصى المقرر %1$d دقيقة؛ قد تطول الجلسات عنه</string>
+    <string name="program_session_over">أطول من حدك الأقصى البالغ %1$d دقيقة: هذه هي المدة الفعلية المقدرة. لا يُختصر التمرين ليناسبه.</string>
+    <string name="onb_equipment_search">ابحث عن المعدات</string>
+    <string name="onb_equipment_no_match">لا توجد معدات مطابقة</string>
+    <string name="onb_equipment_search_clear">مسح البحث</string>
 </resources>

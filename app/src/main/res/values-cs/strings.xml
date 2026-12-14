@@ -909,4 +909,9 @@
     <string name="load_q_big">Zapsáno: %1$s kg je velký skok. Zatím nech %2$s kg a přidávej opakování.</string>
     <string name="load_q_manual">Zapsáno: %1$s kg. Pokud bude změna stále na místě, plán ti ji doporučí k přijetí.</string>
     <string name="load_q_dunno">Dobře: použij další, kterou najdeš.</string>
+    <string name="program_minutes_flexible">Plánované maximum %1$d min; tréninky mohou trvat déle</string>
+    <string name="program_session_over">Delší než tvé maximum %1$d min: toto je odhad skutečné délky. Trénink se kvůli němu nezkracuje.</string>
+    <string name="onb_equipment_search">Hledat vybavení</string>
+    <string name="onb_equipment_no_match">Žádné vybavení neodpovídá</string>
+    <string name="onb_equipment_search_clear">Smazat hledání</string>
 </resources>

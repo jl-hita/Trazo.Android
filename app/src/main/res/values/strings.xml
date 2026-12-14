@@ -945,4 +945,9 @@
     <string name="load_q_big">Noted: %1$s kg is a big jump. Keep %2$s kg for now and add repetitions.</string>
     <string name="load_q_manual">Noted: %1$s kg. If the change is still called for, your plan will recommend it for you to accept.</string>
     <string name="load_q_dunno">All right: use the next one you find.</string>
+    <string name="program_minutes_flexible">Planned maximum %1$d min; sessions can run longer</string>
+    <string name="program_session_over">Longer than your %1$d min maximum: this is the estimated real length. The training is not cut to fit.</string>
+    <string name="onb_equipment_search">Search equipment</string>
+    <string name="onb_equipment_no_match">No equipment matches</string>
+    <string name="onb_equipment_search_clear">Clear search</string>
 </resources>

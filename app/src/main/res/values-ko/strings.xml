@@ -894,4 +894,9 @@
     <string name="load_q_big">기록했어요: %1$s kg는 큰 폭의 증량입니다. 당분간 %2$s kg를 유지하고 반복 횟수를 늘리세요.</string>
     <string name="load_q_manual">기록했어요: %1$s kg. 변경이 여전히 필요하면 플랜이 추천하니 수락하세요.</string>
     <string name="load_q_dunno">좋아요: 다음에 찾는 것을 사용하세요.</string>
+    <string name="program_minutes_flexible">예정 최대 %1$d분, 더 길어질 수 있음</string>
+    <string name="program_session_over">설정한 최대 %1$d분을 넘습니다. 실제 예상 시간이며, 맞추려고 운동을 줄이지 않습니다.</string>
+    <string name="onb_equipment_search">장비 검색</string>
+    <string name="onb_equipment_no_match">일치하는 장비가 없습니다</string>
+    <string name="onb_equipment_search_clear">검색 지우기</string>
 </resources>

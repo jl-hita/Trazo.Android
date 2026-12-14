@@ -899,4 +899,9 @@
     <string name="load_q_big">Apuntatuta: %1$s kg jauzi handia da. Oraingoz eutsi %2$s kg-ri eta gehitu errepikapenak.</string>
     <string name="load_q_manual">Apuntatuta: %1$s kg. Aldaketa oraindik egokia bada, zure planak gomendatuko dizu onar dezazun.</string>
     <string name="load_q_dunno">Ados: erabili aurkitzen duzun hurrengoa.</string>
+    <string name="program_minutes_flexible">Aurreikusitako gehienekoa %1$d min; saioak luzeagoak izan daitezke</string>
+    <string name="program_session_over">Zure %1$d minutuko gehienekoa gainditzen du: hau da benetako iraupen estimatua. Entrenamendua ez da moztzen egokitzeko.</string>
+    <string name="onb_equipment_search">Bilatu materiala</string>
+    <string name="onb_equipment_no_match">Ez dago bat datorren materialik</string>
+    <string name="onb_equipment_search_clear">Garbitu bilaketa</string>
 </resources>
