@@ -97,6 +97,8 @@ fun SessionScreen(
                     // A session already done keeps its exercises: what was done is shown instead of a swap.
                     onSwap = if (logged || current?.locked == true) null else ({ viewModel.showAlternatives(ex.exerciseId) }),
                     onInfo = { info = ex.exerciseId },
+                    // Only a plan TRAZO generated has reasons to give; the sheet says so for the user's own.
+                    onExplain = if (ui.generated && !session.manual) ({ viewModel.explain(ex.exerciseId, manual = false) }) else null,
                     done = session.log?.sets?.filter { it.exerciseId == ex.exerciseId },
                     advice = { advice?.let { LoadAdviceLine(it, ex.exerciseId, sessionId) } }
                 )
@@ -135,6 +137,12 @@ fun SessionScreen(
         dismissButton = { TextButton(onClick = { confirmUndo = false }) { Text(stringResource(R.string.cancel)) } }
     )
     ui.alternatives?.let { AlternativesDialog(it, ui.swapError, viewModel::swap, viewModel::dismissAlternatives, onInfo = { id -> info = id }) }
+    ui.explanation?.let { e ->
+        ExplanationSheet(
+            e, exerciseName = session?.exercises?.firstOrNull { it.exerciseId == e.exerciseId }?.name.orEmpty(),
+            onRetry = { viewModel.explain(e.exerciseId, manual = false) }, onDismiss = viewModel::dismissExplanation
+        )
+    }
     info?.let { id -> ExerciseInfoDialog(id, viewModel.catalog, onDismiss = { info = null }) }
 }
 
@@ -170,6 +178,8 @@ fun warmupText(ex: ExerciseView): String? = ex.warmupSets?.takeIf { it > 0 }?.le
 @Composable
 fun ExercisePrescription(
     ex: ExerciseView, onExercise: (String) -> Unit, onSwap: (() -> Unit)? = null, onInfo: (() -> Unit)? = null,
+    /** Opens the reasons the engine recorded for this exercise; null where there are none to ask for. */
+    onExplain: (() -> Unit)? = null,
     /** The sets logged for this exercise when the session is done (weight, repetitions, reserve). */
     done: List<LoggedSetView>? = null,
     /** What the superset asks after a set of this exercise. */
@@ -225,6 +235,7 @@ fun ExercisePrescription(
         Row {
             if (onSwap != null) TrazoLink(onClick = onSwap, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_swap)) }
             TrazoLink(onClick = { onExercise(ex.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.session_view_exercise)) }
+            if (onExplain != null) TrazoLink(onClick = onExplain, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.expl_link)) }
         }
     }
 }

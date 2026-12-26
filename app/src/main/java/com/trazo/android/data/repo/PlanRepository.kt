@@ -420,6 +420,10 @@ class PlanRepository(
     suspend fun alternatives(sessionId: String, exerciseId: String): ApiResult<AlternativesResult> =
         apiCall { api.alternatives(sessionId, exerciseId) }
 
+    /** The stored reasons behind an exercise of a generated plan. Read only: it changes nothing and is never rebuilt on the phone. */
+    suspend fun explanation(sessionId: String, exerciseId: String): ApiResult<com.trazo.android.data.model.ExplanationResult> =
+        apiCall { api.explanation(sessionId, exerciseId) }
+
     suspend fun addExercise(sessionId: String, exerciseId: String): ApiResult<SessionView> {
         val result = apiCall { api.addExercise(sessionId, AddExerciseRequest(exerciseId)) }
         if (result is ApiResult.Success) replaceSession(result.value)

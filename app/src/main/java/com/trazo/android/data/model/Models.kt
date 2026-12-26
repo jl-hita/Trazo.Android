@@ -253,8 +253,15 @@ data class AlternativeView(
     val requiredEquipment: List<String>, val matchLevel: String,
     // How it compares with the replaced exercise: "same", "similar" or "different". Nullable: an older server sends none of these.
     val similarity: String? = null, val lostMuscles: List<String>? = null, val lostFunctions: List<String>? = null,
-    val lessLoadable: Boolean = false
+    val lessLoadable: Boolean = false,
+    /** How far it keeps the purpose of the replaced exercise (F13). Null from an older server, or when the pair could not be compared. */
+    val suitability: SuitabilityView? = null
 )
+
+/** [category] is "matches", "close", "partial" or "different"; each dimension says what was found, or "notCompared" when the catalog cannot say. */
+data class SuitabilityView(val category: String?, val dimensions: List<SuitabilityDimensionView>? = null)
+/** [state]: kept, lost, differs, lower, available, notCompared. [items] are the muscles, functions or equipment concerned. */
+data class SuitabilityDimensionView(val dimension: String?, val state: String?, val items: List<String>? = null)
 data class AlternativesResult(val exerciseId: String, val alternatives: List<AlternativeView>, val message: String?)
 
 data class HistoryItem(
@@ -515,7 +522,13 @@ data class MuscleVolume(
     /** Workouts of each week that really worked the muscle. */
     val sessionsByWeek: List<Int>? = null,
     /** What the active plan asks of it per seven days. */
-    val prescribedPerSevenDays: Double? = null
+    val prescribedPerSevenDays: Double? = null,
+    /** The direct part of [setsByWeek] (exercises that have the muscle as primary), same weeks. Null from an older server. */
+    val directSetsByWeek: List<Double>? = null,
+    /** Sets where the muscle takes part with no estimable magnitude, by week. NOT in [setsByWeek]. Null when there are none. */
+    val notEstimatedSetsByWeek: List<Double>? = null,
+    /** Sets where the participation of the muscle is unknown, by week. NOT in [setsByWeek]. Null when there are none. */
+    val unknownSetsByWeek: List<Double>? = null
 )
 
 /** Effective sets of one muscle in a block: asked and done. */

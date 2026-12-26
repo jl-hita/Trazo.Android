@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.trazo.android.R
 import com.trazo.android.data.local.WorkoutDraftStore
+import com.trazo.android.data.model.ExplanationResult
 import com.trazo.android.data.model.SessionView
 import com.trazo.android.data.net.ApiError
 import com.trazo.android.data.net.ApiResult
@@ -34,7 +35,20 @@ data class SessionUiState(
     val started: Boolean = false,
     /** The log of this session is being undone. */
     val undoing: Boolean = false,
-    val undoError: ApiError? = null
+    val undoError: ApiError? = null,
+    /** The explanation of an exercise, while its sheet is open. */
+    val explanation: ExplanationUiState? = null
+)
+
+/** What the explanation sheet shows: loading, an error, or the answer with the names of the exercises it mentions. */
+data class ExplanationUiState(
+    val exerciseId: String,
+    val loading: Boolean = true,
+    val result: ExplanationResult? = null,
+    val names: Map<String, String> = emptyMap(),
+    val error: ApiError? = null,
+    /** The plan is the user's own: nothing was asked of the server. */
+    val manual: Boolean = false
 )
 
 /** What the session screen does besides showing the prescription: finds past sessions and swaps an exercise before the workout starts. */
@@ -106,6 +120,41 @@ class SessionViewModel(
         }
     }
 
+    /**
+     * Opens the reasons behind [exerciseId]. A plan written by the user has none, so the server is not asked; otherwise what comes back is
+     * shown as it is, with the catalog names of the exercises it mentions. Nothing is rebuilt on the phone.
+     */
+    fun explain(exerciseId: String, manual: Boolean) {
+        if (manual) { _state.update { it.copy(explanation = ExplanationUiState(exerciseId, loading = false, manual = true)) }; return }
+        _state.update { it.copy(explanation = ExplanationUiState(exerciseId)) }
+        viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { s -> s.copy(explanation = s.explanation?.copy(loading = false, error = ApiError(ErrorKind.Unknown))) } }) {
+            val next = when (val r = plans.explanation(sessionId, exerciseId)) {
+                is ApiResult.Success -> ExplanationUiState(exerciseId, false, r.value, namesIn(r.value))
+                // The only refusal the server gives for a plan it did not generate is a 400: it is the manual-plan state, not a failure.
+                is ApiResult.Failure ->
+                    if (r.error.kind == ErrorKind.Validation) ExplanationUiState(exerciseId, false, manual = true)
+                    else ExplanationUiState(exerciseId, false, error = r.error)
+            }
+            _state.update { if (it.explanation?.exerciseId == exerciseId) it.copy(explanation = next) else it }
+        }
+    }
+
+    fun dismissExplanation() = _state.update { it.copy(explanation = null) }
+
+    /** The catalog name of every exercise the answer mentions (ids come in several values, one of them a comma-separated list). */
+    private suspend fun namesIn(result: ExplanationResult): Map<String, String> {
+        val ids = buildSet {
+            result.explanation?.exerciseId?.let(::add)
+            result.explanation?.sections.orEmpty().flatMap { it.facts.orEmpty() }.forEach { f ->
+                f.values.orEmpty().forEach { (key, value) ->
+                    if (key in EXERCISE_VALUES) add(value)
+                    if (key == "previousUsed" || key == "responsible") addAll(value.split(',').map(String::trim))
+                }
+            }
+        }.filter { it.isNotBlank() }
+        return ids.mapNotNull { id -> catalog.cataloged(id)?.let { id to (it.localizedName?.takeIf(String::isNotBlank) ?: com.trazo.android.ui.common.Labels.localName(it.nameEs, it.nameEn)) } }.toMap()
+    }
+
     fun dismissAlternatives() = _state.update { it.copy(alternatives = null, swapError = null) }
 
     fun swap(exerciseId: String, replacementId: String, remainingBlock: Boolean) {
@@ -118,4 +167,6 @@ class SessionViewModel(
             }
         }
     }
+
+    private companion object { val EXERCISE_VALUES = setOf("exerciseId", "from", "to", "replaced") }
 }

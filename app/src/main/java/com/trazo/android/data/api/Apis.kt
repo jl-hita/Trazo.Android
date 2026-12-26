@@ -59,6 +59,8 @@ interface PlansApi {
     suspend fun undoLog(@Path("sessionId") sessionId: String): Response<SessionView>
     @GET("api/v1/plans/current/sessions/{sessionId}/exercises/{exerciseId}/alternatives")
     suspend fun alternatives(@Path("sessionId") sessionId: String, @Path("exerciseId") exerciseId: String, @Query("limit") limit: Int = 5): Response<AlternativesResult>
+    @GET("api/v1/plans/current/sessions/{sessionId}/exercises/{exerciseId}/explanation")
+    suspend fun explanation(@Path("sessionId") sessionId: String, @Path("exerciseId") exerciseId: String): Response<com.trazo.android.data.model.ExplanationResult>
     @PUT("api/v1/plans/current/sessions/{sessionId}/exercises")
     suspend fun editSession(@Path("sessionId") sessionId: String, @Body request: SessionEditRequest): Response<SessionView>
     @PUT("api/v1/plans/current/session-minutes") suspend fun sessionMinutes(@Body request: SessionMinutesRequest): Response<PlanView>

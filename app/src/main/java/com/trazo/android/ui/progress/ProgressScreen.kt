@@ -163,6 +163,9 @@ private fun MuscleRow(m: MuscleVolume) {
     val color = TrazoPalette.PrimaryButton
     val current = TrazoPalette.Ok
     val top = (m.setsByWeek.maxOrNull() ?: 0.0).coerceAtLeast(1.0).toFloat()
+    val breakdown = remember(m) { VolumeBreakdown.of(m) }
+    var detail by rememberSaveable(m.muscle) { mutableStateOf(false) }
+    Column {
     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Text(Labels.muscle(m.muscle), style = MaterialTheme.typography.bodyMedium)
@@ -183,6 +186,30 @@ private fun MuscleRow(m: MuscleVolume) {
                 val h = (v.toFloat() / top) * size.height
                 drawRect(if (i == n - 1) current else color.copy(alpha = 0.6f), Offset(slot * i + slot * 0.15f, size.height - h), Size(slot * 0.7f, h.coerceAtLeast(if (v > 0) 2f else 0f)))
             }
+        }
+    }
+    if (breakdown != null) VolumeBreakdownDetail(breakdown, detail) { detail = !detail }
+    }
+}
+
+/**
+ * Direct, secondary and total of the latest week, and the sets that are not in the total. The two kinds of unestimated sets are always said when
+ * there are any (never hidden, never zero, never summed); the split of direct and secondary opens on demand.
+ */
+@Composable
+private fun VolumeBreakdownDetail(b: VolumeBreakdown, open: Boolean, onToggle: () -> Unit) {
+    val note = MaterialTheme.typography.bodySmall
+    if (b.notEstimated > 0.0) Text(stringResource(R.string.volume_not_estimated, Labels.decimal(b.notEstimated)), color = TrazoPalette.Muted, style = note)
+    if (b.unknown > 0.0) Text(stringResource(R.string.volume_unknown, Labels.decimal(b.unknown)), color = TrazoPalette.Muted, style = note)
+    if (b.direct != null && b.secondary != null) {
+        TrazoLink(onClick = onToggle, modifier = Modifier.heightIn(min = MinTouch)) {
+            Text(stringResource(if (open) R.string.volume_hide_parts else R.string.volume_show_parts))
+        }
+        if (open) {
+            Text(stringResource(R.string.volume_direct, Labels.decimal(b.direct)), style = note)
+            Text(stringResource(R.string.volume_secondary, Labels.decimal(b.secondary)), style = note)
+            Text(stringResource(R.string.volume_total, Labels.decimal(b.total)), style = note)
+            Text(stringResource(R.string.volume_parts_note), color = TrazoPalette.Muted, style = note)
         }
     }
 }
