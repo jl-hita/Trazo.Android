@@ -942,6 +942,10 @@
     <string name="expl_crit_rotation">训练周期之间的轮换</string>
     <string name="expl_crit_equipment">可用器械</string>
     <string name="expl_crit_variety">每周多样性</string>
+    <string name="expl_crit_tolerance">相近候选之间的容差范围</string>
+    <string name="expl_crit_tiebreak">同等候选之间的决胜依据</string>
+    <string name="expl_crit_unevaluated">尚未评估的数据(暂定)</string>
+    <string name="expl_crit_undeclared">未记录的标准</string>
     <string name="expl_f_considered">比较的候选动作：%1$s</string>
     <string name="expl_f_lost">未选择：%1$s</string>
     <string name="expl_f_pool">按自身优先级，在 %2$s 个候选中排第 %1$s。</string>

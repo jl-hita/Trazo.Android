@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">jaksojen välinen kierto</string>
     <string name="expl_crit_equipment">käytettävissä oleva välineistö</string>
     <string name="expl_crit_variety">viikoittainen vaihtelu</string>
+    <string name="expl_crit_tolerance">toleranssiväli lähellä toisiaan olevien vaihtoehtojen välillä</string>
+    <string name="expl_crit_tiebreak">ratkaisu tasavertaisten vaihtoehtojen välillä</string>
+    <string name="expl_crit_unevaluated">vielä arvioimaton tieto (alustava)</string>
+    <string name="expl_crit_undeclared">kirjaamatta jäänyt peruste</string>
     <string name="expl_f_considered">Vertailtuja vaihtoehtoja: %1$s</string>
     <string name="expl_f_lost">Ei valittu: %1$s</string>
     <string name="expl_f_pool">Sijalla %1$s / %2$s vaihtoehdosta sisäisen prioriteetin mukaan.</string>

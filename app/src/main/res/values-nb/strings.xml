@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">rotasjonen mellom blokker</string>
     <string name="expl_crit_equipment">tilgjengelig utstyr</string>
     <string name="expl_crit_variety">ukentlig variasjon</string>
+    <string name="expl_crit_tolerance">en toleransemargin mellom like kandidater</string>
+    <string name="expl_crit_tiebreak">en avgjørelse mellom likeverdige kandidater</string>
+    <string name="expl_crit_unevaluated">data som ikke er vurdert ennå (foreløpig)</string>
+    <string name="expl_crit_undeclared">et kriterium som ikke ble registrert</string>
     <string name="expl_f_considered">Sammenlignede kandidater: %1$s</string>
     <string name="expl_f_lost">Ikke valgt: %1$s</string>
     <string name="expl_f_pool">Nummer %1$s av %2$s kandidater etter iboende prioritet.</string>

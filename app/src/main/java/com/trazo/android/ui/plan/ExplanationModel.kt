@@ -127,7 +127,8 @@ data class ExplanationModel(
         private val CRITERIA = mapOf(
             "IntrinsicPriority" to R.string.expl_crit_priority, "MuscleCoverage" to R.string.expl_crit_coverage,
             "LiftSpecificity" to R.string.expl_crit_lifts, "Continuity" to R.string.expl_crit_continuity,
-            "Rotation" to R.string.expl_crit_rotation, "Equipment" to R.string.expl_crit_equipment, "WeeklyVariety" to R.string.expl_crit_variety
+            "Rotation" to R.string.expl_crit_rotation, "Equipment" to R.string.expl_crit_equipment, "WeeklyVariety" to R.string.expl_crit_variety,
+            "Tolerance" to R.string.expl_crit_tolerance, "TieBreak" to R.string.expl_crit_tiebreak, "UnevaluatedData" to R.string.expl_crit_unevaluated, "Undeclared" to R.string.expl_crit_undeclared
         )
 
         private fun lineOf(f: ExplanationFactView, c: Ctx): ExplanationLine {

@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">bloklar arası rotasyon</string>
     <string name="expl_crit_equipment">mevcut ekipman</string>
     <string name="expl_crit_variety">haftalık çeşitlilik</string>
+    <string name="expl_crit_tolerance">yakın adaylar arasında bir tolerans payı</string>
+    <string name="expl_crit_tiebreak">eşit adaylar arasında bir eşitlik bozma</string>
+    <string name="expl_crit_unevaluated">henüz değerlendirilmemiş veriler (geçici)</string>
+    <string name="expl_crit_undeclared">kaydedilmemiş bir ölçüt</string>
     <string name="expl_f_considered">Karşılaştırılan adaylar: %1$s</string>
     <string name="expl_f_lost">Seçilmeyenler: %1$s</string>
     <string name="expl_f_pool">Kendi önceliğine göre %2$s adaydan %1$s. sırada.</string>

@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">η εναλλαγή μεταξύ μπλοκ</string>
     <string name="expl_crit_equipment">ο διαθέσιμος εξοπλισμός</string>
     <string name="expl_crit_variety">η εβδομαδιαία ποικιλία</string>
+    <string name="expl_crit_tolerance">ένα περιθώριο ανοχής μεταξύ κοντινών υποψηφίων</string>
+    <string name="expl_crit_tiebreak">ισοπαλία μεταξύ ίσων υποψηφίων</string>
+    <string name="expl_crit_unevaluated">δεδομένα που δεν έχουν αξιολογηθεί ακόμη (προσωρινό)</string>
+    <string name="expl_crit_undeclared">ένα κριτήριο που δεν καταγράφηκε</string>
     <string name="expl_f_considered">Συγκρίθηκαν υποψήφιοι: %1$s</string>
     <string name="expl_f_lost">Δεν επιλέχθηκαν: %1$s</string>
     <string name="expl_f_pool">Θέση %1$s από %2$s υποψήφιους κατά εγγενή προτεραιότητα.</string>

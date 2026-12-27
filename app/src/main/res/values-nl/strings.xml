@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">de rotatie tussen blokken</string>
     <string name="expl_crit_equipment">de beschikbare apparatuur</string>
     <string name="expl_crit_variety">de weekvariatie</string>
+    <string name="expl_crit_tolerance">een tolerantiemarge tussen vergelijkbare kandidaten</string>
+    <string name="expl_crit_tiebreak">een beslissing tussen gelijke kandidaten</string>
+    <string name="expl_crit_unevaluated">nog niet beoordeelde gegevens (voorlopig)</string>
+    <string name="expl_crit_undeclared">een criterium dat niet is vastgelegd</string>
     <string name="expl_f_considered">Vergeleken kandidaten: %1$s</string>
     <string name="expl_f_lost">Niet gekozen: %1$s</string>
     <string name="expl_f_pool">Plaats %1$s van %2$s kandidaten op intrinsieke prioriteit.</string>

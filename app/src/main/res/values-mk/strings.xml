@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">ротацијата меѓу блокови</string>
     <string name="expl_crit_equipment">достапната опрема</string>
     <string name="expl_crit_variety">неделната разновидност</string>
+    <string name="expl_crit_tolerance">толеранција меѓу блиски кандидати</string>
+    <string name="expl_crit_tiebreak">одлука меѓу еднакви кандидати</string>
+    <string name="expl_crit_unevaluated">податоци што сè уште не се оценети (привремено)</string>
+    <string name="expl_crit_undeclared">критериум што не е запишан</string>
     <string name="expl_f_considered">Споредени кандидати: %1$s</string>
     <string name="expl_f_lost">Не е избрано: %1$s</string>
     <string name="expl_f_pool">Место %1$s од %2$s кандидати според внатрешен приоритет.</string>
