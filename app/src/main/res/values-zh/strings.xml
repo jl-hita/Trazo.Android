@@ -916,6 +916,7 @@
     <string name="expl_state_not_recorded">此选择的原因未被记录，因此不显示任何内容。</string>
     <string name="expl_state_manual">这个计划是你自己写的，所以 TRAZO 没有在其中做任何决定，也没有可解释的内容。</string>
     <string name="expl_state_unavailable">目前无法读取该说明。</string>
+    <string name="expl_state_unsupported">此服务器暂不提供解释。</string>
     <string name="expl_history_access">Premium 已结束：你仍可阅读已记录的内容。</string>
     <string name="expl_show_details">显示详情</string>
     <string name="expl_hide_details">隐藏详情</string>

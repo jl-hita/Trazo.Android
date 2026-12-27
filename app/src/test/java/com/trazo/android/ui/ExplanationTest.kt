@@ -229,9 +229,19 @@ class ExplanationTest : ViewModelTestBase() {
 
     @Test fun `a session that is not found is an error and not an invented explanation`() = runTest(dispatcher) {
         val api = FakePlansApi(); val vm = session(api)
-        api.explanationResponse = { _, _ -> Response.error(404, "{}".toResponseBody(null)) }
+        api.explanationResponse = { _, _ -> Response.error(404, """{"title":"session_not_found","status":404}""".toResponseBody(null)) }
         vm.explain("db-bench-press", manual = false); advanceUntilIdle()
+        assertTrue(vm.state.value.explanationSupported)
         assertEquals(ErrorKind.NotFound, vm.state.value.explanation!!.error!!.kind)
         assertNull(vm.state.value.explanation!!.result)
+    }
+
+    @Test fun `a server without the route is an unsupported capability, not an error to retry, and the link is not offered again`() = runTest(dispatcher) {
+        val api = FakePlansApi(); val vm = session(api)
+        api.explanationResponse = { _, _ -> Response.error(404, "".toResponseBody(null)) }
+        vm.explain("bench", manual = false); advanceUntilIdle()
+        val shown = vm.state.value
+        assertTrue(shown.explanation!!.unsupported); assertNull(shown.explanation!!.error)
+        assertFalse(shown.explanationSupported)
     }
 }

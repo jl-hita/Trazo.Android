@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Aukeraketa honen arrazoiak ez ziren erregistratu, beraz ez da bat ere erakusten.</string>
     <string name="expl_state_manual">Zuk idatzi zenuen plan hau, beraz TRAZOk ez zuen ezer erabaki eta ez dauka azalpenik emateko.</string>
     <string name="expl_state_unavailable">Orain ezin da azalpena irakurri.</string>
+    <string name="expl_state_unsupported">Zerbitzari honek ez du oraindik azalpenik eskaintzen.</string>
     <string name="expl_history_access">Premium amaitu da: lehenago erregistratutakoa irakur dezakezu oraindik.</string>
     <string name="expl_show_details">Xehetasunak erakutsi</string>
     <string name="expl_hide_details">Xehetasunak ezkutatu</string>

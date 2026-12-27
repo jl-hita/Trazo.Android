@@ -941,6 +941,7 @@
     <string name="expl_state_not_recorded">لم تُسجَّل أسباب هذا الاختيار، لذلك لا يُعرض أي منها.</string>
     <string name="expl_state_manual">أنت كتبت هذه الخطة، لذلك لم يقرر TRAZO فيها شيئًا وليس لديه تفسير يقدمه.</string>
     <string name="expl_state_unavailable">لا يمكن قراءة التفسير الآن.</string>
+    <string name="expl_state_unsupported">هذا الخادم لا يقدّم التفسيرات بعد.</string>
     <string name="expl_history_access">انتهى Premium: ما زال بإمكانك قراءة ما كان مسجلًا بالفعل.</string>
     <string name="expl_show_details">عرض التفاصيل</string>
     <string name="expl_hide_details">إخفاء التفاصيل</string>

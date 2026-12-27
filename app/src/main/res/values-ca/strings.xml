@@ -926,6 +926,7 @@
     <string name="expl_state_not_recorded">Els motius d\'aquesta elecció no es van registrar, així que no se\'n mostra cap.</string>
     <string name="expl_state_manual">Vas escriure tu aquest pla, així que TRAZO no hi va decidir res i no té cap explicació per donar.</string>
     <string name="expl_state_unavailable">Ara mateix no es pot llegir l\'explicació.</string>
+    <string name="expl_state_unsupported">Aquest servidor encara no ofereix explicacions.</string>
     <string name="expl_history_access">Premium ha acabat: encara pots llegir el que ja estava registrat.</string>
     <string name="expl_show_details">Mostra els detalls</string>
     <string name="expl_hide_details">Amaga els detalls</string>

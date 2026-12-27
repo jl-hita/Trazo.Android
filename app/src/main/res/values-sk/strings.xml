@@ -931,6 +931,7 @@
     <string name="expl_state_not_recorded">Dôvody tejto voľby neboli zaznamenané, preto sa žiadne nezobrazujú.</string>
     <string name="expl_state_manual">Tento plán si napísal(a) sám(a), takže TRAZO v ňom nič nerozhodlo a nemá čo vysvetľovať.</string>
     <string name="expl_state_unavailable">Vysvetlenie sa teraz nedá prečítať.</string>
+    <string name="expl_state_unsupported">Tento server zatiaľ vysvetlenia neponúka.</string>
     <string name="expl_history_access">Premium sa skončilo: stále si môžeš prečítať, čo už bolo zaznamenané.</string>
     <string name="expl_show_details">Zobraziť podrobnosti</string>
     <string name="expl_hide_details">Skryť podrobnosti</string>

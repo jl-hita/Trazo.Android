@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Причините за овој избор не се забележани, па не се прикажува ниту една.</string>
     <string name="expl_state_manual">Овој план го напиша ти сам/сама, па TRAZO не одлучи ништо во него и нема што да објасни.</string>
     <string name="expl_state_unavailable">Објаснувањето моментално не може да се прочита.</string>
+    <string name="expl_state_unsupported">Овој сервер сè уште не нуди објаснувања.</string>
     <string name="expl_history_access">Premium заврши: и натаму можеш да го читаш она што веќе беше забележано.</string>
     <string name="expl_show_details">Прикажи детали</string>
     <string name="expl_hide_details">Сокриј детали</string>

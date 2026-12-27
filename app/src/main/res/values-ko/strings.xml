@@ -916,6 +916,7 @@
     <string name="expl_state_not_recorded">이 선택의 이유가 기록되지 않아 아무것도 표시되지 않습니다.</string>
     <string name="expl_state_manual">이 계획은 직접 작성하셨으므로 TRAZO는 아무것도 결정하지 않았고 설명할 내용도 없습니다.</string>
     <string name="expl_state_unavailable">지금은 설명을 읽을 수 없습니다.</string>
+    <string name="expl_state_unsupported">이 서버는 아직 설명을 제공하지 않습니다.</string>
     <string name="expl_history_access">Premium이 종료되었습니다. 이미 기록된 내용은 계속 읽을 수 있습니다.</string>
     <string name="expl_show_details">세부 정보 보기</string>
     <string name="expl_hide_details">세부 정보 숨기기</string>

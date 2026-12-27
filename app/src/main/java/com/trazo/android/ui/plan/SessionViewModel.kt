@@ -37,7 +37,9 @@ data class SessionUiState(
     val undoing: Boolean = false,
     val undoError: ApiError? = null,
     /** The explanation of an exercise, while its sheet is open. */
-    val explanation: ExplanationUiState? = null
+    val explanation: ExplanationUiState? = null,
+    /** False once the server answered that it has no such route (an older server): the entry link is then not offered again. */
+    val explanationSupported: Boolean = true
 )
 
 /** What the explanation sheet shows: loading, an error, or the answer with the names of the exercises it mentions. */
@@ -48,7 +50,9 @@ data class ExplanationUiState(
     val names: Map<String, String> = emptyMap(),
     val error: ApiError? = null,
     /** The plan is the user's own: nothing was asked of the server. */
-    val manual: Boolean = false
+    val manual: Boolean = false,
+    /** The server has no explanation route (404 with no problem code): not an error to retry, a capability it does not offer yet. */
+    val unsupported: Boolean = false
 )
 
 /** What the session screen does besides showing the prescription: finds past sessions and swaps an exercise before the workout starts. */
@@ -128,14 +132,17 @@ class SessionViewModel(
         if (manual) { _state.update { it.copy(explanation = ExplanationUiState(exerciseId, loading = false, manual = true)) }; return }
         _state.update { it.copy(explanation = ExplanationUiState(exerciseId)) }
         viewModelScope.launchGuarded(R.string.feature_workout, onFailure = { _state.update { s -> s.copy(explanation = s.explanation?.copy(loading = false, error = ApiError(ErrorKind.Unknown))) } }) {
+            var supported = true
             val next = when (val r = plans.explanation(sessionId, exerciseId)) {
                 is ApiResult.Success -> ExplanationUiState(exerciseId, false, r.value, namesIn(r.value))
                 // The only refusal the server gives for a plan it did not generate is a 400: it is the manual-plan state, not a failure.
                 is ApiResult.Failure ->
                     if (r.error.kind == ErrorKind.Validation) ExplanationUiState(exerciseId, false, manual = true)
+                    // A route the server does not have answers 404 with no problem code; a session it does not know answers 404 with one (session_not_found).
+                    else if (r.error.kind == ErrorKind.NotFound && r.error.code.isNullOrBlank()) { supported = false; ExplanationUiState(exerciseId, false, unsupported = true) }
                     else ExplanationUiState(exerciseId, false, error = r.error)
             }
-            _state.update { if (it.explanation?.exerciseId == exerciseId) it.copy(explanation = next) else it }
+            _state.update { if (it.explanation?.exerciseId == exerciseId) it.copy(explanation = next, explanationSupported = it.explanationSupported && supported) else it }
         }
     }
 

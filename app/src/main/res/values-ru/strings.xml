@@ -931,6 +931,7 @@
     <string name="expl_state_not_recorded">Причины этого выбора не записаны, поэтому ничего не показано.</string>
     <string name="expl_state_manual">Вы сами составили этот план, поэтому TRAZO ничего в нём не решал и объяснять нечего.</string>
     <string name="expl_state_unavailable">Сейчас объяснение прочитать нельзя.</string>
+    <string name="expl_state_unsupported">Этот сервер пока не предоставляет объяснений.</string>
     <string name="expl_history_access">Premium закончился: вы по-прежнему можете читать то, что уже было записано.</string>
     <string name="expl_show_details">Показать подробности</string>
     <string name="expl_hide_details">Скрыть подробности</string>

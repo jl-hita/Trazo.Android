@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Bu seçimin nedenleri kaydedilmedi, bu yüzden hiçbiri gösterilmiyor.</string>
     <string name="expl_state_manual">Bu planı sen yazdın, bu yüzden TRAZO içinde hiçbir şeye karar vermedi ve açıklayacak bir şeyi yok.</string>
     <string name="expl_state_unavailable">Açıklama şu anda okunamıyor.</string>
+    <string name="expl_state_unsupported">Bu sunucu henüz açıklama sunmuyor.</string>
     <string name="expl_history_access">Premium sona erdi: daha önce kaydedilenleri okumaya devam edebilirsin.</string>
     <string name="expl_show_details">Ayrıntıları göster</string>
     <string name="expl_hide_details">Ayrıntıları gizle</string>
