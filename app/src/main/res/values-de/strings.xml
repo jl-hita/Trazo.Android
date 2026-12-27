@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">die Rotation zwischen Blöcken</string>
     <string name="expl_crit_equipment">das verfügbare Equipment</string>
     <string name="expl_crit_variety">die Abwechslung in der Woche</string>
+    <string name="expl_crit_tolerance">ein Toleranzbereich zwischen ähnlichen Kandidaten</string>
+    <string name="expl_crit_tiebreak">eine Entscheidung zwischen gleichwertigen Kandidaten</string>
+    <string name="expl_crit_unevaluated">noch nicht ausgewertete Daten (vorläufig)</string>
+    <string name="expl_crit_undeclared">ein Kriterium, das nicht aufgezeichnet wurde</string>
     <string name="expl_f_considered">Verglichene Kandidaten: %1$s</string>
     <string name="expl_f_lost">Nicht gewählt: %1$s</string>
     <string name="expl_f_pool">Platz %1$s von %2$s Kandidaten nach intrinsischer Priorität.</string>

@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">blokeen arteko errotazioa</string>
     <string name="expl_crit_equipment">eskuragarri dagoen materiala</string>
     <string name="expl_crit_variety">asteko aldakortasuna</string>
+    <string name="expl_crit_tolerance">hautagai hurbilen arteko tolerantzia-tartea</string>
+    <string name="expl_crit_tiebreak">hautagai berdinen arteko berdinketa-hausketa</string>
+    <string name="expl_crit_unevaluated">oraindik ebaluatu gabeko datuak (behin-behinekoa)</string>
+    <string name="expl_crit_undeclared">erregistratu ez zen irizpide bat</string>
     <string name="expl_f_considered">Alderatutako hautagaiak: %1$s</string>
     <string name="expl_f_lost">Hautatu gabeak: %1$s</string>
     <string name="expl_f_pool">Lehentasun intrintsekoz %1$s. postua izan zen %2$s hautagairen artean.</string>

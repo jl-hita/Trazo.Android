@@ -82,9 +82,14 @@ class ExplanationTest : ViewModelTestBase() {
     @Test fun `the deciding criterion is a word of the app when known and the engine's own term when not`() {
         val known = model(result(engineSections)).summary.first { it.code == "DECISION.CRITERION" }
         assertEquals(listOf<Any>(ResRef(R.string.expl_crit_priority)), known.args)
-        val other = model(result(listOf(section("choiceAgainstOthers", "Demonstrated", fact("DECISION.CRITERION", "criterion" to "TieBreak"))))).blocks.single().lines.single()
-        assertEquals(listOf<Any>("h:TieBreak"), other.args)
+        val other = model(result(listOf(section("choiceAgainstOthers", "Demonstrated", fact("DECISION.CRITERION", "criterion" to "SomeFutureCriterion"))))).blocks.single().lines.single()
+        assertEquals(listOf<Any>("h:SomeFutureCriterion"), other.args)
         assertTrue(other.known)
+        // Every value the server's DecisiveCriterion enum can send has its own wording (Tolerance, TieBreak, UnevaluatedData, Undeclared were missing).
+        listOf("IntrinsicPriority", "MuscleCoverage", "LiftSpecificity", "Tolerance", "Continuity", "Rotation", "Equipment", "TieBreak", "UnevaluatedData", "WeeklyVariety", "Undeclared").forEach { c ->
+            val line = model(result(listOf(section("choiceAgainstOthers", "Demonstrated", fact("DECISION.CRITERION", "criterion" to c))))).blocks.single().lines.single()
+            assertTrue("$c has no wording", line.args.single() is ResRef)
+        }
     }
 
     @Test fun `an aspect that is not recorded is only named and one that does not apply is left out`() {

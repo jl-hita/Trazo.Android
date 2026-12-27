@@ -1,0 +1,166 @@
+{
+  "access": "full",
+  "readOnly": false,
+  "explanation": {
+    "schema": "decision-explanation/1",
+    "exerciseId": "bench-press",
+    "author": "engine",
+    "engineReasonApplies": true,
+    "basis": "Partial",
+    "sections": [
+      {
+        "aspect": "intrinsicPriority",
+        "basis": "Demonstrated",
+        "facts": [
+          {
+            "code": "PRIORITY.POOL_POSITION",
+            "values": {
+              "of": "4",
+              "position": "1",
+              "separatedBy": ""
+            }
+          }
+        ]
+      },
+      {
+        "aspect": "programmaticNeed",
+        "basis": "Demonstrated",
+        "facts": [
+          {
+            "code": "NEED.GAP",
+            "values": {
+              "kind": "Main",
+              "leadsSession": "false",
+              "muscle": "",
+              "origin": "Compatible",
+              "pattern": "HorizontalPush",
+              "slotKind": ""
+            }
+          }
+        ]
+      },
+      {
+        "aspect": "choiceAgainstOthers",
+        "basis": "Demonstrated",
+        "facts": [
+          {
+            "code": "DECISION.CRITERION",
+            "values": {
+              "criterion": "IntrinsicPriority",
+              "ruleId": "P-07",
+              "via": "LeastUsedThisWeekWithinWindow"
+            }
+          },
+          {
+            "code": "DECISION.CONSIDERED",
+            "values": {
+              "count": "4"
+            }
+          },
+          {
+            "code": "ALTERNATIVE.LOST",
+            "values": {
+              "decidedByKey": "0",
+              "disposition": "LostByOrdering",
+              "exerciseId": "db-bench-press",
+              "ruleId": "P-07"
+            }
+          },
+          {
+            "code": "ALTERNATIVE.LOST",
+            "values": {
+              "decidedByKey": "",
+              "disposition": "LostByOrdering",
+              "exerciseId": "knee-push-up",
+              "ruleId": "T-01"
+            }
+          },
+          {
+            "code": "ALTERNATIVE.LOST",
+            "values": {
+              "decidedByKey": "",
+              "disposition": "LostByOrdering",
+              "exerciseId": "push-up",
+              "ruleId": "T-01"
+            }
+          }
+        ]
+      },
+      {
+        "aspect": "constraints",
+        "basis": "NotRecorded",
+        "facts": []
+      },
+      {
+        "aspect": "continuity",
+        "basis": "Demonstrated",
+        "facts": [
+          {
+            "code": "CONTINUITY.ROTATION",
+            "values": {
+              "mode": "IndexRotation",
+              "previousUsed": ""
+            }
+          }
+        ]
+      },
+      {
+        "aspect": "volumeChange",
+        "basis": "NotRecorded",
+        "facts": []
+      },
+      {
+        "aspect": "participation",
+        "basis": "NotRecorded",
+        "facts": []
+      },
+      {
+        "aspect": "uncertainty",
+        "basis": "Demonstrated",
+        "facts": [
+          {
+            "code": "UNCERTAINTY.NOT_RECORDED",
+            "values": {
+              "aspect": "constraints"
+            }
+          },
+          {
+            "code": "UNCERTAINTY.NOT_RECORDED",
+            "values": {
+              "aspect": "volumeChange"
+            }
+          },
+          {
+            "code": "UNCERTAINTY.NOT_RECORDED",
+            "values": {
+              "aspect": "participation"
+            }
+          }
+        ]
+      },
+      {
+        "aspect": "authorship",
+        "basis": "Demonstrated",
+        "facts": [
+          {
+            "code": "AUTHOR.IS",
+            "values": {
+              "author": "engine",
+              "exerciseId": "bench-press"
+            }
+          }
+        ]
+      }
+    ],
+    "chain": [],
+    "endedBy": null
+  },
+  "engineRecord": {
+    "origin": "initial",
+    "recordedAt": "2026-11-16T08:00:00\u002B00:00",
+    "engineVersion": "0.42.0",
+    "complete": true,
+    "decisionId": null
+  },
+  "contract": "explanation-api/1"
+}

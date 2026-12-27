@@ -1,0 +1,189 @@
+{
+  "exerciseId": "bench-press",
+  "alternatives": [
+    {
+      "exerciseId": "db-bench-press",
+      "name": "Ejercicio db-bench-press",
+      "movementPattern": "HorizontalPush",
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "requiredEquipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "matchLevel": "pattern",
+      "similarity": "similar",
+      "lostMuscles": [],
+      "lostFunctions": [],
+      "lessLoadable": true,
+      "suitability": {
+        "category": "partial",
+        "dimensions": [
+          {
+            "dimension": "primaryMuscles",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "directFunctions",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "movementPattern",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "loadCapacity",
+            "state": "lower",
+            "items": []
+          },
+          {
+            "dimension": "material",
+            "state": "available",
+            "items": [
+              "dumbbell",
+              "bench"
+            ]
+          },
+          {
+            "dimension": "hypertrophyEquivalence",
+            "state": "notCompared",
+            "items": []
+          },
+          {
+            "dimension": "progressionBeyondLoad",
+            "state": "notCompared",
+            "items": []
+          },
+          {
+            "dimension": "knownLimitations",
+            "state": "notCompared",
+            "items": []
+          }
+        ]
+      }
+    },
+    {
+      "exerciseId": "push-up",
+      "name": "Ejercicio push-up",
+      "movementPattern": "HorizontalPush",
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "requiredEquipment": [],
+      "matchLevel": "pattern",
+      "similarity": "similar",
+      "lostMuscles": [],
+      "lostFunctions": [],
+      "lessLoadable": true,
+      "suitability": {
+        "category": "partial",
+        "dimensions": [
+          {
+            "dimension": "primaryMuscles",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "directFunctions",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "movementPattern",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "loadCapacity",
+            "state": "lower",
+            "items": []
+          },
+          {
+            "dimension": "material",
+            "state": "available",
+            "items": []
+          },
+          {
+            "dimension": "hypertrophyEquivalence",
+            "state": "notCompared",
+            "items": []
+          },
+          {
+            "dimension": "progressionBeyondLoad",
+            "state": "notCompared",
+            "items": []
+          },
+          {
+            "dimension": "knownLimitations",
+            "state": "notCompared",
+            "items": []
+          }
+        ]
+      }
+    },
+    {
+      "exerciseId": "knee-push-up",
+      "name": "Ejercicio knee-push-up",
+      "movementPattern": "HorizontalPush",
+      "primaryMuscles": [
+        "Chest"
+      ],
+      "requiredEquipment": [],
+      "matchLevel": "pattern",
+      "similarity": "similar",
+      "lostMuscles": [],
+      "lostFunctions": [],
+      "lessLoadable": true,
+      "suitability": {
+        "category": "partial",
+        "dimensions": [
+          {
+            "dimension": "primaryMuscles",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "directFunctions",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "movementPattern",
+            "state": "kept",
+            "items": []
+          },
+          {
+            "dimension": "loadCapacity",
+            "state": "lower",
+            "items": []
+          },
+          {
+            "dimension": "material",
+            "state": "available",
+            "items": []
+          },
+          {
+            "dimension": "hypertrophyEquivalence",
+            "state": "notCompared",
+            "items": []
+          },
+          {
+            "dimension": "progressionBeyondLoad",
+            "state": "notCompared",
+            "items": []
+          },
+          {
+            "dimension": "knownLimitations",
+            "state": "notCompared",
+            "items": []
+          }
+        ]
+      }
+    }
+  ],
+  "message": null
+}

@@ -967,6 +967,10 @@
     <string name="expl_crit_rotation">التناوب بين الكتل</string>
     <string name="expl_crit_equipment">المعدات المتاحة</string>
     <string name="expl_crit_variety">التنوع الأسبوعي</string>
+    <string name="expl_crit_tolerance">هامش تسامح بين مرشحين متقاربين</string>
+    <string name="expl_crit_tiebreak">كسر تعادل بين مرشحين متساويين</string>
+    <string name="expl_crit_unevaluated">بيانات لم تُقيَّم بعد (مؤقت)</string>
+    <string name="expl_crit_undeclared">معيار لم يُسجَّل</string>
     <string name="expl_f_considered">المرشحون الذين قورنوا: %1$s</string>
     <string name="expl_f_lost">لم يُختاروا: %1$s</string>
     <string name="expl_f_pool">المرتبة %1$s من %2$s مرشحين حسب الأولوية الذاتية.</string>

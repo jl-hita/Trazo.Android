@@ -1,0 +1,494 @@
+{
+  "summary": {
+    "totalSessions": 0,
+    "sessionsLast30Days": 0,
+    "sessionsThisWeek": 0,
+    "weeklyGoal": 4,
+    "streakWeeks": 0,
+    "totalSets": 0,
+    "totalVolumeKg": 0
+  },
+  "weekStarts": [
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16"
+  ],
+  "muscles": [
+    {
+      "muscle": "Glutes",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        15
+      ],
+      "prescribedPerSevenDays": 17,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Lats",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "prescribedPerSevenDays": 14,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Chest",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        12
+      ],
+      "prescribedPerSevenDays": 13.2,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Triceps",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        11.0
+      ],
+      "prescribedPerSevenDays": 12.5,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Biceps",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        10.0
+      ],
+      "prescribedPerSevenDays": 11.8,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Deltoids",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        10
+      ],
+      "prescribedPerSevenDays": 11.8,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Quadriceps",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        9
+      ],
+      "prescribedPerSevenDays": 10,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "UpperBack",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        8
+      ],
+      "prescribedPerSevenDays": 9,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Hamstrings",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        6
+      ],
+      "prescribedPerSevenDays": 7,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    },
+    {
+      "muscle": "Calves",
+      "setsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sessionsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "prescribedByWeek": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5
+      ],
+      "prescribedPerSevenDays": 6.2,
+      "priority": null,
+      "directSetsByWeek": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "notEstimatedSetsByWeek": null,
+      "unknownSetsByWeek": null
+    }
+  ],
+  "exercises": []
+}

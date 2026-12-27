@@ -942,6 +942,10 @@
     <string name="expl_crit_rotation">ブロック間のローテーション</string>
     <string name="expl_crit_equipment">利用できる器具</string>
     <string name="expl_crit_variety">週ごとのバリエーション</string>
+    <string name="expl_crit_tolerance">近い候補どうしの許容範囲</string>
+    <string name="expl_crit_tiebreak">同等の候補の間の決め手</string>
+    <string name="expl_crit_unevaluated">まだ評価されていないデータ(暫定)</string>
+    <string name="expl_crit_undeclared">記録されなかった基準</string>
     <string name="expl_f_considered">比較した候補：%1$s</string>
     <string name="expl_f_lost">選ばれなかった：%1$s</string>
     <string name="expl_f_pool">本来の優先度で%2$s件の候補中%1$s位。</string>

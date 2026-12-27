@@ -942,6 +942,10 @@
     <string name="expl_crit_rotation">블록 간 로테이션</string>
     <string name="expl_crit_equipment">사용 가능한 장비</string>
     <string name="expl_crit_variety">주간 다양성</string>
+    <string name="expl_crit_tolerance">비슷한 후보 사이의 허용 범위</string>
+    <string name="expl_crit_tiebreak">동등한 후보 사이의 동점 해소</string>
+    <string name="expl_crit_unevaluated">아직 평가되지 않은 데이터(잠정)</string>
+    <string name="expl_crit_undeclared">기록되지 않은 기준</string>
     <string name="expl_f_considered">비교한 후보: %1$s</string>
     <string name="expl_f_lost">선택되지 않음: %1$s</string>
     <string name="expl_f_pool">고유 우선순위로 후보 %2$s개 중 %1$s위.</string>

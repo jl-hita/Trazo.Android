@@ -957,6 +957,10 @@
     <string name="expl_crit_rotation">ротация между блоками</string>
     <string name="expl_crit_equipment">доступное оборудование</string>
     <string name="expl_crit_variety">недельное разнообразие</string>
+    <string name="expl_crit_tolerance">допуск между близкими кандидатами</string>
+    <string name="expl_crit_tiebreak">выбор между равными кандидатами</string>
+    <string name="expl_crit_unevaluated">ещё не оценённые данные (предварительно)</string>
+    <string name="expl_crit_undeclared">критерий, который не был записан</string>
     <string name="expl_f_considered">Сравнённые кандидаты: %1$s</string>
     <string name="expl_f_lost">Не выбраны: %1$s</string>
     <string name="expl_f_pool">Место %1$s из %2$s кандидатов по собственному приоритету.</string>

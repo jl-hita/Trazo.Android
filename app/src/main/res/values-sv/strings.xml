@@ -947,6 +947,10 @@
     <string name="expl_crit_rotation">rotationen mellan block</string>
     <string name="expl_crit_equipment">tillgänglig utrustning</string>
     <string name="expl_crit_variety">veckovariationen</string>
+    <string name="expl_crit_tolerance">en toleransmarginal mellan närliggande kandidater</string>
+    <string name="expl_crit_tiebreak">ett avgörande mellan likvärdiga kandidater</string>
+    <string name="expl_crit_unevaluated">data som ännu inte bedömts (preliminärt)</string>
+    <string name="expl_crit_undeclared">ett kriterium som inte registrerades</string>
     <string name="expl_f_considered">Jämförda kandidater: %1$s</string>
     <string name="expl_f_lost">Inte valda: %1$s</string>
     <string name="expl_f_pool">Plats %1$s av %2$s kandidater enligt inneboende prioritet.</string>
