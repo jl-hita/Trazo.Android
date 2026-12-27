@@ -926,6 +926,7 @@
     <string name="expl_state_not_recorded">Razlozi za ovaj izbor nisu zabilježeni, pa se nijedan ne prikazuje.</string>
     <string name="expl_state_manual">Ovaj plan je napisan ručno, pa TRAZO u njemu ništa nije odlučivao i nema šta objasniti.</string>
     <string name="expl_state_unavailable">Objašnjenje se trenutno ne može pročitati.</string>
+    <string name="expl_state_unsupported">Ovaj server još ne nudi objašnjenja.</string>
     <string name="expl_history_access">Premium je istekao: i dalje možeš čitati ono što je već bilo zabilježeno.</string>
     <string name="expl_show_details">Prikaži detalje</string>
     <string name="expl_hide_details">Sakrij detalje</string>

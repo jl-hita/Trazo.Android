@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">De redenen voor deze keuze zijn niet vastgelegd, dus er wordt er geen getoond.</string>
     <string name="expl_state_manual">Je hebt dit schema zelf geschreven, dus TRAZO heeft er niets in beslist en heeft niets uit te leggen.</string>
     <string name="expl_state_unavailable">De uitleg kan nu niet worden gelezen.</string>
+    <string name="expl_state_unsupported">Deze server biedt nog geen uitleg aan.</string>
     <string name="expl_history_access">Premium is afgelopen: je kunt nog lezen wat al was vastgelegd.</string>
     <string name="expl_show_details">Details tonen</string>
     <string name="expl_hide_details">Details verbergen</string>

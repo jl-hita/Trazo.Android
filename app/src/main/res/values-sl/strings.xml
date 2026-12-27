@@ -931,6 +931,7 @@
     <string name="expl_state_not_recorded">Razlogi za to izbiro niso bili zapisani, zato ni prikazan noben.</string>
     <string name="expl_state_manual">Ta načrt si napisal(a) sam(a), zato TRAZO v njem ni odločil ničesar in nima razlage.</string>
     <string name="expl_state_unavailable">Razlage trenutno ni mogoče prebrati.</string>
+    <string name="expl_state_unsupported">Ta strežnik še ne ponuja razlag.</string>
     <string name="expl_history_access">Premium je potekel: še vedno lahko bereš, kar je bilo že zapisano.</string>
     <string name="expl_show_details">Pokaži podrobnosti</string>
     <string name="expl_hide_details">Skrij podrobnosti</string>

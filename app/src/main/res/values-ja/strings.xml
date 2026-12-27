@@ -916,6 +916,7 @@
     <string name="expl_state_not_recorded">この選択の理由は記録されていないため、何も表示されません。</string>
     <string name="expl_state_manual">このプランはあなたが作成したため、TRAZOは何も決定しておらず、説明することもありません。</string>
     <string name="expl_state_unavailable">現在、説明を読み込めません。</string>
+    <string name="expl_state_unsupported">このサーバーはまだ説明を提供していません。</string>
     <string name="expl_history_access">Premiumは終了しました。すでに記録された内容は引き続き読めます。</string>
     <string name="expl_show_details">詳細を表示</string>
     <string name="expl_hide_details">詳細を隠す</string>

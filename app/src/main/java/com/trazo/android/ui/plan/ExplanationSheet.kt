@@ -34,6 +34,7 @@ fun ExplanationSheet(state: ExplanationUiState, exerciseName: String, onRetry: (
             when {
                 state.loading -> LoadingBox(Modifier.height(120.dp))
                 state.manual -> ExplanationBody(ExplanationModel.Manual)
+                state.unsupported -> Text(stringResource(R.string.expl_state_unsupported), color = TrazoPalette.TextSecondary)
                 state.error != null -> {
                     InlineError(state.error)
                     Text(stringResource(R.string.expl_state_unavailable), color = TrazoPalette.TextSecondary)

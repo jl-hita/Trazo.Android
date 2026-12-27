@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Orsakerna till det här valet registrerades inte, så inga visas.</string>
     <string name="expl_state_manual">Du skrev planen själv, så TRAZO bestämde ingenting i den och har ingen förklaring att ge.</string>
     <string name="expl_state_unavailable">Förklaringen kan inte läsas just nu.</string>
+    <string name="expl_state_unsupported">Den här servern erbjuder inte förklaringar ännu.</string>
     <string name="expl_history_access">Premium har tagit slut: du kan fortfarande läsa det som redan var registrerat.</string>
     <string name="expl_show_details">Visa detaljer</string>
     <string name="expl_hide_details">Dölj detaljer</string>

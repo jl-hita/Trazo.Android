@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Tämän valinnan syitä ei tallennettu, joten mitään ei näytetä.</string>
     <string name="expl_state_manual">Kirjoitit tämän ohjelman itse, joten TRAZO ei päättänyt siinä mitään eikä sillä ole selitettävää.</string>
     <string name="expl_state_unavailable">Selitystä ei voi lukea juuri nyt.</string>
+    <string name="expl_state_unsupported">Tämä palvelin ei vielä tarjoa selityksiä.</string>
     <string name="expl_history_access">Premium on päättynyt: voit yhä lukea sen, mikä oli jo tallennettu.</string>
     <string name="expl_show_details">Näytä tiedot</string>
     <string name="expl_hide_details">Piilota tiedot</string>

@@ -98,7 +98,7 @@ fun SessionScreen(
                     onSwap = if (logged || current?.locked == true) null else ({ viewModel.showAlternatives(ex.exerciseId) }),
                     onInfo = { info = ex.exerciseId },
                     // Only a plan TRAZO generated has reasons to give; the sheet says so for the user's own.
-                    onExplain = if (ui.generated && !session.manual) ({ viewModel.explain(ex.exerciseId, manual = false) }) else null,
+                    onExplain = if (ui.generated && !session.manual && ui.explanationSupported) ({ viewModel.explain(ex.exerciseId, manual = false) }) else null,
                     done = session.log?.sets?.filter { it.exerciseId == ex.exerciseId },
                     advice = { advice?.let { LoadAdviceLine(it, ex.exerciseId, sessionId) } }
                 )

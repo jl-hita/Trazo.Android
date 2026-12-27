@@ -55,3 +55,8 @@ Preconditions: a closed-test build carrying this branch, a backend carrying the 
 7. **Volume.** Progress tab for a muscle with a direct part, with secondary credit, with participation-without-magnitude and with unknown participation: direct + secondary = total, the two notes visible without the toggle, nothing shown as zero.
 8. **History.** Explanation of a past session after a swap, after a change of days and after a regeneration: the author and the chain must say who decided each step.
 9. **Languages.** One pass in Spanish, English and one right-to-left and one Slavic language, looking for untranslated or technical words (any raw code or English word in the explanation is a defect).
+
+
+## A server that does not offer explanations yet
+
+An older server (or one not yet carrying the F13 route) answers 404 with no problem code; a session it does not know answers 404 with `session_not_found`. The app tells them apart: with no code the sheet says the server does not offer explanations yet (`expl_state_unsupported`, no retry button) and the entry link is not shown again in that session screen. Covered by `ExplanationTest`.

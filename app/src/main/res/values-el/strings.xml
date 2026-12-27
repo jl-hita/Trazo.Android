@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Οι λόγοι αυτής της επιλογής δεν καταγράφηκαν, οπότε δεν εμφανίζεται κανένας.</string>
     <string name="expl_state_manual">Έγραψες εσύ αυτό το πρόγραμμα, οπότε το TRAZO δεν αποφάσισε τίποτα σε αυτό και δεν έχει εξήγηση να δώσει.</string>
     <string name="expl_state_unavailable">Η εξήγηση δεν μπορεί να διαβαστεί αυτή τη στιγμή.</string>
+    <string name="expl_state_unsupported">Αυτός ο διακομιστής δεν προσφέρει ακόμη εξηγήσεις.</string>
     <string name="expl_history_access">Το Premium έληξε: μπορείς ακόμη να διαβάσεις ό,τι είχε ήδη καταγραφεί.</string>
     <string name="expl_show_details">Εμφάνιση λεπτομερειών</string>
     <string name="expl_hide_details">Απόκρυψη λεπτομερειών</string>

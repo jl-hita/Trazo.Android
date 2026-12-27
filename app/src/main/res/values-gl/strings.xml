@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Os motivos desta elección non se rexistraron, así que non se mostra ningún.</string>
     <string name="expl_state_manual">Escribiches ti este plan, así que TRAZO non decidiu nada nel e non ten explicación que dar.</string>
     <string name="expl_state_unavailable">Agora mesmo non se pode ler a explicación.</string>
+    <string name="expl_state_unsupported">Este servidor aínda non ofrece explicacións.</string>
     <string name="expl_history_access">Premium rematou: aínda podes ler o que xa estaba rexistrado.</string>
     <string name="expl_show_details">Ver detalles</string>
     <string name="expl_hide_details">Agochar detalles</string>

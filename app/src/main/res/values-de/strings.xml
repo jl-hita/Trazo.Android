@@ -921,6 +921,7 @@
     <string name="expl_state_not_recorded">Die Gründe für diese Auswahl wurden nicht aufgezeichnet, deshalb wird keiner angezeigt.</string>
     <string name="expl_state_manual">Du hast diesen Plan selbst geschrieben, daher hat TRAZO darin nichts entschieden und kann nichts erklären.</string>
     <string name="expl_state_unavailable">Die Erklärung kann gerade nicht gelesen werden.</string>
+    <string name="expl_state_unsupported">Dieser Server bietet noch keine Erklärungen an.</string>
     <string name="expl_history_access">Premium ist abgelaufen: Du kannst weiterhin lesen, was bereits aufgezeichnet war.</string>
     <string name="expl_show_details">Details anzeigen</string>
     <string name="expl_hide_details">Details ausblenden</string>
