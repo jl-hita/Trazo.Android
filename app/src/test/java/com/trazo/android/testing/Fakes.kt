@@ -164,6 +164,13 @@ class FakePlansApi : PlansApi {
         return logResponse(sessionId, request)
     }
     var alternativesResponse: (String) -> Response<AlternativesResult> = { Response.success(AlternativesResult(it, emptyList(), null)) }
+    var explanationResponse: (String, String) -> Response<com.trazo.android.data.model.ExplanationResult> =
+        { _, _ -> Response.success(com.trazo.android.data.model.ExplanationResult()) }
+    val explanationCalls = mutableListOf<Pair<String, String>>()
+    override suspend fun explanation(sessionId: String, exerciseId: String): Response<com.trazo.android.data.model.ExplanationResult> {
+        explanationCalls += sessionId to exerciseId
+        return explanationResponse(sessionId, exerciseId)
+    }
     override suspend fun alternatives(sessionId: String, exerciseId: String, limit: Int): Response<AlternativesResult> = alternativesResponse(exerciseId)
     var swapResponse: () -> Response<SessionView> = { Response.success(sampleSession()) }
     /** Every swap sent: session, exercise and what was asked. */

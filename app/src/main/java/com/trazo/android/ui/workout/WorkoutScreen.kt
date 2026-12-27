@@ -541,6 +541,7 @@ fun AlternativesDialog(
 /** How a replacement compares with what it replaces, and what is lost with it; nothing when the server does not say. */
 @Composable
 private fun AlternativeDifference(alt: AlternativeView) {
+    SuitabilityPresentation.of(alt)?.let { AlternativeSuitability(alt, it); return }
     val headline = when (alt.similarity) {
         "same" -> R.string.swap_same
         "similar" -> R.string.swap_similar
@@ -554,6 +555,23 @@ private fun AlternativeDifference(alt: AlternativeView) {
         Text(stringResource(R.string.swap_loses, lost.joinToString(", ")), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
     if (alt.lessLoadable)
         Text(stringResource(R.string.swap_less_load), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+}
+
+/** The four categories of suitability with what was kept and what was lost, compact; what the catalog could not compare is said once and never as good or bad. */
+@Composable
+private fun AlternativeSuitability(alt: AlternativeView, p: SuitabilityPresentation) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val secondary = TrazoPalette.TextSecondary
+    Text(stringResource(p.label), style = MaterialTheme.typography.labelMedium)
+    p.hint?.let { Text(stringResource(it), color = secondary, style = MaterialTheme.typography.bodySmall) }
+    val lost = lostWork(alt, Labels::muscle) { context.getString(it) }
+    if (lost.isNotEmpty()) Text(stringResource(R.string.swap_loses, lost.joinToString(", ")), color = secondary, style = MaterialTheme.typography.bodySmall)
+    else if (p.keepsMuscles.isNotEmpty()) Text(stringResource(R.string.suit_keeps_muscles, Labels.muscles(p.keepsMuscles)), color = secondary, style = MaterialTheme.typography.bodySmall)
+    if (p.keepsFunctions && lost.isEmpty()) Text(stringResource(R.string.suit_keeps_functions), color = secondary, style = MaterialTheme.typography.bodySmall)
+    if (p.patternDiffers) Text(stringResource(R.string.suit_pattern_differs), color = secondary, style = MaterialTheme.typography.bodySmall)
+    if (p.lessLoadable) Text(stringResource(R.string.swap_less_load), color = secondary, style = MaterialTheme.typography.bodySmall)
+    if (p.notCompared.isNotEmpty())
+        Text(stringResource(R.string.suit_not_compared, p.notCompared.joinToString(", ") { context.getString(it) }), color = TrazoPalette.Muted, style = MaterialTheme.typography.labelSmall)
 }
 
 /** The muscles a replacement stops training as primary, plus the functions lost of the muscles that stay (a side delt for a rear one). */
