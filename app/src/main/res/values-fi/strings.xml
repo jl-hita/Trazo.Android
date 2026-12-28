@@ -158,6 +158,7 @@
     <string name="workout_set">Setti %1$d</string>
     <string name="workout_weight">Paino (kg)</string>
     <string name="workout_reps">Toistot</string>
+    <string name="workout_reps_per_side">Toistoa/puoli</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Mikä on RIR?</string>
     <string name="rir_help_text">RIR (varalle jääneet toistot) kertoo, montako toistoa olisit vielä pystynyt tekemään sarjan lopussa hyvällä tekniikalla.</string>

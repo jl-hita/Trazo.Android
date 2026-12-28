@@ -158,6 +158,7 @@
     <string name="workout_set">Σετ %1$d</string>
     <string name="workout_weight">Βάρος (kg)</string>
     <string name="workout_reps">Επαναλήψεις</string>
+    <string name="workout_reps_per_side">Επαν. ανά πλευρά</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Τι είναι το RIR;</string>
     <string name="rir_help_text">Το RIR (επαναλήψεις σε εφεδρεία) δείχνει πόσες ακόμη επαναλήψεις θα μπορούσες να κάνεις στο τέλος ενός σετ διατηρώντας καλή τεχνική.</string>

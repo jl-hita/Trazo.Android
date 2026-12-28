@@ -158,6 +158,7 @@
     <string name="workout_set">Séria %1$d</string>
     <string name="workout_weight">Váha (kg)</string>
     <string name="workout_reps">Opakovania</string>
+    <string name="workout_reps_per_side">Opak. na stranu</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Čo je RIR?</string>
     <string name="rir_help_text">RIR (opakovania v rezerve) udáva, koľko ďalších opakovaní by si na konci série ešte zvládol so správnou technikou.</string>

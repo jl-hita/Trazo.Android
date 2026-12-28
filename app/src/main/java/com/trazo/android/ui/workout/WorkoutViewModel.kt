@@ -644,6 +644,7 @@ class WorkoutViewModel(
                 painReported = form.pain,
                 notes = form.notes.trim().take(1000).ifEmpty { null },
                 sets = sets,
+                repetitionConvention = if (entries.any { it.exercise.isUnilateral }) 1 else null,
                 performedAt = performedAtFor(form.performedOn, now),
                 // Only what was really trained is told about, and only answered questions are sent.
                 exerciseFeedback = feedbackFor(entries, discomfort),

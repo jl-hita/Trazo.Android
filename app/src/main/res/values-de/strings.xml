@@ -151,6 +151,7 @@
     <string name="workout_set">Satz %1$d</string>
     <string name="workout_weight">Gewicht (kg)</string>
     <string name="workout_reps">Wiederholungen</string>
+    <string name="workout_reps_per_side">Wdh. pro Seite</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Was ist RIR?</string>
     <string name="rir_help_text">RIR (Wiederholungen in Reserve) gibt an, wie viele Wiederholungen du am Ende eines Satzes mit sauberer Technik noch geschafft hättest.</string>
