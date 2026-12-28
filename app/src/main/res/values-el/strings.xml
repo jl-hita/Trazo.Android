@@ -167,6 +167,10 @@
     <string name="rir_help_2">Θα μπορούσες να κάνεις δύο ακόμη επαναλήψεις</string>
     <string name="rir_help_3">Θα μπορούσες να κάνεις τρεις ακόμη επαναλήψεις</string>
     <string name="rir_help_note">Είναι μια εκτίμηση. Δεν χρειάζεται να είναι απόλυτα ακριβής.</string>
+    <string name="dumbbell_help_title">Βάρος αλτήρα</string>
+    <string name="dumbbell_help_two">Καταχώρισε το βάρος ΕΝΟΣ αλτήρα. Με έναν σε κάθε χέρι, δύο αλτήρες των 20 kg καταγράφονται ως 20 kg.</string>
+    <string name="dumbbell_help_one">Αυτή η άσκηση χρησιμοποιεί έναν μόνο αλτήρα. Καταχώρισε το βάρος αυτού του αλτήρα.</string>
+    <string name="dumbbell_help_note">Οι προπονήσεις που καταγράφηκαν νωρίτερα διατηρούν το βάρος ακριβώς όπως το έβαλες.</string>
     <string name="workout_set_done">Το σετ %1$d ολοκληρώθηκε</string>
     <string name="workout_mark_set">Σήμανση του σετ %1$d ως ολοκληρωμένου</string>
     <string name="workout_need_reps">Γράψε τις επαναλήψεις για να σημάνεις το σετ.</string>

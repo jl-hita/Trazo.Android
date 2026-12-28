@@ -167,6 +167,10 @@
     <string name="rir_help_2">Poderías ter feito dúas repeticións máis</string>
     <string name="rir_help_3">Poderías ter feito tres repeticións máis</string>
     <string name="rir_help_note">É unha estimación. Non precisas acertar con total precisión.</string>
+    <string name="dumbbell_help_title">Peso da mancuerna</string>
+    <string name="dumbbell_help_two">Anota o peso de UNHA mancuerna. Cunha en cada man, dúas mancuernas de 20 kg anótanse como 20 kg.</string>
+    <string name="dumbbell_help_one">Este exercicio usa unha soa mancuerna. Anota o peso desa mancuerna.</string>
+    <string name="dumbbell_help_note">Os adestramentos anotados antes conservan o peso tal como o escribiches.</string>
     <string name="workout_set_done">Serie %1$d feita</string>
     <string name="workout_mark_set">Marcar a serie %1$d como feita</string>
     <string name="workout_need_reps">Introduce as repeticións para marcar a serie.</string>

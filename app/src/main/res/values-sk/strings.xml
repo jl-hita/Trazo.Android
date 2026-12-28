@@ -167,6 +167,10 @@
     <string name="rir_help_2">Zvládol by si ešte dve opakovania</string>
     <string name="rir_help_3">Zvládol by si ešte tri opakovania</string>
     <string name="rir_help_note">Je to odhad. Nemusíš sa trafiť úplne presne.</string>
+    <string name="dumbbell_help_title">Hmotnosť jednoručky</string>
+    <string name="dumbbell_help_two">Zadaj hmotnosť JEDNEJ jednoručky. S jednou v každej ruke sa dve jednoručky po 20 kg zapíšu ako 20 kg.</string>
+    <string name="dumbbell_help_one">Toto cvičenie používa len jednu jednoručku. Zadaj hmotnosť tejto jednoručky.</string>
+    <string name="dumbbell_help_note">Skôr zapísané tréningy zachovávajú hmotnosť presne tak, ako si ju zadal(a).</string>
     <string name="workout_set_done">Séria %1$d hotová</string>
     <string name="workout_mark_set">Označiť sériu %1$d ako hotovú</string>
     <string name="workout_need_reps">Zadaj opakovania, aby si sériu označil(a).</string>

@@ -160,6 +160,10 @@
     <string name="rir_help_2">还能再做 2 次</string>
     <string name="rir_help_3">还能再做 3 次</string>
     <string name="rir_help_note">这只是估计，不必非常精确。</string>
+    <string name="dumbbell_help_title">哑铃重量</string>
+    <string name="dumbbell_help_two">请填写单个哑铃的重量。双手各持一个时，两个 20 公斤的哑铃记为 20 公斤。</string>
+    <string name="dumbbell_help_one">此动作只使用一个哑铃。请填写该哑铃的重量。</string>
+    <string name="dumbbell_help_note">之前记录的训练会保持您当时输入的重量，不做任何改动。</string>
     <string name="workout_set_done">第 %1$d 组已完成</string>
     <string name="workout_mark_set">将第 %1$d 组标记为已完成</string>
     <string name="workout_need_reps">请输入次数以标记该组。</string>

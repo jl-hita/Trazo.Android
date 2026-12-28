@@ -167,6 +167,10 @@
     <string name="rir_help_2">Beste bi errepikapen egin ahal izango zenituen</string>
     <string name="rir_help_3">Beste hiru errepikapen egin ahal izango zenituen</string>
     <string name="rir_help_note">Estimazio bat da. Ez duzu zertan guztiz zehatz asmatu.</string>
+    <string name="dumbbell_help_title">Mankuernaren pisua</string>
+    <string name="dumbbell_help_two">Idatzi MANKUERNA BATEN pisua. Esku bakoitzean bana badaramazu, 20 kg-ko bi mankuerna 20 kg gisa idazten dira.</string>
+    <string name="dumbbell_help_one">Ariketa honek mankuerna bakarra erabiltzen du. Idatzi mankuerna horren pisua.</string>
+    <string name="dumbbell_help_note">Lehenago erregistratutako entrenamenduek idatzi zenuen pisua gordetzen dute.</string>
     <string name="workout_set_done">%1$d. seria eginda</string>
     <string name="workout_mark_set">Markatu %1$d. seria eginda gisa</string>
     <string name="workout_need_reps">Sartu errepikapenak seria markatzeko.</string>

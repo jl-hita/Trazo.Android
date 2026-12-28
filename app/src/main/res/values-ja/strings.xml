@@ -167,6 +167,10 @@
     <string name="rir_help_2">あと2回できた</string>
     <string name="rir_help_3">あと3回できた</string>
     <string name="rir_help_note">あくまで目安です。正確である必要はありません。</string>
+    <string name="dumbbell_help_title">ダンベルの重さ</string>
+    <string name="dumbbell_help_two">ダンベル「1個」の重さを入力してください。左右の手に1個ずつ持つ場合、20kgのダンベル2個は20kgと記録します。</string>
+    <string name="dumbbell_help_one">この種目はダンベルを1個だけ使います。そのダンベルの重さを入力してください。</string>
+    <string name="dumbbell_help_note">以前に記録したトレーニングは、入力したとおりの重さのまま保持されます。</string>
     <string name="workout_set_done">セット%1$d完了</string>
     <string name="workout_mark_set">セット%1$dを完了にする</string>
     <string name="workout_need_reps">セットを完了にするには回数を入力してください。</string>

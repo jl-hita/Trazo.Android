@@ -167,6 +167,10 @@
     <string name="rir_help_2">Du kunne ha tatt to repetisjoner til</string>
     <string name="rir_help_3">Du kunne ha tatt tre repetisjoner til</string>
     <string name="rir_help_note">Det er et anslag. Du trenger ikke treffe helt nøyaktig.</string>
+    <string name="dumbbell_help_title">Vekten på manualen</string>
+    <string name="dumbbell_help_two">Skriv inn vekten på ÉN manual. Med én i hver hånd registreres to manualer på 20 kg som 20 kg.</string>
+    <string name="dumbbell_help_one">Denne øvelsen bruker bare én manual. Skriv inn vekten på den manualen.</string>
+    <string name="dumbbell_help_note">Tidligere registrerte treninger beholder vekten nøyaktig slik du skrev den inn.</string>
     <string name="workout_set_done">Sett %1$d ferdig</string>
     <string name="workout_mark_set">Merk sett %1$d som ferdig</string>
     <string name="workout_need_reps">Skriv inn repetisjonene for å merke settet.</string>

@@ -83,6 +83,7 @@ fun WorkoutScreen(
     // The exercise whose explanation is open (steps and photos), reachable from the photo and from the swap picker.
     var info by remember { mutableStateOf<String?>(null) }
     var rirHelp by rememberSaveable { mutableStateOf(false) }
+    var dumbbellHelp by rememberSaveable { mutableStateOf<Int?>(null) }
     val done = state.finish as? FinishState.Done
 
     BackHandler(enabled = done == null) { confirmLeave = true }
@@ -174,7 +175,7 @@ fun WorkoutScreen(
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                         techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
                     }
-                    SetHeader(ex.mode, onRirHelp = { rirHelp = true })
+                    SetHeader(ex.mode, onRirHelp = { rirHelp = true }, dumbbells = ex.dumbbellCount, onWeightHelp = { dumbbellHelp = ex.dumbbellCount })
                     entry.sets.forEachIndexed { index, set ->
                         SetRow(
                             ex.mode, stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
@@ -248,6 +249,7 @@ fun WorkoutScreen(
     info?.let { id -> viewModel.catalog?.let { ExerciseInfoDialog(id, it, onDismiss = { info = null }) } }
     state.adding?.let { AddExerciseDialog(it, viewModel) }
     if (rirHelp) RirHelpDialog(onDismiss = { rirHelp = false })
+    dumbbellHelp?.let { DumbbellHelpDialog(it, onDismiss = { dumbbellHelp = null }) }
     if (showFinish) FinishDialog(state, onDismiss = { showFinish = false; viewModel.dismissFinishError() }, onSend = viewModel::finish)
 }
 
@@ -329,10 +331,23 @@ private fun ReplacedInfo(exercise: ExerciseView, last: LastPerformanceView, exer
  * The repetitions heading is given more room than its field, and every heading shrinks before it would be cut.
  */
 @Composable
-private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit) {
+private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit, dumbbells: Int? = null, onWeightHelp: () -> Unit = {}) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         Spacer(Modifier.width(SetTitleWidth))
-        if (mode.asksForWeight) ColumnName(weightName(mode), Modifier.weight(0.95f))
+        if (mode.asksForWeight) {
+            if (dumbbells == null) ColumnName(weightName(mode), Modifier.weight(0.95f))
+            else {
+                // A dumbbell exercise: the "i" says whether the weight is each of two dumbbells or the single one.
+                val weightHelp = stringResource(R.string.dumbbell_help_title)
+                Row(
+                    Modifier.weight(0.95f).heightIn(min = HeaderHeight).clickable(onClickLabel = weightHelp, role = Role.Button, onClick = onWeightHelp),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center
+                ) {
+                    ColumnName(weightName(mode), Modifier.weight(1f, fill = false))
+                    Icon(Icons.Filled.Info, contentDescription = weightHelp, tint = TrazoPalette.Link, modifier = Modifier.padding(start = 3.dp).size(14.dp))
+                }
+            }
+        }
         ColumnName(stringResource(R.string.workout_reps), Modifier.weight(1.2f))
         val help = stringResource(R.string.rir_help_title)
         Row(
@@ -362,6 +377,22 @@ private fun ColumnName(text: String, modifier: Modifier) {
     BasicText(
         text, modifier, style = style.copy(color = TrazoPalette.TextSecondary, textAlign = TextAlign.Center), maxLines = 1,
         autoSize = TextAutoSize.StepBased(minFontSize = 7.sp, maxFontSize = style.fontSize, stepSize = 0.5.sp)
+    )
+}
+
+/** Which weight to enter for an exercise with dumbbells: that of each of the two, or that of the single one. */
+@Composable
+private fun DumbbellHelpDialog(dumbbells: Int, onDismiss: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.dumbbell_help_title)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(stringResource(if (dumbbells == 2) R.string.dumbbell_help_two else R.string.dumbbell_help_one))
+                Text(stringResource(R.string.dumbbell_help_note), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
     )
 }
 

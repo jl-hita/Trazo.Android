@@ -107,7 +107,9 @@ data class ExerciseView(
     /** What the weight of a set means (see [LoadMode]); null from an older server. */
     val loadMode: String? = null,
     /** Pain, a strong discomfort, a pause or a deload: no more load than last lifted is proposed. False from an older server. */
-    val increaseOnHold: Boolean = false
+    val increaseOnHold: Boolean = false,
+    /** Dumbbells that carry one set: 2 = the weight is that of EACH dumbbell, 1 = that of the single one; null = not a dumbbell exercise, not classified, or an older server. */
+    val dumbbellCount: Int? = null
 ) {
     val mode: LoadMode get() = LoadMode.of(loadMode)
 }
@@ -174,7 +176,8 @@ data class LoadRecommendationView(
     val id: String, val sessionId: String, val sessionTitle: String, val date: String?, val exerciseId: String, val name: String,
     val loadMode: String?, val minRepetitions: Int, val maxRepetitions: Int, val targetRir: Double?, val currentTargetKg: Double?,
     val lastUsedKg: Double?, val proposedKg: Double, val action: String, val explanation: String, val basedOnDate: String,
-    val limitKg: Double? = null
+    val limitKg: Double? = null,
+    val dumbbellCount: Int? = null
 )
 
 data class LoadRecommendationsView(val items: List<LoadRecommendationView> = emptyList(), val locked: Boolean = false)
@@ -511,10 +514,10 @@ data class ProgressSummary(
     val totalSessions: Int, val sessionsLast30Days: Int, val sessionsThisWeek: Int, val weeklyGoal: Int, val streakWeeks: Int,
     val totalSets: Int, val totalVolumeKg: Double
 )
-data class ExercisePoint(val date: String, val topWeightKg: Double, val repsAtTop: Int, val estimatedOneRepMaxKg: Double?, val volumeKg: Double, val sets: Int)
+data class ExercisePoint(val date: String, val topWeightKg: Double, val repsAtTop: Int, val estimatedOneRepMaxKg: Double?, val volumeKg: Double, val sets: Int, val totalLoadKg: Double? = null)
 data class ExerciseProgress(
     val exerciseId: String, val name: String, val sessions: Int, val lastDate: String, val bestWeightKg: Double?,
-    val bestEstimatedOneRepMaxKg: Double?, val recordDate: String?, val newRecord: Boolean, val points: List<ExercisePoint>
+    val bestEstimatedOneRepMaxKg: Double?, val recordDate: String?, val newRecord: Boolean, val points: List<ExercisePoint>, val dumbbellCount: Int? = null
 )
 /** Effective sets per week of one muscle (primary 1 per set, secondary 0.5), aligned with [ProgressView.weekStarts]. */
 data class MuscleVolume(

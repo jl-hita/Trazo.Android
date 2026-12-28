@@ -160,6 +160,10 @@
     <string name="rir_help_2">Du hade klarat två repetitioner till</string>
     <string name="rir_help_3">Du hade klarat tre repetitioner till</string>
     <string name="rir_help_note">Det är en uppskattning. Du behöver inte träffa helt exakt.</string>
+    <string name="dumbbell_help_title">Hantelns vikt</string>
+    <string name="dumbbell_help_two">Ange vikten på EN hantel. Med en i varje hand registreras två hantlar på 20 kg som 20 kg.</string>
+    <string name="dumbbell_help_one">Den här övningen använder bara en hantel. Ange vikten på den hanteln.</string>
+    <string name="dumbbell_help_note">Tidigare registrerade pass behåller vikten exakt som du angav den.</string>
     <string name="workout_set_done">Set %1$d klart</string>
     <string name="workout_mark_set">Markera set %1$d som klart</string>
     <string name="workout_need_reps">Ange antal reps för att markera setet.</string>

@@ -160,6 +160,10 @@
     <string name="rir_help_2">Avresti potuto fare altre due ripetizioni</string>
     <string name="rir_help_3">Avresti potuto fare altre tre ripetizioni</string>
     <string name="rir_help_note">È una stima. Non serve essere precisi al massimo.</string>
+    <string name="dumbbell_help_title">Peso del manubrio</string>
+    <string name="dumbbell_help_two">Inserisci il peso di UN manubrio. Con uno per mano, due manubri da 20 kg si registrano come 20 kg.</string>
+    <string name="dumbbell_help_one">Questo esercizio usa un solo manubrio. Inserisci il peso di quel manubrio.</string>
+    <string name="dumbbell_help_note">Gli allenamenti registrati prima mantengono il peso esattamente come l\'hai inserito.</string>
     <string name="workout_set_done">Serie %1$d completata</string>
     <string name="workout_mark_set">Segna la serie %1$d come completata</string>
     <string name="workout_need_reps">Inserisci le ripetizioni per segnare la serie.</string>

@@ -160,6 +160,10 @@
     <string name="rir_help_2">İki tekrar daha yapabilirdin</string>
     <string name="rir_help_3">Üç tekrar daha yapabilirdin</string>
     <string name="rir_help_note">Bu bir tahmindir. Tam olarak isabet etmen gerekmez.</string>
+    <string name="dumbbell_help_title">Dambılın ağırlığı</string>
+    <string name="dumbbell_help_two">TEK bir dambılın ağırlığını gir. Her elde bir tane varsa, 20 kg\'lık iki dambıl 20 kg olarak kaydedilir.</string>
+    <string name="dumbbell_help_one">Bu egzersiz tek bir dambıl kullanır. O dambılın ağırlığını gir.</string>
+    <string name="dumbbell_help_note">Daha önce kaydedilen antrenmanlar ağırlığı tam olarak girdiğin gibi korur.</string>
     <string name="workout_set_done">Set %1$d tamamlandı</string>
     <string name="workout_mark_set">Set %1$d\'i tamamlandı olarak işaretle</string>
     <string name="workout_need_reps">Seti işaretlemek için tekrar sayısını gir.</string>
