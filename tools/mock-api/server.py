@@ -21,7 +21,7 @@ import urllib.request
 from pathlib import Path
 from datetime import date, datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 UPSTREAM = "https://trazostrength.duckdns.org"
 
@@ -182,6 +182,66 @@ def progress():
             "weekStarts": weeks, "muscles": [{"muscle": n, "setsByWeek": v} for n, v in muscles], "exercises": exercises}
 
 
+def journal_card(i, days_ago, records=0):
+    day = date.today() - timedelta(days=days_ago)
+    names = [["Bench press", "Overhead press", "Lateral raise", "Triceps pushdown"], ["Back squat", "Romanian deadlift", "Leg curl", "Calf raise"]][i % 2]
+    return {"id": f"w{i}", "performedAt": f"{day.isoformat()}T18:00:00+00:00", "date": day.isoformat(), "title": ["Upper A", "Lower A"][i % 2],
+            "outcome": "Completed", "exercises": names, "exerciseCount": 5, "sets": 16 + i % 3, "volumeKg": 5200 + 140 * i, "records": records}
+
+
+def journal_totals(days_ago, top, reps=8):
+    return {"date": (date.today() - timedelta(days=days_ago)).isoformat(), "topWeightKg": top, "repsAtTop": reps,
+            "estimatedOneRepMaxKg": round(top * (1 + reps / 30), 1), "volumeKg": top * reps * 3, "sets": 3}
+
+
+def journal(query):
+    cards = [journal_card(i, d, 1 if i in (0, 3) else 0) for i, d in enumerate([1, 3, 6, 8, 10, 13, 15, 17, 20, 22])]
+    start, end = query.get("from"), query.get("to")
+    if start:
+        cards = [c for c in cards if start[0] <= c["date"] <= end[0]]
+    memory = None if start else {"monthsAgo": 12, "workout": journal_card(40, 365),
+                                 "comparisons": [{"exerciseId": "bench", "name": "Bench press", "then": journal_totals(365, 50), "now": journal_totals(1, 62.5)}]}
+    return {"items": cards, "nextCursor": None, "firstWorkout": (date.today() - timedelta(days=380)).isoformat(), "memory": memory}
+
+
+def journal_workout():
+    sets = lambda kg: [{"setNumber": n, "segment": 0, "weightKg": kg, "repetitions": 8, "rir": 2, "completed": True, "skippedReason": None, "pain": False} for n in (1, 2, 3)]
+    ex = lambda i, name, kg, record: {"exerciseId": i, "name": name, "dumbbellCount": None, "sets": sets(kg), "totals": journal_totals(1, kg),
+                                      "previous": journal_totals(8, kg - 2.5), "record": record}
+    return {"workout": journal_card(0, 1, 1), "sessionRpe": 8, "notes": "Good energy today.",
+            "exercises": [ex("bench", "Bench press", 62.5, True), ex("ohp", "Overhead press", 40, False)], "previousSame": journal_card(2, 8)}
+
+
+def statistics(query):
+    period = query.get("period", ["30d"])[0]
+    today = date.today()
+    weekly = period in ("90d", "6m")
+    monthly = period in ("12m", "year", "all")
+    count, step = (13, 7) if weekly else (12, 30) if monthly else (30, 1)
+    buckets = [{"start": (today - timedelta(days=step * (count - 1 - i))).isoformat(), "workouts": (i * 5) % 4 if step > 1 else int(i % 3 == 0),
+                "sets": (i * 7) % 40 + 8 if i % 3 == 0 or step > 1 else 0, "volumeKg": 3000 + i * 310 if i % 3 == 0 or step > 1 else 0} for i in range(count)]
+    totals = lambda k: {"workouts": int(12 * k), "trainingDays": int(12 * k), "sets": int(196 * k), "volumeKg": int(68400 * k), "exercises": 14, "records": int(4 * k)}
+    return {"period": period, "from": (today - timedelta(days=29)).isoformat(), "to": today.isoformat(),
+            "previousFrom": (today - timedelta(days=59)).isoformat(), "previousTo": (today - timedelta(days=30)).isoformat(),
+            "inProgress": period in ("week", "month", "year"), "previousPartial": False, "firstWorkout": (today - timedelta(days=380)).isoformat(),
+            "current": totals(1), "previous": totals(0.75), "bucketDays": step if step < 30 else 30, "buckets": buckets,
+            "muscles": [{"muscle": m, "sets": s, "previousSets": p} for m, s, p in [("Chest", 42, 36), ("Lats", 38, 30.5), ("Quadriceps", 34, 36), ("Deltoids", 27.5, 18), ("Biceps", 18, 14)]],
+            "muscleWorkoutsNotCounted": 0,
+            "exercises": [{"exerciseId": "bench", "name": "Bench press", "workouts": 6, "sets": 18, "volumeKg": 8900, "bestEstimatedOneRepMaxKg": 79.2, "previousBestEstimatedOneRepMaxKg": 74.7}],
+            "records": [{"workoutId": "w0", "date": (today - timedelta(days=1)).isoformat(), "exerciseId": "bench", "name": "Bench press", "estimatedOneRepMaxKg": 79.2, "previousKg": 76}],
+            "busiestMonth": (today.replace(day=1)).isoformat()}
+
+
+def achievements():
+    day = lambda n: (date.today() - timedelta(days=n)).isoformat()
+    a = lambda c, t, cur, on=None, detail=None: {"id": f"{c}-{t}", "category": c, "target": t, "current": min(cur, t), "unlockedOn": on, "detail": detail}
+    return {"firstWorkout": day(380), "workouts": 118, "trainingDays": 117, "activeWeeks": 49, "sets": 1874, "volumeKg": 612500, "records": 31,
+            "favouriteExercises": [{"exerciseId": "bench", "name": "Bench press", "workouts": 52}, {"exerciseId": "squat", "name": "Back squat", "workouts": 47}],
+            "achievements": [a("days", 1, 117, day(380)), a("days", 100, 117, day(30)), a("days", 200, 117), a("weeks", 26, 49, day(170)), a("weeks", 52, 49),
+                             a("records", 25, 31, day(40)), a("records", 50, 31), a("volume", 500000, 612500, day(50)), a("volume", 1000000, 612500),
+                             a("mastery", 50, 52, day(12), "Bench press"), a("years", 1, 1, day(15))]}
+
+
 def block():
     w = week()
     m = monday()
@@ -339,6 +399,15 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(404, {"title": "no_review_request", "status": 404, "detail": "No has pedido ninguna revisión."})
         if path == "/api/v1/plans/current/week":
             return self._send(200, week())
+        query = parse_qs(urlparse(self.path).query)
+        if path == "/api/v1/plans/journal":
+            return self._send(200, journal(query))
+        if path.startswith("/api/v1/plans/journal/"):
+            return self._send(200, journal_workout())
+        if path == "/api/v1/plans/statistics":
+            return self._send(200, statistics(query))
+        if path == "/api/v1/plans/achievements":
+            return self._send(200, achievements())
         if path == "/api/v1/plans/progress":
             return self._send(200, progress())
         if path == "/api/v1/plans/current/block":
