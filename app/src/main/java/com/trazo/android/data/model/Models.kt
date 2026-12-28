@@ -109,7 +109,9 @@ data class ExerciseView(
     /** Pain, a strong discomfort, a pause or a deload: no more load than last lifted is proposed. False from an older server. */
     val increaseOnHold: Boolean = false,
     /** Dumbbells that carry one set: 2 = the weight is that of EACH dumbbell, 1 = that of the single one; null = not a dumbbell exercise, not classified, or an older server. */
-    val dumbbellCount: Int? = null
+    val dumbbellCount: Int? = null,
+    /** Done one side at a time: the repetitions entered are those of EACH side. False from an older server. */
+    val isUnilateral: Boolean = false
 ) {
     val mode: LoadMode get() = LoadMode.of(loadMode)
 }
@@ -387,7 +389,9 @@ data class LogSessionRequest(
     /** The questions about each muscle trained, by the muscle name of the prescription; only answered ones are sent. */
     val muscleFeedback: Map<String, MuscleFeedbackRequest>? = null,
     /** The next weights answered during the workout. An older server ignores them. */
-    val loadAnswers: List<LoadAnswerRequest>? = null
+    val loadAnswers: List<LoadAnswerRequest>? = null,
+    /** 1 = the repetitions of the one-sided exercises in this log are per side. Sent only when the session has one; an older server ignores it. */
+    val repetitionConvention: Int? = null
 )
 
 fun LogSessionRequest.withoutHealthData() = copy(

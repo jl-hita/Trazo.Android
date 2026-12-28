@@ -175,7 +175,7 @@ fun WorkoutScreen(
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                         techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
                     }
-                    SetHeader(ex.mode, onRirHelp = { rirHelp = true }, dumbbells = ex.dumbbellCount, onWeightHelp = { dumbbellHelp = ex.dumbbellCount })
+                    SetHeader(ex.mode, onRirHelp = { rirHelp = true }, perSide = ex.isUnilateral, dumbbells = ex.dumbbellCount, onWeightHelp = { dumbbellHelp = ex.dumbbellCount })
                     entry.sets.forEachIndexed { index, set ->
                         SetRow(
                             ex.mode, stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
@@ -331,7 +331,7 @@ private fun ReplacedInfo(exercise: ExerciseView, last: LastPerformanceView, exer
  * The repetitions heading is given more room than its field, and every heading shrinks before it would be cut.
  */
 @Composable
-private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit, dumbbells: Int? = null, onWeightHelp: () -> Unit = {}) {
+private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit, perSide: Boolean = false, dumbbells: Int? = null, onWeightHelp: () -> Unit = {}) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         Spacer(Modifier.width(SetTitleWidth))
         if (mode.asksForWeight) {
@@ -348,7 +348,7 @@ private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit, dumbbells: Int? = n
                 }
             }
         }
-        ColumnName(stringResource(R.string.workout_reps), Modifier.weight(1.2f))
+        ColumnName(stringResource(if (perSide) R.string.workout_reps_per_side else R.string.workout_reps), Modifier.weight(1.2f))
         val help = stringResource(R.string.rir_help_title)
         Row(
             Modifier.weight(0.75f).heightIn(min = HeaderHeight).clickable(onClickLabel = help, role = Role.Button, onClick = onRirHelp),

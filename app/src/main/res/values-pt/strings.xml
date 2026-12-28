@@ -151,6 +151,7 @@
     <string name="workout_set">Série %1$d</string>
     <string name="workout_weight">Peso (kg)</string>
     <string name="workout_reps">Repetições</string>
+    <string name="workout_reps_per_side">Reps por lado</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">O que é o RIR?</string>
     <string name="rir_help_text">O RIR (repetições em reserva) indica quantas repetições a mais você poderia ter feito ao terminar uma série mantendo uma boa técnica.</string>

@@ -151,6 +151,7 @@
     <string name="workout_set">第 %1$d 组</string>
     <string name="workout_weight">重量（kg）</string>
     <string name="workout_reps">次数</string>
+    <string name="workout_reps_per_side">每侧次数</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">什么是 RIR？</string>
     <string name="rir_help_text">RIR（保留次数）表示一组结束时，在保持动作规范的情况下你还能再做几次。</string>

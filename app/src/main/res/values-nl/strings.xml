@@ -158,6 +158,7 @@
     <string name="workout_set">Set %1$d</string>
     <string name="workout_weight">Gewicht (kg)</string>
     <string name="workout_reps">Herhalingen</string>
+    <string name="workout_reps_per_side">Herh. per kant</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Wat is RIR?</string>
     <string name="rir_help_text">RIR (herhalingen in reserve) geeft aan hoeveel herhalingen je aan het einde van een set nog had kunnen doen met een goede techniek.</string>

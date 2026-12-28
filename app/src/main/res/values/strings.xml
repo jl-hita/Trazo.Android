@@ -158,6 +158,7 @@
     <string name="workout_set">Set %1$d</string>
     <string name="workout_weight">Weight (kg)</string>
     <string name="workout_reps">Repetitions</string>
+    <string name="workout_reps_per_side">Reps per side</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">What is RIR?</string>
     <string name="rir_help_text">RIR (repetitions in reserve) is how many more repetitions you could have done at the end of a set while keeping good technique.</string>

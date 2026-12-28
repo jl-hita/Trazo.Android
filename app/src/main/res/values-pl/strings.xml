@@ -151,6 +151,7 @@
     <string name="workout_set">Seria %1$d</string>
     <string name="workout_weight">Ciężar (kg)</string>
     <string name="workout_reps">Powtórzenia</string>
+    <string name="workout_reps_per_side">Powt. na stronę</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Co to jest RIR?</string>
     <string name="rir_help_text">RIR (powtórzenia w zapasie) określa, ile jeszcze powtórzeń można było wykonać na koniec serii z zachowaniem dobrej techniki.</string>

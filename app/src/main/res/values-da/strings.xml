@@ -158,6 +158,7 @@
     <string name="workout_set">Sæt %1$d</string>
     <string name="workout_weight">Vægt (kg)</string>
     <string name="workout_reps">Gentagelser</string>
+    <string name="workout_reps_per_side">Gentag. pr. side</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Hvad er RIR?</string>
     <string name="rir_help_text">RIR (gentagelser i reserve) viser, hvor mange gentagelser mere du kunne have lavet efter et sæt med god teknik.</string>

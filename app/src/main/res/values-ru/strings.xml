@@ -158,6 +158,7 @@
     <string name="workout_set">Подход %1$d</string>
     <string name="workout_weight">Вес (кг)</string>
     <string name="workout_reps">Повторения</string>
+    <string name="workout_reps_per_side">Повт. на сторону</string>
     <string name="workout_rir">RIR</string>
     <string name="rir_help_title">Что такое RIR?</string>
     <string name="rir_help_text">RIR (повторения в запасе) показывает, сколько ещё повторений вы могли бы выполнить в конце подхода, сохраняя правильную технику.</string>

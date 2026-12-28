@@ -5,6 +5,8 @@ import com.trazo.android.data.model.ExerciseProgress
 import com.trazo.android.data.model.ExerciseView
 import com.trazo.android.data.model.LoadRecommendationView
 import com.trazo.android.testing.sampleSession
+import com.trazo.android.ui.workout.FinishForm
+import com.trazo.android.ui.workout.WorkoutViewModel
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test
@@ -51,5 +53,17 @@ class DumbbellConventionTest {
             LoadRecommendationView::class.java
         )
         assertEquals(2, recommendation.dumbbellCount)
+    }
+
+    @Test fun `a log with a one-sided exercise states that its repetitions are per side, and any other log says nothing`() {
+        val oneSided = WorkoutViewModel.freshEntry(exercise.copy(isUnilateral = true))
+        val twoSided = WorkoutViewModel.freshEntry(exercise.copy(isUnilateral = false))
+        assertEquals(1, WorkoutViewModel.buildLogRequest(listOf(twoSided, oneSided), FinishForm()).repetitionConvention)
+        assertNull(WorkoutViewModel.buildLogRequest(listOf(twoSided), FinishForm()).repetitionConvention)
+    }
+
+    @Test fun `an older server sends no unilateral flag and the exercise reads as two-sided`() {
+        val plain = gson.fromJson(gson.toJson(exercise).replace(Regex(",\"isUnilateral\":[^,}]*"), ""), ExerciseView::class.java)
+        assertEquals(false, plain.isUnilateral)
     }
 }
