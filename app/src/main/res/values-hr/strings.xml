@@ -167,6 +167,10 @@
     <string name="rir_help_2">Mogao si napraviti još dva ponavljanja</string>
     <string name="rir_help_3">Mogao si napraviti još tri ponavljanja</string>
     <string name="rir_help_note">To je procjena. Ne moraš pogoditi sasvim precizno.</string>
+    <string name="dumbbell_help_title">Težina bučice</string>
+    <string name="dumbbell_help_two">Unesi težinu JEDNE bučice. S po jednom u svakoj ruci, dvije bučice od 20 kg bilježe se kao 20 kg.</string>
+    <string name="dumbbell_help_one">Ova vježba koristi samo jednu bučicu. Unesi težinu te bučice.</string>
+    <string name="dumbbell_help_note">Ranije zabilježeni treninzi zadržavaju težinu točno onako kako si je unio/unijela.</string>
     <string name="workout_set_done">Serija %1$d gotova</string>
     <string name="workout_mark_set">Označi seriju %1$d kao gotovu</string>
     <string name="workout_need_reps">Unesi ponavljanja da označiš seriju.</string>

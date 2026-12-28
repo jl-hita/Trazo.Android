@@ -167,6 +167,10 @@
     <string name="rir_help_2">Mogao si da uradiš još dva ponavljanja</string>
     <string name="rir_help_3">Mogao si da uradiš još tri ponavljanja</string>
     <string name="rir_help_note">To je procena. Ne moraš da pogodiš sasvim precizno.</string>
+    <string name="dumbbell_help_title">Težina bućice</string>
+    <string name="dumbbell_help_two">Unesi težinu JEDNE bućice. Sa po jednom u svakoj ruci, dve bućice od 20 kg beleže se kao 20 kg.</string>
+    <string name="dumbbell_help_one">Ova vežba koristi samo jednu bućicu. Unesi težinu te bućice.</string>
+    <string name="dumbbell_help_note">Ranije zabeleženi treninzi zadržavaju težinu tačno onako kako si je uneo/unela.</string>
     <string name="workout_set_done">Serija %1$d gotova</string>
     <string name="workout_mark_set">Označi seriju %1$d kao gotovu</string>
     <string name="workout_need_reps">Unesi ponavljanja da označiš seriju.</string>

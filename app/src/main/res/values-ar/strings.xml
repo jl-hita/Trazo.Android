@@ -167,6 +167,10 @@
     <string name="rir_help_2">كان بإمكانك أداء تكرارين إضافيين</string>
     <string name="rir_help_3">كان بإمكانك أداء ثلاثة تكرارات إضافية</string>
     <string name="rir_help_note">إنه تقدير، ولا يلزم أن يكون دقيقًا تمامًا.</string>
+    <string name="dumbbell_help_title">وزن الدمبل</string>
+    <string name="dumbbell_help_two">أدخل وزن دمبل واحد. عند حمل دمبل في كل يد، يُسجَّل دمبلان وزن كل منهما 20 كغ على أنهما 20 كغ.</string>
+    <string name="dumbbell_help_one">يستخدم هذا التمرين دمبلاً واحداً فقط. أدخل وزن هذا الدمبل.</string>
+    <string name="dumbbell_help_note">تحتفظ التمارين المسجلة سابقاً بالوزن كما أدخلته تماماً.</string>
     <string name="workout_set_done">اكتملت المجموعة %1$d</string>
     <string name="workout_mark_set">تعليم المجموعة %1$d كمكتملة</string>
     <string name="workout_need_reps">أدخل التكرارات لتعليم المجموعة.</string>

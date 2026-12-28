@@ -160,6 +160,10 @@
     <string name="rir_help_2">Du hättest noch zwei Wiederholungen geschafft</string>
     <string name="rir_help_3">Du hättest noch drei Wiederholungen geschafft</string>
     <string name="rir_help_note">Es ist eine Schätzung. Du musst nicht ganz genau treffen.</string>
+    <string name="dumbbell_help_title">Gewicht der Kurzhantel</string>
+    <string name="dumbbell_help_two">Gib das Gewicht EINER Kurzhantel ein. Mit je einer in jeder Hand werden zwei 20-kg-Hanteln als 20 kg erfasst.</string>
+    <string name="dumbbell_help_one">Diese Übung nutzt nur eine Kurzhantel. Gib das Gewicht dieser Hantel ein.</string>
+    <string name="dumbbell_help_note">Früher erfasste Trainings behalten das Gewicht genau so, wie du es eingegeben hast.</string>
     <string name="workout_set_done">Satz %1$d erledigt</string>
     <string name="workout_mark_set">Satz %1$d als erledigt markieren</string>
     <string name="workout_need_reps">Gib die Wiederholungen ein, um den Satz zu markieren.</string>

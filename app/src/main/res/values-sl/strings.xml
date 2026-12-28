@@ -167,6 +167,10 @@
     <string name="rir_help_2">Zmogel bi še dve ponovitvi</string>
     <string name="rir_help_3">Zmogel bi še tri ponovitve</string>
     <string name="rir_help_note">To je ocena. Ni treba, da je popolnoma natančna.</string>
+    <string name="dumbbell_help_title">Teža ročke</string>
+    <string name="dumbbell_help_two">Vnesite težo ENE ročke. Z eno v vsaki roki se dve ročki po 20 kg zabeležita kot 20 kg.</string>
+    <string name="dumbbell_help_one">Ta vaja uporablja samo eno ročko. Vnesite težo te ročke.</string>
+    <string name="dumbbell_help_note">Prej zabeleženi treningi ohranijo težo natanko tako, kot ste jo vnesli.</string>
     <string name="workout_set_done">Serija %1$d opravljena</string>
     <string name="workout_mark_set">Označi serijo %1$d kot opravljeno</string>
     <string name="workout_need_reps">Vnesi ponovitve, da označiš serijo.</string>

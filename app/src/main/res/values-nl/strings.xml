@@ -167,6 +167,10 @@
     <string name="rir_help_2">Je had nog twee herhalingen kunnen doen</string>
     <string name="rir_help_3">Je had nog drie herhalingen kunnen doen</string>
     <string name="rir_help_note">Het is een schatting. Je hoeft niet precies goed te zitten.</string>
+    <string name="dumbbell_help_title">Gewicht van de dumbbell</string>
+    <string name="dumbbell_help_two">Voer het gewicht van ÉÉN dumbbell in. Met één in elke hand worden twee dumbbells van 20 kg als 20 kg vastgelegd.</string>
+    <string name="dumbbell_help_one">Deze oefening gebruikt één dumbbell. Voer het gewicht van die dumbbell in.</string>
+    <string name="dumbbell_help_note">Eerder vastgelegde trainingen behouden het gewicht precies zoals je het invoerde.</string>
     <string name="workout_set_done">Set %1$d klaar</string>
     <string name="workout_mark_set">Markeer set %1$d als klaar</string>
     <string name="workout_need_reps">Vul de herhalingen in om de set te markeren.</string>

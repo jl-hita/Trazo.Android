@@ -167,6 +167,10 @@
     <string name="rir_help_2">Olisit pystynyt vielä kahteen toistoon</string>
     <string name="rir_help_3">Olisit pystynyt vielä kolmeen toistoon</string>
     <string name="rir_help_note">Se on arvio. Sen ei tarvitse osua aivan tarkasti.</string>
+    <string name="dumbbell_help_title">Käsipainon paino</string>
+    <string name="dumbbell_help_two">Kirjaa YHDEN käsipainon paino. Kun kummassakin kädessä on yksi, kaksi 20 kg:n käsipainoa kirjataan 20 kg:ksi.</string>
+    <string name="dumbbell_help_one">Tässä liikkeessä käytetään vain yhtä käsipainoa. Kirjaa sen käsipainon paino.</string>
+    <string name="dumbbell_help_note">Aiemmin kirjatut treenit säilyttävät painon täsmälleen sellaisena kuin kirjasit sen.</string>
     <string name="workout_set_done">Setti %1$d tehty</string>
     <string name="workout_mark_set">Merkitse setti %1$d tehdyksi</string>
     <string name="workout_need_reps">Syötä toistot merkitäksesi setin.</string>

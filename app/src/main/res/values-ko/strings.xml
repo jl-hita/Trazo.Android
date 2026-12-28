@@ -167,6 +167,10 @@
     <string name="rir_help_2">두 번 더 할 수 있었음</string>
     <string name="rir_help_3">세 번 더 할 수 있었음</string>
     <string name="rir_help_note">어디까지나 추정치입니다. 아주 정확할 필요는 없습니다.</string>
+    <string name="dumbbell_help_title">덤벨 무게</string>
+    <string name="dumbbell_help_two">덤벨 \'한 개\'의 무게를 입력하세요. 양손에 하나씩 든다면 20kg 덤벨 두 개는 20kg으로 기록합니다.</string>
+    <string name="dumbbell_help_one">이 운동은 덤벨 한 개만 사용합니다. 그 덤벨의 무게를 입력하세요.</string>
+    <string name="dumbbell_help_note">이전에 기록한 운동은 입력한 무게 그대로 유지됩니다.</string>
     <string name="workout_set_done">%1$d세트 완료</string>
     <string name="workout_mark_set">%1$d세트를 완료로 표시</string>
     <string name="workout_need_reps">세트를 표시하려면 횟수를 입력하세요.</string>

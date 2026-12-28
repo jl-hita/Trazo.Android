@@ -167,6 +167,10 @@
     <string name="rir_help_2">Вы могли бы сделать ещё два повторения</string>
     <string name="rir_help_3">Вы могли бы сделать ещё три повторения</string>
     <string name="rir_help_note">Это оценка. Абсолютная точность не нужна.</string>
+    <string name="dumbbell_help_title">Вес гантели</string>
+    <string name="dumbbell_help_two">Введите вес ОДНОЙ гантели. Если в каждой руке по гантели, две гантели по 20 кг записываются как 20 кг.</string>
+    <string name="dumbbell_help_one">В этом упражнении используется одна гантель. Введите вес этой гантели.</string>
+    <string name="dumbbell_help_note">Ранее записанные тренировки сохраняют вес точно так, как вы его ввели.</string>
     <string name="workout_set_done">Подход %1$d выполнен</string>
     <string name="workout_mark_set">Отметить подход %1$d выполненным</string>
     <string name="workout_need_reps">Введите повторения, чтобы отметить подход.</string>

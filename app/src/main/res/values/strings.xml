@@ -167,6 +167,10 @@
     <string name="rir_help_2">You could have done two more repetitions</string>
     <string name="rir_help_3">You could have done three more repetitions</string>
     <string name="rir_help_note">It is an estimate. You do not need to be exactly right.</string>
+    <string name="dumbbell_help_title">Dumbbell weight</string>
+    <string name="dumbbell_help_two">Enter the weight of ONE dumbbell. With one in each hand, two 20 kg dumbbells are logged as 20 kg.</string>
+    <string name="dumbbell_help_one">This exercise uses a single dumbbell. Enter the weight of that dumbbell.</string>
+    <string name="dumbbell_help_note">Workouts logged earlier keep the weight exactly as you entered it.</string>
     <string name="workout_set_done">Set %1$d done</string>
     <string name="workout_mark_set">Mark set %1$d as done</string>
     <string name="workout_need_reps">Enter the reps to mark the set.</string>

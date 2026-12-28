@@ -160,6 +160,10 @@
     <string name="rir_help_2">Você poderia ter feito mais duas repetições</string>
     <string name="rir_help_3">Você poderia ter feito mais três repetições</string>
     <string name="rir_help_note">É uma estimativa. Não é preciso acertar com precisão absoluta.</string>
+    <string name="dumbbell_help_title">Peso do haltere</string>
+    <string name="dumbbell_help_two">Registe o peso de UM haltere. Com um em cada mão, dois halteres de 20 kg registam-se como 20 kg.</string>
+    <string name="dumbbell_help_one">Este exercício usa um único haltere. Registe o peso desse haltere.</string>
+    <string name="dumbbell_help_note">Os treinos registados antes mantêm o peso exatamente como o introduziu.</string>
     <string name="workout_set_done">Série %1$d feita</string>
     <string name="workout_mark_set">Marcar a série %1$d como feita</string>
     <string name="workout_need_reps">Informe as repetições para marcar a série.</string>
