@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">لا توجد تمارين مجدولة هذا الأسبوع.</string>
     <string name="plan_overview">عرض الخطة كاملة</string>
     <string name="plan_history">سجل التمارين</string>
-    <string name="plan_adjustments">تعديلات TRAZO</string>
+    <string name="plan_adjustments">تغييرات الخطة</string>
     <string name="feature_adaptations">التعديلات</string>
-    <string name="adjustments_title">تعديلات TRAZO</string>
+    <string name="adjustments_title">تغييرات الخطة</string>
     <string name="adjustments_totals_block">هذه الكتلة · التعديلات: %1$d · التمارين المعدّلة: %2$d · مراجعات بدون تغيير: %3$d</string>
     <string name="adjustments_totals_plan">الخطة كاملة · التعديلات: %1$d · التمارين المعدّلة: %2$d · مراجعات بدون تغيير: %3$d</string>
     <string name="adjustments_block_empty">لا توجد تعديلات في هذه الكتلة بعد.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d من %2$d</string>
     <string name="progress_last_30">التمارين في 30 يومًا</string>
     <string name="progress_volume">الحجم الإجمالي</string>
-    <string name="progress_tons">%1$.1f طن</string>
     <string name="progress_records">أحدث الأرقام القياسية</string>
     <string name="progress_new_record">رقم قياسي جديد!</string>
     <string name="progress_best_1rm">1RM مقدّر %1$s كغ</string>
@@ -1217,4 +1216,23 @@
     <string name="push_community_joined">انضم شخص إلى مجموعتك.</string>
     <string name="push_community_goal">أكملت مجموعتك تحديًا.</string>
     <string name="push_community_kudos">تلقيت تشجيعًا.</string>
+    <string name="workout_previous_exercise">التمرين السابق</string>
+    <string name="workout_next_exercise">التمرين التالي</string>
+    <string name="workout_exercise_of">التمرين %1$d من %2$d</string>
+    <string name="workout_show_all">عرض الكل</string>
+    <string name="workout_one_by_one">واحدًا تلو الآخر</string>
+    <string name="workout_same_as_last">كما في المرة السابقة</string>
+    <string name="onb_step">الخطوة %1$d من %2$d</string>
+    <string name="onb_step_you">أنت</string>
+    <string name="onb_step_week">أسبوعك</string>
+    <string name="onb_step_details">التفاصيل</string>
+    <string name="onb_next">التالي</string>
+    <string name="onb_advanced">خيارات متقدمة</string>
+    <string name="onb_preview">عرض الأسبوع الأول</string>
+    <string name="onb_preview_title">أسبوعك الأول</string>
+    <string name="onb_preview_intro">لم يتم إنشاء أي شيء بعد. إذا لم يناسبك شيء، فارجع وغيّره.</string>
+    <string name="onb_preview_edit">تغيير شيء</string>
+    <string name="account_preferences">التفضيلات</string>
+    <string name="account_privacy">الخصوصية</string>
+    <string name="account_help">المساعدة</string>
 </resources>

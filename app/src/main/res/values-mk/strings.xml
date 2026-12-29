@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Оваа недела нема планирани тренинзи.</string>
     <string name="plan_overview">Прикажи го целиот план</string>
     <string name="plan_history">Историја на тренинзи</string>
-    <string name="plan_adjustments">Прилагодувања на TRAZO</string>
+    <string name="plan_adjustments">Промени во планот</string>
     <string name="feature_adaptations">прилагодувања</string>
-    <string name="adjustments_title">Прилагодувања на TRAZO</string>
+    <string name="adjustments_title">Промени во планот</string>
     <string name="adjustments_totals_block">Овој блок · Прилагодувања: %1$d · Прилагодени тренинзи: %2$d · Прегледи без промена: %3$d</string>
     <string name="adjustments_totals_plan">Целиот план · Прилагодувања: %1$d · Прилагодени тренинзи: %2$d · Прегледи без промена: %3$d</string>
     <string name="adjustments_block_empty">Во овој блок сè уште нема прилагодувања.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d од %2$d</string>
     <string name="progress_last_30">Тренинзи за 30 дена</string>
     <string name="progress_volume">Вкупен волумен</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Неодамнешни рекорди</string>
     <string name="progress_new_record">Нов рекорд!</string>
     <string name="progress_best_1rm">Проц. 1RM %1$s kg</string>
@@ -1197,4 +1196,23 @@
     <string name="push_community_joined">Некој се придружи на вашата група.</string>
     <string name="push_community_goal">Вашата група исполни предизвик.</string>
     <string name="push_community_kudos">Добивте пофалба.</string>
+    <string name="workout_previous_exercise">Претходна вежба</string>
+    <string name="workout_next_exercise">Следна вежба</string>
+    <string name="workout_exercise_of">Вежба %1$d од %2$d</string>
+    <string name="workout_show_all">Прикажи ги сите</string>
+    <string name="workout_one_by_one">Една по една</string>
+    <string name="workout_same_as_last">Како минатиот пат</string>
+    <string name="onb_step">Чекор %1$d од %2$d</string>
+    <string name="onb_step_you">Ти</string>
+    <string name="onb_step_week">Твојата недела</string>
+    <string name="onb_step_details">Детали</string>
+    <string name="onb_next">Следно</string>
+    <string name="onb_advanced">Напредни опции</string>
+    <string name="onb_preview">Види ја првата недела</string>
+    <string name="onb_preview_title">Твојата прва недела</string>
+    <string name="onb_preview_intro">Сè уште ништо не е создадено. Ако нешто не ти одговара, врати се и смени го.</string>
+    <string name="onb_preview_edit">Смени нешто</string>
+    <string name="account_preferences">Поставки</string>
+    <string name="account_privacy">Приватност</string>
+    <string name="account_help">Помош</string>
 </resources>

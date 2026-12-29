@@ -9,12 +9,15 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
@@ -54,6 +57,9 @@ import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
 
 private val SetTitleWidth = 52.dp
+/** The column of "Set 1" grows with the text size, up to a point: beyond it the fields would be left without room. */
+@Composable
+private fun setTitleWidth() = SetTitleWidth * LocalDensity.current.fontScale.coerceIn(1f, 1.4f)
 // Lower than a button to keep the exercise compact; Compose still gives a small clickable the minimum touch target.
 private val HeaderHeight = 32.dp
 
@@ -86,6 +92,28 @@ fun WorkoutScreen(
     var dumbbellHelp by rememberSaveable { mutableStateOf<Int?>(null) }
     val done = state.finish as? FinishState.Done
 
+    // The phone does not turn the screen off between sets: it is being looked at with the hands busy.
+    val view = androidx.compose.ui.platform.LocalView.current
+    DisposableEffect(done == null) {
+        view.keepScreenOn = done == null
+        onDispose { view.keepScreenOn = false }
+    }
+    // One exercise in front of the person, or the whole list.
+    var showAll by rememberSaveable { mutableStateOf(false) }
+    var chosen by rememberSaveable { mutableStateOf<Int?>(null) }
+    val current = (chosen ?: state.entries.indexOfFirst { e -> e.sets.any { !it.done } }.coerceAtLeast(0))
+        .coerceIn(0, (state.entries.size - 1).coerceAtLeast(0))
+    // Pinned as soon as it is known, so that finishing an exercise does not jump away from its last questions.
+    LaunchedEffect(state.entries.isNotEmpty()) { if (state.entries.isNotEmpty() && chosen == null) chosen = current }
+    val list = rememberLazyListState()
+    // An exercise added in the middle of the workout is brought to the front: it goes at the end of the list.
+    var exerciseCount by rememberSaveable { mutableIntStateOf(0) }
+    LaunchedEffect(state.entries.size) {
+        if (exerciseCount in 1 until state.entries.size) chosen = state.entries.size - 1
+        exerciseCount = state.entries.size
+    }
+    LaunchedEffect(current, showAll) { if (!showAll) list.scrollToItem(0) }
+
     BackHandler(enabled = done == null) { confirmLeave = true }
     val health = com.trazo.android.ui.common.LocalHealthGate.current
 
@@ -101,13 +129,31 @@ fun WorkoutScreen(
             Notice(stringResource(R.string.session_needs_review_text))
             return@Column
         }
-        Text(
-            stringResource(R.string.workout_progress, state.doneSets, state.allSets),
-            color = TrazoPalette.TextSecondary, modifier = Modifier.padding(horizontal = 16.dp)
-        )
+        Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                stringResource(R.string.workout_progress, state.doneSets, state.allSets),
+                Modifier.weight(1f), color = TrazoPalette.TextSecondary
+            )
+            if (state.entries.size > 1) TrazoLink(onClick = { showAll = !showAll; chosen = current }, modifier = Modifier.heightIn(min = MinTouch)) {
+                Text(stringResource(if (showAll) R.string.workout_one_by_one else R.string.workout_show_all))
+            }
+        }
+        if (!showAll && state.entries.size > 1) Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            IconButton(onClick = { chosen = current - 1 }, enabled = current > 0, modifier = Modifier.size(MinTouch)) {
+                Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = stringResource(R.string.workout_previous_exercise))
+            }
+            Text(
+                stringResource(R.string.workout_exercise_of, current + 1, state.entries.size),
+                Modifier.weight(1f), textAlign = TextAlign.Center, style = MaterialTheme.typography.titleSmall
+            )
+            IconButton(onClick = { chosen = current + 1 }, enabled = current < state.entries.size - 1, modifier = Modifier.size(MinTouch)) {
+                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = stringResource(R.string.workout_next_exercise))
+            }
+        }
         val askRecovery = viewModel.hasTrainedBefore
-        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            items(state.entries, key = { it.exercise.exerciseId }) { entry ->
+        val visible = if (showAll) state.entries else listOfNotNull(state.entries.getOrNull(current))
+        LazyColumn(Modifier.weight(1f), state = list, contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            items(visible, key = { it.exercise.exerciseId }) { entry ->
                 TrazoCard {
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
                         val explain = stringResource(R.string.exercise_explain)
@@ -161,15 +207,6 @@ fun WorkoutScreen(
                     )
                     warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
                     val position = state.entries.indexOf(entry)
-                    // Before anything was ever logged there is no "last time" to have recovered from.
-                    if (askRecovery) WorkoutViewModel.recoveryQuestions(state.entries, position).forEach { muscle ->
-                        MuscleQuestion(
-                            stringResource(R.string.mq_recovery, Labels.muscle(muscle)), RECOVERY_ANSWERS,
-                            state.muscles[muscle]?.recovery
-                        ) { viewModel.answerRecovery(muscle, it) }
-                    }
-                    // Said once, with the first questions of the session.
-                    if (position == 0) Text(stringResource(if (state.session?.manual == true) R.string.fb_hint_manual else R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     ex.technique?.let {
                         Text(techniqueSummary(it), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
                         Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
@@ -181,7 +218,12 @@ fun WorkoutScreen(
                             ex.mode, stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
                             stringResource(R.string.workout_set_done, index + 1), set,
                             onChange = { t -> viewModel.updateSet(ex.exerciseId, index, t) },
-                            onToggle = { viewModel.toggleDone(ex.exerciseId, index) }
+                            onToggle = {
+                                viewModel.toggleDone(ex.exerciseId, index)
+                                // Inside a superset the next exercise follows at once: it is brought to the front.
+                                if (!showAll && !set.done && WorkoutViewModel.parseReps(set.reps) != null && WorkoutViewModel.carried(entry, index) == null)
+                                    WorkoutViewModel.supersetTurn(state.entries, position, index)?.let { chosen = it }
+                            }
                         )
                         val technique = WorkoutViewModel.carried(entry, index)
                         // Segments appear once their set is done, and stay out of the way if it is unmarked.
@@ -202,11 +244,24 @@ fun WorkoutScreen(
                             }
                         }
                     }
+                    QuickActions(entry, onStep = { viewModel.stepWeight(ex.exerciseId, it) }, onRepeat = {
+                        viewModel.repeatLast(ex.exerciseId)
+                        val index = entry.sets.indexOfFirst { !it.done }
+                        if (!showAll && WorkoutViewModel.carried(entry, index) == null) WorkoutViewModel.supersetTurn(state.entries, position, index)?.let { chosen = it }
+                    })
                     FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null, state.session?.adviceWithheld == true)?.let { hint ->
                         Text(
                             stringResource(if (hint == LoadHint.Heavier) R.string.workout_next_heavier else R.string.workout_next_lighter),
                             color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
                         )
+                    }
+                    // Asked after the sets, so that they do not push the first one out of sight. Before anything was ever logged there
+                    // is no "last time" to have recovered from.
+                    if (askRecovery) WorkoutViewModel.recoveryQuestions(state.entries, position).forEach { muscle ->
+                        MuscleQuestion(
+                            stringResource(R.string.mq_recovery, Labels.muscle(muscle)), RECOVERY_ANSWERS,
+                            state.muscles[muscle]?.recovery
+                        ) { viewModel.answerRecovery(muscle, it) }
                     }
                     WorkoutViewModel.workloadQuestions(state.entries, position).forEach { muscle ->
                         MuscleQuestion(
@@ -214,15 +269,22 @@ fun WorkoutScreen(
                             state.muscles[muscle]?.workload
                         ) { viewModel.answerWorkload(muscle, it) }
                     }
+                    // Said once, with the first questions of the session.
+                    if (position == 0) Text(stringResource(if (state.session?.manual == true) R.string.fb_hint_manual else R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     DiscomfortQuestion(state.discomfort[ex.exerciseId]) { value ->
                         // Marking it needs the consent; taking a mark away never does.
                         if (state.discomfort[ex.exerciseId] == value) viewModel.toggleDiscomfort(ex.exerciseId, value)
                         else health { viewModel.toggleDiscomfort(ex.exerciseId, value) }
                     }
-                    Row {
+                    @OptIn(ExperimentalLayoutApi::class)
+                    FlowRow {
                         TrazoLink(onClick = { viewModel.showAlternatives(ex.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_swap)) }
                         TrazoLink(onClick = { onExercise(ex.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.session_view_exercise)) }
                     }
+                    if (!showAll && position < state.entries.size - 1 && entry.sets.all { it.done })
+                        TrazoButton(onClick = { chosen = position + 1 }, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
+                            Text(stringResource(R.string.workout_next_exercise))
+                        }
                 }
             }
         }
@@ -230,7 +292,7 @@ fun WorkoutScreen(
         // The height, not WindowInsets.isImeVisible: that one says true until the system sends the insets, which on Android 14
         // and older may never happen, and it hid these actions with no keyboard on the screen.
         val typing = WindowInsets.ime.getBottom(LocalDensity.current) > 0
-        if (!typing) TrazoLink(onClick = viewModel::openAddExercise, modifier = Modifier.padding(horizontal = 16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_add_exercise)) }
+        if (!typing && state.rest == null) TrazoLink(onClick = viewModel::openAddExercise, modifier = Modifier.padding(horizontal = 16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_add_exercise)) }
         if (!typing && offerExactAlarm && exactAlarm != null) ExactAlarmCard(
             onAllow = exactAlarm.allow, onDecline = { exactAlarm.decline(); exactAlarmDeclined = true }
         )
@@ -291,15 +353,44 @@ private fun LastTimeInfo(last: LastPerformanceView, showProposal: Boolean, mode:
     )
 }
 
-/** The sets of a last time, as they are written on a card. */
-internal fun doneSetsText(sets: List<LastSetView>, mode: LoadMode): String =
-    sets.filter { it.repetitions != null }.joinToString(" · ") { set ->
-        when {
-            // No weight to say: only the repetitions. An added load of zero is "just my body".
-            !mode.asksForWeight || (mode == LoadMode.BodyweightLoadable && (set.weightKg ?: 0.0) <= 0.0) -> set.repetitions.toString()
-            else -> (set.weightKg?.let { WorkoutViewModel.formatKg(it) + " kg" } ?: "–") + " × " + set.repetitions
+/**
+ * The sets of a last time, as they are written on a card. Sets in a row with the same weight say it once ("60 kg × 8, 8, 7"), and a
+ * weight is never cut from its repetitions by a line break.
+ */
+internal fun doneSetsText(sets: List<LastSetView>, mode: LoadMode): String {
+    val groups = mutableListOf<Pair<String?, MutableList<Int>>>()
+    sets.forEach { set ->
+        val repetitions = set.repetitions ?: return@forEach
+        // No weight to say: only the repetitions. An added load of zero is "just my body".
+        val weight = when {
+            !mode.asksForWeight || (mode == LoadMode.BodyweightLoadable && (set.weightKg ?: 0.0) <= 0.0) -> null
+            else -> set.weightKg?.let { WorkoutViewModel.formatKg(it) + "\u00A0kg" } ?: "–"
         }
+        val last = groups.lastOrNull()
+        if (last != null && weight != null && last.first == weight) last.second += repetitions else groups += weight to mutableListOf(repetitions)
     }
+    return groups.joinToString(" · ") { (weight, repetitions) ->
+        repetitions.joinToString(", ").let { if (weight == null) it else "$weight\u00A0×\u00A0$it" }
+    }
+}
+
+/** The changes made most often without the keyboard: a step of weight up or down, and doing the same as last time. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun QuickActions(entry: ExerciseEntry, onStep: (Double) -> Unit, onRepeat: () -> Unit) {
+    val index = entry.sets.indexOfFirst { !it.done }
+    if (index < 0) return
+    val weighs = entry.exercise.mode.asksForWeight
+    val repeatable = WorkoutViewModel.repeatable(entry, index) != null
+    if (!weighs && !repeatable) return
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        if (weighs) listOf(-WorkoutViewModel.WEIGHT_STEP, WorkoutViewModel.WEIGHT_STEP).forEach { step ->
+            val label = (if (step > 0) "+" else "−") + WorkoutViewModel.formatKg(kotlin.math.abs(step)) + "\u00A0kg"
+            OutlinedButton(onClick = { onStep(step) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(label) }
+        }
+        if (repeatable) OutlinedButton(onClick = onRepeat, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_same_as_last)) }
+    }
+}
 
 /**
  * The sets done with a replaced exercise. The kilos of an assisted machine are help, not load: written like the others they would
@@ -333,7 +424,7 @@ private fun ReplacedInfo(exercise: ExerciseView, last: LastPerformanceView, exer
 @Composable
 private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit, perSide: Boolean = false, dumbbells: Int? = null, onWeightHelp: () -> Unit = {}) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Spacer(Modifier.width(SetTitleWidth))
+        Spacer(Modifier.width(setTitleWidth()))
         if (mode.asksForWeight) {
             if (dumbbells == null) ColumnName(weightName(mode), Modifier.weight(0.95f))
             else {
@@ -428,7 +519,7 @@ private fun RirRow(value: String, meaning: String, style: TextStyle) {
 @Composable
 private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(title, Modifier.width(SetTitleWidth), style = MaterialTheme.typography.bodySmall)
+        Text(title, Modifier.width(setTitleWidth()), style = MaterialTheme.typography.bodySmall)
         // The column names are above the first set; each field still says its own to a screen reader.
         val weight = "$title, ${weightName(mode)}"
         val reps = "$title, ${stringResource(R.string.workout_reps)}"

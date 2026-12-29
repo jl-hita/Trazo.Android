@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">本周没有安排训练。</string>
     <string name="plan_overview">查看完整计划</string>
     <string name="plan_history">训练记录</string>
-    <string name="plan_adjustments">TRAZO 调整</string>
+    <string name="plan_adjustments">计划变更</string>
     <string name="feature_adaptations">调整</string>
-    <string name="adjustments_title">TRAZO 调整</string>
+    <string name="adjustments_title">计划变更</string>
     <string name="adjustments_totals_block">本阶段：%2$d 次训练中共 %1$d 项调整 · %3$d 次检查无需更改</string>
     <string name="adjustments_totals_plan">整个计划：%2$d 次训练中共 %1$d 项调整 · %3$d 次检查无需更改</string>
     <string name="adjustments_block_empty">本阶段暂无调整。</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">30 天内的训练</string>
     <string name="progress_volume">总训练量</string>
-    <string name="progress_tons">%1$.1f 吨</string>
     <string name="progress_records">最近的纪录</string>
     <string name="progress_new_record">新纪录！</string>
     <string name="progress_best_1rm">估算 1RM %1$s kg</string>
@@ -1192,4 +1191,23 @@
     <string name="push_community_joined">有人加入了你的小组。</string>
     <string name="push_community_goal">你的小组完成了一项挑战。</string>
     <string name="push_community_kudos">你收到了鼓励。</string>
+    <string name="workout_previous_exercise">上一个动作</string>
+    <string name="workout_next_exercise">下一个动作</string>
+    <string name="workout_exercise_of">动作 %1$d/%2$d</string>
+    <string name="workout_show_all">查看全部</string>
+    <string name="workout_one_by_one">逐个查看</string>
+    <string name="workout_same_as_last">和上次一样</string>
+    <string name="onb_step">第 %1$d 步，共 %2$d 步</string>
+    <string name="onb_step_you">你</string>
+    <string name="onb_step_week">你的一周</string>
+    <string name="onb_step_details">细节</string>
+    <string name="onb_next">下一步</string>
+    <string name="onb_advanced">高级选项</string>
+    <string name="onb_preview">查看第一周</string>
+    <string name="onb_preview_title">你的第一周</string>
+    <string name="onb_preview_intro">尚未创建任何内容。如果有不合适的地方，请返回修改。</string>
+    <string name="onb_preview_edit">修改</string>
+    <string name="account_preferences">偏好设置</string>
+    <string name="account_privacy">隐私</string>
+    <string name="account_help">帮助</string>
 </resources>

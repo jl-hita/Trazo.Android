@@ -240,6 +240,34 @@ class WorkoutViewModel(
         if (carried(entry, index) != null) continueTechnique(exerciseId, index) else restAfter(exerciseId, index)
     }
 
+    /**
+     * Moves the weight of the sets still to do by [delta]: the next one and those that carry the same weight as it. An empty field
+     * only goes up, from zero.
+     */
+    fun stepWeight(exerciseId: String, delta: Double) {
+        val entry = entryOf(exerciseId) ?: return
+        val index = entry.sets.indexOfFirst { !it.done }
+        if (index < 0 || !entry.exercise.mode.asksForWeight) return
+        val from = entry.sets[index].weight
+        val base = parseWeight(from) ?: if (from.isBlank() && delta > 0) 0.0 else return
+        val next = formatKg((base + delta).coerceIn(0.0, 1000.0))
+        entry.sets.forEachIndexed { i, set -> if (i >= index && !set.done && set.weight == from) updateSet(exerciseId, i) { it.copy(weight = next) } }
+    }
+
+    /** Writes in the next set what was done in the same set last time and marks it done. The RIR is today's, so it is left alone. */
+    fun repeatLast(exerciseId: String) {
+        val entry = entryOf(exerciseId) ?: return
+        val index = entry.sets.indexOfFirst { !it.done }
+        val last = repeatable(entry, index) ?: return
+        updateSet(exerciseId, index) { set ->
+            set.copy(
+                weight = last.weightKg?.takeIf { entry.exercise.mode.asksForWeight }?.let(::formatKg) ?: set.weight,
+                reps = last.repetitions.toString()
+            )
+        }
+        toggleDone(exerciseId, index)
+    }
+
     fun updateSegment(exerciseId: String, index: Int, segment: Int, transform: (SetEntry) -> SetEntry) =
         updateSet(exerciseId, index) { set -> set.copy(segments = set.segments.mapIndexed { i, s -> if (i == segment) transform(s) else s }) }
 
@@ -437,6 +465,23 @@ class WorkoutViewModel(
     override fun onCleared() { timer?.cancel(); alarms.cancel() }
 
     companion object {
+        const val WEIGHT_STEP = 2.5
+
+        /** The set of last time that the set at [index] can repeat, when there is one with its repetitions. */
+        fun repeatable(entry: ExerciseEntry, index: Int): LastSetView? =
+            entry.exercise.lastPerformance?.sets?.firstOrNull { it.setNumber == index + 1 && it.repetitions != null }
+
+        /**
+         * Which exercise of a superset comes after the set [set] of the one at [position]: the next of the group that still has that
+         * set, or the first of the group with a later one. Null outside a superset or when the group is over.
+         */
+        fun supersetTurn(entries: List<ExerciseEntry>, position: Int, set: Int): Int? {
+            val group = entries.getOrNull(position)?.exercise?.supersetGroup ?: return null
+            val members = entries.indices.filter { entries[it].exercise.supersetGroup == group }
+            return members.firstOrNull { it > position && entries[it].sets.size > set }
+                ?: members.firstOrNull { entries[it].sets.size > set + 1 }?.takeIf { it != position }
+        }
+
         /**
          * True when the set at [index] closes its round: no later exercise of the same superset still has a set in it (one with
          * fewer sets drops out of the last rounds). Always true outside a superset.

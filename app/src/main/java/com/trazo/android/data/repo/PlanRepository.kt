@@ -121,6 +121,11 @@ class PlanRepository(
 
     suspend fun options(): ApiResult<PlanOptions> = apiCall { api.options() }
 
+    suspend fun previewPlan(request: PlanProfileRequest): ApiResult<PlanPreview> {
+        beforeHealthData()
+        return apiCall { api.preview(request) }
+    }
+
     suspend fun createPlan(request: PlanProfileRequest): ApiResult<PlanView> {
         beforeHealthData()
         val result = apiCall { api.create(request) }

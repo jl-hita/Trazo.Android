@@ -65,6 +65,8 @@ class FakePlansApi : PlansApi {
 
     override suspend fun options() = optionsResponse()
     override suspend fun create(request: PlanProfileRequest): Response<PlanView> { createdWith = request; return createResponse(request) }
+    var previewResponse: (PlanProfileRequest) -> Response<PlanPreview> = { Response.success(PlanPreview(7, listOf(PreviewSession("A", null, "Monday", 55, listOf(PreviewExercise("squat", "Squat", 3, 6, 10)))))) }
+    override suspend fun preview(request: PlanProfileRequest): Response<PlanPreview> = previewResponse(request)
     override suspend fun createManual(request: ManualPlanRequest): Response<PlanView> { manualCreatedWith = request; return manualResponse(request) }
     override suspend fun current() = planResponse()
     var weekCalls = 0

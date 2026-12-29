@@ -300,7 +300,7 @@ OPTIONS = {"goals": ["GeneralFitness", "Hypertrophy", "Strength"], "experience":
            "equipment": ["barbell", "dumbbell", "bench", "cable", "machine", "kettlebell", "band"],
            "minimumTrainingDays": 2, "maximumTrainingDays": 6, "minimumSessionMinutes": 35, "maximumSessionMinutes": 180,
            "minimumTotalWeeks": 4, "maximumTotalWeeks": 52, "defaultTotalWeeks": 12,
-           "schedulingModes": ["Calendar", "Sequence"], "minimumSessionsPerPeriod": 2, "maximumSessionsPerPeriod": 6}
+           "schedulingModes": ["Calendar", "Sequence"], "minimumSessionsPerPeriod": 2, "maximumSessionsPerPeriod": 6, "preview": True}
 
 
 # What the person answered about health data, for as long as the mock runs.
@@ -376,6 +376,13 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, {"hasAccess": True, "enforced": False, "status": "none", "autoRenewing": False})
         if path == "/api/v1/plans/options":
             return self._send(200, OPTIONS)
+        if self.command == "POST" and path == "/api/v1/plans/preview":
+            self.rfile.read(int(self.headers.get("Content-Length") or 0))
+            days = ["Monday", "Wednesday", "Friday"]
+            return self._send(200, {"seed": 7, "sessions": [
+                {"title": s["title"], "date": s["date"], "day": days[i % 3], "estimatedDurationMinutes": s["estimatedDurationMinutes"],
+                 "exercises": [{k: e[k] for k in ("exerciseId", "name", "sets", "minRepetitions", "maxRepetitions")} for e in s["exercises"]]}
+                for i, s in enumerate(week()["sessions"])]})
         if self.command == "POST" and path == "/api/v1/plans/manual":
             self.rfile.read(int(self.headers.get("Content-Length") or 0))
             return self._send(201, plan())

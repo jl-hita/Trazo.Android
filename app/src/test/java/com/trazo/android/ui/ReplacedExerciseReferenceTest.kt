@@ -28,7 +28,7 @@ class ReplacedExerciseReferenceTest {
 
     @Test
     fun theWeightsOfAnExerciseWithALoadAreWritten() {
-        assertEquals("40 kg × 10 · 40 kg × 8", replacedSetsText(sets, LoadMode.External))
+        assertEquals("40\u00A0kg\u00A0×\u00A010, 8", replacedSetsText(sets, LoadMode.External))
     }
 
     @Test

@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Der er ingen planlagte pas i denne uge.</string>
     <string name="plan_overview">Se hele planen</string>
     <string name="plan_history">Pashistorik</string>
-    <string name="plan_adjustments">TRAZO\'s justeringer</string>
+    <string name="plan_adjustments">Ændringer i planen</string>
     <string name="feature_adaptations">justeringer</string>
-    <string name="adjustments_title">TRAZO\'s justeringer</string>
+    <string name="adjustments_title">Ændringer i planen</string>
     <string name="adjustments_totals_block">Denne blok · Justeringer: %1$d · Justerede pas: %2$d · Gennemgange uden ændring: %3$d</string>
     <string name="adjustments_totals_plan">Hele planen · Justeringer: %1$d · Justerede pas: %2$d · Gennemgange uden ændring: %3$d</string>
     <string name="adjustments_block_empty">Ingen justeringer i denne blok endnu.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d af %2$d</string>
     <string name="progress_last_30">Træningspas på 30 dage</string>
     <string name="progress_volume">Samlet volumen</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Seneste rekorder</string>
     <string name="progress_new_record">Ny rekord!</string>
     <string name="progress_best_1rm">Est. 1RM %1$s kg</string>
@@ -1197,4 +1196,23 @@
     <string name="push_community_joined">Nogen er kommet med i din gruppe.</string>
     <string name="push_community_goal">Din gruppe har klaret en udfordring.</string>
     <string name="push_community_kudos">Du har fået en heja.</string>
+    <string name="workout_previous_exercise">Forrige øvelse</string>
+    <string name="workout_next_exercise">Næste øvelse</string>
+    <string name="workout_exercise_of">Øvelse %1$d af %2$d</string>
+    <string name="workout_show_all">Se alle</string>
+    <string name="workout_one_by_one">Én ad gangen</string>
+    <string name="workout_same_as_last">Samme som sidst</string>
+    <string name="onb_step">Trin %1$d af %2$d</string>
+    <string name="onb_step_you">Dig</string>
+    <string name="onb_step_week">Din uge</string>
+    <string name="onb_step_details">Detaljer</string>
+    <string name="onb_next">Næste</string>
+    <string name="onb_advanced">Avancerede indstillinger</string>
+    <string name="onb_preview">Se den første uge</string>
+    <string name="onb_preview_title">Din første uge</string>
+    <string name="onb_preview_intro">Intet er oprettet endnu. Hvis noget ikke passer dig, så gå tilbage og ret det.</string>
+    <string name="onb_preview_edit">Ret noget</string>
+    <string name="account_preferences">Indstillinger</string>
+    <string name="account_privacy">Privatliv</string>
+    <string name="account_help">Hjælp</string>
 </resources>

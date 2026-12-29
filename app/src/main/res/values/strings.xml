@@ -45,9 +45,9 @@
     <string name="plan_no_sessions">There are no sessions planned this week.</string>
     <string name="plan_overview">View the full plan</string>
     <string name="plan_history">Session history</string>
-    <string name="plan_adjustments">TRAZO adjustments</string>
+    <string name="plan_adjustments">Plan changes</string>
     <string name="feature_adaptations">adjustments</string>
-    <string name="adjustments_title">TRAZO adjustments</string>
+    <string name="adjustments_title">Plan changes</string>
     <string name="adjustments_totals_block">This block · Adjustments: %1$d · Sessions changed: %2$d · Reviews with no change: %3$d</string>
     <string name="adjustments_totals_plan">Whole plan · Adjustments: %1$d · Sessions changed: %2$d · Reviews with no change: %3$d</string>
     <string name="adjustments_block_empty">No adjustments in this block yet.</string>
@@ -497,7 +497,6 @@
     <string name="progress_of_goal">%1$d of %2$d</string>
     <string name="progress_last_30">Workouts in 30 days</string>
     <string name="progress_volume">Total volume</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Recent records</string>
     <string name="progress_new_record">New record!</string>
     <string name="progress_best_1rm">Est. 1RM %1$s kg</string>
@@ -1243,4 +1242,23 @@
     <string name="push_community_joined">Someone joined your group.</string>
     <string name="push_community_goal">Your group completed a challenge.</string>
     <string name="push_community_kudos">You received kudos.</string>
+    <string name="workout_previous_exercise">Previous exercise</string>
+    <string name="workout_next_exercise">Next exercise</string>
+    <string name="workout_exercise_of">Exercise %1$d of %2$d</string>
+    <string name="workout_show_all">See all</string>
+    <string name="workout_one_by_one">One at a time</string>
+    <string name="workout_same_as_last">Same as last time</string>
+    <string name="onb_step">Step %1$d of %2$d</string>
+    <string name="onb_step_you">You</string>
+    <string name="onb_step_week">Your week</string>
+    <string name="onb_step_details">Details</string>
+    <string name="onb_next">Next</string>
+    <string name="onb_advanced">Advanced options</string>
+    <string name="onb_preview">See the first week</string>
+    <string name="onb_preview_title">Your first week</string>
+    <string name="onb_preview_intro">Nothing has been created yet. If something does not suit you, go back and change it.</string>
+    <string name="onb_preview_edit">Change something</string>
+    <string name="account_preferences">Preferences</string>
+    <string name="account_privacy">Privacy</string>
+    <string name="account_help">Help</string>
 </resources>

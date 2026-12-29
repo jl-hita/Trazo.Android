@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Esta semana non hai sesións planificadas.</string>
     <string name="plan_overview">Ver o plan completo</string>
     <string name="plan_history">Historial de sesións</string>
-    <string name="plan_adjustments">Axustes de TRAZO</string>
+    <string name="plan_adjustments">Cambios do plan</string>
     <string name="feature_adaptations">axustes</string>
-    <string name="adjustments_title">Axustes de TRAZO</string>
+    <string name="adjustments_title">Cambios do plan</string>
     <string name="adjustments_totals_block">Este bloque · Axustes: %1$d · Sesións axustadas: %2$d · Revisións sen cambios: %3$d</string>
     <string name="adjustments_totals_plan">Todo o plan · Axustes: %1$d · Sesións axustadas: %2$d · Revisións sen cambios: %3$d</string>
     <string name="adjustments_block_empty">Aínda non hai axustes neste bloque.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d de %2$d</string>
     <string name="progress_last_30">Adestramentos en 30 días</string>
     <string name="progress_volume">Volume total</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Récords recentes</string>
     <string name="progress_new_record">Novo récord!</string>
     <string name="progress_best_1rm">1RM est. %1$s kg</string>
@@ -1197,4 +1196,23 @@
     <string name="push_community_joined">Alguén se uniu ao teu grupo.</string>
     <string name="push_community_goal">O teu grupo conseguiu un reto.</string>
     <string name="push_community_kudos">Recibiches ánimos.</string>
+    <string name="workout_previous_exercise">Exercicio anterior</string>
+    <string name="workout_next_exercise">Seguinte exercicio</string>
+    <string name="workout_exercise_of">Exercicio %1$d de %2$d</string>
+    <string name="workout_show_all">Ver todos</string>
+    <string name="workout_one_by_one">Dun en un</string>
+    <string name="workout_same_as_last">Igual que a última vez</string>
+    <string name="onb_step">Paso %1$d de %2$d</string>
+    <string name="onb_step_you">Ti</string>
+    <string name="onb_step_week">A túa semana</string>
+    <string name="onb_step_details">Detalles</string>
+    <string name="onb_next">Seguinte</string>
+    <string name="onb_advanced">Opcións avanzadas</string>
+    <string name="onb_preview">Ver a primeira semana</string>
+    <string name="onb_preview_title">A túa primeira semana</string>
+    <string name="onb_preview_intro">Aínda non se creou nada. Se algo non che encaixa, volve e cámbiao.</string>
+    <string name="onb_preview_edit">Cambiar algo</string>
+    <string name="account_preferences">Preferencias</string>
+    <string name="account_privacy">Privacidade</string>
+    <string name="account_help">Axuda</string>
 </resources>

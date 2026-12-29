@@ -6,6 +6,9 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -27,6 +30,25 @@ import com.trazo.android.ui.theme.TrazoField
 import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
 import kotlinx.coroutines.launch
+
+/** The parts the account is split in, in the order shown. */
+private enum class AccountSection(val title: Int) {
+    Subscription(R.string.account_subscription),
+    Preferences(R.string.account_preferences),
+    Security(R.string.account_security),
+    Privacy(R.string.account_privacy),
+    Help(R.string.account_help)
+}
+
+/** An action that takes something away: it does not look like the others. */
+@Composable
+private fun DangerButton(text: String, enabled: Boolean = true, onClick: () -> Unit) {
+    OutlinedButton(
+        onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch),
+        border = androidx.compose.foundation.BorderStroke(1.dp, TrazoPalette.Error),
+        colors = ButtonDefaults.outlinedButtonColors(contentColor = TrazoPalette.Error)
+    ) { Text(text) }
+}
 
 @Composable
 fun AccountScreen(
@@ -59,6 +81,8 @@ fun AccountScreen(
     var reviewDialog by remember { mutableStateOf(false) }
     var reviewNote by remember { mutableStateOf("") }
     var testSent by remember { mutableStateOf(false) }
+    // Kept through the screens opened from a section, so going back returns to it.
+    var section by rememberSaveable { mutableStateOf<AccountSection?>(null) }
     LaunchedEffect(state.archived) { if (state.archived) { viewModel.consumeArchived(); onPlanArchived() } }
 
     BackHandler(enabled = state.threadOpen) { viewModel.closeThread() }
@@ -67,114 +91,137 @@ fun AccountScreen(
         return
     }
 
+    BackHandler(enabled = section != null) { section = null }
     Column(Modifier.fillMaxSize()) {
-        TrazoTopBar(stringResource(R.string.account_title))
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            user?.let {
-                TrazoCard {
-                    Text(it.displayName, style = MaterialTheme.typography.titleMedium)
-                    Text(it.email, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                }
-            }
+        val open = section
+        if (open != null) TrazoTopBar(stringResource(open.title), onBack = { section = null })
+        // Every section starts at its top and the list keeps its place.
+        val scroll = key(open) { rememberScrollState() }
+        Column(Modifier.weight(1f).verticalScroll(scroll).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            when (open) {
+                null -> {
+                    user?.let {
+                        TrazoCard {
+                            Text(it.displayName, style = MaterialTheme.typography.titleMedium)
+                            Text(it.email, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                    // What has not reached the server is never tucked inside a section.
+                    if (state.pendingLogs > 0) {
+                        Notice(stringResource(R.string.plan_pending_logs, state.pendingLogs))
+                        TrazoLink(onClick = viewModel::sendPending, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_send_now)) }
+                    }
+                    if (state.rejectedLogs.isNotEmpty()) com.trazo.android.ui.plan.RejectedLogs(state.rejectedLogs, viewModel::retryRejected, viewModel::discardRejected)
 
-            SectionTitle(stringResource(R.string.account_subscription))
-            TrazoCard {
-                val status = state.status
-                when {
-                    status == null && state.statusError != null -> InlineError(state.statusError!!)
-                    status == null -> Text(stringResource(R.string.loading), color = TrazoPalette.TextSecondary)
-                    !status.enforced -> Text(stringResource(R.string.account_free))
-                    else -> {
-                        Text(stringResource(R.string.account_status, Labels.humanize(status.status)))
-                        status.expiresAt?.let { Text(stringResource(R.string.account_expires, formatDate(it.take(10)))) }
-                        if (status.hasAccess) Text(stringResource(R.string.account_access_ok), color = TrazoPalette.Ok)
-                        if (status.source == "promo") status.promoExpiresAt?.let { Text(stringResource(R.string.account_promo_until, formatDate(it.take(10))), color = TrazoPalette.Ok) }
+                    AccountSection.entries.forEach { entry ->
+                        val unread = state.review?.unread ?: 0
+                        TrazoCard(onClick = { section = entry }) {
+                            Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                                Column(Modifier.weight(1f)) {
+                                    Text(stringResource(entry.title), style = MaterialTheme.typography.titleMedium)
+                                    if (entry == AccountSection.Help && unread > 0) Text(stringResource(R.string.account_review_unread, unread), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall)
+                                }
+                                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TrazoPalette.TextSecondary)
+                            }
+                        }
+                    }
+
+                    Spacer(Modifier.height(16.dp))
+                    TrazoButton(onClick = { confirmLogout = true }, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.account_logout)) }
+                    Text(stringResource(R.string.account_version, BuildConfig.VERSION_NAME), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+                }
+
+                AccountSection.Subscription -> {
+                    TrazoCard {
+                        val status = state.status
+                        when {
+                            status == null && state.statusError != null -> InlineError(state.statusError!!)
+                            status == null -> Text(stringResource(R.string.loading), color = TrazoPalette.TextSecondary)
+                            !status.enforced -> Text(stringResource(R.string.account_free))
+                            else -> {
+                                Text(stringResource(R.string.account_status, Labels.humanize(status.status)))
+                                status.expiresAt?.let { Text(stringResource(R.string.account_expires, formatDate(it.take(10)))) }
+                                if (status.hasAccess) Text(stringResource(R.string.account_access_ok), color = TrazoPalette.Ok)
+                                if (status.source == "promo") status.promoExpiresAt?.let { Text(stringResource(R.string.account_promo_until, formatDate(it.take(10))), color = TrazoPalette.Ok) }
+                            }
+                        }
+                    }
+                    if (state.status?.canUpgrade == true) {
+                        TrazoButton(onClick = onPremium, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.premium_get)) }
+                    }
+                    TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.referral_open)) }
+                }
+
+                AccountSection.Preferences -> {
+                    LanguageSection(language, onLanguageChanged)
+                    ThemeSection(theme)
+                    Spacer(Modifier.height(8.dp))
+                    TrazoButton(onClick = onEnergy, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.energy_title)) }
+                    TrazoButton(onClick = onCatalog, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.catalog_title)) }
+                    if (hasPlan) {
+                        SectionTitle(stringResource(R.string.account_plan))
+                        state.archiveError?.let { InlineError(it) }
+                        DangerButton(stringResource(R.string.account_archive), enabled = !state.archiving) { confirmArchive = true }
+                    }
+                }
+
+                AccountSection.Security -> if (user != null) SecuritySection(auth, user, onLoggedOutEverywhere = onLogout)
+
+                AccountSection.Privacy -> {
+                    health()
+                    research()
+                    dataExport()
+                    SectionTitle(stringResource(R.string.legal_section))
+                    LegalLinks()
+                    // Apart from everything else: it cannot be undone.
+                    Spacer(Modifier.height(32.dp))
+                    HorizontalDivider(color = TrazoPalette.Border)
+                    DangerButton(stringResource(R.string.account_delete), onClick = onDeleteAccount)
+                }
+
+                AccountSection.Help -> {
+                    TrazoButton(onClick = onFeedback, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.feedback_open)) }
+                    // Manual review is for Premium users with an automatically generated plan.
+                    if (hasPlan && generatedPlan && state.status?.hasAccess == true) {
+                        SectionTitle(stringResource(R.string.account_review))
+                        TrazoCard {
+                            val review = state.review
+                            Text(stringResource(R.string.account_review_intro), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            when (review?.status) {
+                                "pending" -> Text(stringResource(R.string.account_review_pending), color = TrazoPalette.Ok)
+                                "in_progress" -> Text(stringResource(R.string.account_review_progress), color = TrazoPalette.Ok)
+                                "reviewed" -> Text(stringResource(R.string.account_review_done, formatDate((review.reviewedAt ?: review.createdAt).take(10))), color = TrazoPalette.Ok)
+                            }
+                            if ((review?.unread ?: 0) > 0) Text(stringResource(R.string.account_review_unread, review!!.unread), color = TrazoPalette.Ok)
+                        }
+                        state.reviewError?.let { InlineError(it) }
+                        val pending = state.review != null && state.review?.status != "reviewed"
+                        if (state.review != null) {
+                            TrazoButton(onClick = viewModel::openThread, secondary = pending.not(), modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
+                                Text(stringResource(R.string.account_review_open))
+                            }
+                        }
+                        if (!pending) {
+                            TrazoButton(onClick = { reviewDialog = true }, enabled = !state.requestingReview, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
+                                Text(stringResource(R.string.account_review_request))
+                            }
+                        }
+                    }
+                    if (Diagnostics.isTester(user?.email)) {
+                        SectionTitle(stringResource(R.string.account_test_title))
+                        TrazoCard {
+                            Text(stringResource(R.string.account_test_intro), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            if (testSent) Text(stringResource(R.string.account_test_sent), color = TrazoPalette.Ok)
+                        }
+                        TrazoButton(onClick = {
+                            Diagnostics.report(IllegalStateException("Test handled error triggered on purpose from the app"), force = true)
+                            testSent = true
+                        }, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.account_test_handled)) }
+                        TrazoButton(onClick = { throw IllegalStateException("Test crash triggered on purpose from the app") },
+                            secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.account_test_crash)) }
                     }
                 }
             }
-            if (state.status?.canUpgrade == true) {
-                TrazoButton(onClick = onPremium, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.premium_get)) }
-            }
-            TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.referral_open)) }
-            TrazoButton(onClick = onEnergy, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.energy_title)) }
-            TrazoButton(onClick = onCatalog, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.catalog_title)) }
-            TrazoButton(onClick = onFeedback, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.feedback_open)) }
-            if (state.pendingLogs > 0) {
-                Notice(stringResource(R.string.plan_pending_logs, state.pendingLogs))
-                TrazoLink(onClick = viewModel::sendPending, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_send_now)) }
-            }
-
-            if (state.rejectedLogs.isNotEmpty()) com.trazo.android.ui.plan.RejectedLogs(state.rejectedLogs, viewModel::retryRejected, viewModel::discardRejected)
-
-            if (hasPlan) {
-            SectionTitle(stringResource(R.string.account_plan))
-            state.archiveError?.let { InlineError(it) }
-            TrazoButton(onClick = { confirmArchive = true }, enabled = !state.archiving, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
-                Text(stringResource(R.string.account_archive))
-            }
-
-            // Manual review is for Premium users with an automatically generated plan.
-            if (generatedPlan && state.status?.hasAccess == true) {
-            SectionTitle(stringResource(R.string.account_review))
-            TrazoCard {
-                val review = state.review
-                Text(stringResource(R.string.account_review_intro), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                when (review?.status) {
-                    "pending" -> Text(stringResource(R.string.account_review_pending), color = TrazoPalette.Ok)
-                    "in_progress" -> Text(stringResource(R.string.account_review_progress), color = TrazoPalette.Ok)
-                    "reviewed" -> Text(stringResource(R.string.account_review_done, formatDate((review.reviewedAt ?: review.createdAt).take(10))), color = TrazoPalette.Ok)
-                }
-                if ((review?.unread ?: 0) > 0) Text(stringResource(R.string.account_review_unread, review!!.unread), color = TrazoPalette.Ok)
-            }
-            state.reviewError?.let { InlineError(it) }
-            val open = state.review != null && state.review?.status != "reviewed"
-            if (state.review != null) {
-                TrazoButton(onClick = viewModel::openThread, secondary = open.not(), modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
-                    Text(stringResource(R.string.account_review_open))
-                }
-            }
-            if (!open) {
-                TrazoButton(onClick = { reviewDialog = true }, enabled = !state.requestingReview, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
-                    Text(stringResource(R.string.account_review_request))
-                }
-            }
-            }
-            }
-
-            LanguageSection(language, onLanguageChanged)
-
-            ThemeSection(theme)
-
-            SectionTitle(stringResource(R.string.account_security))
-            if (user != null) SecuritySection(auth, user, onLoggedOutEverywhere = onLogout)
-
-            if (Diagnostics.isTester(user?.email)) {
-                SectionTitle(stringResource(R.string.account_test_title))
-                TrazoCard {
-                    Text(stringResource(R.string.account_test_intro), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    if (testSent) Text(stringResource(R.string.account_test_sent), color = TrazoPalette.Ok)
-                }
-                TrazoButton(onClick = {
-                    Diagnostics.report(IllegalStateException("Test handled error triggered on purpose from the app"), force = true)
-                    testSent = true
-                }, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.account_test_handled)) }
-                TrazoButton(onClick = { throw IllegalStateException("Test crash triggered on purpose from the app") },
-                    secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.account_test_crash)) }
-            }
-
-            health()
-
-            research()
-
-            dataExport()
-
-            SectionTitle(stringResource(R.string.legal_section))
-            LegalLinks()
-
-            Spacer(Modifier.height(16.dp))
-            TrazoButton(onClick = { confirmLogout = true }, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.account_logout)) }
-            TrazoLink(onClick = onDeleteAccount, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.account_delete)) }
-            Text(stringResource(R.string.account_version, BuildConfig.VERSION_NAME), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         }
     }
 
@@ -305,9 +352,7 @@ private fun SecuritySection(auth: AuthRepository, initialUser: UserSummary, onLo
         }
     ) { Text(stringResource(R.string.sec_google_link)) }
 
-    TrazoButton(enabled = !busy, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch), onClick = { confirmAll = true }) {
-        Text(stringResource(R.string.sec_logout_all))
-    }
+    DangerButton(stringResource(R.string.sec_logout_all), enabled = !busy) { confirmAll = true }
     if (confirmAll) AlertDialog(
         onDismissRequest = { confirmAll = false },
         title = { Text(stringResource(R.string.sec_logout_all_title)) },

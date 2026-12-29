@@ -110,7 +110,7 @@ private fun ProgressContent(
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 StatCard(Modifier.weight(1f), stringResource(R.string.progress_last_30), s.sessionsLast30Days.toString())
-                StatCard(Modifier.weight(1f), stringResource(R.string.progress_volume), stringResource(R.string.progress_tons, s.totalVolumeKg / 1000.0))
+                StatCard(Modifier.weight(1f), stringResource(R.string.progress_volume), "${com.trazo.android.ui.journal.whole(s.totalVolumeKg)} kg")
             }
         }
         item(key = "energy") { energy() }

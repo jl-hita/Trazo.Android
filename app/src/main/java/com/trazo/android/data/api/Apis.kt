@@ -13,6 +13,8 @@ import retrofit2.http.Query
 interface PlansApi {
     @GET("api/v1/plans/options") suspend fun options(): Response<PlanOptions>
     @POST("api/v1/plans") suspend fun create(@Body request: PlanProfileRequest): Response<PlanView>
+    /** The first week a profile would give, without creating anything; only where the options announce it. */
+    @POST("api/v1/plans/preview") suspend fun preview(@Body request: PlanProfileRequest): Response<PlanPreview>
     @POST("api/v1/plans/manual") suspend fun createManual(@Body request: ManualPlanRequest): Response<PlanView>
     @GET("api/v1/plans/programs") suspend fun programs(): Response<List<ProgramView>>
     @POST("api/v1/plans/programs/{id}/sheet")

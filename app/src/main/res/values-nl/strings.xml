@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Er zijn deze week geen trainingen gepland.</string>
     <string name="plan_overview">Bekijk het volledige plan</string>
     <string name="plan_history">Trainingsgeschiedenis</string>
-    <string name="plan_adjustments">TRAZO-aanpassingen</string>
+    <string name="plan_adjustments">Wijzigingen in het schema</string>
     <string name="feature_adaptations">aanpassingen</string>
-    <string name="adjustments_title">TRAZO-aanpassingen</string>
+    <string name="adjustments_title">Wijzigingen in het schema</string>
     <string name="adjustments_totals_block">Dit blok · Aanpassingen: %1$d · Aangepaste trainingen: %2$d · Beoordelingen zonder wijziging: %3$d</string>
     <string name="adjustments_totals_plan">Hele plan · Aanpassingen: %1$d · Aangepaste trainingen: %2$d · Beoordelingen zonder wijziging: %3$d</string>
     <string name="adjustments_block_empty">Nog geen aanpassingen in dit blok.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d van %2$d</string>
     <string name="progress_last_30">Trainingen in 30 dagen</string>
     <string name="progress_volume">Totaal volume</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Recente records</string>
     <string name="progress_new_record">Nieuw record!</string>
     <string name="progress_best_1rm">Gesch. 1RM %1$s kg</string>
@@ -1197,4 +1196,23 @@
     <string name="push_community_joined">Iemand is lid geworden van je groep.</string>
     <string name="push_community_goal">Je groep heeft een uitdaging gehaald.</string>
     <string name="push_community_kudos">Je hebt applaus gekregen.</string>
+    <string name="workout_previous_exercise">Vorige oefening</string>
+    <string name="workout_next_exercise">Volgende oefening</string>
+    <string name="workout_exercise_of">Oefening %1$d van %2$d</string>
+    <string name="workout_show_all">Alles tonen</string>
+    <string name="workout_one_by_one">Eén voor één</string>
+    <string name="workout_same_as_last">Zoals de vorige keer</string>
+    <string name="onb_step">Stap %1$d van %2$d</string>
+    <string name="onb_step_you">Jij</string>
+    <string name="onb_step_week">Jouw week</string>
+    <string name="onb_step_details">Details</string>
+    <string name="onb_next">Volgende</string>
+    <string name="onb_advanced">Geavanceerde opties</string>
+    <string name="onb_preview">Eerste week bekijken</string>
+    <string name="onb_preview_title">Je eerste week</string>
+    <string name="onb_preview_intro">Er is nog niets aangemaakt. Past er iets niet, ga dan terug en wijzig het.</string>
+    <string name="onb_preview_edit">Iets wijzigen</string>
+    <string name="account_preferences">Voorkeuren</string>
+    <string name="account_privacy">Privacy</string>
+    <string name="account_help">Hulp</string>
 </resources>

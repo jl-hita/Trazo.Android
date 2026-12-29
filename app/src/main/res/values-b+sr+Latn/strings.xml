@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Ove nedelje nema planiranih treninga.</string>
     <string name="plan_overview">Prikaži ceo plan</string>
     <string name="plan_history">Istorija treninga</string>
-    <string name="plan_adjustments">TRAZO prilagođavanja</string>
+    <string name="plan_adjustments">Promene plana</string>
     <string name="feature_adaptations">prilagođavanja</string>
-    <string name="adjustments_title">TRAZO prilagođavanja</string>
+    <string name="adjustments_title">Promene plana</string>
     <string name="adjustments_totals_block">Ovaj blok: prilagođavanja %1$d u %2$d treninga · provera bez promene %3$d</string>
     <string name="adjustments_totals_plan">Ceo plan: prilagođavanja %1$d u %2$d treninga · provera bez promene %3$d</string>
     <string name="adjustments_block_empty">U ovom bloku još nema prilagođavanja.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d od %2$d</string>
     <string name="progress_last_30">Treninzi u 30 dana</string>
     <string name="progress_volume">Ukupan obim</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Nedavni rekordi</string>
     <string name="progress_new_record">Novi rekord!</string>
     <string name="progress_best_1rm">Proc. 1RM %1$s kg</string>
@@ -1202,4 +1201,23 @@
     <string name="push_community_joined">Neko se pridružio vašoj grupi.</string>
     <string name="push_community_goal">Vaša grupa je ispunila izazov.</string>
     <string name="push_community_kudos">Dobili ste pohvalu.</string>
+    <string name="workout_previous_exercise">Prethodna vežba</string>
+    <string name="workout_next_exercise">Sledeća vežba</string>
+    <string name="workout_exercise_of">Vežba %1$d od %2$d</string>
+    <string name="workout_show_all">Prikaži sve</string>
+    <string name="workout_one_by_one">Jednu po jednu</string>
+    <string name="workout_same_as_last">Kao prošli put</string>
+    <string name="onb_step">Korak %1$d od %2$d</string>
+    <string name="onb_step_you">Ti</string>
+    <string name="onb_step_week">Tvoja nedelja</string>
+    <string name="onb_step_details">Detalji</string>
+    <string name="onb_next">Dalje</string>
+    <string name="onb_advanced">Napredne opcije</string>
+    <string name="onb_preview">Pogledaj prvu nedelju</string>
+    <string name="onb_preview_title">Tvoja prva nedelja</string>
+    <string name="onb_preview_intro">Još ništa nije napravljeno. Ako ti nešto ne odgovara, vrati se i promeni.</string>
+    <string name="onb_preview_edit">Promeni nešto</string>
+    <string name="account_preferences">Podešavanja</string>
+    <string name="account_privacy">Privatnost</string>
+    <string name="account_help">Pomoć</string>
 </resources>

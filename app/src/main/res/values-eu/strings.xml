@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Aste honetan ez dago saiorik planifikatuta.</string>
     <string name="plan_overview">Ikusi plan osoa</string>
     <string name="plan_history">Saioen historiala</string>
-    <string name="plan_adjustments">TRAZOren doikuntzak</string>
+    <string name="plan_adjustments">Planaren aldaketak</string>
     <string name="feature_adaptations">doikuntzak</string>
-    <string name="adjustments_title">TRAZOren doikuntzak</string>
+    <string name="adjustments_title">Planaren aldaketak</string>
     <string name="adjustments_totals_block">Bloke hau: %1$d doikuntza %2$d saiotan · %3$d berrikuspen aldaketarik gabe</string>
     <string name="adjustments_totals_plan">Plan osoa: %1$d doikuntza %2$d saiotan · %3$d berrikuspen aldaketarik gabe</string>
     <string name="adjustments_block_empty">Oraindik ez dago doikuntzarik bloke honetan.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">Entrenamenduak 30 egunetan</string>
     <string name="progress_volume">Bolumen osoa</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Azken errekorrak</string>
     <string name="progress_new_record">Errekor berria!</string>
     <string name="progress_best_1rm">1RM est. %1$s kg</string>
@@ -1197,4 +1196,23 @@
     <string name="push_community_joined">Norbait zure taldera batu da.</string>
     <string name="push_community_goal">Zure taldeak erronka bat lortu du.</string>
     <string name="push_community_kudos">Animoak jaso dituzu.</string>
+    <string name="workout_previous_exercise">Aurreko ariketa</string>
+    <string name="workout_next_exercise">Hurrengo ariketa</string>
+    <string name="workout_exercise_of">%1$d/%2$d ariketa</string>
+    <string name="workout_show_all">Ikusi guztiak</string>
+    <string name="workout_one_by_one">Banan-banan</string>
+    <string name="workout_same_as_last">Azken aldian bezala</string>
+    <string name="onb_step">%1$d/%2$d urratsa</string>
+    <string name="onb_step_you">Zu</string>
+    <string name="onb_step_week">Zure astea</string>
+    <string name="onb_step_details">Xehetasunak</string>
+    <string name="onb_next">Hurrengoa</string>
+    <string name="onb_advanced">Aukera aurreratuak</string>
+    <string name="onb_preview">Ikusi lehen astea</string>
+    <string name="onb_preview_title">Zure lehen astea</string>
+    <string name="onb_preview_intro">Oraindik ez da ezer sortu. Zerbait ez bazaizu egokitzen, itzuli eta aldatu.</string>
+    <string name="onb_preview_edit">Zerbait aldatu</string>
+    <string name="account_preferences">Hobespenak</string>
+    <string name="account_privacy">Pribatutasuna</string>
+    <string name="account_help">Laguntza</string>
 </resources>

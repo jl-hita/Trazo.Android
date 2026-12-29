@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Bu hafta planlanmış seans yok.</string>
     <string name="plan_overview">Planın tamamını gör</string>
     <string name="plan_history">Seans geçmişi</string>
-    <string name="plan_adjustments">TRAZO ayarlamaları</string>
+    <string name="plan_adjustments">Plan değişiklikleri</string>
     <string name="feature_adaptations">ayarlamalar</string>
-    <string name="adjustments_title">TRAZO ayarlamaları</string>
+    <string name="adjustments_title">Plan değişiklikleri</string>
     <string name="adjustments_totals_block">Bu blok: %2$d seansta %1$d ayarlama · değişiklik olmayan %3$d inceleme</string>
     <string name="adjustments_totals_plan">Tüm plan: %2$d seansta %1$d ayarlama · değişiklik olmayan %3$d inceleme</string>
     <string name="adjustments_block_empty">Bu blokta henüz ayarlama yok.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">30 gündeki antrenmanlar</string>
     <string name="progress_volume">Toplam hacim</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Son rekorlar</string>
     <string name="progress_new_record">Yeni rekor!</string>
     <string name="progress_best_1rm">Tah. 1RM %1$s kg</string>
@@ -1197,4 +1196,23 @@
     <string name="push_community_joined">Grubuna biri katıldı.</string>
     <string name="push_community_goal">Grubun bir meydan okumayı tamamladı.</string>
     <string name="push_community_kudos">Bir tebrik aldın.</string>
+    <string name="workout_previous_exercise">Önceki egzersiz</string>
+    <string name="workout_next_exercise">Sonraki egzersiz</string>
+    <string name="workout_exercise_of">Egzersiz %1$d / %2$d</string>
+    <string name="workout_show_all">Tümünü gör</string>
+    <string name="workout_one_by_one">Tek tek</string>
+    <string name="workout_same_as_last">Geçen seferki gibi</string>
+    <string name="onb_step">Adım %1$d / %2$d</string>
+    <string name="onb_step_you">Sen</string>
+    <string name="onb_step_week">Haftan</string>
+    <string name="onb_step_details">Ayrıntılar</string>
+    <string name="onb_next">İleri</string>
+    <string name="onb_advanced">Gelişmiş seçenekler</string>
+    <string name="onb_preview">İlk haftayı gör</string>
+    <string name="onb_preview_title">İlk haftan</string>
+    <string name="onb_preview_intro">Henüz hiçbir şey oluşturulmadı. Uymayan bir şey varsa geri dönüp değiştir.</string>
+    <string name="onb_preview_edit">Bir şeyi değiştir</string>
+    <string name="account_preferences">Tercihler</string>
+    <string name="account_privacy">Gizlilik</string>
+    <string name="account_help">Yardım</string>
 </resources>
