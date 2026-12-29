@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Η πρώτη σου εβδομάδα</string>
     <string name="onb_preview_intro">Δεν έχει δημιουργηθεί τίποτα ακόμη. Αν κάτι δεν σου ταιριάζει, γύρνα πίσω και άλλαξέ το.</string>
     <string name="onb_preview_edit">Αλλαγή</string>
+    <string name="account_preferences">Προτιμήσεις</string>
+    <string name="account_privacy">Απόρρητο</string>
+    <string name="account_help">Βοήθεια</string>
 </resources>

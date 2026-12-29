@@ -1232,4 +1232,7 @@
     <string name="onb_preview_title">أسبوعك الأول</string>
     <string name="onb_preview_intro">لم يتم إنشاء أي شيء بعد. إذا لم يناسبك شيء، فارجع وغيّره.</string>
     <string name="onb_preview_edit">تغيير شيء</string>
+    <string name="account_preferences">التفضيلات</string>
+    <string name="account_privacy">الخصوصية</string>
+    <string name="account_help">المساعدة</string>
 </resources>

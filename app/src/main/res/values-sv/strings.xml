@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Din första vecka</string>
     <string name="onb_preview_intro">Inget har skapats än. Om något inte passar, gå tillbaka och ändra det.</string>
     <string name="onb_preview_edit">Ändra något</string>
+    <string name="account_preferences">Inställningar</string>
+    <string name="account_privacy">Integritet</string>
+    <string name="account_help">Hjälp</string>
 </resources>

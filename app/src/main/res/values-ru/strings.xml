@@ -1222,4 +1222,7 @@
     <string name="onb_preview_title">Твоя первая неделя</string>
     <string name="onb_preview_intro">Пока ничего не создано. Если что-то не подходит, вернись и измени.</string>
     <string name="onb_preview_edit">Изменить что-то</string>
+    <string name="account_preferences">Настройки</string>
+    <string name="account_privacy">Конфиденциальность</string>
+    <string name="account_help">Помощь</string>
 </resources>

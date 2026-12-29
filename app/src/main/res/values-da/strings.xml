@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Din første uge</string>
     <string name="onb_preview_intro">Intet er oprettet endnu. Hvis noget ikke passer dig, så gå tilbage og ret det.</string>
     <string name="onb_preview_edit">Ret noget</string>
+    <string name="account_preferences">Indstillinger</string>
+    <string name="account_privacy">Privatliv</string>
+    <string name="account_help">Hjælp</string>
 </resources>

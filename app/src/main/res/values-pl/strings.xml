@@ -1222,4 +1222,7 @@
     <string name="onb_preview_title">Twój pierwszy tydzień</string>
     <string name="onb_preview_intro">Nic jeszcze nie zostało utworzone. Jeśli coś ci nie pasuje, wróć i to zmień.</string>
     <string name="onb_preview_edit">Zmień coś</string>
+    <string name="account_preferences">Preferencje</string>
+    <string name="account_privacy">Prywatność</string>
+    <string name="account_help">Pomoc</string>
 </resources>

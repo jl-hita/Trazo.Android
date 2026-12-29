@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Твојата прва недела</string>
     <string name="onb_preview_intro">Сè уште ништо не е создадено. Ако нешто не ти одговара, врати се и смени го.</string>
     <string name="onb_preview_edit">Смени нешто</string>
+    <string name="account_preferences">Поставки</string>
+    <string name="account_privacy">Приватност</string>
+    <string name="account_help">Помош</string>
 </resources>

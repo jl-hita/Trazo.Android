@@ -1207,4 +1207,7 @@
     <string name="onb_preview_title">最初の1週間</string>
     <string name="onb_preview_intro">まだ何も作成されていません。合わないところがあれば、戻って変更してください。</string>
     <string name="onb_preview_edit">変更する</string>
+    <string name="account_preferences">環境設定</string>
+    <string name="account_privacy">プライバシー</string>
+    <string name="account_help">ヘルプ</string>
 </resources>

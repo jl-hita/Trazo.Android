@@ -1222,4 +1222,7 @@
     <string name="onb_preview_title">Tvoj prvi teden</string>
     <string name="onb_preview_intro">Nič še ni ustvarjeno. Če ti kaj ne ustreza, se vrni in spremeni.</string>
     <string name="onb_preview_edit">Spremeni kaj</string>
+    <string name="account_preferences">Nastavitve</string>
+    <string name="account_privacy">Zasebnost</string>
+    <string name="account_help">Pomoč</string>
 </resources>

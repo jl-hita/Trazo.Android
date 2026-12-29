@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Zure lehen astea</string>
     <string name="onb_preview_intro">Oraindik ez da ezer sortu. Zerbait ez bazaizu egokitzen, itzuli eta aldatu.</string>
     <string name="onb_preview_edit">Zerbait aldatu</string>
+    <string name="account_preferences">Hobespenak</string>
+    <string name="account_privacy">Pribatutasuna</string>
+    <string name="account_help">Laguntza</string>
 </resources>

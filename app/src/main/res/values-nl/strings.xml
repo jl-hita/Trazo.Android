@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Je eerste week</string>
     <string name="onb_preview_intro">Er is nog niets aangemaakt. Past er iets niet, ga dan terug en wijzig het.</string>
     <string name="onb_preview_edit">Iets wijzigen</string>
+    <string name="account_preferences">Voorkeuren</string>
+    <string name="account_privacy">Privacy</string>
+    <string name="account_help">Hulp</string>
 </resources>

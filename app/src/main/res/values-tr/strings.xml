@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">İlk haftan</string>
     <string name="onb_preview_intro">Henüz hiçbir şey oluşturulmadı. Uymayan bir şey varsa geri dönüp değiştir.</string>
     <string name="onb_preview_edit">Bir şeyi değiştir</string>
+    <string name="account_preferences">Tercihler</string>
+    <string name="account_privacy">Gizlilik</string>
+    <string name="account_help">Yardım</string>
 </resources>

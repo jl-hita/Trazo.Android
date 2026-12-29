@@ -1207,4 +1207,7 @@
     <string name="onb_preview_title">你的第一周</string>
     <string name="onb_preview_intro">尚未创建任何内容。如果有不合适的地方，请返回修改。</string>
     <string name="onb_preview_edit">修改</string>
+    <string name="account_preferences">偏好设置</string>
+    <string name="account_privacy">隐私</string>
+    <string name="account_help">帮助</string>
 </resources>

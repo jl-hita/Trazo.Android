@@ -219,7 +219,8 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                         )
                     } else {
                         SectionTitle(stringResource(R.string.onb_days))
-                        Text(
+                        // While the choice is not enough, the same sentence stands next to the button.
+                        if (state.daysOk) Text(
                             program?.let { stringResource(R.string.program_days, it.program.sessionsPerWeek) }
                                 ?: stringResource(R.string.onb_days_hint, options.minimumTrainingDays, options.maximumTrainingDays),
                             color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall

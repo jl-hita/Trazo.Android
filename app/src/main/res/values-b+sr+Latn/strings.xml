@@ -1217,4 +1217,7 @@
     <string name="onb_preview_title">Tvoja prva nedelja</string>
     <string name="onb_preview_intro">Još ništa nije napravljeno. Ako ti nešto ne odgovara, vrati se i promeni.</string>
     <string name="onb_preview_edit">Promeni nešto</string>
+    <string name="account_preferences">Podešavanja</string>
+    <string name="account_privacy">Privatnost</string>
+    <string name="account_help">Pomoć</string>
 </resources>

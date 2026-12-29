@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Ensimmäinen viikkosi</string>
     <string name="onb_preview_intro">Mitään ei ole vielä luotu. Jos jokin ei sovi, palaa ja muuta sitä.</string>
     <string name="onb_preview_edit">Muuta jotain</string>
+    <string name="account_preferences">Asetukset</string>
+    <string name="account_privacy">Tietosuoja</string>
+    <string name="account_help">Ohje</string>
 </resources>

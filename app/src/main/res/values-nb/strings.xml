@@ -1212,4 +1212,7 @@
     <string name="onb_preview_title">Din første uke</string>
     <string name="onb_preview_intro">Ingenting er opprettet ennå. Hvis noe ikke passer, gå tilbake og endre det.</string>
     <string name="onb_preview_edit">Endre noe</string>
+    <string name="account_preferences">Innstillinger</string>
+    <string name="account_privacy">Personvern</string>
+    <string name="account_help">Hjelp</string>
 </resources>
