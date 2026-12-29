@@ -90,6 +90,10 @@ class AppContainer(context: Context) {
 
     val dataExport: com.trazo.android.data.api.ExportApi = network.create(com.trazo.android.data.api.ExportApi::class.java)
 
+    /** Private groups: nothing of them is stored on the phone. */
+    val community = com.trazo.android.data.community.CommunityRepository(network.create(com.trazo.android.data.community.CommunityApi::class.java))
+    val pendingGroupInvite = com.trazo.android.data.community.SharedPreferencesPendingGroupInviteStore(appContext)
+
     /** The invitation code waiting for a registration (from a link or the Play install referrer). */
     val pendingReferral = com.trazo.android.data.referral.SharedPreferencesPendingReferralStore(appContext)
     val auth = AuthRepository(network.create(AuthApi::class.java), tokens, pendingReferral, network.renewer)
@@ -202,6 +206,7 @@ class AppContainer(context: Context) {
         pushScope.launchGuarded(R.string.feature_push) { push.forget() }
         tokens.clear()
         clearAccountData()
+        pendingGroupInvite.clear()
     }
 
     /** Ends the session and removes everything stored for the account: token, cached week, queued logs and drafts. */
@@ -212,6 +217,7 @@ class AppContainer(context: Context) {
         try { auth.logout() } catch (e: CancellationException) { throw e } catch (e: Exception) { Diagnostics.report(e) }
         tokens.clear()
         clearAccountData()
+        pendingGroupInvite.clear()
     }
 }
 

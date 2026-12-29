@@ -62,6 +62,7 @@ fun PlanScreen(
     /** What has been done this week, under what comes next. */
     recap: @Composable () -> Unit = {},
     onPrograms: () -> Unit = {},
+    onCatalog: () -> Unit = {},
     onResumeWorkout: (String) -> Unit = {},
     /** What pain is holding back, with the question that can lift it. */
     painHolds: @Composable () -> Unit = {},
@@ -83,9 +84,9 @@ fun PlanScreen(
             waitingPlan != null && week == null -> Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp)) {
                 PendingPlanCard(waitingPlan!!, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan)
             }
-            state.needsOnboarding -> OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms)
+            state.needsOnboarding -> OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms, onCatalog = onCatalog)
             offlineStart && state.unfinished.isEmpty() ->
-                OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms, offline = true, onRetry = viewModel::load)
+                OnboardingPrompt(autoNeedsPremium, onCreatePlan, onCreateManualPlan, onPrograms, offline = true, onRetry = viewModel::load, onCatalog = onCatalog)
             state.error != null && week == null -> Column {
                 state.unfinished.forEach { session ->
                     TrazoCard(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
@@ -194,6 +195,9 @@ fun PlanScreen(
                                 textAlign = androidx.compose.ui.text.style.TextAlign.Center
                             )
                         }
+                        TrazoButton(onClick = onCatalog, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+                            Text(stringResource(R.string.catalog_title), modifier = Modifier.fillMaxWidth(), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+                        }
                     }
                 }
             }
@@ -208,7 +212,7 @@ fun PlanScreen(
 @Composable
 private fun OnboardingPrompt(
     autoNeedsPremium: Boolean, onCreatePlan: () -> Unit, onCreateManualPlan: () -> Unit, onPrograms: () -> Unit,
-    offline: Boolean = false, onRetry: () -> Unit = {}
+    offline: Boolean = false, onRetry: () -> Unit = {}, onCatalog: () -> Unit = {}
 ) {
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 24.dp),
@@ -246,6 +250,7 @@ private fun OnboardingPrompt(
             TrazoLink(onClick = onPrograms, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.programs_link)) }
             Text(stringResource(R.string.plan_choice_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
         }
+        TrazoLink(onClick = onCatalog, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.catalog_title)) }
     }
 }
 

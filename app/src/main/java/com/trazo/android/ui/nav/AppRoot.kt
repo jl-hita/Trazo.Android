@@ -19,7 +19,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
-import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -53,6 +52,7 @@ import com.trazo.android.ui.account.AccountViewModel
 import com.trazo.android.ui.account.PaywallViewModel
 import com.trazo.android.ui.billing.PaywallScreen
 import com.trazo.android.ui.catalog.CatalogScreen
+import com.trazo.android.ui.community.*
 import com.trazo.android.ui.catalog.CatalogViewModel
 import com.trazo.android.ui.catalog.ExerciseDetailScreen
 import com.trazo.android.ui.catalog.ExerciseDetailViewModel
@@ -70,6 +70,16 @@ import com.trazo.android.ui.workout.WorkoutViewModel
 object Routes {
     const val PLAN = "plan"
     const val CATALOG = "catalog"
+    const val COMMUNITY = "community"
+    const val COMMUNITY_CREATE = "community/create"
+    const val COMMUNITY_JOIN = "community/join"
+    const val COMMUNITY_SETTINGS = "community/settings"
+    const val GROUP = "community/group/{id}"
+    fun group(id: String) = "community/group/$id"
+    const val GROUP_INVITES = "community/group/{id}/invites"
+    fun groupInvites(id: String) = "community/group/$id/invites"
+    const val CHALLENGE = "community/group/{id}/challenge/{challenge}"
+    fun challenge(group: String, id: String) = "community/group/$group/challenge/$id"
     const val ACCOUNT = "account"
     const val ONBOARDING = "onboarding"
     const val MANUAL_PLAN = "manual-plan"
@@ -140,12 +150,12 @@ fun AppRoot(actionType: String?, actionToken: String?, pushKind: String? = null,
     }
 }
 
-private data class Tab(val route: String, val labelRes: Int, val icon: ImageVector)
+internal data class Tab(val route: String, val labelRes: Int, val icon: ImageVector)
 
-private val TABS = listOf(
+internal val TABS = listOf(
     Tab(Routes.PLAN, R.string.nav_plan, Icons.Filled.Home),
     Tab(Routes.PROGRESS, R.string.nav_progress, Icons.Filled.Star),
-    Tab(Routes.CATALOG, R.string.nav_catalog, Icons.Filled.Search),
+    Tab(Routes.COMMUNITY, R.string.nav_community, GroupIcon),
     Tab(Routes.ACCOUNT, R.string.nav_account, Icons.Filled.Person)
 )
 
@@ -200,10 +210,15 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
             }
         }
     }
-    // Tapping a review notification opens the account screen, where the conversation is.
+    // Tapping a notification opens where what it is about can be seen.
     LaunchedEffect(pushKind) {
         if (pushKind == null) return@LaunchedEffect
-        guarded(R.string.feature_push) { if (PushKinds.opensAccount(pushKind)) nav.navigateTab(Routes.ACCOUNT) }
+        guarded(R.string.feature_push) {
+            if (PushKinds.opensAccount(pushKind)) nav.navigateTab(Routes.ACCOUNT)
+            if (PushKinds.opensCommunity(pushKind)) nav.navigateTab(Routes.COMMUNITY)
+            // An invitation link also opens the invitation itself.
+            if (pushKind == PushKinds.GROUP_INVITE) nav.navigate(Routes.COMMUNITY_JOIN) { launchSingleTop = true }
+        }
         onPushHandled()
     }
     if (premiumPrompt) PremiumRequiredDialog(
@@ -254,6 +269,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         onCreatePlan = { if (access?.canUpgrade == true) premiumPrompt = true else nav.navigate(Routes.ONBOARDING) },
                         onCreateManualPlan = { nav.navigate(Routes.MANUAL_PLAN) },
                         onPrograms = { nav.navigate(Routes.PROGRAMS) },
+                        onCatalog = { nav.navigate(Routes.CATALOG) },
                         onResumeWorkout = { nav.navigate(Routes.workout(it)) },
                         onPremium = { nav.navigate(Routes.premium("plan")) },
                         onSendPending = { planVm.sendPending() },
@@ -269,13 +285,57 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 }
                 composable(Routes.CATALOG) {
                     val vm: CatalogViewModel = containerViewModel { CatalogViewModel(it.exercises) }
-                    CatalogScreen(vm, onOpen = { nav.navigate(Routes.exercise(it)) })
+                    CatalogScreen(vm, onOpen = { nav.navigate(Routes.exercise(it)) }, onBack = { nav.popBackStack() })
+                }
+                composable(Routes.COMMUNITY) {
+                    val vm: CommunityHomeViewModel = containerViewModel { CommunityHomeViewModel(it.community, it.pendingGroupInvite) }
+                    CommunityHomeScreen(
+                        vm,
+                        onGroup = { nav.navigate(Routes.group(it)) },
+                        onChallenge = { group, id -> nav.navigate(Routes.challenge(group, id)) },
+                        onCreate = { nav.navigate(Routes.COMMUNITY_CREATE) },
+                        onJoin = { nav.navigate(Routes.COMMUNITY_JOIN) },
+                        onSettings = { nav.navigate(Routes.COMMUNITY_SETTINGS) }
+                    )
+                }
+                composable(Routes.COMMUNITY_CREATE) {
+                    val vm: CreateGroupViewModel = containerViewModel { CreateGroupViewModel(it.community) }
+                    LaunchedEffect(Unit) { vm.load() }
+                    CreateGroupScreen(vm, onBack = { nav.popBackStack() }, onCreated = { nav.popBackStack(); nav.navigate(Routes.group(it)) })
+                }
+                composable(Routes.COMMUNITY_JOIN) {
+                    val vm: JoinGroupViewModel = containerViewModel { JoinGroupViewModel(it.community, it.pendingGroupInvite) }
+                    JoinGroupScreen(vm, onBack = { nav.popBackStack() }, onJoined = { nav.popBackStack(); nav.navigate(Routes.group(it)) })
+                }
+                composable(Routes.COMMUNITY_SETTINGS) {
+                    val vm: CommunitySettingsViewModel = containerViewModel { CommunitySettingsViewModel(it.community) }
+                    CommunitySettingsScreen(vm, onBack = { nav.popBackStack() })
+                }
+                composable(Routes.GROUP, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
+                    val id = entry.arguments?.getString("id").orEmpty()
+                    val vm: GroupViewModel = containerViewModel(key = "group-$id") { GroupViewModel(it.community, id) }
+                    GroupScreen(vm, onBack = { nav.popBackStack() }, onInvites = { nav.navigate(Routes.groupInvites(id)) }, onChallenge = { nav.navigate(Routes.challenge(id, it)) })
+                }
+                composable(Routes.GROUP_INVITES, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
+                    val id = entry.arguments?.getString("id").orEmpty()
+                    val vm: InvitesViewModel = containerViewModel(key = "invites-$id") { InvitesViewModel(it.community, id) }
+                    InvitesScreen(vm, onBack = { nav.popBackStack() })
+                }
+                composable(Routes.CHALLENGE, listOf(navArgument("id") { type = NavType.StringType }, navArgument("challenge") { type = NavType.StringType })) { entry ->
+                    val group = entry.arguments?.getString("id").orEmpty()
+                    val id = entry.arguments?.getString("challenge").orEmpty()
+                    val vm: ChallengeViewModel = containerViewModel(key = "challenge-$id") { ChallengeViewModel(it.community, group, id) }
+                    // Whether this person administers the group, as the group screen under this one was told.
+                    val groupVm: GroupViewModel = containerViewModel(key = "group-$group") { GroupViewModel(it.community, group) }
+                    val groupState by groupVm.state.collectAsStateWithLifecycle()
+                    LaunchedEffect(Unit) { if (groupState.data == null) groupVm.load() }
+                    ChallengeScreen(vm, isAdmin = groupState.data?.group?.me?.isAdmin == true, onBack = { nav.popBackStack() })
                 }
                 composable(Routes.ACCOUNT) {
                     val vm: AccountViewModel = containerViewModel { AccountViewModel(it.subscription, it.plans, it.researchConsent::archiveQuestion) }
                     val planState by planVm.state.collectAsStateWithLifecycle()
                     LaunchedEffect(subscriptionVersion) { if (subscriptionVersion > 0) vm.load() }
-                    AccountScreen(vm, c.auth, c.language, c.theme, user, hasPlan = planState.week != null || planState.plan != null, generatedPlan = planState.plan?.origin == "Generated", planId = planState.week?.planId ?: planState.plan?.id, onLogout = onLogout, onPremium = { nav.navigate(Routes.premium("account")) }, onPlanArchived = { planVm.load(); nav.navigateTab(Routes.PLAN) }, onLanguageChanged = { planVm.load() }, onReferrals = { nav.navigate(Routes.REFERRALS) }, onFeedback = { nav.navigate(Routes.FEEDBACK) }, onEnergy = { nav.navigate(Routes.ENERGY) }, onDeleteAccount = { nav.navigate(Routes.DELETE_ACCOUNT) }, health = { com.trazo.android.ui.account.HealthSection(c.healthConsent, onWithdrawn = { planVm.load() }) }, research = { com.trazo.android.ui.account.ResearchSection(c.researchPrompt) }, dataExport = {
+                    AccountScreen(vm, c.auth, c.language, c.theme, user, hasPlan = planState.week != null || planState.plan != null, generatedPlan = planState.plan?.origin == "Generated", planId = planState.week?.planId ?: planState.plan?.id, onLogout = onLogout, onPremium = { nav.navigate(Routes.premium("account")) }, onPlanArchived = { planVm.load(); nav.navigateTab(Routes.PLAN) }, onLanguageChanged = { planVm.load() }, onReferrals = { nav.navigate(Routes.REFERRALS) }, onFeedback = { nav.navigate(Routes.FEEDBACK) }, onEnergy = { nav.navigate(Routes.ENERGY) }, onDeleteAccount = { nav.navigate(Routes.DELETE_ACCOUNT) }, onCatalog = { nav.navigate(Routes.CATALOG) }, health = { com.trazo.android.ui.account.HealthSection(c.healthConsent, onWithdrawn = { planVm.load() }) }, research = { com.trazo.android.ui.account.ResearchSection(c.researchPrompt) }, dataExport = {
                         val export: com.trazo.android.ui.account.DataExportViewModel = containerViewModel { com.trazo.android.ui.account.DataExportViewModel(it.dataExport) }
                         com.trazo.android.ui.account.DataExportSection(export)
                     })

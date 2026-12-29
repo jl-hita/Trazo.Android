@@ -27,7 +27,10 @@ object PushKinds {
         "review-closed" to R.string.push_review_closed,
         "review-new" to R.string.push_review_new,
         "review-message" to R.string.push_review_message,
-        "test" to R.string.push_test
+        "test" to R.string.push_test,
+        "community-joined" to R.string.push_community_joined,
+        "community-goal" to R.string.push_community_goal,
+        "community-kudos" to R.string.push_community_kudos
     )
 
     /** The app's own text for [kind], or null when the server's text is the one to show (announcements, newer kinds). */
@@ -35,6 +38,11 @@ object PushKinds {
 
     /** Kinds that belong to a plan review: tapping them opens the account screen, where the conversation is. */
     fun opensAccount(kind: String?): Boolean = kind != null && kind.startsWith("review-")
+
+    /** Not sent by the server: how the activity tells the app that a group invitation link was opened. */
+    const val GROUP_INVITE = "community-invite"
+
+    fun opensCommunity(kind: String?): Boolean = kind != null && kind.startsWith("community-")
 
     /** Text from the network is shown as plain text, bounded, without control characters. */
     fun clean(text: String?, max: Int): String =

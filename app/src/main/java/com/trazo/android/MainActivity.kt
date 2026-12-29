@@ -39,6 +39,8 @@ class MainActivity : ComponentActivity() {
         actionUri = trustedLink(intent)
         keepInvitation(intent)
         pushKind = pushKindOf(intent)
+        // Only when the link is first opened: a rebuilt activity still carries the same intent.
+        if (savedInstanceState == null && keepGroupInvitation(intent)) pushKind = PushKinds.GROUP_INVITE
         val theme = (application as TrazoApp).container.theme
         // Before the first frame, so a light choice does not keep the dark window of the manifest while the screen is built.
         paintWindow(ThemeChoice.isDark(theme.choice.value, systemIsDark()))
@@ -84,13 +86,20 @@ class MainActivity : ComponentActivity() {
         setIntent(intent)
         actionUri = trustedLink(intent)
         keepInvitation(intent)
-        pushKind = pushKindOf(intent)
+        pushKind = if (keepGroupInvitation(intent)) PushKinds.GROUP_INVITE else pushKindOf(intent)
     }
 
     /** An invitation link (https://host/invite/CODE): the code waits for the registration. Only the first one is kept; the server decides if it counts. */
     private fun keepInvitation(intent: Intent?) {
         val code = com.trazo.android.data.referral.ReferralCodes.fromLink(trustedLink(intent)) ?: return
         (application as TrazoApp).container.pendingReferral.save(code, com.trazo.android.data.referral.ReferralSource.LINK)
+    }
+
+    /** A group invitation link (https://host/invite/group/CODE): kept until the person accepts or declines it. */
+    private fun keepGroupInvitation(intent: Intent?): Boolean {
+        val code = com.trazo.android.data.community.GroupInviteCodes.fromPath(trustedLink(intent)?.pathSegments) ?: return false
+        (application as TrazoApp).container.pendingGroupInvite.save(code)
+        return true
     }
 
     /** The kind of a tapped push notification (set by [com.trazo.android.push.PushNotifier]); empty when the app was opened another way. */

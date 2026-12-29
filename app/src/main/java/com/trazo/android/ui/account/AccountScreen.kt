@@ -47,6 +47,7 @@ fun AccountScreen(
     onReferrals: () -> Unit = {},
     onFeedback: () -> Unit = {},
     onEnergy: () -> Unit = {},
+    onCatalog: () -> Unit = {},
     dataExport: @Composable () -> Unit = {},
     onDeleteAccount: () -> Unit = {},
     health: @Composable () -> Unit = {},
@@ -96,6 +97,7 @@ fun AccountScreen(
             }
             TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.referral_open)) }
             TrazoButton(onClick = onEnergy, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.energy_title)) }
+            TrazoButton(onClick = onCatalog, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.catalog_title)) }
             TrazoButton(onClick = onFeedback, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.feedback_open)) }
             if (state.pendingLogs > 0) {
                 Notice(stringResource(R.string.plan_pending_logs, state.pendingLogs))
