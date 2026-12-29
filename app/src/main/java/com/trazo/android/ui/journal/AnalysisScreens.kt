@@ -56,21 +56,18 @@ fun AnalysisContent(viewModel: AnalysisViewModel) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val names = (AnalysisViewModel.ROLLING + AnalysisViewModel.SUMMARIES).associateWith { periodName(it) }
     Column(Modifier.fillMaxSize()) {
-        // One row each, scrolling sideways: the figures keep the height of the screen.
-        PeriodRow(AnalysisViewModel.ROLLING, state.period, names, viewModel::show)
-        Spacer(Modifier.height(4.dp))
-        PeriodRow(AnalysisViewModel.SUMMARIES, state.period, names, viewModel::show, stringResource(R.string.xp_summaries))
-        LoadedBox(state.stats, viewModel::load) { Statistics(it) }
+        // A single row, scrolling sideways: the figures keep the height of the screen.
+        PeriodRow(AnalysisViewModel.ROLLING + AnalysisViewModel.SUMMARIES, state.period, names, viewModel::show)
+        Refreshable(viewModel::load) { LoadedBox(state.stats, viewModel::load) { Statistics(it) } }
     }
 }
 
 @Composable
-private fun PeriodRow(periods: List<String>, selected: String, names: Map<String, String>, onSelect: (String) -> Unit, title: String? = null) {
+private fun PeriodRow(periods: List<String>, selected: String, names: Map<String, String>, onSelect: (String) -> Unit) {
     Row(
         Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically
     ) {
-        title?.let { Text(it, color = TrazoPalette.Eyebrow, style = MaterialTheme.typography.labelMedium) }
         periods.forEach { period ->
             FilterChip(
                 selected = period == selected, onClick = { onSelect(period) }, label = { Text(names.getValue(period)) },

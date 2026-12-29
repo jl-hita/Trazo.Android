@@ -46,21 +46,23 @@ import java.util.Locale
 fun JournalContent(viewModel: JournalViewModel, onOpen: (String) -> Unit) {
     LaunchedEffect(Unit) { viewModel.load() }
     val state by viewModel.state.collectAsStateWithLifecycle()
-    when {
-        state.unsupported -> EmptyBox(stringResource(R.string.xp_not_available))
-        state.loading && state.items.isEmpty() -> LoadingBox()
-        state.items.isEmpty() && state.error != null -> ErrorBox(state.error!!, viewModel::load)
-        state.items.isEmpty() -> EmptyBox(stringResource(R.string.xp_journal_empty))
-        else -> LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            item(key = "calendar") { Calendar(state, viewModel::showMonth, viewModel::select) }
-            state.error?.let { item(key = "error") { InlineError(it) } }
-            state.memory?.takeIf { state.selectedDay == null }?.let { item(key = "memory") { MemoryCard(it, onOpen) } }
-            items(state.shown, key = { it.id }) { card -> WorkoutCard(card) { onOpen(card.id) } }
-            if (state.selectedDay != null) item(key = "all") {
-                TrazoLink(onClick = { viewModel.select(null) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.xp_show_all)) }
-            } else if (state.nextCursor != null) item(key = "more") {
-                TrazoButton(onClick = viewModel::more, secondary = true, enabled = !state.loadingMore, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
-                    Text(stringResource(R.string.xp_load_more))
+    Refreshable(viewModel::load) {
+        when {
+            state.unsupported -> EmptyBox(stringResource(R.string.xp_not_available))
+            state.loading && state.items.isEmpty() -> LoadingBox()
+            state.items.isEmpty() && state.error != null -> ErrorBox(state.error!!, viewModel::load)
+            state.items.isEmpty() -> EmptyBox(stringResource(R.string.xp_journal_empty))
+            else -> LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                item(key = "calendar") { Calendar(state, viewModel::showMonth, viewModel::select) }
+                state.error?.let { item(key = "error") { InlineError(it) } }
+                state.memory?.takeIf { state.selectedDay == null }?.let { item(key = "memory") { MemoryCard(it, onOpen) } }
+                items(state.shown, key = { it.id }) { card -> WorkoutCard(card) { onOpen(card.id) } }
+                if (state.selectedDay != null) item(key = "all") {
+                    TrazoLink(onClick = { viewModel.select(null) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.xp_show_all)) }
+                } else if (state.nextCursor != null) item(key = "more") {
+                    TrazoButton(onClick = viewModel::more, secondary = true, enabled = !state.loadingMore, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
+                        Text(stringResource(R.string.xp_load_more))
+                    }
                 }
             }
         }

@@ -51,10 +51,10 @@ class ProgressViewModel(private val plans: PlanRepository) : ViewModel() {
     private val _state = MutableStateFlow(ProgressUiState())
     val state: StateFlow<ProgressUiState> = _state.asStateFlow()
 
-    fun load() {
+    fun load(): kotlinx.coroutines.Job {
         // Keep what is on screen while it refreshes; only the first load shows the spinner.
         _state.value = _state.value.copy(loading = _state.value.progress == null, error = null)
-        viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.value = ProgressUiState(false, error = ApiError(ErrorKind.Unknown)) }) {
+        return viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.value = ProgressUiState(false, error = ApiError(ErrorKind.Unknown)) }) {
             _state.value = when (val r = plans.progress()) {
                 is ApiResult.Success -> ProgressUiState(false, r.value, blocks = _state.value.blocks, advice = _state.value.advice)
                 is ApiResult.Failure -> ProgressUiState(false, _state.value.progress, r.error, _state.value.blocks, _state.value.advice)
@@ -76,16 +76,18 @@ fun ProgressScreen(viewModel: ProgressViewModel, onOpenSession: (String) -> Unit
     val state by viewModel.state.collectAsStateWithLifecycle()
     Column(Modifier.fillMaxSize()) {
         TrazoTopBar(stringResource(R.string.progress_title))
-        val progress = state.progress
-        when {
-            state.loading && progress == null -> LoadingBox()
-            progress == null -> ErrorBox(state.error ?: ApiError(ErrorKind.Unknown), viewModel::load)
-            progress.summary.totalSessions == 0 -> Column(Modifier.padding(16.dp)) {
-                energy()
-                EmptyBox(stringResource(R.string.progress_empty))
+    Refreshable(viewModel::load) {
+            val progress = state.progress
+            when {
+                state.loading && progress == null -> LoadingBox()
+                progress == null -> ErrorBox(state.error ?: ApiError(ErrorKind.Unknown), viewModel::load)
+                progress.summary.totalSessions == 0 -> Column(Modifier.padding(16.dp)) {
+                    energy()
+                    EmptyBox(stringResource(R.string.progress_empty))
+                }
+                else -> ProgressContent(progress, state.blocks, state.advice, onOpenSession, energy)
             }
-            else -> ProgressContent(progress, state.blocks, state.advice, onOpenSession, energy)
-        }
+    }
     }
 }
 

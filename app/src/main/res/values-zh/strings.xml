@@ -477,15 +477,15 @@
     <string name="feature_progress">进步</string>
     <string name="progress_title">你的进步</string>
     <string name="progress_empty">还没有记录任何训练。完成第一次训练后，你会在这里看到你的纪录、各肌群训练量和连续训练周数。</string>
-    <string name="progress_streak">连续</string>
-    <string name="progress_weeks_value">%1$d 周</string>
+    <string name="progress_streak">连续（周）</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">本周</string>
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">30 天内的训练</string>
     <string name="progress_volume">总训练量</string>
     <string name="progress_records">最近的纪录</string>
     <string name="progress_new_record">新纪录！</string>
-    <string name="progress_best_1rm">估算 1RM %1$s kg</string>
+    <string name="progress_best_1rm">估算 1RM：%1$s kg</string>
     <string name="progress_best_reps">最佳：%1$d 次</string>
     <string name="progress_muscles">各肌群组数</string>
     <string name="progress_muscles_note">每组对实际发力的每块肌肉计 1；一组中的附加部分合计加 0.5。绿色柱为本周。</string>
@@ -1210,4 +1210,7 @@
     <string name="account_preferences">偏好设置</string>
     <string name="account_privacy">隐私</string>
     <string name="account_help">帮助</string>
+    <string name="fb_hint_access">可选。TRAZO 会根据你的回答调整组数。标记不适不会更换你的动作。</string>
+    <string name="research_summary">你的训练数据（不含姓名和邮箱）仅用于改进计划生成器。不会出售或转让，你可以随时关闭。</string>
+    <string name="research_read_all">阅读全文</string>
 </resources>

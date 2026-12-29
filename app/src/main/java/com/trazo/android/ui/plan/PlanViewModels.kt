@@ -228,9 +228,9 @@ class PlanViewModel(
 
     fun discardRejected(log: com.trazo.android.data.local.PendingLog) { viewModelScope.launchGuarded(R.string.feature_plan) { plans.discardRejected(log) } }
 
-    fun load() {
+    fun load(): kotlinx.coroutines.Job {
         _state.update { it.copy(loading = true, error = null) }
-        viewModelScope.launchGuarded(R.string.feature_plan, onFailure = {
+        return viewModelScope.launchGuarded(R.string.feature_plan, onFailure = {
             // A load that broke is not tried again by itself.
             shownDeliveries = plans.delivered.value
             _state.value = PlanUiState(loading = false, error = ApiError(ErrorKind.Unknown))

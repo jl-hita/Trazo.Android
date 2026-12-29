@@ -477,15 +477,15 @@
     <string name="feature_progress">postępy</string>
     <string name="progress_title">Twoje postępy</string>
     <string name="progress_empty">Nie zapisano jeszcze żadnych treningów. Po pierwszej sesji zobaczysz tutaj swoje rekordy, objętość na mięsień i regularność.</string>
-    <string name="progress_streak">Regularność</string>
-    <string name="progress_weeks_value">%1$d tyg.</string>
+    <string name="progress_streak">Regularność (tygodnie)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Ten tydzień</string>
     <string name="progress_of_goal">%1$d z %2$d</string>
     <string name="progress_last_30">Treningi w 30 dni</string>
     <string name="progress_volume">Całkowita objętość</string>
     <string name="progress_records">Ostatnie rekordy</string>
     <string name="progress_new_record">Nowy rekord!</string>
-    <string name="progress_best_1rm">Szac. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Szacowane 1RM: %1$s kg</string>
     <string name="progress_best_reps">Najlepiej: %1$d powt.</string>
     <string name="progress_muscles">Serie na mięsień</string>
     <string name="progress_muscles_note">Każda seria liczy się jako 1 dla każdego mięśnia, który naprawdę pracuje; części serii dodają łącznie 0,5. Zielony słupek to ten tydzień.</string>
@@ -1225,4 +1225,7 @@
     <string name="account_preferences">Preferencje</string>
     <string name="account_privacy">Prywatność</string>
     <string name="account_help">Pomoc</string>
+    <string name="fb_hint_access">Opcjonalne. TRAZO dostosowuje serie na podstawie Twoich odpowiedzi. Zaznaczenie dyskomfortu nie zmienia ćwiczeń.</string>
+    <string name="research_summary">Twoje dane treningowe, bez imienia i e-maila, służyłyby wyłącznie do ulepszania generatorów planów. Nie są sprzedawane ani udostępniane i możesz to wyłączyć w każdej chwili.</string>
+    <string name="research_read_all">Przeczytaj całość</string>
 </resources>

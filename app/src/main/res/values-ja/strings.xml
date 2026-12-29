@@ -477,15 +477,15 @@
     <string name="feature_progress">進捗</string>
     <string name="progress_title">あなたの進捗</string>
     <string name="progress_empty">まだトレーニングが記録されていません。最初のトレーニング後に、記録、筋肉ごとのボリューム、継続週数がここに表示されます。</string>
-    <string name="progress_streak">継続</string>
-    <string name="progress_weeks_value">%1$d週</string>
+    <string name="progress_streak">継続（週）</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">今週</string>
     <string name="progress_of_goal">%1$d／%2$d</string>
     <string name="progress_last_30">30日間のトレーニング</string>
     <string name="progress_volume">総ボリューム</string>
     <string name="progress_records">最近の記録</string>
     <string name="progress_new_record">自己新記録！</string>
-    <string name="progress_best_1rm">推定1RM %1$s kg</string>
+    <string name="progress_best_1rm">推定1RM：%1$s kg</string>
     <string name="progress_best_reps">ベスト：%1$d回</string>
     <string name="progress_muscles">筋肉ごとのセット数</string>
     <string name="progress_muscles_note">各セットは実際に働く筋肉ごとに1と数え、セット内の追加分は合計0.5です。緑のバーが今週です。</string>
@@ -1210,4 +1210,7 @@
     <string name="account_preferences">環境設定</string>
     <string name="account_privacy">プライバシー</string>
     <string name="account_help">ヘルプ</string>
+    <string name="fb_hint_access">任意です。TRAZOは回答をもとにセットを調整します。違和感を記録しても種目は変わりません。</string>
+    <string name="research_summary">トレーニングデータは、氏名やメールアドレスを含めずに、プラン生成の改善にのみ使われます。販売も提供もされず、いつでもオフにできます。</string>
+    <string name="research_read_all">全文を読む</string>
 </resources>

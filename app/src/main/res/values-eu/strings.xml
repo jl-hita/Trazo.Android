@@ -477,15 +477,15 @@
     <string name="feature_progress">aurrerapena</string>
     <string name="progress_title">Zure aurrerapena</string>
     <string name="progress_empty">Oraindik ez dago entrenamendurik erregistratuta. Lehen saioaren ondoren, hemen ikusiko dituzu zure errekorrak, giharreko bolumena eta zure bolada.</string>
-    <string name="progress_streak">Bolada</string>
-    <string name="progress_weeks_value">%1$d aste</string>
+    <string name="progress_streak">Bolada (asteak)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Aste hau</string>
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">Entrenamenduak 30 egunetan</string>
     <string name="progress_volume">Bolumen osoa</string>
     <string name="progress_records">Azken errekorrak</string>
     <string name="progress_new_record">Errekor berria!</string>
-    <string name="progress_best_1rm">1RM est. %1$s kg</string>
+    <string name="progress_best_1rm">Estimatutako 1RM: %1$s kg</string>
     <string name="progress_best_reps">Onena: %1$d errepikapen</string>
     <string name="progress_muscles">Serieak giharreko</string>
     <string name="progress_muscles_note">Serie bakoitzak 1 balio du benetan lan egiten duen gihar bakoitzarentzat; serie baten zatiek 0,5 gehitzen dute guztira. Barra berdea aste hau da.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Hobespenak</string>
     <string name="account_privacy">Pribatutasuna</string>
     <string name="account_help">Laguntza</string>
+    <string name="fb_hint_access">Aukerakoa. TRAZOk serieak zure erantzunen arabera doitzen ditu. Ondoeza markatzeak ez ditu zure ariketak aldatzen.</string>
+    <string name="research_summary">Zure entrenamendu-datuak, izen eta posta elektronikorik gabe, plan-sortzaileak hobetzeko soilik erabiliko lirateke. Ez dira saltzen ez lagatzen, eta nahi duzunean desaktiba dezakezu.</string>
+    <string name="research_read_all">Dena irakurri</string>
 </resources>

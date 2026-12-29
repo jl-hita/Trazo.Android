@@ -53,9 +53,9 @@ class JournalViewModel(private val journal: JournalRepository, today: LocalDate 
     val state: StateFlow<JournalUiState> = _state.asStateFlow()
     private var monthJob: Job? = null
 
-    fun load() {
+    fun load(): Job {
         _state.update { it.copy(loading = it.items.isEmpty(), error = null) }
-        viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.update { it.copy(loading = false, error = ApiError(ErrorKind.Unknown)) } }) {
+        return viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.update { it.copy(loading = false, error = ApiError(ErrorKind.Unknown)) } }) {
             when (val result = journal.page()) {
                 is ApiResult.Success -> {
                     val page = result.value
@@ -121,18 +121,18 @@ class AnalysisViewModel(private val journal: JournalRepository) : ViewModel() {
     val state: StateFlow<AnalysisUiState> = _state.asStateFlow()
     private var job: Job? = null
 
-    fun load() = show(_state.value.period)
+    fun load(): Job = show(_state.value.period)
 
-    fun show(period: String) {
+    fun show(period: String): Job {
         // Figures of another period are never left under the new title.
         _state.update {
             AnalysisUiState(period, if (it.period == period) it.stats.copy(loading = it.stats.value == null, error = null) else Loaded())
         }
         job?.cancel()
-        job = viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.update { it.copy(stats = Loaded(false, error = ApiError(ErrorKind.Unknown))) } }) {
+        return viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.update { it.copy(stats = Loaded(false, error = ApiError(ErrorKind.Unknown))) } }) {
             val result = journal.statistics(period)
             _state.update { if (it.period == period) it.copy(stats = it.stats.after(result)) else it }
-        }
+        }.also { job = it }
     }
 
     companion object {
@@ -145,9 +145,9 @@ class ProfileViewModel(private val journal: JournalRepository) : ViewModel() {
     private val _state = MutableStateFlow(Loaded<Achievements>())
     val state: StateFlow<Loaded<Achievements>> = _state.asStateFlow()
 
-    fun load() {
+    fun load(): Job {
         _state.update { it.copy(loading = it.value == null, error = null) }
-        viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.value = Loaded(false, error = ApiError(ErrorKind.Unknown)) }) {
+        return viewModelScope.launchGuarded(R.string.feature_progress, onFailure = { _state.value = Loaded(false, error = ApiError(ErrorKind.Unknown)) }) {
             val result = journal.achievements()
             _state.update { it.after(result) }
         }

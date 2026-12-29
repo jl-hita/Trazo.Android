@@ -40,7 +40,10 @@ fun CommunityHomeScreen(
             !data.enabled -> EmptyBox(stringResource(R.string.community_unavailable))
             data.suspended -> EmptyBox(stringResource(R.string.community_suspended))
             !data.accepted -> Welcome(state, viewModel::acceptRules)
-            else -> Home(data, state, pending != null, viewModel, onGroup, onChallenge, onCreate, onJoin, onSettings)
+            else -> {
+                OfflineCopyNotice()
+                Refreshable(viewModel::reload) { Home(data, state, pending != null, viewModel, onGroup, onChallenge, onCreate, onJoin, onSettings) }
+            }
         }
     }
 }

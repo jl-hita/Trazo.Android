@@ -53,7 +53,7 @@ private fun amount(achievement: Achievement, value: Double): String =
 fun ProfileContent(viewModel: ProfileViewModel, displayName: String?) {
     LaunchedEffect(Unit) { viewModel.load() }
     val state by viewModel.state.collectAsStateWithLifecycle()
-    LoadedBox(state, viewModel::load) { Profile(it, displayName) }
+    Refreshable(viewModel::load) { LoadedBox(state, viewModel::load) { Profile(it, displayName) } }
 }
 
 @Composable

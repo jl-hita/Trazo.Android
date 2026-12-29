@@ -92,7 +92,8 @@ class NetworkModule(
     baseUrl: String,
     tokens: TokenStore,
     val events: SessionEvents,
-    val gson: Gson = Gson()
+    val gson: Gson = Gson(),
+    private val offline: Interceptor? = null
 ) {
     private fun baseClient() = OkHttpClient.Builder()
         .addInterceptor(ContextInterceptor())
@@ -109,6 +110,8 @@ class NetworkModule(
     val renewer = SessionRenewer(tokens, plainAuthApi)
 
     val client: OkHttpClient = baseClient()
+        // Before the token is added: it sees the call the app made, and the failure when there is no connection.
+        .apply { offline?.let { addInterceptor(it) } }
         .addInterceptor(AuthInterceptor(tokens))
         .authenticator(TokenAuthenticator(tokens, renewer, events))
         .build()

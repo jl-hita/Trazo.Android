@@ -14,6 +14,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.ui.common.MinTouch
+import com.trazo.android.ui.common.OfflineCopyNotice
 import com.trazo.android.ui.common.TrazoCard
 import com.trazo.android.ui.plan.formatDate
 import com.trazo.android.ui.theme.TrazoLink
@@ -33,6 +34,7 @@ fun ProgressHub(overview: @Composable () -> Unit, journal: @Composable () -> Uni
                 )
             }
         }
+        OfflineCopyNotice()
         Box(Modifier.weight(1f)) {
             when (tab) {
                 0 -> overview()

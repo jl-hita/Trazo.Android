@@ -477,15 +477,15 @@
     <string name="feature_progress">прогресс</string>
     <string name="progress_title">Ваш прогресс</string>
     <string name="progress_empty">Тренировок пока не записано. После первой тренировки здесь появятся ваши рекорды, объём по мышцам и серия.</string>
-    <string name="progress_streak">Серия</string>
-    <string name="progress_weeks_value">%1$d нед.</string>
+    <string name="progress_streak">Серия (недели)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Эта неделя</string>
     <string name="progress_of_goal">%1$d из %2$d</string>
     <string name="progress_last_30">Тренировки за 30 дней</string>
     <string name="progress_volume">Общий объём</string>
     <string name="progress_records">Последние рекорды</string>
     <string name="progress_new_record">Новый рекорд!</string>
-    <string name="progress_best_1rm">Оценка 1ПМ %1$s кг</string>
+    <string name="progress_best_1rm">Расчётный 1ПМ: %1$s кг</string>
     <string name="progress_best_reps">Лучший: %1$d повт.</string>
     <string name="progress_muscles">Подходы по мышцам</string>
     <string name="progress_muscles_note">Каждый подход считается как 1 для каждой реально работающей мышцы; части подхода вместе добавляют 0,5. Зелёный столбец — эта неделя.</string>
@@ -1225,4 +1225,7 @@
     <string name="account_preferences">Настройки</string>
     <string name="account_privacy">Конфиденциальность</string>
     <string name="account_help">Помощь</string>
+    <string name="fb_hint_access">Необязательно. TRAZO корректирует подходы по вашим ответам. Отметка о дискомфорте не меняет упражнения.</string>
+    <string name="research_summary">Ваши данные тренировок без имени и email будут использоваться только для улучшения генераторов планов. Они не продаются и не передаются, и это можно отключить в любой момент.</string>
+    <string name="research_read_all">Читать полностью</string>
 </resources>

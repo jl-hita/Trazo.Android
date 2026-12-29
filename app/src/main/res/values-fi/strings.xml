@@ -477,15 +477,15 @@
     <string name="feature_progress">edistyminen</string>
     <string name="progress_title">Edistymisesi</string>
     <string name="progress_empty">Treenejä ei ole vielä kirjattu. Ensimmäisen treenin jälkeen näet tässä ennätyksesi, lihaskohtaisen määrän ja putkesi.</string>
-    <string name="progress_streak">Putki</string>
-    <string name="progress_weeks_value">%1$d vk</string>
+    <string name="progress_streak">Putki (viikkoa)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Tällä viikolla</string>
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">Treenit 30 päivässä</string>
     <string name="progress_volume">Kokonaismäärä</string>
     <string name="progress_records">Viimeisimmät ennätykset</string>
     <string name="progress_new_record">Uusi ennätys!</string>
-    <string name="progress_best_1rm">Arv. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Arvioitu 1RM: %1$s kg</string>
     <string name="progress_best_reps">Paras: %1$d toistoa</string>
     <string name="progress_muscles">Setit lihasta kohti</string>
     <string name="progress_muscles_note">Jokainen sarja on 1 jokaiselle todella työskentelevälle lihakselle; sarjan osat lisäävät yhteensä 0,5. Vihreä palkki on tämä viikko.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Asetukset</string>
     <string name="account_privacy">Tietosuoja</string>
     <string name="account_help">Ohje</string>
+    <string name="fb_hint_access">Valinnainen. TRAZO säätää sarjoja vastaustesi perusteella. Vaivan merkitseminen ei muuta liikkeitäsi.</string>
+    <string name="research_summary">Treenitietojasi ilman nimeä ja sähköpostia käytettäisiin vain ohjelmageneraattorien parantamiseen. Niitä ei myydä eikä luovuteta, ja voit kytkeä tämän pois milloin tahansa.</string>
+    <string name="research_read_all">Lue kaikki</string>
 </resources>

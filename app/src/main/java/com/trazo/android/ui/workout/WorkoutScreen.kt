@@ -1,5 +1,7 @@
 package com.trazo.android.ui.workout
 
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import com.trazo.android.data.model.CatalogExercise
 import com.trazo.android.data.model.ExerciseView
 import com.trazo.android.data.model.LastSetView
@@ -70,7 +72,9 @@ fun WorkoutScreen(
     /** The calories of the workout just sent, when the user asked for them. */
     energy: @Composable () -> Unit = {},
     /** The load recommendations of a manual plan, offered once the workout is sent. */
-    loadAdvice: LoadAdviceViewModel? = null
+    loadAdvice: LoadAdviceViewModel? = null,
+    /** Whether this account would have to subscribe for TRAZO to act on the answers. */
+    needsPremium: Boolean = false
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val resting = state.rest != null
@@ -270,7 +274,7 @@ fun WorkoutScreen(
                         ) { viewModel.answerWorkload(muscle, it) }
                     }
                     // Said once, with the first questions of the session.
-                    if (position == 0) Text(stringResource(if (state.session?.manual == true) R.string.fb_hint_manual else R.string.fb_hint), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+                    if (position == 0) Text(stringResource(if (state.session?.manual == true) R.string.fb_hint_manual else if (needsPremium) R.string.fb_hint else R.string.fb_hint_access), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     DiscomfortQuestion(state.discomfort[ex.exerciseId]) { value ->
                         // Marking it needs the consent; taking a mark away never does.
                         if (state.discomfort[ex.exerciseId] == value) viewModel.toggleDiscomfort(ex.exerciseId, value)
@@ -518,6 +522,7 @@ private fun RirRow(value: String, meaning: String, style: TextStyle) {
 
 @Composable
 private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
+    val haptics = LocalHapticFeedback.current
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(title, Modifier.width(setTitleWidth()), style = MaterialTheme.typography.bodySmall)
         // The column names are above the first set; each field still says its own to a screen reader.
@@ -537,7 +542,8 @@ private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: 
             isError = set.rir.isNotBlank() && WorkoutViewModel.parseRir(set.rir) == null)
         val label = if (set.done) doneLabel else markLabel
         FilledIconToggleButton(
-            checked = set.done, onCheckedChange = { onToggle() },
+            checked = set.done,
+            onCheckedChange = { on -> if (on) haptics.performHapticFeedback(HapticFeedbackType.Confirm); onToggle() },
             modifier = Modifier.size(MinTouch).semantics { contentDescription = label },
             colors = IconButtonDefaults.filledIconToggleButtonColors(
                 containerColor = TrazoPalette.SecondaryButton, contentColor = TrazoPalette.TextSecondary,

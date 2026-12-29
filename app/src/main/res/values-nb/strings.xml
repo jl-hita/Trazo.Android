@@ -477,15 +477,15 @@
     <string name="feature_progress">fremgang</string>
     <string name="progress_title">Fremgangen din</string>
     <string name="progress_empty">Ingen treningsøkter registrert ennå. Etter den første økten ser du rekordene dine, volum per muskel og rekken din her.</string>
-    <string name="progress_streak">Rekke</string>
-    <string name="progress_weeks_value">%1$d u.</string>
+    <string name="progress_streak">Rekke (uker)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Denne uken</string>
     <string name="progress_of_goal">%1$d av %2$d</string>
     <string name="progress_last_30">Treningsøkter på 30 dager</string>
     <string name="progress_volume">Totalt volum</string>
     <string name="progress_records">Siste rekorder</string>
     <string name="progress_new_record">Ny rekord!</string>
-    <string name="progress_best_1rm">Est. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Estimert 1RM: %1$s kg</string>
     <string name="progress_best_reps">Best: %1$d reps</string>
     <string name="progress_muscles">Sett per muskel</string>
     <string name="progress_muscles_note">Hvert sett teller 1 for hver muskel som virkelig arbeider; delene av et sett gir 0,5 til sammen. Den grønne søylen er denne uken.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Innstillinger</string>
     <string name="account_privacy">Personvern</string>
     <string name="account_help">Hjelp</string>
+    <string name="fb_hint_access">Valgfritt. TRAZO justerer settene ut fra svarene dine. Å markere ubehag endrer ikke øvelsene dine.</string>
+    <string name="research_summary">Treningsdataene dine, uten navn og e-post, blir bare brukt til å forbedre plangeneratorene. De selges eller deles ikke, og du kan slå det av når du vil.</string>
+    <string name="research_read_all">Les alt</string>
 </resources>

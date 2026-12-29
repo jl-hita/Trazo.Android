@@ -14,7 +14,10 @@ import com.trazo.android.data.net.ApiResult
 import com.trazo.android.data.repo.ResearchPrompt
 import com.trazo.android.diagnostics.launchGuarded
 import com.trazo.android.ui.common.*
+import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 
 /** The research consent: a switch that stays disabled until the server has said how it is. */
 @Composable
@@ -22,6 +25,8 @@ fun ResearchSection(research: ResearchPrompt) {
     var consent by remember { mutableStateOf<Boolean?>(null) }
     var busy by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf<ApiError?>(null) }
+    var asking by remember { mutableStateOf(false) }
+    var full by remember { mutableStateOf(false) }
     val scope = rememberCoroutineScope()
     LaunchedEffect(Unit) {
         scope.launchGuarded(R.string.feature_account) {
@@ -46,12 +51,21 @@ fun ResearchSection(research: ResearchPrompt) {
 
     Row(
         Modifier.fillMaxWidth().heightIn(min = MinTouch)
-            .toggleable(consent == true, enabled = consent != null && !busy, role = Role.Switch, onValueChange = ::change),
+            .toggleable(consent == true, enabled = consent != null && !busy, role = Role.Switch, onValueChange = { if (it) asking = true else change(false) }),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(Modifier.weight(1f)) { SectionTitle(stringResource(R.string.research_title)) }
         Switch(checked = consent == true, onCheckedChange = null, enabled = consent != null && !busy)
     }
-    Text(stringResource(R.string.research_text), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+    Text(stringResource(if (full) R.string.research_text else R.string.research_summary), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+    if (!full) TrazoLink(onClick = { full = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.research_read_all)) }
+    // Turning it on shows the whole text first: nobody consents to a summary.
+    if (asking) AlertDialog(
+        onDismissRequest = { asking = false },
+        title = { Text(stringResource(R.string.research_title)) },
+        text = { Text(stringResource(R.string.research_text), Modifier.verticalScroll(rememberScrollState())) },
+        confirmButton = { TextButton(onClick = { asking = false; change(true) }) { Text(stringResource(R.string.research_accept)) } },
+        dismissButton = { TextButton(onClick = { asking = false }) { Text(stringResource(R.string.cancel)) } }
+    )
     error?.let { InlineError(it) }
 }

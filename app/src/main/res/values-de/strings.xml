@@ -477,15 +477,15 @@
     <string name="feature_progress">Fortschritt</string>
     <string name="progress_title">Dein Fortschritt</string>
     <string name="progress_empty">Noch keine Trainings erfasst. Nach deiner ersten Einheit siehst du hier deine Rekorde, den Umfang pro Muskel und deine Serie.</string>
-    <string name="progress_streak">Serie</string>
-    <string name="progress_weeks_value">%1$d Wo.</string>
+    <string name="progress_streak">Serie (Wochen)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Diese Woche</string>
     <string name="progress_of_goal">%1$d von %2$d</string>
     <string name="progress_last_30">Trainings in 30 Tagen</string>
     <string name="progress_volume">Gesamtumfang</string>
     <string name="progress_records">Neueste Rekorde</string>
     <string name="progress_new_record">Neuer Rekord!</string>
-    <string name="progress_best_1rm">Gesch. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Geschätztes 1RM: %1$s kg</string>
     <string name="progress_best_reps">Bestwert: %1$d Wdh.</string>
     <string name="progress_muscles">Sätze pro Muskel</string>
     <string name="progress_muscles_note">Jeder Satz zählt 1 für jeden Muskel, der wirklich arbeitet; die Teile eines Satzes zählen zusammen 0,5. Der grüne Balken ist diese Woche.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Einstellungen</string>
     <string name="account_privacy">Datenschutz</string>
     <string name="account_help">Hilfe</string>
+    <string name="fb_hint_access">Optional. TRAZO passt die Sätze anhand deiner Antworten an. Beschwerden zu markieren ändert deine Übungen nicht.</string>
+    <string name="research_summary">Deine Trainingsdaten, ohne Namen und E-Mail, würden nur zur Verbesserung der Plangeneratoren genutzt. Sie werden weder verkauft noch weitergegeben, und du kannst das jederzeit abschalten.</string>
+    <string name="research_read_all">Alles lesen</string>
 </resources>

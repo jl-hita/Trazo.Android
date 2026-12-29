@@ -1,5 +1,12 @@
 package com.trazo.android.ui.nav
 
+import com.trazo.android.ui.common.LocalOfflineCopy
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.Alignment
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.layout.*
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.Dispatchers
 import android.Manifest
@@ -226,10 +233,12 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
         onManualPlan = { premiumPrompt = false; nav.navigate(Routes.MANUAL_PLAN) },
         onDismiss = { premiumPrompt = false }
     )
+    // A tablet or a phone on its side: the tabs go to the side and the content keeps the width it was drawn for.
+    val wide = LocalConfiguration.current.screenWidthDp >= WIDE_SCREEN_DP
     Scaffold(
         containerColor = TrazoPalette.Background,
         bottomBar = {
-            if (route in TABS.map { it.route }) NavigationBar(containerColor = TrazoPalette.Sidebar) {
+            if (!wide && route in TABS.map { it.route }) NavigationBar(containerColor = TrazoPalette.Sidebar) {
                 TABS.forEach { tab ->
                     NavigationBarItem(
                         selected = route == tab.route,
@@ -247,7 +256,27 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
         }
     ) { padding ->
         // The insets applied here are consumed, so the top bars and screens inside do not leave the status bar's space again.
-        Box(Modifier.padding(padding).consumeWindowInsets(padding)) {
+        Row(Modifier.padding(padding).consumeWindowInsets(padding)) {
+            if (wide && route in TABS.map { it.route }) NavigationRail(containerColor = TrazoPalette.Sidebar) {
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    TABS.forEach { tab ->
+                        NavigationRailItem(
+                            selected = route == tab.route,
+                            onClick = { nav.navigateTab(tab.route) },
+                            icon = { Icon(tab.icon, contentDescription = null) },
+                            label = { Text(stringResource(tab.labelRes)) },
+                            colors = NavigationRailItemDefaults.colors(
+                                selectedIconColor = TrazoPalette.Text, selectedTextColor = TrazoPalette.Text,
+                                unselectedIconColor = TrazoPalette.TextSecondary, unselectedTextColor = TrazoPalette.TextSecondary,
+                                indicatorColor = TrazoPalette.SecondaryButton
+                            )
+                        )
+                    }
+                }
+            }
+            Box(Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.TopCenter) {
+            Box(Modifier.widthIn(max = CONTENT_MAX_WIDTH).fillMaxSize()) {
+            CompositionLocalProvider(LocalOfflineCopy provides c.offlineCache.serving) {
             NavHost(nav, startDestination = Routes.PLAN) {
                 composable(Routes.PLAN) {
                     val state by planVm.state.collectAsStateWithLifecycle()
@@ -464,7 +493,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                             decline = { c.exactAlarmChoice.declined = true }
                         )
                     }
-                    WorkoutScreen(vm, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, Unit) }, onRestStarted = askRestNotifications, exactAlarm = exactAlarm, loadAdvice = loadAdvice, onExit = { planVm.load(); nav.popBackStack(Routes.PLAN, inclusive = false) }, onExercise = { nav.navigate(Routes.exercise(it)) })
+                    WorkoutScreen(needsPremium = access?.canUpgrade == true, viewModel = vm, energy = { com.trazo.android.ui.energy.SessionEnergyLine(c.energy, id, Unit) }, onRestStarted = askRestNotifications, exactAlarm = exactAlarm, loadAdvice = loadAdvice, onExit = { planVm.load(); nav.popBackStack(Routes.PLAN, inclusive = false) }, onExercise = { nav.navigate(Routes.exercise(it)) })
                 }
                 composable(Routes.EXERCISE, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
@@ -472,9 +501,16 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                     ExerciseDetailScreen(vm, onBack = { nav.popBackStack() })
                 }
             }
+            }
+            }
+            }
         }
     }
 }
+
+/** From this width on, the window is treated as a tablet's (or a phone on its side). */
+private const val WIDE_SCREEN_DP = 600
+private val CONTENT_MAX_WIDTH = 640.dp
 
 private fun NavHostController.navigateTab(route: String) = navigate(route) {
     popUpTo(Routes.PLAN) { saveState = true }

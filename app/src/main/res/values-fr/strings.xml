@@ -477,15 +477,15 @@
     <string name="feature_progress">progression</string>
     <string name="progress_title">Ta progression</string>
     <string name="progress_empty">Aucun entraînement enregistré pour le moment. Après ta première séance, tu verras ici tes records, ton volume par muscle et ta série.</string>
-    <string name="progress_streak">Série</string>
-    <string name="progress_weeks_value">%1$d sem.</string>
+    <string name="progress_streak">Série (semaines)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Cette semaine</string>
     <string name="progress_of_goal">%1$d sur %2$d</string>
     <string name="progress_last_30">Entraînements en 30 jours</string>
     <string name="progress_volume">Volume total</string>
     <string name="progress_records">Records récents</string>
     <string name="progress_new_record">Nouveau record !</string>
-    <string name="progress_best_1rm">1RM est. %1$s kg</string>
+    <string name="progress_best_1rm">1RM estimé : %1$s kg</string>
     <string name="progress_best_reps">Meilleur : %1$d reps</string>
     <string name="progress_muscles">Séries par muscle</string>
     <string name="progress_muscles_note">Chaque série compte 1 pour chaque muscle réellement sollicité ; les parties d’une série ajoutent 0,5 au total. La barre verte correspond à cette semaine.</string>
@@ -1220,4 +1220,7 @@
     <string name="account_preferences">Préférences</string>
     <string name="account_privacy">Confidentialité</string>
     <string name="account_help">Aide</string>
+    <string name="fb_hint_access">Facultatif. TRAZO ajuste les séries à partir de tes réponses. Signaler une gêne ne change pas tes exercices.</string>
+    <string name="research_summary">Tes données d\'entraînement, sans ton nom ni ton e-mail, serviraient uniquement à améliorer les générateurs de programmes. Elles ne sont ni vendues ni cédées, et tu peux le désactiver quand tu veux.</string>
+    <string name="research_read_all">Tout lire</string>
 </resources>

@@ -477,15 +477,15 @@
     <string name="feature_progress">framsteg</string>
     <string name="progress_title">Dina framsteg</string>
     <string name="progress_empty">Inga träningspass loggade ännu. Efter ditt första pass ser du här dina rekord, volym per muskel och din streak.</string>
-    <string name="progress_streak">Streak</string>
-    <string name="progress_weeks_value">%1$d v.</string>
+    <string name="progress_streak">Streak (veckor)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Den här veckan</string>
     <string name="progress_of_goal">%1$d av %2$d</string>
     <string name="progress_last_30">Träningspass på 30 dagar</string>
     <string name="progress_volume">Total volym</string>
     <string name="progress_records">Senaste rekord</string>
     <string name="progress_new_record">Nytt rekord!</string>
-    <string name="progress_best_1rm">Uppsk. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Uppskattat 1RM: %1$s kg</string>
     <string name="progress_best_reps">Bäst: %1$d reps</string>
     <string name="progress_muscles">Set per muskel</string>
     <string name="progress_muscles_note">Varje set räknas som 1 för varje muskel som verkligen arbetar; delarna av ett set ger 0,5 tillsammans. Den gröna stapeln är den här veckan.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Inställningar</string>
     <string name="account_privacy">Integritet</string>
     <string name="account_help">Hjälp</string>
+    <string name="fb_hint_access">Valfritt. TRAZO justerar dina set utifrån dina svar. Att markera obehag ändrar inte dina övningar.</string>
+    <string name="research_summary">Dina träningsdata, utan namn och e-post, skulle bara användas för att förbättra plangeneratorerna. De säljs eller delas inte, och du kan stänga av det när du vill.</string>
+    <string name="research_read_all">Läs allt</string>
 </resources>

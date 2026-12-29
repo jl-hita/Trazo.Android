@@ -477,15 +477,15 @@
     <string name="feature_progress">напредок</string>
     <string name="progress_title">Твојот напредок</string>
     <string name="progress_empty">Сè уште нема евидентирани тренинзи. По првиот тренинг овде ќе ги видиш твоите рекорди, волуменот по мускул и твојот низ.</string>
-    <string name="progress_streak">Низа</string>
-    <string name="progress_weeks_value">%1$d нед.</string>
+    <string name="progress_streak">Низа (недели)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Оваа недела</string>
     <string name="progress_of_goal">%1$d од %2$d</string>
     <string name="progress_last_30">Тренинзи за 30 дена</string>
     <string name="progress_volume">Вкупен волумен</string>
     <string name="progress_records">Неодамнешни рекорди</string>
     <string name="progress_new_record">Нов рекорд!</string>
-    <string name="progress_best_1rm">Проц. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Проценет 1RM: %1$s kg</string>
     <string name="progress_best_reps">Најдобро: %1$d повт.</string>
     <string name="progress_muscles">Серии по мускул</string>
     <string name="progress_muscles_note">Секоја серија брои 1 за секој мускул што навистина работи; деловите од серијата заедно додаваат 0,5. Зелената лента е оваа недела.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Поставки</string>
     <string name="account_privacy">Приватност</string>
     <string name="account_help">Помош</string>
+    <string name="fb_hint_access">Изборно. TRAZO ги приспособува сериите според вашите одговори. Означувањето непријатност не ги менува вежбите.</string>
+    <string name="research_summary">Вашите податоци за тренинг, без име и е-пошта, би се користеле само за подобрување на генераторите на планови. Не се продаваат ниту споделуваат и можете да го исклучите кога сакате.</string>
+    <string name="research_read_all">Прочитај сè</string>
 </resources>

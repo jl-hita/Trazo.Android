@@ -477,15 +477,15 @@
     <string name="feature_progress">progreso</string>
     <string name="progress_title">O teu progreso</string>
     <string name="progress_empty">Aínda non rexistraches ningún adestramento. Despois da primeira sesión verás aquí os teus récords, o volume por músculo e a túa racha.</string>
-    <string name="progress_streak">Racha</string>
-    <string name="progress_weeks_value">%1$d sem.</string>
+    <string name="progress_streak">Racha (semanas)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Esta semana</string>
     <string name="progress_of_goal">%1$d de %2$d</string>
     <string name="progress_last_30">Adestramentos en 30 días</string>
     <string name="progress_volume">Volume total</string>
     <string name="progress_records">Récords recentes</string>
     <string name="progress_new_record">Novo récord!</string>
-    <string name="progress_best_1rm">1RM est. %1$s kg</string>
+    <string name="progress_best_1rm">1RM estimado: %1$s kg</string>
     <string name="progress_best_reps">Mellor: %1$d repeticións</string>
     <string name="progress_muscles">Series por músculo</string>
     <string name="progress_muscles_note">Cada serie conta 1 para cada músculo que de verdade a traballa; as partes dunha serie suman 0,5 entre todas. A barra verde é esta semana.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Preferencias</string>
     <string name="account_privacy">Privacidade</string>
     <string name="account_help">Axuda</string>
+    <string name="fb_hint_access">Opcional. TRAZO axusta as series a partir das túas respostas. Marcar molestias non cambia os teus exercicios.</string>
+    <string name="research_summary">Os teus datos de adestramento, sen nome nin correo, usaríanse só para mellorar os xeradores de plans. Non se venden nin se ceden, e podes desactivalo cando queiras.</string>
+    <string name="research_read_all">Ler todo</string>
 </resources>

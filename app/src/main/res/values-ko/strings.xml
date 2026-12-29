@@ -477,15 +477,15 @@
     <string name="feature_progress">진행 상황</string>
     <string name="progress_title">내 진행 상황</string>
     <string name="progress_empty">아직 기록된 운동이 없습니다. 첫 운동 후에 기록, 근육별 운동량, 연속 주 수가 여기에 표시됩니다.</string>
-    <string name="progress_streak">연속</string>
-    <string name="progress_weeks_value">%1$d주</string>
+    <string name="progress_streak">연속(주)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">이번 주</string>
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">30일간 운동</string>
     <string name="progress_volume">총 운동량</string>
     <string name="progress_records">최근 기록</string>
     <string name="progress_new_record">신기록!</string>
-    <string name="progress_best_1rm">추정 1RM %1$s kg</string>
+    <string name="progress_best_1rm">추정 1RM: %1$s kg</string>
     <string name="progress_best_reps">최고: %1$d회</string>
     <string name="progress_muscles">근육별 세트</string>
     <string name="progress_muscles_note">각 세트는 실제로 쓰이는 근육마다 1로 계산하고, 세트의 추가 부분은 합쳐서 0.5를 더합니다. 초록 막대가 이번 주입니다.</string>
@@ -1210,4 +1210,7 @@
     <string name="account_preferences">환경설정</string>
     <string name="account_privacy">개인정보</string>
     <string name="account_help">도움말</string>
+    <string name="fb_hint_access">선택 사항입니다. TRAZO는 답변을 바탕으로 세트를 조정합니다. 불편함을 표시해도 운동은 바뀌지 않습니다.</string>
+    <string name="research_summary">이름과 이메일을 제외한 훈련 데이터는 플랜 생성기를 개선하는 데에만 사용됩니다. 판매하거나 제공하지 않으며 언제든지 끌 수 있습니다.</string>
+    <string name="research_read_all">전체 읽기</string>
 </resources>

@@ -477,15 +477,15 @@
     <string name="feature_progress">napredek</string>
     <string name="progress_title">Tvoj napredek</string>
     <string name="progress_empty">Še ni zabeleženih treningov. Po prvem treningu boš tukaj videl svoje rekorde, obseg po mišicah in svoj niz.</string>
-    <string name="progress_streak">Niz</string>
-    <string name="progress_weeks_value">%1$d ted.</string>
+    <string name="progress_streak">Niz (tedni)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Ta teden</string>
     <string name="progress_of_goal">%1$d od %2$d</string>
     <string name="progress_last_30">Treningi v 30 dneh</string>
     <string name="progress_volume">Skupni obseg</string>
     <string name="progress_records">Zadnji rekordi</string>
     <string name="progress_new_record">Nov rekord!</string>
-    <string name="progress_best_1rm">Ocen. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Ocenjeni 1RM: %1$s kg</string>
     <string name="progress_best_reps">Najboljše: %1$d ponov.</string>
     <string name="progress_muscles">Serije po mišicah</string>
     <string name="progress_muscles_note">Vsaka serija šteje 1 za vsako mišico, ki res dela; deli serije skupaj dodajo 0,5. Zeleni stolpec je ta teden.</string>
@@ -1225,4 +1225,7 @@
     <string name="account_preferences">Nastavitve</string>
     <string name="account_privacy">Zasebnost</string>
     <string name="account_help">Pomoč</string>
+    <string name="fb_hint_access">Neobvezno. TRAZO prilagodi serije glede na tvoje odgovore. Označevanje nelagodja ne spremeni vaj.</string>
+    <string name="research_summary">Tvoji podatki o vadbi, brez imena in e-pošte, bi se uporabili le za izboljšanje generatorjev načrtov. Ne prodajamo in ne posredujemo jih, to pa lahko kadar koli izklopiš.</string>
+    <string name="research_read_all">Preberi vse</string>
 </resources>

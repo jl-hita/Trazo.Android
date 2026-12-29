@@ -477,15 +477,15 @@
     <string name="feature_progress">ilerleme</string>
     <string name="progress_title">İlerlemen</string>
     <string name="progress_empty">Henüz kayıtlı antrenman yok. İlk seansından sonra rekorlarını, kas başına hacmini ve serini burada göreceksin.</string>
-    <string name="progress_streak">Seri</string>
-    <string name="progress_weeks_value">%1$d hf.</string>
+    <string name="progress_streak">Seri (hafta)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Bu hafta</string>
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">30 gündeki antrenmanlar</string>
     <string name="progress_volume">Toplam hacim</string>
     <string name="progress_records">Son rekorlar</string>
     <string name="progress_new_record">Yeni rekor!</string>
-    <string name="progress_best_1rm">Tah. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Tahmini 1RM: %1$s kg</string>
     <string name="progress_best_reps">En iyi: %1$d tekrar</string>
     <string name="progress_muscles">Kas başına set</string>
     <string name="progress_muscles_note">Her set, gerçekten çalışan her kas için 1 sayılır; bir setin parçaları toplamda 0,5 ekler. Yeşil çubuk bu haftadır.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Tercihler</string>
     <string name="account_privacy">Gizlilik</string>
     <string name="account_help">Yardım</string>
+    <string name="fb_hint_access">İsteğe bağlı. TRAZO setleri yanıtlarına göre ayarlar. Rahatsızlık işaretlemek egzersizlerini değiştirmez.</string>
+    <string name="research_summary">Antrenman verilerin, adın ve e-postan olmadan, yalnızca plan oluşturucuları geliştirmek için kullanılır. Satılmaz ve paylaşılmaz; istediğin zaman kapatabilirsin.</string>
+    <string name="research_read_all">Tamamını oku</string>
 </resources>
