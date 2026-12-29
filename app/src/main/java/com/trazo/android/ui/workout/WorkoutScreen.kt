@@ -289,7 +289,7 @@ fun WorkoutScreen(
         // The height, not WindowInsets.isImeVisible: that one says true until the system sends the insets, which on Android 14
         // and older may never happen, and it hid these actions with no keyboard on the screen.
         val typing = WindowInsets.ime.getBottom(LocalDensity.current) > 0
-        if (!typing) TrazoLink(onClick = viewModel::openAddExercise, modifier = Modifier.padding(horizontal = 16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_add_exercise)) }
+        if (!typing && state.rest == null) TrazoLink(onClick = viewModel::openAddExercise, modifier = Modifier.padding(horizontal = 16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_add_exercise)) }
         if (!typing && offerExactAlarm && exactAlarm != null) ExactAlarmCard(
             onAllow = exactAlarm.allow, onDecline = { exactAlarm.decline(); exactAlarmDeclined = true }
         )
