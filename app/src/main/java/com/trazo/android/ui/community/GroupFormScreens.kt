@@ -13,6 +13,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.data.community.GroupInviteCodes
+import com.trazo.android.data.net.ApiError
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.theme.TrazoField
 
@@ -72,4 +73,28 @@ fun JoinGroupScreen(viewModel: JoinGroupViewModel, onBack: () -> Unit, onJoined:
             WideButton(stringResource(R.string.community_decline), { viewModel.decline(onBack) }, enabled = !state.busy)
         }
     }
+    if (state.needsRules) RulesDialog(state.busy, state.error, viewModel::acceptRules, viewModel::dismissRules)
+}
+
+/** The same two confirmations as the welcome of the tab, for someone who arrives by an invitation before having entered Community. */
+@Composable
+private fun RulesDialog(busy: Boolean, error: ApiError?, onAccept: () -> Unit, onDismiss: () -> Unit) {
+    var age by rememberSaveable { mutableStateOf(false) }
+    var rules by rememberSaveable { mutableStateOf(false) }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.nav_community)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(stringResource(R.string.community_share_help))
+                Text(stringResource(R.string.community_rules))
+                Column { LegalLinks() }
+                CheckRow(stringResource(R.string.community_age), age) { age = it }
+                CheckRow(stringResource(R.string.community_accept_rules), rules) { rules = it }
+                ActionError(error)
+            }
+        },
+        confirmButton = { TextButton(onClick = onAccept, enabled = age && rules && !busy) { Text(stringResource(R.string.community_enter)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } }
+    )
 }
