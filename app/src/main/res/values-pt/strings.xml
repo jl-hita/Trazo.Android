@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Não há sessões planejadas nesta semana.</string>
     <string name="plan_overview">Ver o plano completo</string>
     <string name="plan_history">Histórico de sessões</string>
-    <string name="plan_adjustments">Ajustes do TRAZO</string>
+    <string name="plan_adjustments">Alterações do plano</string>
     <string name="feature_adaptations">ajustes</string>
-    <string name="adjustments_title">Ajustes do TRAZO</string>
+    <string name="adjustments_title">Alterações do plano</string>
     <string name="adjustments_totals_block">Este bloco · Ajustes: %1$d · Sessões ajustadas: %2$d · Revisões sem mudanças: %3$d</string>
     <string name="adjustments_totals_plan">Plano inteiro · Ajustes: %1$d · Sessões ajustadas: %2$d · Revisões sem mudanças: %3$d</string>
     <string name="adjustments_block_empty">Ainda não há ajustes neste bloco.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d de %2$d</string>
     <string name="progress_last_30">Treinos em 30 dias</string>
     <string name="progress_volume">Volume total</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Recordes recentes</string>
     <string name="progress_new_record">Novo recorde!</string>
     <string name="progress_best_1rm">1RM est. %1$s kg</string>
@@ -1202,4 +1201,10 @@
     <string name="push_community_joined">Alguém entrou no teu grupo.</string>
     <string name="push_community_goal">O teu grupo cumpriu um desafio.</string>
     <string name="push_community_kudos">Recebeste um incentivo.</string>
+    <string name="workout_previous_exercise">Exercício anterior</string>
+    <string name="workout_next_exercise">Exercício seguinte</string>
+    <string name="workout_exercise_of">Exercício %1$d de %2$d</string>
+    <string name="workout_show_all">Ver todos</string>
+    <string name="workout_one_by_one">Um de cada vez</string>
+    <string name="workout_same_as_last">Igual à última vez</string>
 </resources>

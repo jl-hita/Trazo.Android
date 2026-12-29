@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">今週予定されているトレーニングはありません。</string>
     <string name="plan_overview">プラン全体を見る</string>
     <string name="plan_history">トレーニング履歴</string>
-    <string name="plan_adjustments">TRAZOの調整</string>
+    <string name="plan_adjustments">プランの変更</string>
     <string name="feature_adaptations">調整</string>
-    <string name="adjustments_title">TRAZOの調整</string>
+    <string name="adjustments_title">プランの変更</string>
     <string name="adjustments_totals_block">このブロック：%2$d回のトレーニングで調整%1$d件 · 変更なしの確認%3$d件</string>
     <string name="adjustments_totals_plan">プラン全体：%2$d回のトレーニングで調整%1$d件 · 変更なしの確認%3$d件</string>
     <string name="adjustments_block_empty">このブロックにはまだ調整がありません。</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d／%2$d</string>
     <string name="progress_last_30">30日間のトレーニング</string>
     <string name="progress_volume">総ボリューム</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">最近の記録</string>
     <string name="progress_new_record">自己新記録！</string>
     <string name="progress_best_1rm">推定1RM %1$s kg</string>
@@ -1192,4 +1191,10 @@
     <string name="push_community_joined">グループに新しいメンバーが参加しました。</string>
     <string name="push_community_goal">グループがチャレンジを達成しました。</string>
     <string name="push_community_kudos">応援が届きました。</string>
+    <string name="workout_previous_exercise">前の種目</string>
+    <string name="workout_next_exercise">次の種目</string>
+    <string name="workout_exercise_of">種目 %1$d/%2$d</string>
+    <string name="workout_show_all">すべて表示</string>
+    <string name="workout_one_by_one">1つずつ</string>
+    <string name="workout_same_as_last">前回と同じ</string>
 </resources>

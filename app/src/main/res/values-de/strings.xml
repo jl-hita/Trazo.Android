@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Diese Woche sind keine Einheiten geplant.</string>
     <string name="plan_overview">Gesamten Plan ansehen</string>
     <string name="plan_history">Einheitenverlauf</string>
-    <string name="plan_adjustments">TRAZO-Anpassungen</string>
+    <string name="plan_adjustments">Planänderungen</string>
     <string name="feature_adaptations">Anpassungen</string>
-    <string name="adjustments_title">TRAZO-Anpassungen</string>
+    <string name="adjustments_title">Planänderungen</string>
     <string name="adjustments_totals_block">Dieser Block · Anpassungen: %1$d · Angepasste Einheiten: %2$d · Prüfungen ohne Änderung: %3$d</string>
     <string name="adjustments_totals_plan">Gesamter Plan · Anpassungen: %1$d · Angepasste Einheiten: %2$d · Prüfungen ohne Änderung: %3$d</string>
     <string name="adjustments_block_empty">In diesem Block gibt es noch keine Anpassungen.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d von %2$d</string>
     <string name="progress_last_30">Trainings in 30 Tagen</string>
     <string name="progress_volume">Gesamtumfang</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Neueste Rekorde</string>
     <string name="progress_new_record">Neuer Rekord!</string>
     <string name="progress_best_1rm">Gesch. 1RM %1$s kg</string>
@@ -1197,4 +1196,10 @@
     <string name="push_community_joined">Jemand ist deiner Gruppe beigetreten.</string>
     <string name="push_community_goal">Deine Gruppe hat eine Challenge geschafft.</string>
     <string name="push_community_kudos">Du hast Applaus bekommen.</string>
+    <string name="workout_previous_exercise">Vorherige Übung</string>
+    <string name="workout_next_exercise">Nächste Übung</string>
+    <string name="workout_exercise_of">Übung %1$d von %2$d</string>
+    <string name="workout_show_all">Alle anzeigen</string>
+    <string name="workout_one_by_one">Einzeln</string>
+    <string name="workout_same_as_last">Wie beim letzten Mal</string>
 </resources>

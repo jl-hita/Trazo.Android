@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">W tym tygodniu nie ma zaplanowanych sesji.</string>
     <string name="plan_overview">Zobacz cały plan</string>
     <string name="plan_history">Historia sesji</string>
-    <string name="plan_adjustments">Korekty TRAZO</string>
+    <string name="plan_adjustments">Zmiany w planie</string>
     <string name="feature_adaptations">korekty</string>
-    <string name="adjustments_title">Korekty TRAZO</string>
+    <string name="adjustments_title">Zmiany w planie</string>
     <string name="adjustments_totals_block">Ten blok — korekty: %1$d w %2$d sesjach · przeglądy bez zmian: %3$d</string>
     <string name="adjustments_totals_plan">Cały plan — korekty: %1$d w %2$d sesjach · przeglądy bez zmian: %3$d</string>
     <string name="adjustments_block_empty">W tym bloku nie ma jeszcze korekt.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d z %2$d</string>
     <string name="progress_last_30">Treningi w 30 dni</string>
     <string name="progress_volume">Całkowita objętość</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Ostatnie rekordy</string>
     <string name="progress_new_record">Nowy rekord!</string>
     <string name="progress_best_1rm">Szac. 1RM %1$s kg</string>
@@ -1207,4 +1206,10 @@
     <string name="push_community_joined">Ktoś dołączył do twojej grupy.</string>
     <string name="push_community_goal">Twoja grupa ukończyła wyzwanie.</string>
     <string name="push_community_kudos">Masz nowe brawa.</string>
+    <string name="workout_previous_exercise">Poprzednie ćwiczenie</string>
+    <string name="workout_next_exercise">Następne ćwiczenie</string>
+    <string name="workout_exercise_of">Ćwiczenie %1$d z %2$d</string>
+    <string name="workout_show_all">Pokaż wszystkie</string>
+    <string name="workout_one_by_one">Po jednym</string>
+    <string name="workout_same_as_last">Jak ostatnio</string>
 </resources>

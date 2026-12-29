@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Det er ingen planlagte økter denne uken.</string>
     <string name="plan_overview">Se hele planen</string>
     <string name="plan_history">Øktlogg</string>
-    <string name="plan_adjustments">TRAZOs justeringer</string>
+    <string name="plan_adjustments">Endringer i planen</string>
     <string name="feature_adaptations">justeringer</string>
-    <string name="adjustments_title">TRAZOs justeringer</string>
+    <string name="adjustments_title">Endringer i planen</string>
     <string name="adjustments_totals_block">Denne blokken · Justeringer: %1$d · Justerte økter: %2$d · Gjennomganger uten endring: %3$d</string>
     <string name="adjustments_totals_plan">Hele planen · Justeringer: %1$d · Justerte økter: %2$d · Gjennomganger uten endring: %3$d</string>
     <string name="adjustments_block_empty">Ingen justeringer i denne blokken ennå.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d av %2$d</string>
     <string name="progress_last_30">Treningsøkter på 30 dager</string>
     <string name="progress_volume">Totalt volum</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Siste rekorder</string>
     <string name="progress_new_record">Ny rekord!</string>
     <string name="progress_best_1rm">Est. 1RM %1$s kg</string>
@@ -1197,4 +1196,10 @@
     <string name="push_community_joined">Noen ble med i gruppen din.</string>
     <string name="push_community_goal">Gruppen din fullførte en utfordring.</string>
     <string name="push_community_kudos">Du har fått et heiarop.</string>
+    <string name="workout_previous_exercise">Forrige øvelse</string>
+    <string name="workout_next_exercise">Neste øvelse</string>
+    <string name="workout_exercise_of">Øvelse %1$d av %2$d</string>
+    <string name="workout_show_all">Se alle</string>
+    <string name="workout_one_by_one">Én om gangen</string>
+    <string name="workout_same_as_last">Samme som sist</string>
 </resources>

@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">이번 주에 예정된 운동이 없습니다.</string>
     <string name="plan_overview">전체 플랜 보기</string>
     <string name="plan_history">운동 기록</string>
-    <string name="plan_adjustments">TRAZO 조정</string>
+    <string name="plan_adjustments">플랜 변경 내역</string>
     <string name="feature_adaptations">조정</string>
-    <string name="adjustments_title">TRAZO 조정</string>
+    <string name="adjustments_title">플랜 변경 내역</string>
     <string name="adjustments_totals_block">이 블록: 운동 %2$d회에서 조정 %1$d건 · 변경 없는 검토 %3$d건</string>
     <string name="adjustments_totals_plan">전체 플랜: 운동 %2$d회에서 조정 %1$d건 · 변경 없는 검토 %3$d건</string>
     <string name="adjustments_block_empty">이 블록에는 아직 조정이 없습니다.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">30일간 운동</string>
     <string name="progress_volume">총 운동량</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">최근 기록</string>
     <string name="progress_new_record">신기록!</string>
     <string name="progress_best_1rm">추정 1RM %1$s kg</string>
@@ -1192,4 +1191,10 @@
     <string name="push_community_joined">그룹에 새 멤버가 참여했습니다.</string>
     <string name="push_community_goal">그룹이 챌린지를 달성했습니다.</string>
     <string name="push_community_kudos">응원을 받았습니다.</string>
+    <string name="workout_previous_exercise">이전 운동</string>
+    <string name="workout_next_exercise">다음 운동</string>
+    <string name="workout_exercise_of">운동 %1$d/%2$d</string>
+    <string name="workout_show_all">모두 보기</string>
+    <string name="workout_one_by_one">하나씩</string>
+    <string name="workout_same_as_last">지난번과 동일</string>
 </resources>

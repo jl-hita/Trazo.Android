@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Inga pass är planerade den här veckan.</string>
     <string name="plan_overview">Visa hela planen</string>
     <string name="plan_history">Passhistorik</string>
-    <string name="plan_adjustments">TRAZO:s justeringar</string>
+    <string name="plan_adjustments">Ändringar i planen</string>
     <string name="feature_adaptations">justeringar</string>
-    <string name="adjustments_title">TRAZO:s justeringar</string>
+    <string name="adjustments_title">Ändringar i planen</string>
     <string name="adjustments_totals_block">Det här blocket · Justeringar: %1$d · Justerade pass: %2$d · Genomgångar utan ändring: %3$d</string>
     <string name="adjustments_totals_plan">Hela planen · Justeringar: %1$d · Justerade pass: %2$d · Genomgångar utan ändring: %3$d</string>
     <string name="adjustments_block_empty">Inga justeringar i det här blocket ännu.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d av %2$d</string>
     <string name="progress_last_30">Träningspass på 30 dagar</string>
     <string name="progress_volume">Total volym</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Senaste rekord</string>
     <string name="progress_new_record">Nytt rekord!</string>
     <string name="progress_best_1rm">Uppsk. 1RM %1$s kg</string>
@@ -1197,4 +1196,10 @@
     <string name="push_community_joined">Någon har gått med i din grupp.</string>
     <string name="push_community_goal">Din grupp har klarat en utmaning.</string>
     <string name="push_community_kudos">Du har fått ett hejarop.</string>
+    <string name="workout_previous_exercise">Föregående övning</string>
+    <string name="workout_next_exercise">Nästa övning</string>
+    <string name="workout_exercise_of">Övning %1$d av %2$d</string>
+    <string name="workout_show_all">Visa alla</string>
+    <string name="workout_one_by_one">En i taget</string>
+    <string name="workout_same_as_last">Som förra gången</string>
 </resources>

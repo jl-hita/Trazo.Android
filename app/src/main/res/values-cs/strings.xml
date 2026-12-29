@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Tento týden nejsou naplánované žádné tréninky.</string>
     <string name="plan_overview">Zobrazit celý plán</string>
     <string name="plan_history">Historie tréninků</string>
-    <string name="plan_adjustments">Úpravy od TRAZO</string>
+    <string name="plan_adjustments">Změny plánu</string>
     <string name="feature_adaptations">úpravy</string>
-    <string name="adjustments_title">Úpravy od TRAZO</string>
+    <string name="adjustments_title">Změny plánu</string>
     <string name="adjustments_totals_block">Tento blok: úprav %1$d v %2$d trénincích · kontrol beze změny %3$d</string>
     <string name="adjustments_totals_plan">Celý plán: úprav %1$d v %2$d trénincích · kontrol beze změny %3$d</string>
     <string name="adjustments_block_empty">V tomto bloku zatím nejsou žádné úpravy.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d z %2$d</string>
     <string name="progress_last_30">Tréninky za 30 dní</string>
     <string name="progress_volume">Celkový objem</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Poslední rekordy</string>
     <string name="progress_new_record">Nový rekord!</string>
     <string name="progress_best_1rm">Odhad. 1RM %1$s kg</string>
@@ -1207,4 +1206,10 @@
     <string name="push_community_joined">Někdo se připojil k vaší skupině.</string>
     <string name="push_community_goal">Vaše skupina splnila výzvu.</string>
     <string name="push_community_kudos">Dostali jste ocenění.</string>
+    <string name="workout_previous_exercise">Předchozí cvik</string>
+    <string name="workout_next_exercise">Další cvik</string>
+    <string name="workout_exercise_of">Cvik %1$d z %2$d</string>
+    <string name="workout_show_all">Zobrazit vše</string>
+    <string name="workout_one_by_one">Po jednom</string>
+    <string name="workout_same_as_last">Jako minule</string>
 </resources>

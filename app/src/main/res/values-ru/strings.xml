@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">На этой неделе нет запланированных тренировок.</string>
     <string name="plan_overview">Весь план</string>
     <string name="plan_history">История тренировок</string>
-    <string name="plan_adjustments">Корректировки TRAZO</string>
+    <string name="plan_adjustments">Изменения плана</string>
     <string name="feature_adaptations">корректировки</string>
-    <string name="adjustments_title">Корректировки TRAZO</string>
+    <string name="adjustments_title">Изменения плана</string>
     <string name="adjustments_totals_block">Этот блок: корректировок %1$d (тренировок %2$d) · проверок без изменений %3$d</string>
     <string name="adjustments_totals_plan">Весь план: корректировок %1$d (тренировок %2$d) · проверок без изменений %3$d</string>
     <string name="adjustments_block_empty">В этом блоке пока нет корректировок.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d из %2$d</string>
     <string name="progress_last_30">Тренировки за 30 дней</string>
     <string name="progress_volume">Общий объём</string>
-    <string name="progress_tons">%1$.1f т</string>
     <string name="progress_records">Последние рекорды</string>
     <string name="progress_new_record">Новый рекорд!</string>
     <string name="progress_best_1rm">Оценка 1ПМ %1$s кг</string>
@@ -1207,4 +1206,10 @@
     <string name="push_community_joined">В вашу группу кто-то вступил.</string>
     <string name="push_community_goal">Ваша группа прошла испытание.</string>
     <string name="push_community_kudos">Вас поддержали.</string>
+    <string name="workout_previous_exercise">Предыдущее упражнение</string>
+    <string name="workout_next_exercise">Следующее упражнение</string>
+    <string name="workout_exercise_of">Упражнение %1$d из %2$d</string>
+    <string name="workout_show_all">Показать все</string>
+    <string name="workout_one_by_one">По одному</string>
+    <string name="workout_same_as_last">Как в прошлый раз</string>
 </resources>

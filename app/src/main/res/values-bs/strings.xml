@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Ove sedmice nema planiranih treninga.</string>
     <string name="plan_overview">Prikaži cijeli plan</string>
     <string name="plan_history">Historija treninga</string>
-    <string name="plan_adjustments">TRAZO prilagodbe</string>
+    <string name="plan_adjustments">Promjene plana</string>
     <string name="feature_adaptations">prilagodbe</string>
-    <string name="adjustments_title">TRAZO prilagodbe</string>
+    <string name="adjustments_title">Promjene plana</string>
     <string name="adjustments_totals_block">Ovaj blok: prilagodbi %1$d u %2$d treninga · provjera bez promjene %3$d</string>
     <string name="adjustments_totals_plan">Cijeli plan: prilagodbi %1$d u %2$d treninga · provjera bez promjene %3$d</string>
     <string name="adjustments_block_empty">U ovom bloku još nema prilagodbi.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d od %2$d</string>
     <string name="progress_last_30">Treninzi u 30 dana</string>
     <string name="progress_volume">Ukupni volumen</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Nedavni rekordi</string>
     <string name="progress_new_record">Novi rekord!</string>
     <string name="progress_best_1rm">Procj. 1RM %1$s kg</string>
@@ -1202,4 +1201,10 @@
     <string name="push_community_joined">Neko se pridružio vašoj grupi.</string>
     <string name="push_community_goal">Vaša grupa je ispunila izazov.</string>
     <string name="push_community_kudos">Primili ste pohvalu.</string>
+    <string name="workout_previous_exercise">Prethodna vježba</string>
+    <string name="workout_next_exercise">Sljedeća vježba</string>
+    <string name="workout_exercise_of">Vježba %1$d od %2$d</string>
+    <string name="workout_show_all">Prikaži sve</string>
+    <string name="workout_one_by_one">Jednu po jednu</string>
+    <string name="workout_same_as_last">Kao prošli put</string>
 </resources>

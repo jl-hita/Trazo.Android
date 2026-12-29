@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Tälle viikolle ei ole suunniteltu treenejä.</string>
     <string name="plan_overview">Näytä koko ohjelma</string>
     <string name="plan_history">Treenihistoria</string>
-    <string name="plan_adjustments">TRAZON muutokset</string>
+    <string name="plan_adjustments">Ohjelman muutokset</string>
     <string name="feature_adaptations">muutokset</string>
-    <string name="adjustments_title">TRAZON muutokset</string>
+    <string name="adjustments_title">Ohjelman muutokset</string>
     <string name="adjustments_totals_block">Tämä jakso · Muutokset: %1$d · Muutetut treenit: %2$d · Tarkistukset ilman muutoksia: %3$d</string>
     <string name="adjustments_totals_plan">Koko ohjelma · Muutokset: %1$d · Muutetut treenit: %2$d · Tarkistukset ilman muutoksia: %3$d</string>
     <string name="adjustments_block_empty">Tässä jaksossa ei ole vielä muutoksia.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d / %2$d</string>
     <string name="progress_last_30">Treenit 30 päivässä</string>
     <string name="progress_volume">Kokonaismäärä</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Viimeisimmät ennätykset</string>
     <string name="progress_new_record">Uusi ennätys!</string>
     <string name="progress_best_1rm">Arv. 1RM %1$s kg</string>
@@ -1197,4 +1196,10 @@
     <string name="push_community_joined">Joku liittyi ryhmääsi.</string>
     <string name="push_community_goal">Ryhmäsi suoritti haasteen.</string>
     <string name="push_community_kudos">Sait kannustuksen.</string>
+    <string name="workout_previous_exercise">Edellinen liike</string>
+    <string name="workout_next_exercise">Seuraava liike</string>
+    <string name="workout_exercise_of">Liike %1$d/%2$d</string>
+    <string name="workout_show_all">Näytä kaikki</string>
+    <string name="workout_one_by_one">Yksi kerrallaan</string>
+    <string name="workout_same_as_last">Kuten viimeksi</string>
 </resources>

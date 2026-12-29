@@ -232,7 +232,8 @@ fun ExercisePrescription(
                 )
             }
         }
-        Row {
+        @OptIn(ExperimentalLayoutApi::class)
+        FlowRow {
             if (onSwap != null) TrazoLink(onClick = onSwap, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_swap)) }
             TrazoLink(onClick = { onExercise(ex.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.session_view_exercise)) }
             if (onExplain != null) TrazoLink(onClick = onExplain, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.expl_link)) }

@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Questa settimana non ci sono sessioni pianificate.</string>
     <string name="plan_overview">Vedi il piano completo</string>
     <string name="plan_history">Cronologia delle sessioni</string>
-    <string name="plan_adjustments">Modifiche di TRAZO</string>
+    <string name="plan_adjustments">Modifiche al piano</string>
     <string name="feature_adaptations">modifiche</string>
-    <string name="adjustments_title">Modifiche di TRAZO</string>
+    <string name="adjustments_title">Modifiche al piano</string>
     <string name="adjustments_totals_block">Questo blocco · Modifiche: %1$d · Sessioni modificate: %2$d · Revisioni senza cambiamenti: %3$d</string>
     <string name="adjustments_totals_plan">Piano intero · Modifiche: %1$d · Sessioni modificate: %2$d · Revisioni senza cambiamenti: %3$d</string>
     <string name="adjustments_block_empty">Non ci sono ancora modifiche in questo blocco.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d di %2$d</string>
     <string name="progress_last_30">Allenamenti in 30 giorni</string>
     <string name="progress_volume">Volume totale</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Record recenti</string>
     <string name="progress_new_record">Nuovo record!</string>
     <string name="progress_best_1rm">1RM stim. %1$s kg</string>
@@ -1202,4 +1201,10 @@
     <string name="push_community_joined">Qualcuno è entrato nel tuo gruppo.</string>
     <string name="push_community_goal">Il tuo gruppo ha completato una sfida.</string>
     <string name="push_community_kudos">Hai ricevuto un incoraggiamento.</string>
+    <string name="workout_previous_exercise">Esercizio precedente</string>
+    <string name="workout_next_exercise">Esercizio successivo</string>
+    <string name="workout_exercise_of">Esercizio %1$d di %2$d</string>
+    <string name="workout_show_all">Vedi tutti</string>
+    <string name="workout_one_by_one">Uno alla volta</string>
+    <string name="workout_same_as_last">Come l\'ultima volta</string>
 </resources>

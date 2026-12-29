@@ -41,9 +41,9 @@
     <string name="plan_no_sessions">Aquesta setmana no hi ha sessions planificades.</string>
     <string name="plan_overview">Veure el pla complet</string>
     <string name="plan_history">Historial de sessions</string>
-    <string name="plan_adjustments">Ajustos de TRAZO</string>
+    <string name="plan_adjustments">Canvis del pla</string>
     <string name="feature_adaptations">ajustos</string>
-    <string name="adjustments_title">Ajustos de TRAZO</string>
+    <string name="adjustments_title">Canvis del pla</string>
     <string name="adjustments_totals_block">Aquest bloc · Ajustos: %1$d · Sessions ajustades: %2$d · Revisions sense canvis: %3$d</string>
     <string name="adjustments_totals_plan">Tot el pla · Ajustos: %1$d · Sessions ajustades: %2$d · Revisions sense canvis: %3$d</string>
     <string name="adjustments_block_empty">Encara no hi ha ajustos en aquest bloc.</string>
@@ -483,7 +483,6 @@
     <string name="progress_of_goal">%1$d de %2$d</string>
     <string name="progress_last_30">Entrenaments en 30 dies</string>
     <string name="progress_volume">Volum total</string>
-    <string name="progress_tons">%1$.1f t</string>
     <string name="progress_records">Rècords recents</string>
     <string name="progress_new_record">Nou rècord!</string>
     <string name="progress_best_1rm">1RM est. %1$s kg</string>
@@ -1202,4 +1201,10 @@
     <string name="push_community_joined">Algú s’ha unit al teu grup.</string>
     <string name="push_community_goal">El teu grup ha aconseguit un repte.</string>
     <string name="push_community_kudos">Has rebut ànims.</string>
+    <string name="workout_previous_exercise">Exercici anterior</string>
+    <string name="workout_next_exercise">Exercici següent</string>
+    <string name="workout_exercise_of">Exercici %1$d de %2$d</string>
+    <string name="workout_show_all">Veure\'ls tots</string>
+    <string name="workout_one_by_one">D\'un en un</string>
+    <string name="workout_same_as_last">Igual que l\'última vegada</string>
 </resources>
