@@ -83,6 +83,8 @@ object Routes {
     const val ADJUSTMENTS = "adjustments"
     const val BLOCK = "block"
     const val PROGRESS = "progress"
+    const val JOURNAL_WORKOUT = "journal/{id}"
+    fun journalWorkout(id: String) = "journal/$id"
     const val REFERRALS = "referrals"
     const val FEEDBACK = "feedback"
     const val DELETE_ACCOUNT = "account/delete"
@@ -258,6 +260,10 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         autoNeedsPremium = access?.canUpgrade == true,
                         painHolds = { PainHoldsCard(holds, version = delivered, onLifted = { planVm.load() }) },
                         nothingHeld = holdsState.nothingHeld,
+                        recap = {
+                            val recapVm: com.trazo.android.ui.journal.RecapViewModel = containerViewModel { com.trazo.android.ui.journal.RecapViewModel(it.journal) }
+                            com.trazo.android.ui.journal.WeekRecap(recapVm, version = delivered, onOpen = { nav.navigateTab(Routes.PROGRESS) })
+                        },
                         weekExtra = { week -> com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) }) }
                     )
                 }
@@ -331,9 +337,30 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                 }
                 composable(Routes.PROGRESS) {
                     val vm: com.trazo.android.ui.progress.ProgressViewModel = containerViewModel { com.trazo.android.ui.progress.ProgressViewModel(it.plans) }
-                    com.trazo.android.ui.progress.ProgressScreen(vm, onOpenSession = { nav.navigate(Routes.session(it)) }, energy = {
-                        com.trazo.android.ui.energy.EnergyProgressCard(c.energy, onBodyData = { nav.navigate(Routes.ENERGY) }, onActivities = { nav.navigate(Routes.ACTIVITIES) })
-                    })
+                    com.trazo.android.ui.journal.ProgressHub(
+                        overview = {
+                            com.trazo.android.ui.progress.ProgressScreen(vm, onOpenSession = { nav.navigate(Routes.session(it)) }, energy = {
+                                com.trazo.android.ui.energy.EnergyProgressCard(c.energy, onBodyData = { nav.navigate(Routes.ENERGY) }, onActivities = { nav.navigate(Routes.ACTIVITIES) })
+                            })
+                        },
+                        journal = {
+                            val journalVm: com.trazo.android.ui.journal.JournalViewModel = containerViewModel { com.trazo.android.ui.journal.JournalViewModel(it.journal) }
+                            com.trazo.android.ui.journal.JournalContent(journalVm, onOpen = { nav.navigate(Routes.journalWorkout(it)) })
+                        },
+                        analysis = {
+                            val analysisVm: com.trazo.android.ui.journal.AnalysisViewModel = containerViewModel { com.trazo.android.ui.journal.AnalysisViewModel(it.journal) }
+                            com.trazo.android.ui.journal.AnalysisContent(analysisVm)
+                        },
+                        profile = {
+                            val profileVm: com.trazo.android.ui.journal.ProfileViewModel = containerViewModel { com.trazo.android.ui.journal.ProfileViewModel(it.journal) }
+                            com.trazo.android.ui.journal.ProfileContent(profileVm, user?.displayName)
+                        }
+                    )
+                }
+                composable(Routes.JOURNAL_WORKOUT, listOf(navArgument("id") { type = NavType.StringType })) { entry ->
+                    val id = entry.arguments?.getString("id").orEmpty()
+                    val vm: com.trazo.android.ui.journal.WorkoutDetailViewModel = containerViewModel(key = "journal-$id") { com.trazo.android.ui.journal.WorkoutDetailViewModel(it.journal, id) }
+                    com.trazo.android.ui.journal.WorkoutDetailScreen(vm, onBack = { nav.popBackStack() })
                 }
                 composable(Routes.ENERGY) {
                     val vm: com.trazo.android.ui.energy.BodyDataViewModel = containerViewModel { com.trazo.android.ui.energy.BodyDataViewModel(it.energy, it.healthConsent) }

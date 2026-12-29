@@ -59,6 +59,8 @@ fun PlanScreen(
     autoNeedsPremium: Boolean = false,
     /** What goes under the sessions of the week: runs, rides and swims. */
     weekExtra: @Composable (WeekView) -> Unit = {},
+    /** What has been done this week, under what comes next. */
+    recap: @Composable () -> Unit = {},
     onPrograms: () -> Unit = {},
     onResumeWorkout: (String) -> Unit = {},
     /** What pain is holding back, with the question that can lift it. */
@@ -118,6 +120,7 @@ fun PlanScreen(
                 }
                 // A finished plan has nothing "next": the way on is the button to create the following plan, below.
                 state.next?.takeIf { week.timeline != "Finished" }?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache, nothingHeld = nothingHeld) } }
+                item(key = "recap") { recap() }
                 if (state.fromCache) item { Notice(stringResource(R.string.offline_copy)) }
                 if (pending > 0) item {
                     Notice(stringResource(R.string.plan_pending_logs, pending))

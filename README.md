@@ -20,6 +20,7 @@ TRAZO helps lifters follow a structured programme, record each session and track
 - **Personalised plans.** A guided setup captures training goal, experience, weekly availability, session length, equipment and limitations. The server generates the programme and decides what comes next.
 - **Structured training.** Macrocycle phases, training blocks, weekly schedules and exercise prescriptions are presented in the app.
 - **Workout tracking.** Record sets, repetitions, loads, RIR and session feedback. Workouts can be logged for the day they actually took place, including previous days.
+- **Journal, analysis and sporting profile.** A calendar of every workout, any period beside an equivalent one, week, month and year summaries, milestones and image cards the user chooses to share. The figures come from the backend (`docs/training-journal.md` there); a server without those routes is reported as not offering them yet.
 - **Progression and adaptation.** The backend uses training history and feedback to adjust upcoming loads, volume and intensity. The app displays those decisions and their context.
 - **Exercise catalogue.** Browse and filter exercises, inspect details and replace an exercise with a suitable alternative.
 - **Flexible scheduling.** Plans can use a calendar or rotate sessions in sequence, without fixed weekdays.

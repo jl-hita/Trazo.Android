@@ -84,6 +84,8 @@ class AppContainer(context: Context) {
         com.trazo.android.data.repo.SharedPreferencesAppVersionStore(appContext), BuildConfig.VERSION_CODE
     )
 
+    val journal = com.trazo.android.data.repo.JournalRepository(network.create(com.trazo.android.data.api.JournalApi::class.java))
+
     val feedback: com.trazo.android.data.api.FeedbackApi = network.create(com.trazo.android.data.api.FeedbackApi::class.java)
 
     val dataExport: com.trazo.android.data.api.ExportApi = network.create(com.trazo.android.data.api.ExportApi::class.java)
@@ -144,6 +146,8 @@ class AppContainer(context: Context) {
         exerciseCache.clear()
         healthConsent.clear()
         researchPromptStore.clear()
+        // A card drawn to be shared holds training figures.
+        File(appContext.cacheDir, "share").deleteRecursively()
         owner.set(null)
     }
 
