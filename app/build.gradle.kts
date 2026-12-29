@@ -140,3 +140,6 @@ dependencies {
  androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
  debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
+
+// R8KeepRulesTest reads the rules file: a change there must run the tests again.
+tasks.withType<Test>().configureEach { inputs.file("proguard-rules.pro") }

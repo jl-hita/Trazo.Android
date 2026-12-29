@@ -3,6 +3,10 @@
 # Referral DTOs are also parsed reflectively by Retrofit/Gson. Keeping only data.model/auth is not enough:
 # R8 can otherwise rename/remove their JSON fields or generic list signatures in minified release builds.
 -keep class com.trazo.android.data.referral.** { *; }
+# Community contracts live next to their API: without this Gson cannot build the answers and opening the tab crashes (ClassCastException).
+-keep class com.trazo.android.data.community.** { *; }
+# Request body declared next to its API: a renamed field would be sent to the server.
+-keep class com.trazo.android.data.api.LanguageRequest { *; }
 -keep class com.trazo.android.data.model.** { *; }
 -keep class com.trazo.android.auth.** { *; }
 -keep class com.trazo.android.data.local.Pending** { *; }
