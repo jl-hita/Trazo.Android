@@ -1,5 +1,6 @@
 package com.trazo.android.ui.onboarding
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -15,6 +16,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
+import com.trazo.android.data.model.PlanPreview
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.plan.MusclePriorities
 import com.trazo.android.ui.plan.PriorityLifts
@@ -105,193 +107,223 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
         )
     }
     Column(Modifier.fillMaxSize()) {
-        TrazoTopBar(state.program?.program?.name ?: stringResource(R.string.onb_title), onBack)
+        val back = { if (!viewModel.back()) onBack() }
+        BackHandler(onBack = back)
+        TrazoTopBar(state.program?.program?.name ?: stringResource(R.string.onb_title), back)
         val options = state.options
+        val preview = state.preview
+        // Every step, and the preview, starts at its top.
+        val scroll = key(state.step, preview != null) { rememberScrollState() }
         when {
             state.loadingOptions -> LoadingBox()
             options == null -> ErrorBox(state.error ?: com.trazo.android.data.net.ApiError(com.trazo.android.data.net.ErrorKind.Unknown), viewModel::loadOptions)
-            else -> Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                // A ready-made program says what it is instead of asking what it fixes.
+            preview != null -> PreviewWeek(preview, state.error, Modifier.weight(1f).verticalScroll(scroll).padding(16.dp))
+            else -> Column(Modifier.weight(1f).verticalScroll(scroll).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                // A ready-made program is one page; a plan of your own is asked in three steps.
                 val program = state.program
-                if (program != null) {
-                    ProgramSheet(program)
-                    if (state.muscleChoices > 0) {
-                        SectionTitle(stringResource(R.string.program_choose_muscles, state.muscleChoices))
-                        ChipGroup(MusclePriorities.muscles, state.musclePriorities.keys, Labels::muscle, viewModel::toggleProgramMuscle)
-                    }
-                } else {
-                    Text(stringResource(R.string.onb_intro), color = TrazoPalette.TextSecondary)
+                val step = if (program == null) state.step else null
+                if (step != null) {
+                    Text(stringResource(R.string.onb_step, step + 1, OnboardingState.STEPS), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelMedium)
+                    LinearProgressIndicator(progress = { (step + 1f) / OnboardingState.STEPS }, modifier = Modifier.fillMaxWidth(), color = TrazoPalette.Link, trackColor = TrazoPalette.Border)
+                    Text(
+                        stringResource(listOf(R.string.onb_step_you, R.string.onb_step_week, R.string.onb_step_details)[step]),
+                        style = MaterialTheme.typography.titleLarge
+                    )
+                }
+                if (step == null || step == 0) {
+                    // A ready-made program says what it is instead of asking what it fixes.
+                    if (program != null) {
+                        ProgramSheet(program)
+                        if (state.muscleChoices > 0) {
+                            SectionTitle(stringResource(R.string.program_choose_muscles, state.muscleChoices))
+                            ChipGroup(MusclePriorities.muscles, state.musclePriorities.keys, Labels::muscle, viewModel::toggleProgramMuscle)
+                        }
+                    } else {
+                        Text(stringResource(R.string.onb_intro), color = TrazoPalette.TextSecondary)
 
-                    GoalHeader(options.goals)
-                    ChipGroup(options.goals, setOf(state.goal), Labels::goal, viewModel::setGoal)
+                        GoalHeader(options.goals)
+                        ChipGroup(options.goals, setOf(state.goal), Labels::goal, viewModel::setGoal)
+                    }
+
+                    SectionTitle(stringResource(R.string.onb_level))
+                    val levels = program?.let { p -> options.experience.drop(options.experience.indexOf(p.program.minimumExperience).coerceAtLeast(0)) }
+                    ChipGroup(levels ?: options.experience, setOf(state.experience), Labels::experience, viewModel::setExperience)
+
+                    // The starting point is only offered when the server announces the preparation.
+                    options.preparation?.let { prep ->
+                        SectionTitle(stringResource(R.string.onb_start))
+                        val context = androidx.compose.ui.platform.LocalContext.current
+                        DropdownSelect(
+                            prep.readiness.filter { it in listOf(PreparationChoice.REGULAR, PreparationChoice.NEW, PreparationChoice.RETURNING) },
+                            state.readiness,
+                            {
+                                context.getString(when (it) {
+                                    PreparationChoice.NEW -> R.string.onb_ready_new
+                                    PreparationChoice.RETURNING -> R.string.onb_ready_returning
+                                    else -> R.string.onb_ready_regular
+                                })
+                            },
+                            viewModel::setReadiness
+                        )
+                        if (state.readiness != PreparationChoice.REGULAR) {
+                            Text(stringResource(R.string.onb_ready_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            if (state.readiness == PreparationChoice.RETURNING) {
+                                ChipGroup(
+                                    listOf("short", "long"), setOf(if (state.longBreak) "long" else "short"),
+                                    { context.getString(if (it == "long") R.string.onb_break_long else R.string.onb_break_short, prep.longBreakMonths) },
+                                    { viewModel.setLongBreak(it == "long") }
+                                )
+                            }
+                            Text(androidx.compose.ui.res.pluralStringResource(R.plurals.onb_prep_weeks, state.preparationWeeks, state.preparationWeeks))
+                            Slider(
+                                value = state.preparationWeeks.toFloat(),
+                                onValueChange = { viewModel.setPreparationWeeks(it.toInt()) },
+                                valueRange = prep.minimumWeeks.toFloat()..prep.maximumWeeks.toFloat(),
+                                steps = (prep.maximumWeeks - prep.minimumWeeks - 1).coerceAtLeast(0),
+                                modifier = Modifier.heightIn(min = MinTouch)
+                            )
+                            val after = PreparationChoice.weeksAfter(state.totalWeeks, state.preparationWeeks)
+                            Text(androidx.compose.ui.res.pluralStringResource(R.plurals.onb_prep_then, after, after), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+
+                    SectionTitle(stringResource(R.string.onb_limitations))
+                    Text(stringResource(R.string.onb_limitations_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                    val health = LocalHealthGate.current
+                    ChipGroup(options.limitations, state.limitations, Labels::limitation, { area ->
+                        if (area in state.limitations) viewModel.toggleLimitation(area) else health { viewModel.toggleLimitation(area) }
+                    })
                 }
 
-                SectionTitle(stringResource(R.string.onb_level))
-                val levels = program?.let { p -> options.experience.drop(options.experience.indexOf(p.program.minimumExperience).coerceAtLeast(0)) }
-                ChipGroup(levels ?: options.experience, setOf(state.experience), Labels::experience, viewModel::setExperience)
+                if (step == null || step == 1) {
+                    // The mode is only offered when the server announces it, so an older server keeps the fixed-days flow.
+                    if (program == null && "Sequence" in options.schedulingModes) {
+                        val context = androidx.compose.ui.platform.LocalContext.current
+                        SectionTitle(stringResource(R.string.onb_mode))
+                        ChipGroup(
+                            listOf("Calendar", "Sequence"), setOf(state.schedulingMode),
+                            { context.getString(if (it == "Sequence") R.string.onb_mode_sequence else R.string.onb_mode_calendar) },
+                            viewModel::setSchedulingMode
+                        )
+                        if (state.isSequence) Text(stringResource(R.string.onb_mode_sequence_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                    }
 
-                // The starting point is only offered when the server announces the preparation.
-                options.preparation?.let { prep ->
-                    SectionTitle(stringResource(R.string.onb_start))
-                    val context = androidx.compose.ui.platform.LocalContext.current
-                    DropdownSelect(
-                        prep.readiness.filter { it in listOf(PreparationChoice.REGULAR, PreparationChoice.NEW, PreparationChoice.RETURNING) },
-                        state.readiness,
-                        {
-                            context.getString(when (it) {
-                                PreparationChoice.NEW -> R.string.onb_ready_new
-                                PreparationChoice.RETURNING -> R.string.onb_ready_returning
-                                else -> R.string.onb_ready_regular
-                            })
-                        },
-                        viewModel::setReadiness
+                    if (state.isSequence && program != null) {
+                        Text(stringResource(R.string.onb_mode_sequence_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                    } else if (state.isSequence) {
+                        SectionTitle(stringResource(R.string.onb_sessions_per_cycle))
+                        Text(stringResource(R.string.onb_sessions_hint, options.minimumSessionsPerPeriod, options.maximumSessionsPerPeriod), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                        ChipGroup(
+                            (options.minimumSessionsPerPeriod..options.maximumSessionsPerPeriod).map { it.toString() }, setOf(state.sessionsPerPeriod.toString()),
+                            { it }, { viewModel.setSessionsPerPeriod(it.toInt()) }
+                        )
+                    } else {
+                        SectionTitle(stringResource(R.string.onb_days))
+                        Text(
+                            program?.let { stringResource(R.string.program_days, it.program.sessionsPerWeek) }
+                                ?: stringResource(R.string.onb_days_hint, options.minimumTrainingDays, options.maximumTrainingDays),
+                            color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                        )
+                        DayPicker(options.days, state.days, viewModel::toggleDay)
+                    }
+
+                    Text(stringResource(R.string.onb_minutes,state.sessionMinutes), modifier = Modifier.padding(top = 12.dp))
+                    Slider(
+                        value = state.sessionMinutes.toFloat(),
+                        onValueChange = { viewModel.setSessionMinutes((it / 5).toInt() * 5) },
+                        valueRange = minOf(options.minimumSessionMinutes, state.program?.program?.minimumSessionMinutes ?: options.minimumSessionMinutes).toFloat()..options.maximumSessionMinutes.toFloat(),
+                        modifier = Modifier.heightIn(min = MinTouch)
                     )
-                    if (state.readiness != PreparationChoice.REGULAR) {
-                        Text(stringResource(R.string.onb_ready_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                        if (state.readiness == PreparationChoice.RETURNING) {
-                            ChipGroup(
-                                listOf("short", "long"), setOf(if (state.longBreak) "long" else "short"),
-                                { context.getString(if (it == "long") R.string.onb_break_long else R.string.onb_break_short, prep.longBreakMonths) },
-                                { viewModel.setLongBreak(it == "long") }
+
+                    SectionTitle(stringResource(R.string.onb_equipment))
+                    Text(stringResource(R.string.onb_equipment_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                    OutlinedButton(
+                        onClick = { showEquipmentDialog = true },
+                        modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)
+                    ) {
+                        Text(
+                            when {
+                                NO_EQUIPMENT in state.equipment -> stringResource(R.string.onb_equipment_none)
+                                state.equipment.isEmpty() -> stringResource(R.string.onb_equipment_select)
+                                else -> stringResource(R.string.onb_equipment_selected_count, state.equipment.size)
+                            }
+                        )
+                    }
+                    if (NO_EQUIPMENT in state.equipment) {
+                        Text(stringResource(R.string.onb_equipment_none_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                    } else if (state.equipment.isNotEmpty()) {
+                        Text(
+                            state.equipment.sorted().take(4).joinToString(" · ", transform = Labels::equipment) +
+                                if (state.equipment.size > 4) " · +${state.equipment.size - 4}" else "",
+                            color = TrazoPalette.TextSecondary,
+                            style = MaterialTheme.typography.bodySmall
+                        )
+                    }
+                }
+
+                if (step == null || step == 2) {
+                    Text(stringResource(R.string.onb_weeks, state.totalWeeks))
+                    Slider(
+                        value = state.totalWeeks.toFloat(),
+                        onValueChange = { viewModel.setTotalWeeks(it.toInt()) },
+                        valueRange = (state.options?.preparation?.let { PreparationChoice.minimumTotalWeeks(options.minimumTotalWeeks, state.preparationWeeks, it) } ?: options.minimumTotalWeeks)
+                            .toFloat()..options.maximumTotalWeeks.toFloat(),
+                        modifier = Modifier.heightIn(min = MinTouch)
+                    )
+
+                    SectionTitle(stringResource(R.string.onb_start_date))
+                    StartDatePicker(state.startDate, viewModel::setStartDate)
+
+                    // What most people can leave as it is stays folded.
+                    var advanced by rememberSaveable { mutableStateOf(false) }
+                    if (program == null) TrazoLink(onClick = { advanced = !advanced }, modifier = Modifier.heightIn(min = MinTouch)) {
+                        Text(stringResource(R.string.onb_advanced) + if (advanced) "  ▴" else "  ▾")
+                    }
+                    if (advanced || program != null) {
+                        if (program == null) {
+                            SectionTitle(stringResource(R.string.onb_split))
+                            Text(stringResource(R.string.onb_split_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            DropdownSelect((listOf("Automatic") + options.splits).distinct(), state.split, Labels::split, viewModel::setSplit)
+                        }
+
+                        Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f).padding(end = 12.dp)) {
+                                SectionTitle(stringResource(R.string.onb_deload))
+                                Text(stringResource(R.string.onb_deload_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            }
+                            Switch(checked = state.includeDeload, onCheckedChange = viewModel::setIncludeDeload)
+                        }
+                        if (state.includeDeload) {
+                            val context = androidx.compose.ui.platform.LocalContext.current
+                            DropdownSelect(
+                                listOf("automatic", "3", "4", "5", "6", "7", "8"),
+                                state.deloadEvery?.toString() ?: "automatic",
+                                { value ->
+                                    if (value == "automatic") context.getString(R.string.onb_deload_auto)
+                                    else context.getString(R.string.onb_deload_every, value.toInt())
+                                },
+                                { value -> viewModel.setDeloadEvery(value.toIntOrNull()) }
                             )
                         }
-                        Text(androidx.compose.ui.res.pluralStringResource(R.plurals.onb_prep_weeks, state.preparationWeeks, state.preparationWeeks))
-                        Slider(
-                            value = state.preparationWeeks.toFloat(),
-                            onValueChange = { viewModel.setPreparationWeeks(it.toInt()) },
-                            valueRange = prep.minimumWeeks.toFloat()..prep.maximumWeeks.toFloat(),
-                            steps = (prep.maximumWeeks - prep.minimumWeeks - 1).coerceAtLeast(0),
-                            modifier = Modifier.heightIn(min = MinTouch)
-                        )
-                        val after = PreparationChoice.weeksAfter(state.totalWeeks, state.preparationWeeks)
-                        Text(androidx.compose.ui.res.pluralStringResource(R.plurals.onb_prep_then, after, after), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    }
-                }
 
-                // The mode is only offered when the server announces it, so an older server keeps the fixed-days flow.
-                if (program == null && "Sequence" in options.schedulingModes) {
-                    val context = androidx.compose.ui.platform.LocalContext.current
-                    SectionTitle(stringResource(R.string.onb_mode))
-                    ChipGroup(
-                        listOf("Calendar", "Sequence"), setOf(state.schedulingMode),
-                        { context.getString(if (it == "Sequence") R.string.onb_mode_sequence else R.string.onb_mode_calendar) },
-                        viewModel::setSchedulingMode
-                    )
-                    if (state.isSequence) Text(stringResource(R.string.onb_mode_sequence_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                }
-
-                if (state.isSequence && program != null) {
-                    Text(stringResource(R.string.onb_mode_sequence_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                } else if (state.isSequence) {
-                    SectionTitle(stringResource(R.string.onb_sessions_per_cycle))
-                    Text(stringResource(R.string.onb_sessions_hint, options.minimumSessionsPerPeriod, options.maximumSessionsPerPeriod), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    ChipGroup(
-                        (options.minimumSessionsPerPeriod..options.maximumSessionsPerPeriod).map { it.toString() }, setOf(state.sessionsPerPeriod.toString()),
-                        { it }, { viewModel.setSessionsPerPeriod(it.toInt()) }
-                    )
-                } else {
-                    SectionTitle(stringResource(R.string.onb_days))
-                    Text(
-                        program?.let { stringResource(R.string.program_days, it.program.sessionsPerWeek) }
-                            ?: stringResource(R.string.onb_days_hint, options.minimumTrainingDays, options.maximumTrainingDays),
-                        color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
-                    )
-                    DayPicker(options.days, state.days, viewModel::toggleDay)
-                }
-
-                if (program == null) {
-                    SectionTitle(stringResource(R.string.onb_split))
-                    Text(stringResource(R.string.onb_split_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    DropdownSelect((listOf("Automatic") + options.splits).distinct(), state.split, Labels::split, viewModel::setSplit)
-                }
-
-                Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f).padding(end = 12.dp)) {
-                        SectionTitle(stringResource(R.string.onb_deload))
-                        Text(stringResource(R.string.onb_deload_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    }
-                    Switch(checked = state.includeDeload, onCheckedChange = viewModel::setIncludeDeload)
-                }
-                if (state.includeDeload) {
-                    val context = androidx.compose.ui.platform.LocalContext.current
-                    DropdownSelect(
-                        listOf("automatic", "3", "4", "5", "6", "7", "8"),
-                        state.deloadEvery?.toString() ?: "automatic",
-                        { value ->
-                            if (value == "automatic") context.getString(R.string.onb_deload_auto)
-                            else context.getString(R.string.onb_deload_every, value.toInt())
-                        },
-                        { value -> viewModel.setDeloadEvery(value.toIntOrNull()) }
-                    )
-                }
-
-                Text(stringResource(R.string.onb_minutes,state.sessionMinutes), modifier = Modifier.padding(top = 12.dp))
-                Slider(
-                    value = state.sessionMinutes.toFloat(),
-                    onValueChange = { viewModel.setSessionMinutes((it / 5).toInt() * 5) },
-                    valueRange = minOf(options.minimumSessionMinutes, state.program?.program?.minimumSessionMinutes ?: options.minimumSessionMinutes).toFloat()..options.maximumSessionMinutes.toFloat(),
-                    modifier = Modifier.heightIn(min = MinTouch)
-                )
-                Text(stringResource(R.string.onb_weeks, state.totalWeeks))
-                Slider(
-                    value = state.totalWeeks.toFloat(),
-                    onValueChange = { viewModel.setTotalWeeks(it.toInt()) },
-                    valueRange = (state.options?.preparation?.let { PreparationChoice.minimumTotalWeeks(options.minimumTotalWeeks, state.preparationWeeks, it) } ?: options.minimumTotalWeeks)
-                        .toFloat()..options.maximumTotalWeeks.toFloat(),
-                    modifier = Modifier.heightIn(min = MinTouch)
-                )
-
-                SectionTitle(stringResource(R.string.onb_start_date))
-                StartDatePicker(state.startDate, viewModel::setStartDate)
-
-                SectionTitle(stringResource(R.string.onb_equipment))
-                Text(stringResource(R.string.onb_equipment_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                OutlinedButton(
-                    onClick = { showEquipmentDialog = true },
-                    modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)
-                ) {
-                    Text(
-                        when {
-                            NO_EQUIPMENT in state.equipment -> stringResource(R.string.onb_equipment_none)
-                            state.equipment.isEmpty() -> stringResource(R.string.onb_equipment_select)
-                            else -> stringResource(R.string.onb_equipment_selected_count, state.equipment.size)
+                        if (program == null && state.goal == "Hypertrophy") {
+                            SectionTitle(stringResource(R.string.onb_priorities))
+                            Text(stringResource(R.string.onb_priorities_hint, MusclePriorities.MAX_EMPHASIZED), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            MusclePriorityEditor(state.musclePriorities, viewModel::setMusclePriority)
                         }
-                    )
-                }
-                if (NO_EQUIPMENT in state.equipment) {
-                    Text(stringResource(R.string.onb_equipment_none_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                } else if (state.equipment.isNotEmpty()) {
-                    Text(
-                        state.equipment.sorted().take(4).joinToString(" · ", transform = Labels::equipment) +
-                            if (state.equipment.size > 4) " · +${state.equipment.size - 4}" else "",
-                        color = TrazoPalette.TextSecondary,
-                        style = MaterialTheme.typography.bodySmall
-                    )
-                }
 
-                SectionTitle(stringResource(R.string.onb_limitations))
-                Text(stringResource(R.string.onb_limitations_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                val health = LocalHealthGate.current
-                ChipGroup(options.limitations, state.limitations, Labels::limitation, { area ->
-                    if (area in state.limitations) viewModel.toggleLimitation(area) else health { viewModel.toggleLimitation(area) }
-                })
-
-                if (program == null && state.goal == "Hypertrophy") {
-                    SectionTitle(stringResource(R.string.onb_priorities))
-                    Text(stringResource(R.string.onb_priorities_hint, MusclePriorities.MAX_EMPHASIZED), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                    MusclePriorityEditor(state.musclePriorities, viewModel::setMusclePriority)
-                }
-
-                if (PriorityLifts.offered(state.goal, options.priorityLifts, program = program != null)) {
-                    SectionTitle(stringResource(R.string.onb_lifts))
-                    Text(
-                        stringResource(R.string.onb_lifts_hint, options.priorityLifts!!.maximum),
-                        color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
-                    )
-                    val names = options.priorityLifts.families.associateWith { family ->
-                        PriorityLifts.label(family)?.let { stringResource(it) } ?: Labels.pattern(family)
+                        if (PriorityLifts.offered(state.goal, options.priorityLifts, program = program != null)) {
+                            SectionTitle(stringResource(R.string.onb_lifts))
+                            Text(
+                                stringResource(R.string.onb_lifts_hint, options.priorityLifts!!.maximum),
+                                color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                            )
+                            val names = options.priorityLifts.families.associateWith { family ->
+                                PriorityLifts.label(family)?.let { stringResource(it) } ?: Labels.pattern(family)
+                            }
+                            ChipGroup(options.priorityLifts.families, state.priorityLifts.toSet(), { names.getValue(it) }, viewModel::togglePriorityLift)
+                        }
                     }
-                    ChipGroup(options.priorityLifts.families, state.priorityLifts.toSet(), { names.getValue(it) }, viewModel::togglePriorityLift)
                 }
 
                 state.error?.let { InlineError(it, Modifier.padding(top = 8.dp)) }
@@ -300,12 +332,61 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 }
             }
         }
-        if (options != null) {
+        if (options != null) Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            val stepping = state.program == null && preview == null && state.step < OnboardingState.STEPS - 1
+            // Why the button cannot be pressed is said next to it.
+            if (!state.daysOk && preview == null && (state.program != null || state.step == OnboardingState.WEEK_STEP))
+                Text(
+                    state.program?.let { stringResource(R.string.program_days, it.program.sessionsPerWeek) }
+                        ?: stringResource(R.string.onb_days_hint, options.minimumTrainingDays, options.maximumTrainingDays),
+                    color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                )
             TrazoButton(
-                onClick = viewModel::submit, enabled = state.canSubmit,
-                modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)
-            ) { Text(stringResource(if (state.submitting) R.string.onb_creating else if (state.program != null) R.string.program_start else R.string.onb_create)) }
+                onClick = if (stepping) viewModel::nextStep else if (preview == null && state.previews) viewModel::requestPreview else viewModel::submit,
+                enabled = if (stepping) state.canContinue else state.canSubmit,
+                modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)
+            ) {
+                Text(stringResource(when {
+                    stepping -> R.string.onb_next
+                    state.submitting -> R.string.onb_creating
+                    state.program != null -> R.string.program_start
+                    preview == null && state.previews -> R.string.onb_preview
+                    else -> R.string.onb_create
+                }))
+            }
+            if (preview != null) TrazoButton(onClick = back, enabled = !state.submitting, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
+                Text(stringResource(R.string.onb_preview_edit))
+            }
         }
+    }
+}
+
+/** The first week as it would be, before anything is created. */
+@Composable
+private fun PreviewWeek(preview: PlanPreview, error: com.trazo.android.data.net.ApiError?, modifier: Modifier) {
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(stringResource(R.string.onb_preview_title), style = MaterialTheme.typography.titleLarge)
+        Text(stringResource(R.string.onb_preview_intro), color = TrazoPalette.TextSecondary)
+        preview.notices?.forEach { Notice(it) }
+        preview.sessions.forEach { session ->
+            TrazoCard {
+                Text(session.title, style = MaterialTheme.typography.titleMedium)
+                Text(
+                    listOfNotNull(session.day?.let(Labels::day), stringResource(R.string.plan_session_minutes, session.estimatedDurationMinutes)).joinToString(" · "),
+                    color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                )
+                session.exercises.forEach { exercise ->
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        Text(exercise.name, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium)
+                        Text(
+                            stringResource(R.string.session_sets_reps, exercise.sets, exercise.minRepetitions, exercise.maxRepetitions),
+                            color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodyMedium
+                        )
+                    }
+                }
+            }
+        }
+        error?.let { InlineError(it) }
     }
 }
 

@@ -1202,4 +1202,14 @@
     <string name="workout_show_all">Alles tonen</string>
     <string name="workout_one_by_one">Eén voor één</string>
     <string name="workout_same_as_last">Zoals de vorige keer</string>
+    <string name="onb_step">Stap %1$d van %2$d</string>
+    <string name="onb_step_you">Jij</string>
+    <string name="onb_step_week">Jouw week</string>
+    <string name="onb_step_details">Details</string>
+    <string name="onb_next">Volgende</string>
+    <string name="onb_advanced">Geavanceerde opties</string>
+    <string name="onb_preview">Eerste week bekijken</string>
+    <string name="onb_preview_title">Je eerste week</string>
+    <string name="onb_preview_intro">Er is nog niets aangemaakt. Past er iets niet, ga dan terug en wijzig het.</string>
+    <string name="onb_preview_edit">Iets wijzigen</string>
 </resources>

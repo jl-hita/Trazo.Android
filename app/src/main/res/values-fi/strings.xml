@@ -1202,4 +1202,14 @@
     <string name="workout_show_all">Näytä kaikki</string>
     <string name="workout_one_by_one">Yksi kerrallaan</string>
     <string name="workout_same_as_last">Kuten viimeksi</string>
+    <string name="onb_step">Vaihe %1$d/%2$d</string>
+    <string name="onb_step_you">Sinä</string>
+    <string name="onb_step_week">Viikkosi</string>
+    <string name="onb_step_details">Tarkennukset</string>
+    <string name="onb_next">Seuraava</string>
+    <string name="onb_advanced">Lisäasetukset</string>
+    <string name="onb_preview">Näytä ensimmäinen viikko</string>
+    <string name="onb_preview_title">Ensimmäinen viikkosi</string>
+    <string name="onb_preview_intro">Mitään ei ole vielä luotu. Jos jokin ei sovi, palaa ja muuta sitä.</string>
+    <string name="onb_preview_edit">Muuta jotain</string>
 </resources>

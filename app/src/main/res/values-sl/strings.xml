@@ -1212,4 +1212,14 @@
     <string name="workout_show_all">Pokaži vse</string>
     <string name="workout_one_by_one">Eno po eno</string>
     <string name="workout_same_as_last">Kot zadnjič</string>
+    <string name="onb_step">Korak %1$d od %2$d</string>
+    <string name="onb_step_you">Ti</string>
+    <string name="onb_step_week">Tvoj teden</string>
+    <string name="onb_step_details">Podrobnosti</string>
+    <string name="onb_next">Naprej</string>
+    <string name="onb_advanced">Napredne možnosti</string>
+    <string name="onb_preview">Poglej prvi teden</string>
+    <string name="onb_preview_title">Tvoj prvi teden</string>
+    <string name="onb_preview_intro">Nič še ni ustvarjeno. Če ti kaj ne ustreza, se vrni in spremeni.</string>
+    <string name="onb_preview_edit">Spremeni kaj</string>
 </resources>

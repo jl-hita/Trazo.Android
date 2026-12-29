@@ -293,8 +293,17 @@ data class PlanOptions(
     /** Null on a server that does not offer the preparation: the wizard then does not show the choice. */
     val preparation: PreparationOptions? = null,
     /** Null on a server that does not know priority lifts: the wizard then does not ask for them. */
-    val priorityLifts: PriorityLiftOptions? = null
+    val priorityLifts: PriorityLiftOptions? = null,
+    /** True where the server can show the first week before creating the plan. */
+    val preview: Boolean = false
 )
+
+/** The first week of a plan that does not exist yet; creating with [seed] gives that same week. */
+data class PlanPreview(val seed: Int, val sessions: List<PreviewSession>, val notices: List<String>? = null)
+data class PreviewSession(
+    val title: String, val date: String?, val day: String?, val estimatedDurationMinutes: Int, val exercises: List<PreviewExercise>
+)
+data class PreviewExercise(val exerciseId: String, val name: String, val sets: Int, val minRepetitions: Int, val maxRepetitions: Int)
 
 /** The families of lift a person can declare as the ones they want to get stronger at, how many at most, and the goals that accept them. */
 data class PriorityLiftOptions(val families: List<String>, val maximum: Int, val goals: List<String>)
@@ -335,7 +344,9 @@ data class PlanProfileRequest(
     /** Only for "Returning", and only sent when true: the break lasted months. For somebody with experience it also makes the preparation lighter or heavier. */
     val longBreak: Boolean? = null,
     /** Strength and hypertrophy only. The families of lift the person wants to get stronger at (at most two); null when none is chosen. */
-    val priorityLifts: List<String>? = null
+    val priorityLifts: List<String>? = null,
+    /** The seed of the preview that was shown, so the plan created is that one. */
+    val seed: Int? = null
 )
 
 /** A ready-made program; [locked] says Premium is needed to start it. */

@@ -1222,4 +1222,14 @@
     <string name="workout_show_all">عرض الكل</string>
     <string name="workout_one_by_one">واحدًا تلو الآخر</string>
     <string name="workout_same_as_last">كما في المرة السابقة</string>
+    <string name="onb_step">الخطوة %1$d من %2$d</string>
+    <string name="onb_step_you">أنت</string>
+    <string name="onb_step_week">أسبوعك</string>
+    <string name="onb_step_details">التفاصيل</string>
+    <string name="onb_next">التالي</string>
+    <string name="onb_advanced">خيارات متقدمة</string>
+    <string name="onb_preview">عرض الأسبوع الأول</string>
+    <string name="onb_preview_title">أسبوعك الأول</string>
+    <string name="onb_preview_intro">لم يتم إنشاء أي شيء بعد. إذا لم يناسبك شيء، فارجع وغيّره.</string>
+    <string name="onb_preview_edit">تغيير شيء</string>
 </resources>

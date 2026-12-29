@@ -5,6 +5,7 @@ import com.trazo.android.data.net.ErrorKind
 import com.trazo.android.R
 import com.trazo.android.diagnostics.launchGuarded
 import androidx.lifecycle.viewModelScope
+import com.trazo.android.data.model.PlanPreview
 import com.trazo.android.data.model.PlanOptions
 import com.trazo.android.data.model.PlanProfileRequest
 import com.trazo.android.data.model.ProgramSheetView
@@ -52,6 +53,10 @@ data class OnboardingState(
     /** Training weeks between deloads, or null to let the server place them. */
     val deloadEvery: Int? = null,
     val submitting: Boolean = false,
+    /** Which of the [OnboardingState.STEPS] steps of the form is open; a ready-made program has a single page. */
+    val step: Int = 0,
+    /** The first week the answers give, shown before creating anything. */
+    val preview: PlanPreview? = null,
     val created: Boolean = false,
     val error: ApiError? = null,
     /** The plan is created and the research consent is being asked before leaving. */
@@ -69,6 +74,14 @@ data class OnboardingState(
     val muscleChoices: Int get() = program?.program?.maximumChosenMuscles ?: 0
     val musclesOk: Boolean get() = muscleChoices == 0 || musclePriorities.isNotEmpty()
     val canSubmit: Boolean get() = options != null && daysOk && musclesOk && !submitting
+    /** Only the step of the week can be wrong: the others always have an answer. */
+    val canContinue: Boolean get() = step != WEEK_STEP || daysOk
+    val previews: Boolean get() = program == null && options?.preview == true
+
+    companion object {
+        const val STEPS = 3
+        const val WEEK_STEP = 1
+    }
 }
 
 /** Collects the profile the plans API requires (goal, level, days, session length, equipment, limitations) and creates the plan. */
@@ -197,13 +210,40 @@ class OnboardingViewModel(
     }
     fun toggleLimitation(area: String) = _state.update { it.copy(limitations = it.limitations.toggle(area)) }
 
+    fun nextStep() = _state.update { if (it.canContinue) it.copy(step = (it.step + 1).coerceAtMost(OnboardingState.STEPS - 1), error = null) else it }
+
+    /** Goes back inside the form (from the preview or to the step before); false when there is nothing left to go back to. */
+    fun back(): Boolean {
+        val s = _state.value
+        when {
+            s.submitting -> return true
+            s.preview != null -> _state.update { it.copy(preview = null, error = null) }
+            s.program == null && s.step > 0 -> _state.update { it.copy(step = it.step - 1, error = null) }
+            else -> return false
+        }
+        return true
+    }
+
+    fun requestPreview() {
+        val s = _state.value
+        val options = s.options ?: return
+        if (!s.canSubmit) return
+        _state.update { it.copy(submitting = true, error = null) }
+        viewModelScope.launchGuarded(R.string.feature_onboarding, onFailure = { _state.update { it.copy(submitting = false, error = ApiError(ErrorKind.Unknown)) } }) {
+            when (val result = plans.previewPlan(buildRequest(s, options))) {
+                is ApiResult.Success -> _state.update { it.copy(submitting = false, preview = result.value) }
+                is ApiResult.Failure -> _state.update { it.copy(submitting = false, error = result.error) }
+            }
+        }
+    }
+
     fun submit() {
         val s = _state.value
         val options = s.options ?: return
         if (!s.canSubmit) return
         _state.update { it.copy(submitting = true, error = null) }
         viewModelScope.launchGuarded(R.string.feature_onboarding, onFailure = { _state.update { it.copy(submitting = false, error = ApiError(ErrorKind.Unknown)) } }) {
-            val request = buildRequest(s, options)
+            val request = buildRequest(s, options).copy(seed = s.preview?.seed)
             when (val result = if (programId != null) plans.createProgramPlan(programId, request) else plans.createPlan(request)) {
                 is ApiResult.Success -> {
                     // The form stays disabled while it is found out whether there is something to ask.

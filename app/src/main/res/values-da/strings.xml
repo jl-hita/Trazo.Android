@@ -1202,4 +1202,14 @@
     <string name="workout_show_all">Se alle</string>
     <string name="workout_one_by_one">Én ad gangen</string>
     <string name="workout_same_as_last">Samme som sidst</string>
+    <string name="onb_step">Trin %1$d af %2$d</string>
+    <string name="onb_step_you">Dig</string>
+    <string name="onb_step_week">Din uge</string>
+    <string name="onb_step_details">Detaljer</string>
+    <string name="onb_next">Næste</string>
+    <string name="onb_advanced">Avancerede indstillinger</string>
+    <string name="onb_preview">Se den første uge</string>
+    <string name="onb_preview_title">Din første uge</string>
+    <string name="onb_preview_intro">Intet er oprettet endnu. Hvis noget ikke passer dig, så gå tilbage og ret det.</string>
+    <string name="onb_preview_edit">Ret noget</string>
 </resources>

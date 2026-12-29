@@ -14,6 +14,7 @@ import com.trazo.android.ui.workout.SetEntry
 import com.trazo.android.ui.workout.WorkoutViewModel
 import com.trazo.android.ui.workout.doneSetsText
 import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.advanceUntilIdle
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -84,5 +85,35 @@ class TrainingModeTest : ViewModelTestBase() {
         val sets = listOf(LastSetView(1, 60.0, 8, null), LastSetView(2, 60.0, 8, null), LastSetView(3, 62.5, 6, null), LastSetView(4, 60.0, 7, null))
         val kg = { w: Double -> WorkoutViewModel.formatKg(w) + "\u00A0kg\u00A0×\u00A0" }
         assertEquals("${kg(60.0)}8, 8 · ${kg(62.5)}6 · ${kg(60.0)}7", doneSetsText(sets, LoadMode.External))
+    }
+}
+
+/** The plan form goes in three steps and can show the first week before creating it. */
+@OptIn(ExperimentalCoroutinesApi::class)
+class PlanStepsTest : ViewModelTestBase() {
+    @Test fun `the steps go forward and back, and the preview creates what it showed`() = runTest(dispatcher) {
+        val api = FakePlansApi()
+        val vm = com.trazo.android.ui.onboarding.OnboardingViewModel(plansRepo(api))
+        advanceUntilIdle()
+        assertEquals(false, vm.back())
+        vm.nextStep()
+        assertEquals(1, vm.state.value.step)
+        vm.state.value.options!!.days.let { week -> if (!vm.state.value.daysOk) week.take(vm.state.value.options!!.minimumTrainingDays).forEach { vm.toggleDay(it) } }
+        vm.nextStep()
+        vm.nextStep()
+        assertEquals(2, vm.state.value.step)
+
+        vm.requestPreview()
+        advanceUntilIdle()
+        assertEquals(7, vm.state.value.preview?.seed)
+        assertEquals(null, api.createdWith)
+        vm.submit()
+        advanceUntilIdle()
+        assertEquals(7, api.createdWith?.seed)
+
+        assertEquals(true, vm.back())
+        assertEquals(null, vm.state.value.preview)
+        assertEquals(true, vm.back())
+        assertEquals(1, vm.state.value.step)
     }
 }

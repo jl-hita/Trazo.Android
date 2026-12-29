@@ -1225,4 +1225,14 @@
     <string name="workout_show_all">Ver todos</string>
     <string name="workout_one_by_one">De uno en uno</string>
     <string name="workout_same_as_last">Igual que la última vez</string>
+    <string name="onb_step">Paso %1$d de %2$d</string>
+    <string name="onb_step_you">Tú</string>
+    <string name="onb_step_week">Tu semana</string>
+    <string name="onb_step_details">Detalles</string>
+    <string name="onb_next">Siguiente</string>
+    <string name="onb_advanced">Opciones avanzadas</string>
+    <string name="onb_preview">Ver la primera semana</string>
+    <string name="onb_preview_title">Tu primera semana</string>
+    <string name="onb_preview_intro">Todavía no se ha creado nada. Si algo no te encaja, vuelve y cámbialo.</string>
+    <string name="onb_preview_edit">Cambiar algo</string>
 </resources>

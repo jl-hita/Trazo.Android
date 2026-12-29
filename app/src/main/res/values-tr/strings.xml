@@ -1202,4 +1202,14 @@
     <string name="workout_show_all">Tümünü gör</string>
     <string name="workout_one_by_one">Tek tek</string>
     <string name="workout_same_as_last">Geçen seferki gibi</string>
+    <string name="onb_step">Adım %1$d / %2$d</string>
+    <string name="onb_step_you">Sen</string>
+    <string name="onb_step_week">Haftan</string>
+    <string name="onb_step_details">Ayrıntılar</string>
+    <string name="onb_next">İleri</string>
+    <string name="onb_advanced">Gelişmiş seçenekler</string>
+    <string name="onb_preview">İlk haftayı gör</string>
+    <string name="onb_preview_title">İlk haftan</string>
+    <string name="onb_preview_intro">Henüz hiçbir şey oluşturulmadı. Uymayan bir şey varsa geri dönüp değiştir.</string>
+    <string name="onb_preview_edit">Bir şeyi değiştir</string>
 </resources>

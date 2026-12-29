@@ -1197,4 +1197,14 @@
     <string name="workout_show_all">すべて表示</string>
     <string name="workout_one_by_one">1つずつ</string>
     <string name="workout_same_as_last">前回と同じ</string>
+    <string name="onb_step">ステップ %1$d/%2$d</string>
+    <string name="onb_step_you">あなた</string>
+    <string name="onb_step_week">あなたの1週間</string>
+    <string name="onb_step_details">詳細</string>
+    <string name="onb_next">次へ</string>
+    <string name="onb_advanced">詳細オプション</string>
+    <string name="onb_preview">最初の週を見る</string>
+    <string name="onb_preview_title">最初の1週間</string>
+    <string name="onb_preview_intro">まだ何も作成されていません。合わないところがあれば、戻って変更してください。</string>
+    <string name="onb_preview_edit">変更する</string>
 </resources>

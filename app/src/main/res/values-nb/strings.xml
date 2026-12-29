@@ -1202,4 +1202,14 @@
     <string name="workout_show_all">Se alle</string>
     <string name="workout_one_by_one">Én om gangen</string>
     <string name="workout_same_as_last">Samme som sist</string>
+    <string name="onb_step">Trinn %1$d av %2$d</string>
+    <string name="onb_step_you">Du</string>
+    <string name="onb_step_week">Uken din</string>
+    <string name="onb_step_details">Detaljer</string>
+    <string name="onb_next">Neste</string>
+    <string name="onb_advanced">Avanserte valg</string>
+    <string name="onb_preview">Se den første uken</string>
+    <string name="onb_preview_title">Din første uke</string>
+    <string name="onb_preview_intro">Ingenting er opprettet ennå. Hvis noe ikke passer, gå tilbake og endre det.</string>
+    <string name="onb_preview_edit">Endre noe</string>
 </resources>

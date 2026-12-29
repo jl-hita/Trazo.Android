@@ -1202,4 +1202,14 @@
     <string name="workout_show_all">Visa alla</string>
     <string name="workout_one_by_one">En i taget</string>
     <string name="workout_same_as_last">Som förra gången</string>
+    <string name="onb_step">Steg %1$d av %2$d</string>
+    <string name="onb_step_you">Du</string>
+    <string name="onb_step_week">Din vecka</string>
+    <string name="onb_step_details">Detaljer</string>
+    <string name="onb_next">Nästa</string>
+    <string name="onb_advanced">Avancerade val</string>
+    <string name="onb_preview">Visa första veckan</string>
+    <string name="onb_preview_title">Din första vecka</string>
+    <string name="onb_preview_intro">Inget har skapats än. Om något inte passar, gå tillbaka och ändra det.</string>
+    <string name="onb_preview_edit">Ändra något</string>
 </resources>

@@ -1212,4 +1212,14 @@
     <string name="workout_show_all">Показать все</string>
     <string name="workout_one_by_one">По одному</string>
     <string name="workout_same_as_last">Как в прошлый раз</string>
+    <string name="onb_step">Шаг %1$d из %2$d</string>
+    <string name="onb_step_you">Ты</string>
+    <string name="onb_step_week">Твоя неделя</string>
+    <string name="onb_step_details">Детали</string>
+    <string name="onb_next">Далее</string>
+    <string name="onb_advanced">Расширенные настройки</string>
+    <string name="onb_preview">Посмотреть первую неделю</string>
+    <string name="onb_preview_title">Твоя первая неделя</string>
+    <string name="onb_preview_intro">Пока ничего не создано. Если что-то не подходит, вернись и измени.</string>
+    <string name="onb_preview_edit">Изменить что-то</string>
 </resources>

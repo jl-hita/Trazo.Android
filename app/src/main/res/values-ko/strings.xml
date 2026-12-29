@@ -1197,4 +1197,14 @@
     <string name="workout_show_all">모두 보기</string>
     <string name="workout_one_by_one">하나씩</string>
     <string name="workout_same_as_last">지난번과 동일</string>
+    <string name="onb_step">%2$d단계 중 %1$d단계</string>
+    <string name="onb_step_you">나</string>
+    <string name="onb_step_week">나의 한 주</string>
+    <string name="onb_step_details">세부 정보</string>
+    <string name="onb_next">다음</string>
+    <string name="onb_advanced">고급 옵션</string>
+    <string name="onb_preview">첫 주 보기</string>
+    <string name="onb_preview_title">나의 첫 주</string>
+    <string name="onb_preview_intro">아직 아무것도 만들어지지 않았어요. 맞지 않는 부분이 있으면 돌아가서 바꾸세요.</string>
+    <string name="onb_preview_edit">수정하기</string>
 </resources>
