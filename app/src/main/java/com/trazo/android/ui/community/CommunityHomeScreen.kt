@@ -1,5 +1,7 @@
 package com.trazo.android.ui.community
 
+import androidx.compose.foundation.layout.Column
+import com.trazo.android.ui.common.LegalLinks
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -53,6 +55,8 @@ private fun Welcome(state: Loaded<CommunityOverview>, onAccept: () -> Unit) {
         item { Text(stringResource(R.string.community_intro)) }
         item { TrazoCard { Text(stringResource(R.string.community_share_help)) } }
         item { TrazoCard { Text(stringResource(R.string.community_rules)) } }
+        // The documents these rules belong to, readable before accepting.
+        item { Column { LegalLinks() } }
         item { CheckRow(stringResource(R.string.community_age), age) { age = it } }
         item { CheckRow(stringResource(R.string.community_accept_rules), rules) { rules = it } }
         item { ActionError(state.actionError) }
