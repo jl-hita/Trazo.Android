@@ -9,7 +9,7 @@ import com.trazo.android.data.net.ApiResult
 import com.trazo.android.data.net.apiCall
 import java.time.YearMonth
 
-/** Reads of the user's own history. Nothing is kept on the phone: what is shown is what the server has now. */
+/** Reads of the user's own history. Without a connection the last answer is shown (see OfflineCache). */
 class JournalRepository(private val api: JournalApi) {
     suspend fun page(cursor: String? = null): ApiResult<JournalPage> = apiCall { api.journal(PAGE, cursor, null, null) }
 

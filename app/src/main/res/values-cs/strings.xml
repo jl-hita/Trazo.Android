@@ -477,15 +477,15 @@
     <string name="feature_progress">pokrok</string>
     <string name="progress_title">Tvůj pokrok</string>
     <string name="progress_empty">Zatím žádné zapsané tréninky. Po prvním tréninku tu uvidíš své rekordy, objem na sval a svou řadu.</string>
-    <string name="progress_streak">Řada</string>
-    <string name="progress_weeks_value">%1$d týd.</string>
+    <string name="progress_streak">Řada (týdny)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Tento týden</string>
     <string name="progress_of_goal">%1$d z %2$d</string>
     <string name="progress_last_30">Tréninky za 30 dní</string>
     <string name="progress_volume">Celkový objem</string>
     <string name="progress_records">Poslední rekordy</string>
     <string name="progress_new_record">Nový rekord!</string>
-    <string name="progress_best_1rm">Odhad. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Odhadované 1RM: %1$s kg</string>
     <string name="progress_best_reps">Nejlepší: %1$d opak.</string>
     <string name="progress_muscles">Série na sval</string>
     <string name="progress_muscles_note">Každá série se počítá 1 pro každý sval, který ji opravdu odpracuje; části série dohromady přidají 0,5. Zelený sloupec je tento týden.</string>
@@ -1225,4 +1225,7 @@
     <string name="account_preferences">Předvolby</string>
     <string name="account_privacy">Soukromí</string>
     <string name="account_help">Nápověda</string>
+    <string name="fb_hint_access">Volitelné. TRAZO upravuje série podle tvých odpovědí. Označení nepohodlí nemění tvoje cviky.</string>
+    <string name="research_summary">Tvá tréninková data, bez jména a e-mailu, by se použila jen ke zlepšení generátorů plánů. Neprodávají se ani nesdílejí a můžeš to kdykoli vypnout.</string>
+    <string name="research_read_all">Přečíst vše</string>
 </resources>

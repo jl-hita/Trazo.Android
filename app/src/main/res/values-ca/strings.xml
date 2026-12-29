@@ -477,15 +477,15 @@
     <string name="feature_progress">progrés</string>
     <string name="progress_title">El teu progrés</string>
     <string name="progress_empty">Encara no has registrat cap entrenament. Després de la primera sessió veuràs aquí els teus rècords, el volum per múscul i la teva ratxa.</string>
-    <string name="progress_streak">Ratxa</string>
-    <string name="progress_weeks_value">%1$d set.</string>
+    <string name="progress_streak">Ratxa (setmanes)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Aquesta setmana</string>
     <string name="progress_of_goal">%1$d de %2$d</string>
     <string name="progress_last_30">Entrenaments en 30 dies</string>
     <string name="progress_volume">Volum total</string>
     <string name="progress_records">Rècords recents</string>
     <string name="progress_new_record">Nou rècord!</string>
-    <string name="progress_best_1rm">1RM est. %1$s kg</string>
+    <string name="progress_best_1rm">1RM estimat: %1$s kg</string>
     <string name="progress_best_reps">Millor: %1$d repeticions</string>
     <string name="progress_muscles">Sèries per múscul</string>
     <string name="progress_muscles_note">Cada sèrie compta 1 per a cada múscul que la treballa de debò; les parts d\'una sèrie sumen 0,5 entre totes. La barra verda és aquesta setmana.</string>
@@ -1220,4 +1220,7 @@
     <string name="account_preferences">Preferències</string>
     <string name="account_privacy">Privacitat</string>
     <string name="account_help">Ajuda</string>
+    <string name="fb_hint_access">Opcional. TRAZO ajusta les sèries a partir de les teves respostes. Marcar molèsties no canvia els teus exercicis.</string>
+    <string name="research_summary">Les teves dades d\'entrenament, sense nom ni correu, s\'utilitzarien només per millorar els generadors de plans. No es venen ni se cedeixen, i ho pots desactivar quan vulguis.</string>
+    <string name="research_read_all">Llegir-ho tot</string>
 </resources>

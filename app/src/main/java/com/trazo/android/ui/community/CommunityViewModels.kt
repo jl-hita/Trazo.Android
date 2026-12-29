@@ -8,6 +8,7 @@ import com.trazo.android.data.net.ApiError
 import com.trazo.android.data.net.ApiResult
 import com.trazo.android.data.net.ErrorKind
 import com.trazo.android.diagnostics.launchGuarded
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -27,9 +28,9 @@ abstract class CommunityScreenViewModel<T>(private val fetch: suspend () -> ApiR
     protected val mutable = MutableStateFlow(Loaded<T>())
     val state: StateFlow<Loaded<T>> = mutable.asStateFlow()
 
-    fun load() {
+    fun load(): Job {
         mutable.update { it.copy(loading = it.data == null, error = null) }
-        viewModelScope.launchGuarded(R.string.nav_community, onFailure = { mutable.update { it.copy(loading = false) } }) { refresh() }
+        return viewModelScope.launchGuarded(R.string.nav_community, onFailure = { mutable.update { it.copy(loading = false) } }) { refresh() }
     }
 
     protected suspend fun refresh() {
@@ -67,7 +68,7 @@ class CommunityHomeViewModel(private val repository: CommunityRepository, privat
     private val pending = MutableStateFlow(invites.peek())
     val pendingInvite: StateFlow<String?> = pending.asStateFlow()
 
-    fun reload() { pending.value = invites.peek(); load() }
+    fun reload(): Job { pending.value = invites.peek(); return load() }
     fun acceptRules() = act({ repository.accept() })
 
     fun kudos(item: Activity) = act({ repository.kudos(item.groupId, item.id, !item.myKudos) }, reload = false) { state ->

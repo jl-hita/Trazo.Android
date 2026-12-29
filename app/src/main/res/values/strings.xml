@@ -491,15 +491,15 @@
     <string name="feature_progress">progress</string>
     <string name="progress_title">Your progress</string>
     <string name="progress_empty">No workouts logged yet. After your first session you will see your records, volume per muscle and your streak here.</string>
-    <string name="progress_streak">Streak</string>
-    <string name="progress_weeks_value">%1$d wk</string>
+    <string name="progress_streak">Streak (weeks)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">This week</string>
     <string name="progress_of_goal">%1$d of %2$d</string>
     <string name="progress_last_30">Workouts in 30 days</string>
     <string name="progress_volume">Total volume</string>
     <string name="progress_records">Recent records</string>
     <string name="progress_new_record">New record!</string>
-    <string name="progress_best_1rm">Est. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Estimated 1RM: %1$s kg</string>
     <string name="progress_best_reps">Best %1$d reps</string>
     <string name="progress_muscles">Sets per muscle</string>
     <string name="progress_muscles_note">Every set counts 1 for each muscle that really works it; the parts of a set add 0.5 between them. The green bar is this week.</string>
@@ -1261,4 +1261,7 @@
     <string name="account_preferences">Preferences</string>
     <string name="account_privacy">Privacy</string>
     <string name="account_help">Help</string>
+    <string name="fb_hint_access">Optional. TRAZO adjusts your sets from your answers. Marking discomfort does not change your exercises.</string>
+    <string name="research_summary">Your training data, without your name or email, would be used only to improve the plan generators. It is not sold or shared, and you can turn this off at any time.</string>
+    <string name="research_read_all">Read it all</string>
 </resources>

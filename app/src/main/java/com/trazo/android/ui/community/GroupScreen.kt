@@ -31,7 +31,7 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
 
     confirmation?.let { c -> ConfirmDialog(c.title, c.text, c.run) { confirmation = null } }
 
-    CommunityPage(state.data?.group?.name ?: stringResource(R.string.nav_community), onBack, state, viewModel::load) { screen ->
+    CommunityPage(state.data?.group?.name ?: stringResource(R.string.nav_community), onBack, state, viewModel::load, viewModel::load) { screen ->
         val group = screen.group
         val me = group.me
         group.description?.let { Text(it, color = TrazoPalette.TextSecondary) }
@@ -73,14 +73,14 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
         SectionTitle(stringResource(R.string.community_manage))
         SwitchRow(stringResource(R.string.community_mute), me.muted, enabled = !state.busy) { viewModel.setMuted(it) }
         WideButton(stringResource(R.string.community_edit), { editing = true })
-        WideButton(stringResource(R.string.community_report_group), { reporting = true to null })
+        TrazoLink(onClick = { reporting = true to null }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.community_report_group)) }
         val leaveTitle = stringResource(R.string.community_leave)
         val leaveText = stringResource(R.string.community_confirm_leave)
-        WideButton(leaveTitle, { confirmation = Confirmation(leaveTitle, leaveText) { viewModel.leave(onBack) } }, enabled = !state.busy)
+        DangerButton(leaveTitle, enabled = !state.busy) { confirmation = Confirmation(leaveTitle, leaveText) { viewModel.leave(onBack) } }
         if (me.isAdmin) {
             val deleteTitle = stringResource(R.string.community_delete)
             val deleteText = stringResource(R.string.community_confirm_delete)
-            WideButton(deleteTitle, { confirmation = Confirmation(deleteTitle, deleteText) { viewModel.delete(onBack) } }, enabled = !state.busy)
+            DangerButton(deleteTitle, enabled = !state.busy) { confirmation = Confirmation(deleteTitle, deleteText) { viewModel.delete(onBack) } }
         }
 
         memberMenu?.let { member ->
@@ -98,10 +98,10 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         if (me.isAdmin) {
                             WideButton(adminTitle, { ask(Confirmation(adminTitle, adminText) { viewModel.makeAdmin(member) }) })
-                            WideButton(removeTitle, { ask(Confirmation(removeTitle, removeText) { viewModel.remove(member) }) })
+                            DangerButton(removeTitle) { ask(Confirmation(removeTitle, removeText) { viewModel.remove(member) }) }
                         }
                         WideButton(stringResource(R.string.community_report), { memberMenu = null; reporting = true to member })
-                        if (!member.blocked) WideButton(blockTitle, { ask(Confirmation(blockTitle, blockText) { viewModel.block(member) }) })
+                        if (!member.blocked) DangerButton(blockTitle) { ask(Confirmation(blockTitle, blockText) { viewModel.block(member) }) }
                     }
                 },
                 confirmButton = {},

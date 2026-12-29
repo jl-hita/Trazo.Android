@@ -1,5 +1,20 @@
 package com.trazo.android.ui.common
 
+import androidx.compose.runtime.*
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.Job
+import com.trazo.android.diagnostics.launchGuarded
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.compose.material3.pulltorefresh.PullToRefreshBox
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.foundation.background
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.RepeatMode
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -73,14 +88,49 @@ fun TrazoTopBar(title: String, onBack: (() -> Unit)? = null, actions: @Composabl
     )
 }
 
+/** The shape of what is coming, while it comes: cards and lines instead of a spinner in an empty screen. */
 @Composable
 fun LoadingBox(modifier: Modifier = Modifier, label: String = stringResource(R.string.loading)) {
-    Box(modifier.fillMaxSize().padding(24.dp), contentAlignment = Alignment.Center) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            CircularProgressIndicator(color = TrazoPalette.Link, modifier = Modifier.semantics { contentDescription = label })
-            Text(label, color = TrazoPalette.TextSecondary)
+    val pulse by rememberInfiniteTransition(label = "loading").animateFloat(
+        initialValue = 0.45f, targetValue = 1f,
+        animationSpec = infiniteRepeatable(tween(800), RepeatMode.Reverse), label = "loading"
+    )
+    Column(
+        modifier.fillMaxSize().padding(16.dp).semantics { contentDescription = label }.graphicsLayer { alpha = pulse },
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        repeat(3) {
+            TrazoCard {
+                listOf(0.55f, 0.9f, 0.75f).forEach { width ->
+                    Box(Modifier.padding(vertical = 5.dp).fillMaxWidth(width).height(12.dp).background(TrazoPalette.Border, RoundedCornerShape(6.dp)))
+                }
+            }
         }
     }
+}
+
+/** True while a screen is showing the last saved copy because the server cannot be reached. */
+val LocalOfflineCopy = staticCompositionLocalOf<StateFlow<Boolean>> { MutableStateFlow(false) }
+
+@Composable
+fun OfflineCopyNotice(modifier: Modifier = Modifier) {
+    val offline by LocalOfflineCopy.current.collectAsStateWithLifecycle()
+    if (offline) Box(modifier.padding(horizontal = 16.dp, vertical = 8.dp)) { Notice(stringResource(R.string.offline_copy)) }
+}
+
+/** Pull down to ask again. The indicator stays until the answer (or the failure) is in. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun Refreshable(onRefresh: () -> Job, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    var refreshing by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    PullToRefreshBox(
+        isRefreshing = refreshing, modifier = modifier,
+        onRefresh = {
+            refreshing = true
+            scope.launchGuarded(onFailure = { refreshing = false }) { onRefresh().join(); refreshing = false }
+        }
+    ) { content() }
 }
 
 @Composable

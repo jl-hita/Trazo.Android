@@ -57,12 +57,15 @@ class AppContainer(context: Context) {
         }
     }
 
-    private val network = NetworkModule(BuildConfig.API_BASE_URL, tokens, sessionEvents)
+    private val localCipher = KeystoreKey.cipher()
+    val offlineCache = java.io.File(appContext.filesDir, "offline").let { dir ->
+        com.trazo.android.data.net.OfflineCache(dir, JsonFileStore(dir, cipher = localCipher))
+    }
+    private val network = NetworkModule(BuildConfig.API_BASE_URL, tokens, sessionEvents, offline = offlineCache)
 
     // The week cache, queued logs and drafts all live in filesDir: the system drops cacheDir when space is short, and the cache is
     // what lets a workout happen without a connection.
     // All three are encrypted with a Keystore key: they hold the user's training data.
-    private val localCipher = KeystoreKey.cipher()
     private val cacheStore = JsonFileStore(File(appContext.filesDir, "plan"), network.gson, localCipher)
     private val queueStore = JsonFileStore(File(appContext.filesDir, "pending"), network.gson, localCipher, keepUnreadable = true)
     private val draftStore = JsonFileStore(File(appContext.filesDir, "drafts"), network.gson, localCipher)
@@ -141,12 +144,13 @@ class AppContainer(context: Context) {
     }
     val healthConsent: com.trazo.android.data.repo.HealthConsentRepository = com.trazo.android.data.repo.HealthConsentRepository(
         network.create(com.trazo.android.data.api.AccountApi::class.java), com.trazo.android.data.repo.SharedPreferencesHealthConsentStore(appContext),
-        beforeWithdraw = { plans.flushPending() }, afterWithdraw = { plans.forgetHealthData() }
+        beforeWithdraw = { plans.flushPending() }, afterWithdraw = { plans.forgetHealthData(); offlineCache.clear() }
     )
 
     /** Everything stored on this phone for the signed-in account, except the session token. */
     fun clearAccountData() {
         plans.clearLocal()
+        offlineCache.clear()
         exerciseCache.clear()
         healthConsent.clear()
         researchPromptStore.clear()

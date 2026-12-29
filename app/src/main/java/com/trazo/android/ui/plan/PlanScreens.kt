@@ -1,5 +1,8 @@
 package com.trazo.android.ui.plan
 
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -98,7 +101,7 @@ fun PlanScreen(
                 }
                 ErrorBox(state.error!!, viewModel::load)
             }
-            week != null -> LazyColumn(
+            week != null -> Refreshable(viewModel::load) { LazyColumn(
                 Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 waitingPlan?.let { waiting -> item { PendingPlanCard(waiting, onRetry = viewModel::retryPendingPlan, onDiscard = viewModel::discardPendingPlan) } }
@@ -146,63 +149,30 @@ fun PlanScreen(
                     TrazoButton(onClick = onEditPlan, secondary = true, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plan_edit_button)) }
                 }
                 item {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                            TrazoButton(
-                                onClick = onBlock,
-                                secondary = true,
-                                modifier = Modifier.weight(1f).heightIn(min = 52.dp)
-                            ) {
-                                Text(
-                                    stringResource(R.string.plan_block_button),
-                                    modifier = Modifier.fillMaxWidth(),
-                                    textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                                    maxLines = 2
-                                )
-                            }
-                            TrazoButton(
-                                onClick = onOverview,
-                                secondary = true,
-                                modifier = Modifier.weight(1f).heightIn(min = 52.dp)
-                            ) {
-                                Text(
-                                    stringResource(R.string.plan_overview),
-                                    modifier = Modifier.fillMaxWidth(),
-                                    textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                                    maxLines = 2
-                                )
-                            }
-                        }
-                        TrazoButton(
-                            onClick = onAdjustments,
-                            secondary = true,
-                            modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
-                        ) {
-                            Text(
-                                stringResource(R.string.plan_adjustments),
-                                modifier = Modifier.fillMaxWidth(),
-                                textAlign = androidx.compose.ui.text.style.TextAlign.Center
-                            )
-                        }
-                        TrazoButton(
-                            onClick = onHistory,
-                            secondary = true,
-                            modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)
-                        ) {
-                            Text(
-                                stringResource(R.string.plan_history),
-                                modifier = Modifier.fillMaxWidth(),
-                                textAlign = androidx.compose.ui.text.style.TextAlign.Center
-                            )
-                        }
-                        TrazoButton(onClick = onCatalog, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
-                            Text(stringResource(R.string.catalog_title), modifier = Modifier.fillMaxWidth(), textAlign = androidx.compose.ui.text.style.TextAlign.Center)
-                        }
+                    TrazoCard {
+                        PlanRow(stringResource(R.string.plan_block_button), onBlock)
+                        PlanRow(stringResource(R.string.plan_overview), onOverview)
+                        PlanRow(stringResource(R.string.plan_adjustments), onAdjustments)
+                        PlanRow(stringResource(R.string.plan_history), onHistory)
+                        PlanRow(stringResource(R.string.catalog_title), onCatalog, last = true)
                     }
                 }
-            }
+            } }
         }
     }
+}
+
+/** One place to go from the plan, as a row of a list. */
+@Composable
+private fun PlanRow(label: String, onClick: () -> Unit, last: Boolean = false) {
+    Row(
+        Modifier.fillMaxWidth().heightIn(min = 52.dp).clickable(role = Role.Button, onClick = onClick),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        Text(label, Modifier.weight(1f))
+        Text("\u203a", color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.titleLarge, modifier = Modifier.clearAndSetSemantics {})
+    }
+    if (!last) HorizontalDivider(color = TrazoPalette.Border)
 }
 
 /**

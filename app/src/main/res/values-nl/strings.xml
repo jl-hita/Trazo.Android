@@ -477,15 +477,15 @@
     <string name="feature_progress">voortgang</string>
     <string name="progress_title">Jouw voortgang</string>
     <string name="progress_empty">Nog geen trainingen vastgelegd. Na je eerste training zie je hier je records, het volume per spier en je reeks.</string>
-    <string name="progress_streak">Reeks</string>
-    <string name="progress_weeks_value">%1$d wk</string>
+    <string name="progress_streak">Reeks (weken)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Deze week</string>
     <string name="progress_of_goal">%1$d van %2$d</string>
     <string name="progress_last_30">Trainingen in 30 dagen</string>
     <string name="progress_volume">Totaal volume</string>
     <string name="progress_records">Recente records</string>
     <string name="progress_new_record">Nieuw record!</string>
-    <string name="progress_best_1rm">Gesch. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Geschatte 1RM: %1$s kg</string>
     <string name="progress_best_reps">Beste: %1$d herh.</string>
     <string name="progress_muscles">Sets per spier</string>
     <string name="progress_muscles_note">Elke set telt 1 voor elke spier die echt werkt; de delen van een set tellen samen 0,5. De groene balk is deze week.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Voorkeuren</string>
     <string name="account_privacy">Privacy</string>
     <string name="account_help">Hulp</string>
+    <string name="fb_hint_access">Optioneel. TRAZO past je sets aan op basis van je antwoorden. Ongemak markeren verandert je oefeningen niet.</string>
+    <string name="research_summary">Je trainingsgegevens, zonder naam en e-mailadres, worden alleen gebruikt om de schemagenerators te verbeteren. Ze worden niet verkocht of gedeeld, en je kunt dit altijd uitzetten.</string>
+    <string name="research_read_all">Alles lezen</string>
 </resources>

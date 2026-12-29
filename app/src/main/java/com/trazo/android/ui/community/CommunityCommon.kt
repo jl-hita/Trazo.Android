@@ -1,5 +1,6 @@
 package com.trazo.android.ui.community
 
+import kotlinx.coroutines.Job
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.toggleable
@@ -59,18 +60,24 @@ fun ActionError(error: ApiError?) {
 
 /** A screen with a back arrow, scrolling content and the loading and error states. */
 @Composable
-fun <T> CommunityPage(title: String, onBack: () -> Unit, state: Loaded<T>, onRetry: () -> Unit, content: @Composable ColumnScope.(T) -> Unit) {
+fun <T> CommunityPage(title: String, onBack: () -> Unit, state: Loaded<T>, onRetry: () -> Unit, onRefresh: (() -> Job)? = null, content: @Composable ColumnScope.(T) -> Unit) {
     Column(Modifier.fillMaxSize()) {
         TrazoTopBar(title, onBack = onBack)
         val data = state.data
         when {
-            data != null -> Column(
-                Modifier.fillMaxSize().verticalScroll(rememberScrollState()).imePadding().padding(16.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
-            ) {
-                state.error?.let { ActionError(it) }
-                ActionError(state.actionError)
-                content(data)
+            data != null -> {
+                OfflineCopyNotice()
+                val body: @Composable () -> Unit = {
+                    Column(
+                        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).imePadding().padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        state.error?.let { ActionError(it) }
+                        ActionError(state.actionError)
+                        content(data)
+                    }
+                }
+                if (onRefresh != null) Refreshable(onRefresh) { body() } else body()
             }
             state.loading -> LoadingBox()
             else -> LoadFailure(state.error, onRetry)
@@ -116,6 +123,16 @@ fun CheckRow(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
 @Composable
 fun WideButton(text: String, onClick: () -> Unit, secondary: Boolean = true, enabled: Boolean = true) {
     TrazoButton(onClick = onClick, secondary = secondary, enabled = enabled, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(text) }
+}
+
+/** An action that takes something away: it does not look like the others. */
+@Composable
+fun DangerButton(text: String, enabled: Boolean = true, onClick: () -> Unit) {
+    OutlinedButton(
+        onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch),
+        border = androidx.compose.foundation.BorderStroke(1.dp, TrazoPalette.Error),
+        colors = ButtonDefaults.outlinedButtonColors(contentColor = TrazoPalette.Error)
+    ) { Text(text) }
 }
 
 /** Asked before anything that removes or cannot be undone. */

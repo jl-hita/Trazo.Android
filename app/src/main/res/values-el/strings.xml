@@ -477,15 +477,15 @@
     <string name="feature_progress">πρόοδος</string>
     <string name="progress_title">Η πρόοδός σου</string>
     <string name="progress_empty">Δεν έχουν καταγραφεί ακόμη προπονήσεις. Μετά την πρώτη προπόνηση θα βλέπεις εδώ τα ρεκόρ σου, τον όγκο ανά μυ και τη σειρά σου.</string>
-    <string name="progress_streak">Σερί</string>
-    <string name="progress_weeks_value">%1$d εβδ.</string>
+    <string name="progress_streak">Σερί (εβδομάδες)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">Αυτή την εβδομάδα</string>
     <string name="progress_of_goal">%1$d από %2$d</string>
     <string name="progress_last_30">Προπονήσεις σε 30 ημέρες</string>
     <string name="progress_volume">Συνολικός όγκος</string>
     <string name="progress_records">Πρόσφατα ρεκόρ</string>
     <string name="progress_new_record">Νέο ρεκόρ!</string>
-    <string name="progress_best_1rm">Εκτ. 1RM %1$s kg</string>
+    <string name="progress_best_1rm">Εκτιμώμενο 1RM: %1$s kg</string>
     <string name="progress_best_reps">Καλύτερο: %1$d επαν.</string>
     <string name="progress_muscles">Σετ ανά μυ</string>
     <string name="progress_muscles_note">Κάθε σετ μετρά 1 για κάθε μυ που πραγματικά δουλεύει· τα μέρη ενός σετ προσθέτουν 0,5 συνολικά. Η πράσινη μπάρα είναι αυτή η εβδομάδα.</string>
@@ -1215,4 +1215,7 @@
     <string name="account_preferences">Προτιμήσεις</string>
     <string name="account_privacy">Απόρρητο</string>
     <string name="account_help">Βοήθεια</string>
+    <string name="fb_hint_access">Προαιρετικό. Το TRAZO προσαρμόζει τα σετ με βάση τις απαντήσεις σας. Η σήμανση ενόχλησης δεν αλλάζει τις ασκήσεις σας.</string>
+    <string name="research_summary">Τα δεδομένα προπόνησής σας, χωρίς όνομα και email, θα χρησιμοποιούνταν μόνο για τη βελτίωση των γεννητριών προγραμμάτων. Δεν πωλούνται ούτε κοινοποιούνται, και μπορείτε να το απενεργοποιήσετε όποτε θέλετε.</string>
+    <string name="research_read_all">Διαβάστε τα όλα</string>
 </resources>

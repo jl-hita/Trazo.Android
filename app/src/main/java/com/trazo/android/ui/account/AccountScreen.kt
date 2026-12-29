@@ -24,6 +24,7 @@ import com.trazo.android.ui.authErrorText
 import com.trazo.android.ui.googleResultText
 import androidx.compose.ui.platform.LocalContext
 import com.trazo.android.ui.common.*
+import com.trazo.android.ui.community.DangerButton
 import com.trazo.android.ui.plan.formatDate
 import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoField
@@ -38,16 +39,6 @@ private enum class AccountSection(val title: Int) {
     Security(R.string.account_security),
     Privacy(R.string.account_privacy),
     Help(R.string.account_help)
-}
-
-/** An action that takes something away: it does not look like the others. */
-@Composable
-private fun DangerButton(text: String, enabled: Boolean = true, onClick: () -> Unit) {
-    OutlinedButton(
-        onClick = onClick, enabled = enabled, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch),
-        border = androidx.compose.foundation.BorderStroke(1.dp, TrazoPalette.Error),
-        colors = ButtonDefaults.outlinedButtonColors(contentColor = TrazoPalette.Error)
-    ) { Text(text) }
 }
 
 @Composable
@@ -149,7 +140,7 @@ fun AccountScreen(
                     if (state.status?.canUpgrade == true) {
                         TrazoButton(onClick = onPremium, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.premium_get)) }
                     }
-                    TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.referral_open)) }
+                    TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(if (state.status?.enforced == false) R.string.referral_title else R.string.referral_open)) }
                 }
 
                 AccountSection.Preferences -> {

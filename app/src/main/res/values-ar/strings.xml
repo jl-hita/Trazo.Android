@@ -477,15 +477,15 @@
     <string name="feature_progress">التقدّم</string>
     <string name="progress_title">تقدّمك</string>
     <string name="progress_empty">لم تُسجَّل تمارين بعد. بعد أول تمرين سترى هنا أرقامك القياسية وحجم التدريب لكل عضلة وسلسلتك.</string>
-    <string name="progress_streak">السلسلة</string>
-    <string name="progress_weeks_value">%1$d أسبوع</string>
+    <string name="progress_streak">التتابع (بالأسابيع)</string>
+    <string name="progress_weeks_value">%1$d</string>
     <string name="progress_this_week">هذا الأسبوع</string>
     <string name="progress_of_goal">%1$d من %2$d</string>
     <string name="progress_last_30">التمارين في 30 يومًا</string>
     <string name="progress_volume">الحجم الإجمالي</string>
     <string name="progress_records">أحدث الأرقام القياسية</string>
     <string name="progress_new_record">رقم قياسي جديد!</string>
-    <string name="progress_best_1rm">1RM مقدّر %1$s كغ</string>
+    <string name="progress_best_1rm">1RM المقدّر: %1$s كغ</string>
     <string name="progress_best_reps">الأفضل: %1$d تكرارًا</string>
     <string name="progress_muscles">المجموعات لكل عضلة</string>
     <string name="progress_muscles_note">تُحتسب كل مجموعة 1 لكل عضلة تعمل فيها فعلًا، وأجزاء المجموعة تضيف 0.5 معًا. الشريط الأخضر هو هذا الأسبوع.</string>
@@ -1235,4 +1235,7 @@
     <string name="account_preferences">التفضيلات</string>
     <string name="account_privacy">الخصوصية</string>
     <string name="account_help">المساعدة</string>
+    <string name="fb_hint_access">اختياري. يضبط TRAZO المجموعات حسب إجاباتك. تحديد الانزعاج لا يغيّر تمارينك.</string>
+    <string name="research_summary">ستُستخدم بيانات تدريبك، دون اسمك أو بريدك، لتحسين مولّدات الخطط فقط. لا تُباع ولا تُشارك، ويمكنك إيقاف ذلك في أي وقت.</string>
+    <string name="research_read_all">قراءة النص كاملاً</string>
 </resources>
