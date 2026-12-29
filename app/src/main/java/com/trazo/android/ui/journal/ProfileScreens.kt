@@ -11,7 +11,10 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
@@ -28,8 +31,6 @@ import com.trazo.android.ui.share.ShareFigure
 import com.trazo.android.ui.share.ShareSource
 import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
-import kotlin.math.cos
-import kotlin.math.sin
 
 /** The order the categories are shown in; one the app does not know yet is left out rather than shown without a name. */
 private val CATEGORIES = listOf(
@@ -61,14 +62,22 @@ private fun Profile(profile: Achievements, displayName: String?) {
     share?.let { ShareDialog(it) { share = null } }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
-            TrazoCard {
+            HeroCard {
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
                     val initials = displayName.orEmpty().split(' ').filter { it.isNotBlank() }.take(2).map { it.first().uppercaseChar() }.joinToString("")
                     Hexagon(initials.ifEmpty { "T" }, reached = true)
                     Column {
                         displayName?.takeIf { it.isNotBlank() }?.let { Text(it, style = MaterialTheme.typography.titleLarge, modifier = Modifier.semantics { heading() }) }
-                        profile.firstWorkout?.let { Text(stringResource(R.string.xp_since, formatDate(it)), color = TrazoPalette.TextSecondary) }
+                        profile.firstWorkout?.let { Text(stringResource(R.string.xp_since, formatDate(it)), color = HeroColors.Soft) }
                     }
+                }
+                if (profile.workouts > 0) {
+                    val grow = entrance(profile.workouts)
+                    Text(
+                        whole((profile.workouts * grow).toDouble()), style = MaterialTheme.typography.displayLarge,
+                        fontWeight = FontWeight.Black, modifier = Modifier.padding(top = 16.dp)
+                    )
+                    Text(stringResource(R.string.xp_stat_workouts), color = HeroColors.Soft)
                 }
             }
         }
@@ -76,13 +85,10 @@ private fun Profile(profile: Achievements, displayName: String?) {
         else {
             item {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Figure(stringResource(R.string.xp_stat_workouts), whole(profile.workouts), Modifier.weight(1f))
-                        Figure(stringResource(R.string.xp_stat_weeks), whole(profile.activeWeeks), Modifier.weight(1f))
-                    }
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Figure(stringResource(R.string.xp_stat_sets), whole(profile.sets), Modifier.weight(1f))
-                        Figure(stringResource(R.string.xp_stat_records), whole(profile.records), Modifier.weight(1f))
+                    Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Figure(stringResource(R.string.xp_stat_weeks), whole(profile.activeWeeks), Modifier.weight(1f).fillMaxHeight())
+                        Figure(stringResource(R.string.xp_stat_sets), whole(profile.sets), Modifier.weight(1f).fillMaxHeight())
+                        Figure(stringResource(R.string.xp_stat_records), whole(profile.records), Modifier.weight(1f).fillMaxHeight())
                     }
                     Figure(stringResource(R.string.xp_stat_volume), "${whole(profile.volumeKg)} kg", Modifier.fillMaxWidth())
                 }
@@ -99,6 +105,7 @@ private fun Profile(profile: Achievements, displayName: String?) {
         item { SectionTitle(stringResource(R.string.xp_achievements)) }
         item { Text(stringResource(R.string.xp_achievements_note), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
         items(CATEGORIES, key = { it.first }) { (category, label) ->
+            val milestones = stringResource(R.string.xp_achievements)
             val title = stringResource(label)
             val mine = visibleMilestones(profile.achievements.filter { it.category == category })
             if (mine.isNotEmpty()) TrazoCard {
@@ -106,7 +113,7 @@ private fun Profile(profile: Achievements, displayName: String?) {
                 mine.forEach { achievement ->
                     Milestone(achievement) { date ->
                         share = ShareSource(
-                            title, date, listOf(ShareFigure(title, amount(achievement, achievement.target), load = false)),
+                            milestones, date, listOf(ShareFigure(title, amount(achievement, achievement.target), load = false)),
                             listOfNotNull(achievement.detail)
                         )
                     }
@@ -141,29 +148,20 @@ private fun Milestone(achievement: Achievement, onShare: (String) -> Unit) {
     }
 }
 
-/** The badge of the app: a hexagon, filled once reached and only outlined while ahead. */
+/** The badge of the app: a hexagon, filled once reached and only outlined while ahead. A reached one settles into place. */
 @Composable
 private fun Hexagon(text: String, reached: Boolean) {
-    val fill = TrazoPalette.PrimaryButton
     val line = if (reached) TrazoPalette.PrimaryButtonBorder else TrazoPalette.Border
-    Box(Modifier.size(56.dp), contentAlignment = Alignment.Center) {
+    val arrived = if (reached) entrance(text, 700) else 1f
+    Box(
+        Modifier.size(56.dp).graphicsLayer { scaleX = 0.7f + 0.3f * arrived; scaleY = 0.7f + 0.3f * arrived; rotationZ = (1f - arrived) * -60f },
+        contentAlignment = Alignment.Center
+    ) {
         Canvas(Modifier.fillMaxSize()) {
-            val center = Offset(size.width / 2, size.height / 2)
-            val radius = size.minDimension / 2 - 3f
-            val path = Path()
-            for (i in 0..5) {
-                val angle = Math.toRadians(60.0 * i - 90)
-                val x = center.x + radius * cos(angle).toFloat()
-                val y = center.y + radius * sin(angle).toFloat()
-                if (i == 0) path.moveTo(x, y) else path.lineTo(x, y)
-            }
-            path.close()
-            if (reached) drawPath(path, fill)
+            val path = hexagonPath(Offset(size.width / 2, size.height / 2), size.minDimension / 2 - 3f)
+            if (reached) drawPath(path, Brush.linearGradient(listOf(HeroColors.Top, Color(0xFF4F8AC9))))
             drawPath(path, line, style = Stroke(width = 2.dp.toPx()))
         }
-        Text(
-            text, color = if (reached) androidx.compose.ui.graphics.Color.White else TrazoPalette.Muted,
-            style = MaterialTheme.typography.labelLarge, maxLines = 1
-        )
+        Text(text, color = if (reached) Color.White else TrazoPalette.Muted, style = MaterialTheme.typography.labelLarge, maxLines = 1)
     }
 }

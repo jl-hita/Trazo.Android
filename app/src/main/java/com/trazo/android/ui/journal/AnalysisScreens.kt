@@ -6,14 +6,10 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Path
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.pager.HorizontalPager
-import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -22,12 +18,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.heading
-import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.window.Dialog
-import androidx.compose.ui.window.DialogProperties
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.data.model.PeriodExercise
@@ -40,7 +32,6 @@ import com.trazo.android.ui.share.ShareSource
 import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
-import kotlinx.coroutines.launch
 
 @Composable
 internal fun periodName(period: String): String = stringResource(
@@ -189,17 +180,33 @@ private fun Totals(stats: PeriodStats) {
         )
     }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            cell(Modifier.weight(1f), R.string.xp_stat_workouts, now.workouts.toDouble(), before?.workouts?.toDouble())
-            cell(Modifier.weight(1f), R.string.xp_stat_days, now.trainingDays.toDouble(), before?.trainingDays?.toDouble())
+        HeroCard {
+            Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(20.dp)) {
+                Column {
+                    val grow = entrance(now.workouts)
+                    Text(
+                        whole((now.workouts * grow).toDouble()), style = MaterialTheme.typography.displayLarge,
+                        fontWeight = FontWeight.Black
+                    )
+                    Text(stringResource(R.string.xp_stat_workouts), color = HeroColors.Soft)
+                }
+                Sparkline(stats.buckets.map { it.workouts.toDouble() }, Modifier.weight(1f).height(64.dp))
+            }
+            before?.let {
+                Text(
+                    "${delta(now.workouts.toDouble(), it.workouts.toDouble())} · " + stringResource(R.string.xp_before, whole(it.workouts)),
+                    color = HeroColors.Good, style = MaterialTheme.typography.labelLarge, modifier = Modifier.padding(top = 8.dp)
+                )
+            }
         }
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            cell(Modifier.weight(1f), R.string.xp_stat_sets, now.sets.toDouble(), before?.sets?.toDouble())
-            cell(Modifier.weight(1f), R.string.xp_stat_volume, now.volumeKg, before?.volumeKg, " kg")
+        Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_days, now.trainingDays.toDouble(), before?.trainingDays?.toDouble())
+            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_sets, now.sets.toDouble(), before?.sets?.toDouble())
+            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_records, now.records.toDouble(), before?.records?.toDouble())
         }
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            cell(Modifier.weight(1f), R.string.xp_stat_records, now.records.toDouble(), before?.records?.toDouble())
-            cell(Modifier.weight(1f), R.string.xp_stat_exercises, now.exercises.toDouble(), before?.exercises?.toDouble())
+        Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            cell(Modifier.weight(1.6f).fillMaxHeight(), R.string.xp_stat_volume, now.volumeKg, before?.volumeKg, " kg")
+            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_exercises, now.exercises.toDouble(), before?.exercises?.toDouble())
         }
     }
 }
@@ -265,71 +272,5 @@ private fun Exercise(exercise: PeriodExercise, onShare: (ShareSource) -> Unit) {
                 )
             )
         }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.xp_share)) }
-    }
-}
-
-private data class StoryPage(val eyebrow: String, val big: String, val text: String)
-
-/** The year told one figure at a time. Only what was recorded: a page without data is not there. */
-@Composable
-private fun YearStory(stats: PeriodStats, onShare: () -> Unit, onClose: () -> Unit) {
-    val now = stats.current
-    val year = stats.from.take(4)
-    val favourite = stats.exercises.firstOrNull()
-    val pages = listOfNotNull(
-        StoryPage(stringResource(R.string.xp_story_title, year), whole(now.workouts), stringResource(R.string.xp_stat_workouts)),
-        StoryPage(stringResource(R.string.xp_stat_days), whole(now.trainingDays), "${whole(now.sets)} · " + stringResource(R.string.xp_stat_sets)),
-        StoryPage(stringResource(R.string.xp_stat_volume), "${whole(now.volumeKg)} kg", stringResource(R.string.xp_volume_note)),
-        favourite?.let { StoryPage(stringResource(R.string.xp_top_exercises), whole(it.workouts), it.name) },
-        stats.busiestMonth?.let { monthOf(it) }?.let { month ->
-            val workouts = stats.buckets.firstOrNull { it.start == stats.busiestMonth }?.workouts ?: 0
-            StoryPage(stringResource(R.string.xp_story_busiest), whole(workouts), monthName(month))
-        },
-        now.records.takeIf { it > 0 }?.let { count ->
-            StoryPage(stringResource(R.string.xp_stat_records), whole(count), stats.records.firstOrNull()?.name.orEmpty())
-        },
-        stats.previous?.let { before ->
-            StoryPage(
-                stringResource(R.string.xp_compared_with, range(stats.previousFrom!!, stats.previousTo!!)),
-                delta(now.workouts.toDouble(), before.workouts.toDouble()), stringResource(R.string.xp_stat_workouts)
-            )
-        }
-    )
-    val pager = rememberPagerState { pages.size }
-    val scope = rememberCoroutineScope()
-    Dialog(onDismissRequest = onClose, properties = DialogProperties(usePlatformDefaultWidth = false)) {
-        Surface(Modifier.fillMaxSize(), color = TrazoPalette.Background, contentColor = TrazoPalette.Text) {
-            Box(Modifier.fillMaxSize()) {
-            // The two strokes of the brand, as on the card that is shared.
-            val strong = TrazoPalette.PrimaryButton
-            Canvas(Modifier.align(Alignment.TopEnd).padding(top = 112.dp).size(160.dp, 200.dp)) {
-                listOf(0.15f to 1f, 0.55f to 0.5f).forEach { (start, alpha) ->
-                    drawPath(Path().apply {
-                        moveTo(size.width * (start + 0.3f), 0f); lineTo(size.width * (start + 0.5f), 0f)
-                        lineTo(size.width * (start + 0.05f), size.height); lineTo(size.width * (start - 0.15f), size.height); close()
-                    }, strong.copy(alpha = alpha * 0.5f))
-                }
-            }
-            Column(Modifier.safeDrawingPadding().padding(24.dp)) {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                    Text("${pager.currentPage + 1} / ${pages.size}", color = TrazoPalette.Muted)
-                    TrazoLink(onClick = onClose, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.xp_close)) }
-                }
-                HorizontalPager(pager, Modifier.weight(1f)) { index ->
-                    val page = pages[index]
-                    Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(page.eyebrow, color = TrazoPalette.Eyebrow, textAlign = TextAlign.Center, modifier = Modifier.semantics { heading() })
-                        Text(page.big, style = MaterialTheme.typography.displayLarge, textAlign = TextAlign.Center)
-                        Text(page.text, color = TrazoPalette.TextSecondary, textAlign = TextAlign.Center, style = MaterialTheme.typography.titleMedium)
-                    }
-                }
-                val last = pager.currentPage == pages.lastIndex
-                TrazoButton(
-                    onClick = { if (last) onShare() else scope.launch { pager.animateScrollToPage(pager.currentPage + 1) } },
-                    modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)
-                ) { Text(stringResource(if (last) R.string.xp_share else R.string.xp_story_next)) }
-            }
-            }
-        }
     }
 }
