@@ -82,10 +82,16 @@ class CreateGroupViewModel(private val repository: CommunityRepository) : Commun
 }
 
 class JoinGroupViewModel(private val repository: CommunityRepository, private val invites: PendingGroupInviteStore) : ViewModel() {
-    data class State(val code: String = "", val preview: InvitePreview? = null, val busy: Boolean = false, val error: ApiError? = null)
+    data class State(val code: String = "", val preview: InvitePreview? = null, val busy: Boolean = false, val error: ApiError? = null,
+        /** The server asks for the age confirmation and the rules before it shows or accepts this invitation. */
+        val needsRules: Boolean = false
+    )
 
     private val mutable = MutableStateFlow(State(code = invites.peek().orEmpty()))
     val state: StateFlow<State> = mutable.asStateFlow()
+
+    /** What was being done when the server asked for the rules, done again once they are accepted. */
+    private var afterRules: (() -> Unit)? = null
 
     init { if (mutable.value.code.isNotEmpty()) check() }
 
@@ -94,12 +100,12 @@ class JoinGroupViewModel(private val repository: CommunityRepository, private va
     fun check() = run {
         val code = GroupInviteCodes.normalize(mutable.value.code)
         if (code == null) mutable.update { it.copy(error = ApiError(ErrorKind.NotFound, code = "community_invite_invalid")) }
-        else work({ repository.preview(code) }) { preview -> mutable.update { it.copy(preview = preview) } }
+        else work({ repository.preview(code) }, ::check) { preview -> mutable.update { it.copy(preview = preview) } }
     }
 
     fun join(alias: String, share: Boolean, onJoined: (String) -> Unit) {
         val code = GroupInviteCodes.normalize(mutable.value.code) ?: return
-        work({ repository.join(code, alias.trim(), share) }) { invites.clear(); onJoined(it.id) }
+        work({ repository.join(code, alias.trim(), share) }, { join(alias, share, onJoined) }) { invites.clear(); onJoined(it.id) }
     }
 
     fun decline(onDone: () -> Unit) {
@@ -107,7 +113,20 @@ class JoinGroupViewModel(private val repository: CommunityRepository, private va
         work({ repository.decline(code) }) { invites.clear(); onDone() }
     }
 
-    private fun <R> work(block: suspend () -> ApiResult<R>, done: (R) -> Unit) {
+    fun acceptRules() = work({ repository.accept() }) {
+        mutable.update { it.copy(needsRules = false) }
+        val retry = afterRules
+        afterRules = null
+        retry?.invoke()
+    }
+
+    /** The invitation is kept: asking to see it again brings the question back. */
+    fun dismissRules() {
+        afterRules = null
+        mutable.update { it.copy(needsRules = false, error = null) }
+    }
+
+    private fun <R> work(block: suspend () -> ApiResult<R>, retry: (() -> Unit)? = null, done: (R) -> Unit) {
         if (mutable.value.busy) return
         mutable.update { it.copy(busy = true, error = null) }
         viewModelScope.launchGuarded(R.string.nav_community, onFailure = { mutable.update { it.copy(busy = false) } }) {
@@ -116,7 +135,10 @@ class JoinGroupViewModel(private val repository: CommunityRepository, private va
                 is ApiResult.Failure -> {
                     // A dead invitation is not offered again.
                     if (result.error.code == "community_invite_invalid") invites.clear()
-                    mutable.update { it.copy(busy = false, error = result.error) }
+                    if (result.error.code == "community_rules_required" && retry != null) {
+                        afterRules = retry
+                        mutable.update { it.copy(busy = false, needsRules = true) }
+                    } else mutable.update { it.copy(busy = false, error = result.error) }
                 }
             }
         }

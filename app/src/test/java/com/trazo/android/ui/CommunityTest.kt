@@ -117,6 +117,34 @@ class CommunityTest {
         assertNull(invites.code)
     }
 
+    @Test fun `someone who has not accepted the rules is asked for them and then sees the invitation`() {
+        val invites = Invites("ABCD234567")
+        var accepted = false
+        val join = JoinGroupViewModel(CommunityRepository(api(
+            "preview" to {
+                if (accepted) Response.success(InvitePreview("Morning", 1, 10))
+                else httpError<InvitePreview>(403, problem(403, "community_rules_required"))
+            },
+            "accept" to { accepted = true; Response.success(Unit) }
+        )), invites)
+        assertTrue(join.state.value.needsRules)
+        assertNull(join.state.value.error)
+        assertEquals("ABCD234567", invites.code)
+        join.acceptRules()
+        assertFalse(join.state.value.needsRules)
+        assertEquals("Morning", join.state.value.preview?.groupName)
+    }
+
+    @Test fun `leaving the rules for later keeps the invitation and asks again`() {
+        val invites = Invites("ABCD234567")
+        val join = JoinGroupViewModel(CommunityRepository(api("preview" to { httpError<InvitePreview>(403, problem(403, "community_rules_required")) })), invites)
+        join.dismissRules()
+        assertFalse(join.state.value.needsRules)
+        assertEquals("ABCD234567", invites.code)
+        join.check()
+        assertTrue(join.state.value.needsRules)
+    }
+
     @Test fun `a failed connection keeps the invitation for later`() {
         val invites = Invites("ABCD234567")
         JoinGroupViewModel(CommunityRepository(api("preview" to { httpError<InvitePreview>(503) })), invites)
