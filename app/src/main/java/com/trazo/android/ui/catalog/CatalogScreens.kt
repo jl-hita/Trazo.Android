@@ -25,7 +25,7 @@ import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
 
 @Composable
-fun CatalogScreen(viewModel: CatalogViewModel, onOpen: (String) -> Unit) {
+fun CatalogScreen(viewModel: CatalogViewModel, onOpen: (String) -> Unit, onBack: (() -> Unit)? = null) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     var showFilters by remember { mutableStateOf(false) }
     val listState = rememberLazyListState()
@@ -34,7 +34,7 @@ fun CatalogScreen(viewModel: CatalogViewModel, onOpen: (String) -> Unit) {
     LaunchedEffect(nearEnd, state.items.size) { if (nearEnd) viewModel.loadMore() }
 
     Column(Modifier.fillMaxSize()) {
-        TrazoTopBar(stringResource(R.string.catalog_title))
+        TrazoTopBar(stringResource(R.string.catalog_title), onBack = onBack)
         Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
             TrazoField(state.filters.query, viewModel::setQuery, Modifier.weight(1f), { Text(stringResource(R.string.catalog_search)) })
             TextButton(onClick = { showFilters = !showFilters }, modifier = Modifier.heightIn(min = MinTouch)) {
