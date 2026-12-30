@@ -69,6 +69,7 @@
     <string name="overview_phases">Fases</string>
     <string name="overview_future_note">Ves en detalle o bloque actual (aproximadamente un mes): os bloques seguintes xéranse e adáptanse a medida que adestras.</string>
     <string name="overview_profile">O teu perfil</string>
+    <string name="overview_adjust">Axustar o meu plan</string>
     <string name="overview_goal">Obxectivo: %1$s</string>
     <string name="overview_level">Nivel: %1$s</string>
     <string name="overview_days">Días: %1$s</string>

@@ -69,6 +69,7 @@
     <string name="overview_phases">Φάσεις</string>
     <string name="overview_future_note">Βλέπεις αναλυτικά το τρέχον μπλοκ (περίπου έναν μήνα): τα επόμενα μπλοκ δημιουργούνται και προσαρμόζονται καθώς προπονείσαι.</string>
     <string name="overview_profile">Το προφίλ σου</string>
+    <string name="overview_adjust">Προσαρμογή του πλάνου μου</string>
     <string name="overview_goal">Στόχος: %1$s</string>
     <string name="overview_level">Επίπεδο: %1$s</string>
     <string name="overview_days">Ημέρες: %1$s</string>

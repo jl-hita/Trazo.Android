@@ -69,6 +69,7 @@
     <string name="overview_phases">阶段</string>
     <string name="overview_future_note">你可以详细查看当前阶段（约一个月）：后面的阶段会随着你的训练生成并调整。</string>
     <string name="overview_profile">你的资料</string>
+    <string name="overview_adjust">调整我的计划</string>
     <string name="overview_goal">目标：%1$s</string>
     <string name="overview_level">水平：%1$s</string>
     <string name="overview_days">训练日：%1$s</string>

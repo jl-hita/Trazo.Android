@@ -69,6 +69,7 @@
     <string name="overview_phases">Фази</string>
     <string name="overview_future_note">Тековниот блок (околу еден месец) го гледаш детално: следните блокови се создаваат и се прилагодуваат додека тренираш.</string>
     <string name="overview_profile">Твојот профил</string>
+    <string name="overview_adjust">Прилагоди го мојот план</string>
     <string name="overview_goal">Цел: %1$s</string>
     <string name="overview_level">Ниво: %1$s</string>
     <string name="overview_days">Денови: %1$s</string>

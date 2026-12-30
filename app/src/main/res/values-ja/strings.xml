@@ -69,6 +69,7 @@
     <string name="overview_phases">フェーズ</string>
     <string name="overview_future_note">現在のブロック（約1か月分）は詳しく表示されます。その先のブロックは、トレーニングの進み具合に合わせて作成・調整されます。</string>
     <string name="overview_profile">プロフィール</string>
+    <string name="overview_adjust">プランを調整</string>
     <string name="overview_goal">目標：%1$s</string>
     <string name="overview_level">レベル：%1$s</string>
     <string name="overview_days">曜日：%1$s</string>

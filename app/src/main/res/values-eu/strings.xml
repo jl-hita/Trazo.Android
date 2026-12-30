@@ -69,6 +69,7 @@
     <string name="overview_phases">Faseak</string>
     <string name="overview_future_note">Uneko bloke osoa ikusten duzu zehatz-mehatz (hilabete bat gutxi gorabehera): hurrengo blokeak entrenatzen duzun heinean sortu eta egokitzen dira.</string>
     <string name="overview_profile">Zure profila</string>
+    <string name="overview_adjust">Nire plana doitu</string>
     <string name="overview_goal">Helburua: %1$s</string>
     <string name="overview_level">Maila: %1$s</string>
     <string name="overview_days">Egunak: %1$s</string>

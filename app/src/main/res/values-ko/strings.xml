@@ -69,6 +69,7 @@
     <string name="overview_phases">단계</string>
     <string name="overview_future_note">현재 블록(약 한 달)은 자세히 볼 수 있습니다. 이후 블록은 운동하는 동안 생성되고 조정됩니다.</string>
     <string name="overview_profile">내 프로필</string>
+    <string name="overview_adjust">내 플랜 조정</string>
     <string name="overview_goal">목표: %1$s</string>
     <string name="overview_level">수준: %1$s</string>
     <string name="overview_days">요일: %1$s</string>

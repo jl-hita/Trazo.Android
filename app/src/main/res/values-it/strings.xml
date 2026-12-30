@@ -69,6 +69,7 @@
     <string name="overview_phases">Fasi</string>
     <string name="overview_future_note">Vedi in dettaglio il blocco attuale (circa un mese): i blocchi successivi vengono generati e adattati man mano che ti alleni.</string>
     <string name="overview_profile">Il tuo profilo</string>
+    <string name="overview_adjust">Modifica il mio piano</string>
     <string name="overview_goal">Obiettivo: %1$s</string>
     <string name="overview_level">Livello: %1$s</string>
     <string name="overview_days">Giorni: %1$s</string>
