@@ -211,7 +211,7 @@ jobs:
           TRACK="${PLAY_STORE_TRACK:-alpha}"
           # Install Fastlane into an isolated runner-local gem home and add its bin directory to PATH.
           export GEM_HOME="$RUNNER_TEMP/fastlane-gems"
-          gem install fastlane --no-document --install-dir "$GEM_HOME" --bindir "$GEM_HOME/bin"
+          gem install fastlane --version 2.243.1 --no-document --install-dir "$GEM_HOME" --bindir "$GEM_HOME/bin"
           export PATH="$GEM_HOME/bin:$PATH"
           fastlane supply \
             --aab app/build/outputs/bundle/release/app-release.aab \
