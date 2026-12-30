@@ -1239,4 +1239,8 @@
     <string name="community_global_join">Izena eman</string>
     <string name="community_global_leave">Utzi erronka</string>
     <string name="community_global_earned">Lortua: %1$s</string>
+    <string name="password_show">Erakutsi pasahitza</string>
+    <string name="password_hide">Ezkutatu pasahitza</string>
+    <string name="login_use_recovery_code">Erabili berreskuratze-kode bat</string>
+    <string name="login_use_app_code">Erabili aplikazioko kodea</string>
 </resources>

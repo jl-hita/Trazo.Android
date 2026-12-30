@@ -1244,4 +1244,8 @@
     <string name="community_global_join">Participer</string>
     <string name="community_global_leave">Quitter le défi</string>
     <string name="community_global_earned">Obtenu le %1$s</string>
+    <string name="password_show">Afficher le mot de passe</string>
+    <string name="password_hide">Masquer le mot de passe</string>
+    <string name="login_use_recovery_code">Utiliser un code de récupération</string>
+    <string name="login_use_app_code">Utiliser le code de l’application</string>
 </resources>

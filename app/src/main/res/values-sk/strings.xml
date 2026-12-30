@@ -1249,4 +1249,8 @@
     <string name="community_global_join">Zapojiť sa</string>
     <string name="community_global_leave">Opustiť výzvu</string>
     <string name="community_global_earned">Získané %1$s</string>
+    <string name="password_show">Zobraziť heslo</string>
+    <string name="password_hide">Skryť heslo</string>
+    <string name="login_use_recovery_code">Použiť záložný kód</string>
+    <string name="login_use_app_code">Použiť kód z aplikácie</string>
 </resources>

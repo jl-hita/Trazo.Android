@@ -1234,4 +1234,8 @@
     <string name="community_global_join">참여하기</string>
     <string name="community_global_leave">챌린지 나가기</string>
     <string name="community_global_earned">%1$s 획득</string>
+    <string name="password_show">비밀번호 표시</string>
+    <string name="password_hide">비밀번호 숨기기</string>
+    <string name="login_use_recovery_code">복구 코드 사용</string>
+    <string name="login_use_app_code">앱 코드 사용</string>
 </resources>

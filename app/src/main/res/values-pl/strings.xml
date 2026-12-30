@@ -1249,4 +1249,8 @@
     <string name="community_global_join">Dołącz</string>
     <string name="community_global_leave">Opuść wyzwanie</string>
     <string name="community_global_earned">Zdobyta: %1$s</string>
+    <string name="password_show">Pokaż hasło</string>
+    <string name="password_hide">Ukryj hasło</string>
+    <string name="login_use_recovery_code">Użyj kodu zapasowego</string>
+    <string name="login_use_app_code">Użyj kodu z aplikacji</string>
 </resources>

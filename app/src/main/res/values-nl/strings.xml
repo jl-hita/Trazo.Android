@@ -1239,4 +1239,8 @@
     <string name="community_global_join">Meedoen</string>
     <string name="community_global_leave">Uitdaging verlaten</string>
     <string name="community_global_earned">Behaald op %1$s</string>
+    <string name="password_show">Wachtwoord tonen</string>
+    <string name="password_hide">Wachtwoord verbergen</string>
+    <string name="login_use_recovery_code">Een herstelcode gebruiken</string>
+    <string name="login_use_app_code">De code uit de app gebruiken</string>
 </resources>

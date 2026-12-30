@@ -1239,4 +1239,8 @@
     <string name="community_global_join">Gå med</string>
     <string name="community_global_leave">Lämna utmaningen</string>
     <string name="community_global_earned">Uppnått %1$s</string>
+    <string name="password_show">Visa lösenord</string>
+    <string name="password_hide">Dölj lösenord</string>
+    <string name="login_use_recovery_code">Använd en återställningskod</string>
+    <string name="login_use_app_code">Använd koden från appen</string>
 </resources>

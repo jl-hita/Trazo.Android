@@ -1239,4 +1239,8 @@
     <string name="community_global_join">Bli med</string>
     <string name="community_global_leave">Forlat utfordringen</string>
     <string name="community_global_earned">Oppnådd %1$s</string>
+    <string name="password_show">Vis passord</string>
+    <string name="password_hide">Skjul passord</string>
+    <string name="login_use_recovery_code">Bruk en gjenopprettingskode</string>
+    <string name="login_use_app_code">Bruk koden fra appen</string>
 </resources>

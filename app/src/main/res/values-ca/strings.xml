@@ -1244,4 +1244,8 @@
     <string name="community_global_join">Apunta’m</string>
     <string name="community_global_leave">Deixa el repte</string>
     <string name="community_global_earned">Aconseguida el %1$s</string>
+    <string name="password_show">Mostra la contrasenya</string>
+    <string name="password_hide">Amaga la contrasenya</string>
+    <string name="login_use_recovery_code">Fes servir un codi de recuperació</string>
+    <string name="login_use_app_code">Fes servir el codi de l’aplicació</string>
 </resources>

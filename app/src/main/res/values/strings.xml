@@ -1285,4 +1285,8 @@
     <string name="community_global_join">Join</string>
     <string name="community_global_leave">Leave challenge</string>
     <string name="community_global_earned">Earned on %1$s</string>
+    <string name="password_show">Show password</string>
+    <string name="password_hide">Hide password</string>
+    <string name="login_use_recovery_code">Use a recovery code</string>
+    <string name="login_use_app_code">Use the app code</string>
 </resources>

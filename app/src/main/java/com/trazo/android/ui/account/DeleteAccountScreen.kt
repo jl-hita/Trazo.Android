@@ -1,5 +1,7 @@
 package com.trazo.android.ui.account
 
+import com.trazo.android.ui.theme.RecoveryCodeKeyboard
+import com.trazo.android.ui.theme.TrazoPasswordField
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
@@ -9,7 +11,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.BuildConfig
@@ -65,9 +66,8 @@ fun DeleteAccountScreen(viewModel: DeleteAccountViewModel, auth: AuthRepository,
                     Text(stringResource(R.string.account_delete_text))
                     needs.warning?.let { Notice(it) }
                     needs.manageSubscriptionUrl?.let { ManageSubscription { open(it) } }
-                    if (needs.requiresPassword) TrazoField(password, { password = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_password)) },
-                        visualTransformation = PasswordVisualTransformation())
-                    if (needs.requiresTwoFactorCode) TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_2fa_code)) })
+                    if (needs.requiresPassword) TrazoPasswordField(password, { password = it }, stringResource(R.string.login_password), Modifier.fillMaxWidth())
+                    if (needs.requiresTwoFactorCode) TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_2fa_code)) }, RecoveryCodeKeyboard)
                     if (state.rejected) Text(stringResource(R.string.account_delete_rejected), color = TrazoPalette.Error)
                     state.deleteError?.let { InlineError(it) }
                     googleMessage?.let { Text(it, color = TrazoPalette.Error) }

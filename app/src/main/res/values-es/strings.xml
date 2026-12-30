@@ -1262,4 +1262,8 @@
     <string name="community_global_join">Apuntarme</string>
     <string name="community_global_leave">Dejar el reto</string>
     <string name="community_global_earned">Conseguida el %1$s</string>
+    <string name="password_show">Mostrar contraseña</string>
+    <string name="password_hide">Ocultar contraseña</string>
+    <string name="login_use_recovery_code">Usar un código de recuperación</string>
+    <string name="login_use_app_code">Usar el código de la aplicación</string>
 </resources>

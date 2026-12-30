@@ -1239,4 +1239,8 @@
     <string name="community_global_join">Deltag</string>
     <string name="community_global_leave">Forlad udfordringen</string>
     <string name="community_global_earned">Opnået %1$s</string>
+    <string name="password_show">Vis adgangskode</string>
+    <string name="password_hide">Skjul adgangskode</string>
+    <string name="login_use_recovery_code">Brug en gendannelseskode</string>
+    <string name="login_use_app_code">Brug koden fra appen</string>
 </resources>

@@ -1244,4 +1244,8 @@
     <string name="community_global_join">Pridruži se</string>
     <string name="community_global_leave">Napusti izazov</string>
     <string name="community_global_earned">Osvojeno %1$s</string>
+    <string name="password_show">Prikaži lozinku</string>
+    <string name="password_hide">Sakrij lozinku</string>
+    <string name="login_use_recovery_code">Upotrijebi kod za oporavak</string>
+    <string name="login_use_app_code">Upotrijebi kod iz aplikacije</string>
 </resources>
