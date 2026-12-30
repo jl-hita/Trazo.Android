@@ -52,7 +52,7 @@
     <string name="adjustments_after">調整後：%1$s</string>
     <string name="adjustments_empty">まだ調整はありません。トレーニングを記録するたびにTRAZOが確認し、何がなぜ変わったか、またはプランがそのままであることをここでお知らせします。</string>
     <string name="adjustments_empty_manual">スキップや移動をしたセッションと、適用したおすすめがここに表示されます。TRAZOが手動プランのセット、重量、ディロードを勝手に変えることはありません。</string>
-    <string name="workout_proposal_estimate">提案重量：%1$s kg（この種目の直近%2$d回のトレーニングから推定）</string>
+    <string name="workout_proposal_estimate">提案重量：%1$s kg（この種目の直近%2$d回のトレーニングから推定）</string>
     <string name="finish_recalculated">TRAZOは今回のトレーニングをもとに、今後のトレーニングを再計算しました：調整%1$d件。</string>
     <string name="finish_reviewed_kept">TRAZOはこのトレーニングを確認しました。プランはそのままで、変更の必要はありませんでした。</string>
     <string name="plan_session_minutes">%1$d分</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">休憩 %1$s</string>
-    <string name="session_target_load">目標：%1$s kg</string>
+    <string name="session_target_load">目標：%1$s kg</string>
     <string name="session_warmup">ウォームアップセット：%1$d</string>
     <string name="session_first_load">目標重量はまだありません。最初のセットで自分で決めましょう。</string>
     <string name="workout_first_load">この種目は初めてです。余力を2回ほど残して%1$d〜%2$d回できる重さを選んでください。</string>
@@ -306,7 +306,7 @@
     <string name="premium_get">Premiumを入手</string>
     <string name="finish_adaptation_locked">手動プランはあなたの管理下にあります。 Premiumでは高度なおすすめを利用できます。おすすめは、あなたが承認した場合にのみ適用されます。</string>
     <string name="finish_session_reading">トレーニングの振り返り</string>
-    <string name="finish_suggested_load">おすすめの重量: %1$s kg</string>
+    <string name="finish_suggested_load">おすすめの重量: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">鍛える · 上達する · 前進する</string>
     <string name="login_email">メールアドレス</string>
@@ -315,7 +315,6 @@
     <string name="login_sign_in">ログイン</string>
     <string name="login_create_account">アカウント作成</string>
     <string name="login_have_account">アカウントをお持ちの方</string>
-    <string name="login_resend">確認メールを再送</string>
     <string name="login_forgot">パスワードを忘れた</string>
     <string name="login_google">Googleで続ける</string>
     <string name="login_google_missing">Googleログインには googleWebClientId の設定が必要です。</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">利用統計</string>
     <string name="workout_last_time">前回（%1$s）：%2$s</string>
     <string name="workout_replaced_reference">この種目に置き換える前の%1$sの前回の記録（%2$s）：%3$s。参考用です。</string>
-    <string name="workout_proposal_increase">提案重量：%1$s kg（回数の上限に達しました。少し重くしましょう）</string>
-    <string name="workout_proposal_repeat">提案重量：%1$s kg（同じ重量で、より多くの回数を目指しましょう）</string>
+    <string name="workout_proposal_increase">提案重量：%1$s kg（回数の上限に達しました。少し重くしましょう）</string>
+    <string name="workout_proposal_repeat">提案重量：%1$s kg（同じ重量で、より多くの回数を目指しましょう）</string>
     <string name="workout_proposal_recalibrate">久しぶりの種目です。軽めから始め、余力の回数を目安に今日の重量を探しましょう</string>
     <string name="plan_block_button">ブロックを見る</string>
     <string name="block_title">ブロック</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">総ボリューム</string>
     <string name="progress_records">最近の記録</string>
     <string name="progress_new_record">自己新記録！</string>
-    <string name="progress_best_1rm">推定1RM：%1$s kg</string>
+    <string name="progress_best_1rm">推定1RM：%1$s kg</string>
     <string name="progress_best_reps">ベスト：%1$d回</string>
     <string name="progress_muscles">筋肉ごとのセット数</string>
     <string name="progress_muscles_note">各セットは実際に働く筋肉ごとに1と数え、セット内の追加分は合計0.5です。緑のバーが今週です。</string>
@@ -853,8 +852,8 @@
     <string name="pain_hold_question">まだ痛みますか？（%1$s）</string>
     <string name="pain_hold_gone">もう痛くない</string>
     <string name="pain_hold_still">まだ痛い</string>
-    <string name="load_advice_link">TRAZOの提案：%1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZOの提案：補助 %1$s kg</string>
+    <string name="load_advice_link">TRAZOの提案：%1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZOの提案：補助 %1$s kg</string>
     <string name="load_advice_review">確認する</string>
     <string name="load_advice_title">重量のおすすめ</string>
     <string name="load_advice_none">設定なし</string>
@@ -864,17 +863,17 @@
     <string name="load_advice_field">保存する重量（kg）</string>
     <string name="load_advice_field_added">保存する加重（kg）</string>
     <string name="load_advice_field_assisted">保存する補助重量（kg）</string>
-    <string name="load_advice_limit">今は最大 %1$s kg まで保存できます。</string>
-    <string name="load_advice_limit_assisted">今は少なくとも %1$s kg の補助が必要です。</string>
+    <string name="load_advice_limit">今は最大 %1$s kg まで保存できます。</string>
+    <string name="load_advice_limit_assisted">今は少なくとも %1$s kg の補助が必要です。</string>
     <string name="load_advice_control">変わるのはそのセッションだけです。値を編集するか、プランをそのままにするかはあなた次第です。</string>
     <string name="load_advice_save">プランに保存</string>
     <string name="load_advice_not_now">今はしない</string>
-    <string name="load_advice_saved">プランに保存しました：%1$s kg</string>
+    <string name="load_advice_saved">プランに保存しました：%1$s kg</string>
     <string name="load_advice_unconfirmed">確認できませんでした。接続を確認して再試行してください。二重に適用されることはありません。</string>
     <string name="load_advice_outdated">表示後に内容が変わりました。何も変更されていません。新しい値を確認してください。</string>
     <string name="load_advice_gone">このおすすめは無効になりました。何も変更されていません。</string>
-    <string name="workout_proposal_decrease">提案：%1$s kg に下げる</string>
-    <string name="workout_proposal_less_help">提案：補助を減らして %1$s kg</string>
+    <string name="workout_proposal_decrease">提案：%1$s kg に下げる</string>
+    <string name="workout_proposal_less_help">提案：補助を減らして %1$s kg</string>
     <string name="adjustments_title_manual">プランの変更</string>
     <string name="adjustments_accepted">適用したおすすめ：%1$d</string>
     <string name="block_note_manual">このブロックの構成です。あなたのプランなので、TRAZOが種目・セット・重量を勝手に変えることはありません。</string>
@@ -896,7 +895,7 @@
     <string name="load_q_heavier">次に重い重量はいくつですか？</string>
     <string name="load_q_lighter">次に軽い重量はいくつですか？</string>
     <string name="load_q_less_help">次に補助が少ないレベルはいくつですか？</string>
-    <string name="load_q_current">現在：%1$s kg。セットを記録するときと同じ書き方で入力してください。</string>
+    <string name="load_q_current">現在：%1$s kg。セットを記録するときと同じ書き方で入力してください。</string>
     <string name="load_q_field">次の重量 (kg)</string>
     <string name="load_q_save">保存</string>
     <string name="load_q_unknown">わからない</string>
@@ -906,7 +905,7 @@
     <string name="load_q_err_far">%1$s kgから離れすぎています。kgで入力したか確認してください。</string>
     <string name="load_q_done">記録しました：次の重量は%1$s kgです。</string>
     <string name="load_q_big">記録しました：%1$s kgは大きな増量です。今は%2$s kgのまま回数を増やしましょう。</string>
-    <string name="load_q_manual">記録しました：%1$s kg。変更が引き続き適切なら、プランが提案するので承認してください。</string>
+    <string name="load_q_manual">記録しました：%1$s kg。変更が引き続き適切なら、プランが提案するので承認してください。</string>
     <string name="load_q_dunno">わかりました。次に見つかるものを使ってください。</string>
     <string name="program_minutes_flexible">予定の上限は%1$d分。超える場合があります</string>
     <string name="program_session_over">設定した上限%1$d分を超えます。これは実際の推定時間です。合わせるためにメニューを削ることはありません。</string>

@@ -52,7 +52,7 @@
     <string name="adjustments_after">Потоа: %1$s</string>
     <string name="adjustments_empty">Сè уште нема прилагодувања. Секој пат кога ќе евидентираш тренинг, TRAZO го прегледува и овде гледаш што се променило и зошто, или дека планот останува каков што е.</string>
     <string name="adjustments_empty_manual">Тука ќе ги гледаш тренинзите што ги прескокнуваш или преместуваш и препораките што ги прифаќаш. TRAZO сам не ги менува сериите, товарите ни растоварувањата на рачните планови.</string>
-    <string name="workout_proposal_estimate">Предложена тежина: %1$s kg (проценето според твоите последни %2$d тренинзи со оваа вежба)</string>
+    <string name="workout_proposal_estimate">Предложена тежина: %1$s kg (проценето според твоите последни %2$d тренинзи со оваа вежба)</string>
     <string name="finish_recalculated">TRAZO ги пресмета повторно твоите следни тренинзи со овој тренинг. Прилагодувања: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO го прегледа овој тренинг и твојот план останува каков што е: не требаше ништо да се менува.</string>
     <string name="plan_session_minutes">%1$d мин</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Одмор %1$s</string>
-    <string name="session_target_load">Цел: %1$s kg</string>
+    <string name="session_target_load">Цел: %1$s kg</string>
     <string name="session_warmup">Серии за загревање: %1$d</string>
     <string name="session_first_load">Сè уште нема целна тежина: ја избираш сам во првата серија.</string>
     <string name="workout_first_load">Прв пат со оваа вежба: избери тежина со која правиш %1$d–%2$d повторувања, а ти остануваат две во резерва.</string>
@@ -306,7 +306,7 @@
     <string name="premium_get">Земи Premium</string>
     <string name="finish_adaptation_locked">Твојот рачен план останува под твоја контрола. Premium нуди напредни препораки, кои се применуваат само ако ги прифатиш.</string>
     <string name="finish_session_reading">Преглед на тренингот</string>
-    <string name="finish_suggested_load">Предложена тежина: %1$s kg</string>
+    <string name="finish_suggested_load">Предложена тежина: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ТРЕНИРАЈ · ПОДОБРУВАЈ СЕ · НАПРЕДУВАЈ</string>
     <string name="login_email">Е-пошта</string>
@@ -315,7 +315,6 @@
     <string name="login_sign_in">Најави се</string>
     <string name="login_create_account">Создади профил</string>
     <string name="login_have_account">Веќе имам профил</string>
-    <string name="login_resend">Испрати ја потврдата повторно</string>
     <string name="login_forgot">Ја заборавив лозинката</string>
     <string name="login_google">Продолжи со Google</string>
     <string name="login_google_missing">Најавата преку Google бара да биде поставен googleWebClientId.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">статистика за користење</string>
     <string name="workout_last_time">Минатиот пат (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Последен пат со %1$s, вежбата што оваа ја заменува (%2$s): %3$s. Само за споредба.</string>
-    <string name="workout_proposal_increase">Предложена тежина: %1$s kg (стигна до горната граница на опсегот: зголеми малку)</string>
-    <string name="workout_proposal_repeat">Предложена тежина: %1$s kg (повтори ја тежината и цели кон повеќе повторувања)</string>
+    <string name="workout_proposal_increase">Предложена тежина: %1$s kg (стигна до горната граница на опсегот: зголеми малку)</string>
+    <string name="workout_proposal_repeat">Предложена тежина: %1$s kg (повтори ја тежината и цели кон повеќе повторувања)</string>
     <string name="workout_proposal_recalibrate">Помина доста време: почни лесно и најди ја денешната тежина според повторувањата во резерва</string>
     <string name="plan_block_button">Прикажи го блокот</string>
     <string name="block_title">Твојот блок</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">Вкупен волумен</string>
     <string name="progress_records">Неодамнешни рекорди</string>
     <string name="progress_new_record">Нов рекорд!</string>
-    <string name="progress_best_1rm">Проценет 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Проценет 1RM: %1$s kg</string>
     <string name="progress_best_reps">Најдобро: %1$d повт.</string>
     <string name="progress_muscles">Серии по мускул</string>
     <string name="progress_muscles_note">Секоја серија брои 1 за секој мускул што навистина работи; деловите од серијата заедно додаваат 0,5. Зелената лента е оваа недела.</string>
@@ -901,17 +900,17 @@
     <string name="load_q_heavier">Која е следната потешка тежина што ја имаш?</string>
     <string name="load_q_lighter">Која е следната полесна тежина што ја имаш?</string>
     <string name="load_q_less_help">Кое е следното ниво со помалку помош?</string>
-    <string name="load_q_current">Сега: %1$s kg. Запиши ја како што ги бележиш сериите.</string>
+    <string name="load_q_current">Сега: %1$s kg. Запиши ја како што ги бележиш сериите.</string>
     <string name="load_q_field">Следна тежина (kg)</string>
     <string name="load_q_save">Зачувај</string>
     <string name="load_q_unknown">Не знам</string>
     <string name="load_q_change">Промени</string>
-    <string name="load_q_err_heavier">Мора да биде повеќе од %1$s kg.</string>
-    <string name="load_q_err_lighter">Мора да биде помалку од %1$s kg.</string>
-    <string name="load_q_err_far">Тоа е многу далеку од %1$s kg: провери дали е во kg.</string>
-    <string name="load_q_done">Забележано: твојата следна тежина е %1$s kg.</string>
-    <string name="load_q_big">Забележано: %1$s kg е голем скок. Засега задржи %2$s kg и додавај повторувања.</string>
-    <string name="load_q_manual">Забележано: %1$s kg. Ако промената и натаму е потребна, планот ќе ти ја препорача за да ја прифатиш.</string>
+    <string name="load_q_err_heavier">Мора да биде повеќе од %1$s kg.</string>
+    <string name="load_q_err_lighter">Мора да биде помалку од %1$s kg.</string>
+    <string name="load_q_err_far">Тоа е многу далеку од %1$s kg: провери дали е во kg.</string>
+    <string name="load_q_done">Забележано: твојата следна тежина е %1$s kg.</string>
+    <string name="load_q_big">Забележано: %1$s kg е голем скок. Засега задржи %2$s kg и додавај повторувања.</string>
+    <string name="load_q_manual">Забележано: %1$s kg. Ако промената и натаму е потребна, планот ќе ти ја препорача за да ја прифатиш.</string>
     <string name="load_q_dunno">Во ред: користи ја следната што ќе ја најдеш.</string>
     <string name="program_minutes_flexible">Планиран максимум %1$d мин; тренинзите може да траат подолго</string>
     <string name="program_session_over">Подолго од твојот максимум од %1$d мин: ова е проценетото вистинско траење. Тренингот не се скратува за да се вклопи.</string>

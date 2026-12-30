@@ -315,7 +315,6 @@
     <string name="login_sign_in">تسجيل الدخول</string>
     <string name="login_create_account">إنشاء حساب</string>
     <string name="login_have_account">لدي حساب بالفعل</string>
-    <string name="login_resend">إعادة إرسال التحقق</string>
     <string name="login_forgot">نسيت كلمة المرور</string>
     <string name="login_google">المتابعة عبر Google</string>
     <string name="login_google_missing">يتطلب تسجيل الدخول عبر Google ضبط googleWebClientId.</string>

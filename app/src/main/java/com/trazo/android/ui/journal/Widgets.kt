@@ -1,5 +1,6 @@
 package com.trazo.android.ui.journal
 
+import com.trazo.android.ui.common.isolate
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.*
@@ -100,7 +101,7 @@ internal fun WorkoutCard(card: JournalCard, onOpen: () -> Unit) {
         Text(
             listOfNotNull(
                 stringResource(R.string.progress_sets, card.sets),
-                card.volumeKg.takeIf { it > 0 }?.let { "${whole(it)} kg" },
+                card.volumeKg.takeIf { it > 0 }?.let { isolate("${whole(it)} kg") },
                 stringResource(R.string.xp_partial).takeIf { card.outcome != "Completed" }
             ).joinToString(" · "),
             style = MaterialTheme.typography.bodyMedium

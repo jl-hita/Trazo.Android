@@ -46,7 +46,7 @@ fun visibleMilestones(all: List<Achievement>): List<Achievement> {
 }
 
 private fun amount(achievement: Achievement, value: Double): String =
-    if (achievement.category == "volume") "${whole(value)} kg" else whole(value)
+    if (achievement.category == "volume") isolate("${whole(value)} kg") else whole(value)
 
 /** The sporting profile: the trajectory in figures, the exercises done most and the milestones reached. Only the user sees it. */
 @Composable
@@ -90,7 +90,7 @@ private fun Profile(profile: Achievements, displayName: String?) {
                         Figure(stringResource(R.string.xp_stat_sets), whole(profile.sets), Modifier.weight(1f).fillMaxHeight())
                         Figure(stringResource(R.string.xp_stat_records), whole(profile.records), Modifier.weight(1f).fillMaxHeight())
                     }
-                    Figure(stringResource(R.string.xp_stat_volume), "${whole(profile.volumeKg)} kg", Modifier.fillMaxWidth())
+                    Figure(stringResource(R.string.xp_stat_volume), isolate("${whole(profile.volumeKg)} kg"), Modifier.fillMaxWidth())
                 }
             }
             if (profile.favouriteExercises.isNotEmpty()) item {

@@ -121,7 +121,7 @@ private fun Statistics(stats: PeriodStats) {
                     )
                     val values = stats.buckets.map { if (metric == "sets") it.sets.toDouble() else if (metric == "volume") it.volumeKg else it.workouts.toDouble() }
                     val labels = stats.buckets.map { b -> monthOf(b.start)?.takeIf { stats.bucketDays == 30 }?.let { monthName(it) } ?: formatDate(b.start) }
-                    BarChart(values, labels) { if (metric == "volume") "${whole(it)} kg" else whole(it) }
+                    BarChart(values, labels) { if (metric == "volume") isolate("${whole(it)} kg") else whole(it) }
                 }
             }
             if (stats.muscles.isNotEmpty()) item { Muscles(stats) }
@@ -158,7 +158,7 @@ internal fun summarySource(stats: PeriodStats, title: String): ShareSource = Sha
         ShareFigure(stringResource(R.string.xp_stat_workouts), whole(stats.current.workouts)),
         ShareFigure(stringResource(R.string.xp_stat_sets), whole(stats.current.sets)),
         ShareFigure(stringResource(R.string.xp_stat_records), whole(stats.current.records)),
-        ShareFigure(stringResource(R.string.xp_stat_volume), "${whole(stats.current.volumeKg)} kg", load = true),
+        ShareFigure(stringResource(R.string.xp_stat_volume), isolate("${whole(stats.current.volumeKg)} kg"), load = true),
         ShareFigure(stringResource(R.string.xp_stat_days), whole(stats.current.trainingDays))
     ),
     stats.exercises.map { it.name }
@@ -263,8 +263,8 @@ private fun Exercise(exercise: PeriodExercise, onShare: (ShareSource) -> Unit) {
                     exercise.name, null,
                     listOfNotNull(
                         ShareFigure(workouts, whole(exercise.workouts)), ShareFigure(sets, whole(exercise.sets)),
-                        best?.let { ShareFigure(name, "${Labels.decimal(it)} kg", load = true) },
-                        ShareFigure(volume, "${whole(exercise.volumeKg)} kg", load = true)
+                        best?.let { ShareFigure(name, isolate("${Labels.decimal(it)} kg"), load = true) },
+                        ShareFigure(volume, isolate("${whole(exercise.volumeKg)} kg"), load = true)
                     )
                 )
             )

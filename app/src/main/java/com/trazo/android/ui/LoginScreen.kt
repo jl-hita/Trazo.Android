@@ -181,11 +181,6 @@ fun LoginScreen(
                     }
                     TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
                         scope.launch {
-                            message = try { accountRequestText(context, repo.resendVerification(email).code(), R.string.login_resend_sent, R.string.login_resend_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_resend_failed) }
-                        }
-                    }) { Text(stringResource(R.string.login_resend)) }
-                    TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
-                        scope.launch {
                             message = try { accountRequestText(context, repo.forgotPassword(email).code(), R.string.login_forgot_sent, R.string.login_forgot_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_forgot_failed) }
                         }
                     }) { Text(stringResource(R.string.login_forgot)) }

@@ -56,7 +56,7 @@
     <string name="adjustments_after">After: %1$s</string>
     <string name="adjustments_empty">No adjustments yet. Every time you log a session TRAZO reviews it and you will see here what changed and why, or that the plan stays as it is.</string>
     <string name="adjustments_empty_manual">Here you will see the sessions you skip or move and the recommendations you accept. TRAZO never changes the sets, loads or deloads of manual plans on its own.</string>
-    <string name="workout_proposal_estimate">Proposed load: %1$s kg (estimated from your last %2$d sessions of this exercise)</string>
+    <string name="workout_proposal_estimate">Proposed load: %1$s kg (estimated from your last %2$d sessions of this exercise)</string>
     <string name="finish_recalculated">TRAZO has recalculated your upcoming sessions with this workout. Adjustments: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO reviewed this session and your plan stays as it is: nothing needed to change.</string>
     <string name="plan_session_minutes">%1$d min</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Rest %1$s</string>
-    <string name="session_target_load">Target: %1$s kg</string>
+    <string name="session_target_load">Target: %1$s kg</string>
     <string name="session_warmup">Warm-up sets: %1$d</string>
     <string name="session_first_load">No weight target yet: you choose it on your first set.</string>
     <string name="workout_first_load">First time with this exercise: choose a weight that lets you do %1$d–%2$d repetitions with a couple left in reserve.</string>
@@ -309,7 +309,7 @@
     <string name="premium_get">Get Premium</string>
     <string name="finish_adaptation_locked">Your manual plan stays under your control. Premium offers advanced recommendations, which are only applied if you accept them.</string>
     <string name="finish_session_reading">Session reading</string>
-    <string name="finish_suggested_load">Suggested load: %1$s kg</string>
+    <string name="finish_suggested_load">Suggested load: %1$s kg</string>
 
     <!-- Login -->
     <string name="login_tagline">TRAIN · IMPROVE · ADVANCE</string>
@@ -319,7 +319,6 @@
     <string name="login_sign_in">Sign in</string>
     <string name="login_create_account">Create account</string>
     <string name="login_have_account">I already have an account</string>
-    <string name="login_resend">Resend verification</string>
     <string name="login_forgot">I forgot my password</string>
     <string name="login_google">Continue with Google</string>
     <string name="login_google_missing">Google Sign-In requires googleWebClientId to be configured.</string>
@@ -478,8 +477,8 @@
     <string name="feature_analytics">usage statistics</string>
     <string name="workout_last_time">Last time (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Last time with %1$s, the exercise this one replaces (%2$s): %3$s. For reference only.</string>
-    <string name="workout_proposal_increase">Proposed load: %1$s kg (you hit the top of the range: go a little heavier)</string>
-    <string name="workout_proposal_repeat">Proposed load: %1$s kg (repeat the load and aim for more reps)</string>
+    <string name="workout_proposal_increase">Proposed load: %1$s kg (you hit the top of the range: go a little heavier)</string>
+    <string name="workout_proposal_repeat">Proposed load: %1$s kg (repeat the load and aim for more reps)</string>
     <string name="workout_proposal_recalibrate">It has been a while: start light and find today\'s load by how many reps you have left</string>
     <string name="plan_block_button">View the block</string>
     <string name="block_title">Your block</string>
@@ -500,7 +499,7 @@
     <string name="progress_volume">Total volume</string>
     <string name="progress_records">Recent records</string>
     <string name="progress_new_record">New record!</string>
-    <string name="progress_best_1rm">Estimated 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Estimated 1RM: %1$s kg</string>
     <string name="progress_best_reps">Best %1$d reps</string>
     <string name="progress_muscles">Sets per muscle</string>
     <string name="progress_muscles_note">Every set counts 1 for each muscle that really works it; the parts of a set add 0.5 between them. The green bar is this week.</string>
@@ -904,8 +903,8 @@
     <string name="pain_hold_question">Does it still hurt? (%1$s)</string>
     <string name="pain_hold_gone">It no longer hurts</string>
     <string name="pain_hold_still">It still hurts</string>
-    <string name="load_advice_link">TRAZO suggests %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO suggests %1$s kg of assistance</string>
+    <string name="load_advice_link">TRAZO suggests %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO suggests %1$s kg of assistance</string>
     <string name="load_advice_review">Review</string>
     <string name="load_advice_title">Load recommendation</string>
     <string name="load_advice_none">no load set</string>
@@ -915,17 +914,17 @@
     <string name="load_advice_field">Load to save (kg)</string>
     <string name="load_advice_field_added">Added weight to save (kg)</string>
     <string name="load_advice_field_assisted">Assistance to save (kg)</string>
-    <string name="load_advice_limit">For now you can save %1$s kg at most.</string>
-    <string name="load_advice_limit_assisted">For now you need at least %1$s kg of assistance.</string>
+    <string name="load_advice_limit">For now you can save %1$s kg at most.</string>
+    <string name="load_advice_limit_assisted">For now you need at least %1$s kg of assistance.</string>
     <string name="load_advice_control">Only that session changes. You decide: edit the value or leave your plan as it is.</string>
     <string name="load_advice_save">Save to your plan</string>
     <string name="load_advice_not_now">Not now</string>
-    <string name="load_advice_saved">Saved to your plan: %1$s kg</string>
+    <string name="load_advice_saved">Saved to your plan: %1$s kg</string>
     <string name="load_advice_unconfirmed">It could not be confirmed. Check your connection and try again; it will not be applied twice.</string>
     <string name="load_advice_outdated">This has changed since you saw it. Nothing was modified: check the new values.</string>
     <string name="load_advice_gone">This recommendation no longer applies. Nothing was modified.</string>
-    <string name="workout_proposal_decrease">Suggested: lower to %1$s kg</string>
-    <string name="workout_proposal_less_help">Suggested: less assistance, %1$s kg</string>
+    <string name="workout_proposal_decrease">Suggested: lower to %1$s kg</string>
+    <string name="workout_proposal_less_help">Suggested: less assistance, %1$s kg</string>
     <string name="adjustments_title_manual">Plan changes</string>
     <string name="adjustments_accepted">Recommendations you accepted: %1$d</string>
     <string name="block_note_manual">How this block is laid out. It is your plan: TRAZO does not change its exercises, sets or loads on its own.</string>
@@ -947,17 +946,17 @@
     <string name="load_q_heavier">What is the next heavier weight you have?</string>
     <string name="load_q_lighter">What is the next lighter weight you have?</string>
     <string name="load_q_less_help">What is the next level with less help you have?</string>
-    <string name="load_q_current">Now: %1$s kg. Write it the way you log your sets.</string>
+    <string name="load_q_current">Now: %1$s kg. Write it the way you log your sets.</string>
     <string name="load_q_field">Next weight (kg)</string>
     <string name="load_q_save">Save</string>
     <string name="load_q_unknown">I don\'t know</string>
     <string name="load_q_change">Change</string>
-    <string name="load_q_err_heavier">It has to be more than %1$s kg.</string>
-    <string name="load_q_err_lighter">It has to be less than %1$s kg.</string>
-    <string name="load_q_err_far">That is very far from %1$s kg: check that it is in kg.</string>
-    <string name="load_q_done">Noted: your next weight is %1$s kg.</string>
-    <string name="load_q_big">Noted: %1$s kg is a big jump. Keep %2$s kg for now and add repetitions.</string>
-    <string name="load_q_manual">Noted: %1$s kg. If the change is still called for, your plan will recommend it for you to accept.</string>
+    <string name="load_q_err_heavier">It has to be more than %1$s kg.</string>
+    <string name="load_q_err_lighter">It has to be less than %1$s kg.</string>
+    <string name="load_q_err_far">That is very far from %1$s kg: check that it is in kg.</string>
+    <string name="load_q_done">Noted: your next weight is %1$s kg.</string>
+    <string name="load_q_big">Noted: %1$s kg is a big jump. Keep %2$s kg for now and add repetitions.</string>
+    <string name="load_q_manual">Noted: %1$s kg. If the change is still called for, your plan will recommend it for you to accept.</string>
     <string name="load_q_dunno">All right: use the next one you find.</string>
     <string name="program_minutes_flexible">Planned maximum %1$d min; sessions can run longer</string>
     <string name="program_session_over">Longer than your %1$d min maximum: this is the estimated real length. The training is not cut to fit.</string>

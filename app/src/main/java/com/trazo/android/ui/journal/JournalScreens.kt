@@ -158,7 +158,7 @@ private fun WorkoutDetail(detail: JournalDetail) {
             ShareFigure(stringResource(R.string.xp_stat_exercises), whole(card.exerciseCount)),
             ShareFigure(stringResource(R.string.xp_stat_sets), whole(card.sets)),
             card.records.takeIf { it > 0 }?.let { ShareFigure(stringResource(R.string.xp_stat_records), whole(it)) },
-            ShareFigure(stringResource(R.string.xp_stat_volume), "${whole(card.volumeKg)} kg", load = true)
+            ShareFigure(stringResource(R.string.xp_stat_volume), isolate("${whole(card.volumeKg)} kg"), load = true)
         ),
         detail.exercises.map { it.name }
     )
@@ -172,19 +172,19 @@ private fun WorkoutDetail(detail: JournalDetail) {
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Figure(stringResource(R.string.xp_stat_sets), whole(card.sets), Modifier.weight(1f))
-                Figure(stringResource(R.string.xp_stat_volume), "${whole(card.volumeKg)} kg", Modifier.weight(1.5f))
+                Figure(stringResource(R.string.xp_stat_volume), isolate("${whole(card.volumeKg)} kg"), Modifier.weight(1.5f))
                 Figure(stringResource(R.string.xp_stat_records), whole(card.records), Modifier.weight(1f))
             }
         }
         detail.previousSame?.let { previous ->
-            item { Text(stringResource(R.string.xp_same_before, formatDate(previous.date), "${whole(previous.volumeKg)} kg"), color = TrazoPalette.TextSecondary) }
+            item { Text(stringResource(R.string.xp_same_before, formatDate(previous.date), isolate("${whole(previous.volumeKg)} kg")), color = TrazoPalette.TextSecondary) }
         }
         items(detail.exercises, key = { it.exerciseId }) { exercise ->
             ExerciseDone(exercise, onShare = {
                 share = ShareSource(
                     recordLabel, formatDate(card.date),
                     listOfNotNull(
-                        exercise.totals.estimatedOneRepMaxKg?.let { ShareFigure(estimate, "${Labels.decimal(it)} kg", load = true) },
+                        exercise.totals.estimatedOneRepMaxKg?.let { ShareFigure(estimate, isolate("${Labels.decimal(it)} kg"), load = true) },
                         ShareFigure(exercise.name, topSet(exercise.totals), load = true)
                     ),
                     listOf(exercise.name)
@@ -213,7 +213,7 @@ private fun ExerciseDone(exercise: JournalExercise, onShare: () -> Unit) {
         if (exercise.record) Text(stringResource(R.string.xp_record_badge), color = TrazoPalette.Ok, style = MaterialTheme.typography.labelLarge)
         exercise.sets.forEach { set ->
             val value = if (!set.completed) stringResource(R.string.xp_skipped_set) else listOfNotNull(
-                set.weightKg?.takeIf { it > 0 }?.let { "${Labels.decimal(it)} kg" },
+                set.weightKg?.takeIf { it > 0 }?.let { isolate("${Labels.decimal(it)} kg") },
                 set.repetitions?.let { "× $it" },
                 set.rir?.let { stringResource(R.string.xp_rir, Labels.decimal(it)) }
             ).joinToString(" ")

@@ -1,5 +1,6 @@
 package com.trazo.android.ui.journal
 
+import com.trazo.android.ui.common.isolate
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -87,7 +88,7 @@ internal fun YearStory(stats: PeriodStats, onShare: () -> Unit, onClose: () -> U
             StoryPage(
                 volumeName, it, stringResource(R.string.xp_volume_note),
                 Art.Bars(stats.buckets.runningFold(0.0) { total, b -> total + b.volumeKg }.drop(1), stats.buckets.lastIndex),
-                Indigo, { value -> "${whole(value)} kg" }
+                Indigo, { value -> isolate("${whole(value)} kg") }
             )
         },
         favourite?.let { first ->
@@ -120,7 +121,7 @@ internal fun YearStory(stats: PeriodStats, onShare: () -> Unit, onClose: () -> U
             Art.Summary(
                 listOfNotNull(
                     workoutsName to whole(now.workouts), daysName to whole(now.trainingDays), setsName to whole(now.sets),
-                    now.volumeKg.takeIf { it > 0 }?.let { volumeName to "${whole(it)} kg" },
+                    now.volumeKg.takeIf { it > 0 }?.let { volumeName to isolate("${whole(it)} kg") },
                     now.records.takeIf { it > 0 }?.let { recordsName to whole(it) }
                 )
             ),

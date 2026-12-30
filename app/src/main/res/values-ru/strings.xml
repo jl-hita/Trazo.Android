@@ -315,7 +315,6 @@
     <string name="login_sign_in">Войти</string>
     <string name="login_create_account">Создать аккаунт</string>
     <string name="login_have_account">У меня уже есть аккаунт</string>
-    <string name="login_resend">Отправить подтверждение ещё раз</string>
     <string name="login_forgot">Я забыл пароль</string>
     <string name="login_google">Продолжить через Google</string>
     <string name="login_google_missing">Для входа через Google необходимо настроить googleWebClientId.</string>

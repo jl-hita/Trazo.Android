@@ -1,5 +1,6 @@
 package com.trazo.android.ui.journal
 
+import com.trazo.android.ui.common.isolate
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.MaterialTheme
@@ -58,7 +59,7 @@ fun WeekRecap(viewModel: RecapViewModel, version: Any?, onOpen: (String) -> Unit
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             listOf(
                 R.string.xp_stat_workouts to whole(now.workouts), R.string.xp_stat_sets to whole(now.sets),
-                R.string.xp_stat_volume to "${whole(now.volumeKg)} kg", R.string.xp_stat_records to whole(now.records)
+                R.string.xp_stat_volume to isolate("${whole(now.volumeKg)} kg"), R.string.xp_stat_records to whole(now.records)
             ).forEach { (label, value) ->
                 Column {
                     Text(value, style = MaterialTheme.typography.titleLarge)
@@ -67,7 +68,7 @@ fun WeekRecap(viewModel: RecapViewModel, version: Any?, onOpen: (String) -> Unit
             }
         }
         stats.records.firstOrNull()?.let {
-            Text(it.name + " · " + formatDate(it.date), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall)
+            Text(isolate(it.name) + " · " + isolate(formatDate(it.date)), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall)
         }
         TrazoLink(onClick = { onOpen("progress") }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.xp_home_open)) }
     }
