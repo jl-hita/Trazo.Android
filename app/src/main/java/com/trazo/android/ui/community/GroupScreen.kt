@@ -1,6 +1,12 @@
 package com.trazo.android.ui.community
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -31,59 +37,111 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
 
     confirmation?.let { c -> ConfirmDialog(c.title, c.text, c.run) { confirmation = null } }
 
-    CommunityPage(state.data?.group?.name ?: stringResource(R.string.nav_community), onBack, state, viewModel::load, viewModel::load) { screen ->
-        val group = screen.group
-        val me = group.me
-        group.description?.let { Text(it, color = TrazoPalette.TextSecondary) }
-        if (reported) TrazoCard {
-            Text(stringResource(R.string.community_reported))
-            TrazoLink(onClick = viewModel::reportShown, modifier = Modifier.heightIn(min = MinTouch)) { Text("OK") }
-        }
+    var tab by rememberSaveable { mutableStateOf(0) }
+    var managing by rememberSaveable { mutableStateOf(false) }
+    BackHandler(managing) { managing = false }
+    val screen = state.data
+    if (screen == null) {
+        CommunityPage(stringResource(R.string.nav_community), onBack, state, viewModel::load) {}
+        return
+    }
+    val group = screen.group
+    val me = group.me
+    val sharingCard: @Composable () -> Unit = {
         TrazoCard {
             SwitchRow(stringResource(R.string.community_share), me.sharing, enabled = !state.busy, help = stringResource(R.string.community_share_help)) { viewModel.setSharing(it) }
             val detail = me.detail
             if (me.sharing && detail != null) SwitchRow(stringResource(R.string.community_detail), detail, enabled = !state.busy, help = stringResource(R.string.community_detail_help)) { viewModel.setDetail(it) }
         }
-
-        SectionTitle(stringResource(R.string.community_challenges))
-        if (group.challenges.isEmpty()) Text(stringResource(R.string.community_no_challenges), color = TrazoPalette.TextSecondary)
-        group.challenges.forEach { c -> ChallengeCard(c, showGroup = false) { onChallenge(c.id) } }
-        if (me.isAdmin && group.templates.isNotEmpty()) WideButton(stringResource(R.string.community_ch_new), { newChallenge = true })
-        if (me.isAdmin && group.members.size < 2) Text(stringResource(R.string.community_ch_need_members), color = TrazoPalette.TextSecondary)
-
-        SectionTitle(stringResource(R.string.community_activity))
-        if (screen.activity.isEmpty()) Text(stringResource(R.string.community_no_activity), color = TrazoPalette.TextSecondary)
-        screen.activity.forEach { a -> ActivityCard(a, showGroup = false, busy = state.busy) { viewModel.kudos(a) } }
-        if (screen.nextCursor != null) TrazoLink(onClick = viewModel::loadMore, enabled = !state.busy, modifier = Modifier.heightIn(min = MinTouch)) {
-            Text(stringResource(R.string.community_more))
-        }
-
-        SectionTitle(stringResource(R.string.community_members) + " · ${group.members.size}/${group.maxMembers}")
-        group.members.forEach { member ->
-            val marks = listOfNotNull(
-                if (member.isMe) stringResource(R.string.community_you) else null,
-                if (member.role == ROLE_ADMIN) stringResource(R.string.community_admin) else null,
-                if (member.blocked) stringResource(R.string.community_blocked) else null
-            ).joinToString(" · ")
-            TrazoCard(onClick = if (member.isMe) null else ({ memberMenu = member })) {
-                Text(member.alias, fontWeight = FontWeight.SemiBold)
-                if (marks.isNotEmpty()) Text(marks, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+    }
+    Column(Modifier.fillMaxSize()) {
+        TrazoTopBar(
+            if (managing) stringResource(R.string.community_manage) else group.name,
+            onBack = if (managing) ({ managing = false }) else onBack,
+            actions = {
+                if (!managing) IconButton(onClick = { managing = true }, modifier = Modifier.size(MinTouch)) {
+                    Icon(Icons.Filled.MoreVert, contentDescription = stringResource(R.string.community_manage))
+                }
+            }
+        )
+        OfflineCopyNotice()
+        if (!managing) TabRow(selectedTabIndex = tab, containerColor = TrazoPalette.Background, contentColor = TrazoPalette.Text) {
+            listOf(R.string.xp_tab_overview, R.string.community_activity, R.string.community_members).forEachIndexed { index, label ->
+                Tab(selected = tab == index, onClick = { tab = index }, text = { Text(stringResource(label), maxLines = 1) })
             }
         }
-        if (me.isAdmin) WideButton(stringResource(R.string.community_invite), onInvites, secondary = false)
-
-        SectionTitle(stringResource(R.string.community_manage))
-        SwitchRow(stringResource(R.string.community_mute), me.muted, enabled = !state.busy) { viewModel.setMuted(it) }
-        WideButton(stringResource(R.string.community_edit), { editing = true })
-        TrazoLink(onClick = { reporting = true to null }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.community_report_group)) }
-        val leaveTitle = stringResource(R.string.community_leave)
-        val leaveText = stringResource(R.string.community_confirm_leave)
-        DangerButton(leaveTitle, enabled = !state.busy) { confirmation = Confirmation(leaveTitle, leaveText) { viewModel.leave(onBack) } }
-        if (me.isAdmin) {
-            val deleteTitle = stringResource(R.string.community_delete)
-            val deleteText = stringResource(R.string.community_confirm_delete)
-            DangerButton(deleteTitle, enabled = !state.busy) { confirmation = Confirmation(deleteTitle, deleteText) { viewModel.delete(onBack) } }
+        Column(Modifier.padding(horizontal = 16.dp)) {
+            state.error?.let { ActionError(it) }
+            ActionError(state.actionError)
         }
+        when {
+            managing -> Page {
+                sharingCard()
+                SwitchRow(stringResource(R.string.community_mute), me.muted, enabled = !state.busy) { viewModel.setMuted(it) }
+                WideButton(stringResource(R.string.community_edit), { editing = true })
+                TrazoLink(onClick = { reporting = true to null }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.community_report_group)) }
+                val leaveTitle = stringResource(R.string.community_leave)
+                val leaveText = stringResource(R.string.community_confirm_leave)
+                DangerButton(leaveTitle, enabled = !state.busy) { confirmation = Confirmation(leaveTitle, leaveText) { viewModel.leave(onBack) } }
+                if (me.isAdmin) {
+                    val deleteTitle = stringResource(R.string.community_delete)
+                    val deleteText = stringResource(R.string.community_confirm_delete)
+                    DangerButton(deleteTitle, enabled = !state.busy) { confirmation = Confirmation(deleteTitle, deleteText) { viewModel.delete(onBack) } }
+                }
+                if (reported) TrazoCard {
+                    Text(stringResource(R.string.community_reported))
+                    TrazoLink(onClick = viewModel::reportShown, modifier = Modifier.heightIn(min = MinTouch)) { Text("OK") }
+                }
+            }
+            tab == 0 -> Refreshable(viewModel::load) {
+                Page {
+                    group.description?.let { Text(it, color = TrazoPalette.TextSecondary) }
+                    if (reported) TrazoCard {
+                        Text(stringResource(R.string.community_reported))
+                        TrazoLink(onClick = viewModel::reportShown, modifier = Modifier.heightIn(min = MinTouch)) { Text("OK") }
+                    }
+                    // Once sharing, the switches live in the group's management.
+                    if (!me.sharing) sharingCard()
+                    SectionTitle(stringResource(R.string.community_challenges))
+                    if (group.challenges.isEmpty()) Text(stringResource(R.string.community_no_challenges), color = TrazoPalette.TextSecondary)
+                    group.challenges.forEach { c -> ChallengeCard(c, showGroup = false) { onChallenge(c.id) } }
+                    if (me.isAdmin && group.templates.isNotEmpty()) WideButton(stringResource(R.string.community_ch_new), { newChallenge = true })
+                    if (me.isAdmin && group.members.size < 2) Text(stringResource(R.string.community_ch_need_members), color = TrazoPalette.TextSecondary)
+                    SectionTitle(stringResource(R.string.community_activity))
+                    if (screen.activity.isEmpty()) Text(stringResource(R.string.community_no_activity), color = TrazoPalette.TextSecondary)
+                    screen.activity.take(RECENT_ROWS).forEach { a -> ActivityRow(a, showDate = true, busy = state.busy) { viewModel.kudos(a) } }
+                    if (screen.activity.isNotEmpty()) WideButton(stringResource(R.string.workout_show_all), { tab = 1 })
+                }
+            }
+            tab == 1 -> {
+                val history by viewModel.history.collectAsStateWithLifecycle()
+                LaunchedEffect(me.sharing, me.detail) { viewModel.loadHistory() }
+                if (!history.unavailable) Refreshable(viewModel::refreshHistory) {
+                    GroupHistory(history, group.members, state.busy, onMonth = { viewModel.loadHistory(it) }, onKudos = viewModel::kudos)
+                } else Page {
+                    screen.activity.forEach { a -> ActivityRow(a, showDate = true, busy = state.busy) { viewModel.kudos(a) } }
+                    if (screen.nextCursor != null) TrazoLink(onClick = viewModel::loadMore, enabled = !state.busy, modifier = Modifier.heightIn(min = MinTouch)) {
+                        Text(stringResource(R.string.community_more))
+                    }
+                }
+            }
+            else -> Page {
+                SectionTitle(stringResource(R.string.community_members) + " · ${group.members.size}/${group.maxMembers}")
+                if (me.isAdmin) WideButton(stringResource(R.string.community_invite), onInvites, secondary = false)
+                group.members.forEach { member ->
+                    val marks = listOfNotNull(
+                        if (member.isMe) stringResource(R.string.community_you) else null,
+                        if (member.role == ROLE_ADMIN) stringResource(R.string.community_admin) else null,
+                        if (member.blocked) stringResource(R.string.community_blocked) else null
+                    ).joinToString(" · ")
+                    TrazoCard(onClick = if (member.isMe) null else ({ memberMenu = member })) {
+                        Text(member.alias, fontWeight = FontWeight.SemiBold)
+                        if (marks.isNotEmpty()) Text(marks, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                    }
+                }
+            }
+        }
+    }
 
         memberMenu?.let { member ->
             val removeTitle = stringResource(R.string.community_remove)
@@ -123,7 +181,16 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
             newChallenge = false
             viewModel.createChallenge(kind, target)
         }
-    }
+}
+
+private const val RECENT_ROWS = 5
+
+@Composable
+private fun Page(content: @Composable ColumnScope.() -> Unit) {
+    Column(
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).imePadding().padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp), content = content
+    )
 }
 
 @Composable

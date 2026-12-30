@@ -68,6 +68,8 @@ data class WorkoutDetail(
 )
 
 data class ActivityPage(val items: List<Activity> = emptyList(), val nextCursor: String? = null)
+/** A whole month of a group's activity ("yyyy-MM"), and the first month there is anything to see. */
+data class ActivityMonth(val month: String = "", val firstMonth: String = "", val items: List<Activity> = emptyList())
 data class Kudos(val kudos: Int = 0, val kudosBy: List<String> = emptyList(), val myKudos: Boolean = false)
 
 fun Activity.with(state: Kudos) = copy(kudos = state.kudos, kudosBy = state.kudosBy, myKudos = state.myKudos)
@@ -115,6 +117,7 @@ interface CommunityApi {
     @DELETE("$ROOT/blocks/{block}") suspend fun unblock(@Path("block") block: String): Response<Unit>
     @POST("$ROOT/groups/{group}/reports") suspend fun report(@Path("group") group: String, @Body request: ReportRequest): Response<Unit>
     @GET("$ROOT/groups/{group}/activity") suspend fun activity(@Path("group") group: String, @Query("cursor") cursor: String?): Response<ActivityPage>
+    @GET("$ROOT/groups/{group}/history") suspend fun history(@Path("group") group: String, @Query("month") month: String?): Response<ActivityMonth>
     @PUT("$ROOT/groups/{group}/activity/{activity}/kudos") suspend fun giveKudos(@Path("group") group: String, @Path("activity") activity: String): Response<Kudos>
     @DELETE("$ROOT/groups/{group}/activity/{activity}/kudos") suspend fun takeKudos(@Path("group") group: String, @Path("activity") activity: String): Response<Kudos>
     @GET("$ROOT/groups/{group}/invites") suspend fun invites(@Path("group") group: String): Response<List<Invite>>
@@ -149,6 +152,7 @@ class CommunityRepository(private val api: CommunityApi) {
     suspend fun unblock(block: String) = apiCall { api.unblock(block) }
     suspend fun report(group: String, member: String?, reason: String) = apiCall { api.report(group, ReportRequest(member, reason)) }
     suspend fun activity(group: String, cursor: String?) = apiCallWithBody("GET /api/v1/community/activity") { api.activity(group, cursor) }
+    suspend fun history(group: String, month: String?) = apiCallWithBody("GET /api/v1/community/history") { api.history(group, month) }
     suspend fun kudos(group: String, activity: String, give: Boolean) =
         apiCallWithBody("kudos /api/v1/community") { if (give) api.giveKudos(group, activity) else api.takeKudos(group, activity) }
     suspend fun invites(group: String) = apiCallWithBody("GET /api/v1/community/invites") { api.invites(group) }
