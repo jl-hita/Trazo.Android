@@ -69,6 +69,7 @@
     <string name="overview_phases">Fazy</string>
     <string name="overview_future_note">Widzisz szczegóły bieżącego bloku (około miesiąca): kolejne bloki są tworzone i dostosowywane w miarę treningów.</string>
     <string name="overview_profile">Twój profil</string>
+    <string name="overview_adjust">Dostosuj mój plan</string>
     <string name="overview_goal">Cel: %1$s</string>
     <string name="overview_level">Poziom: %1$s</string>
     <string name="overview_days">Dni: %1$s</string>

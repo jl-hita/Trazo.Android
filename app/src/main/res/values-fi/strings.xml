@@ -69,6 +69,7 @@
     <string name="overview_phases">Vaiheet</string>
     <string name="overview_future_note">Näet nykyisen jakson (noin kuukausi) tarkasti: myöhemmät jaksot luodaan ja mukautetaan treenatessasi.</string>
     <string name="overview_profile">Profiilisi</string>
+    <string name="overview_adjust">Säädä suunnitelmaani</string>
     <string name="overview_goal">Tavoite: %1$s</string>
     <string name="overview_level">Taso: %1$s</string>
     <string name="overview_days">Päivät: %1$s</string>

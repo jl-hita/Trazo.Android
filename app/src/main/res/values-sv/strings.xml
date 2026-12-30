@@ -69,6 +69,7 @@
     <string name="overview_phases">Faser</string>
     <string name="overview_future_note">Du ser det aktuella blocket (ungefär en månad) i detalj: senare block skapas och anpassas medan du tränar.</string>
     <string name="overview_profile">Din profil</string>
+    <string name="overview_adjust">Anpassa min plan</string>
     <string name="overview_goal">Mål: %1$s</string>
     <string name="overview_level">Nivå: %1$s</string>
     <string name="overview_days">Dagar: %1$s</string>

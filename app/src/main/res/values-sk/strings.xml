@@ -69,6 +69,7 @@
     <string name="overview_phases">Fázy</string>
     <string name="overview_future_note">Aktuálny blok (zhruba mesiac) vidíš podrobne: ďalšie bloky sa vytvárajú a upravujú podľa toho, ako trénuješ.</string>
     <string name="overview_profile">Tvoj profil</string>
+    <string name="overview_adjust">Upraviť môj plán</string>
     <string name="overview_goal">Cieľ: %1$s</string>
     <string name="overview_level">Úroveň: %1$s</string>
     <string name="overview_days">Dni: %1$s</string>

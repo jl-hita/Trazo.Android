@@ -69,6 +69,7 @@
     <string name="overview_phases">Fases</string>
     <string name="overview_future_note">Veus en detall el bloc actual (aproximadament un mes): els blocs següents es generen i s\'adapten a mesura que entrenes.</string>
     <string name="overview_profile">El teu perfil</string>
+    <string name="overview_adjust">Ajusta el meu pla</string>
     <string name="overview_goal">Objectiu: %1$s</string>
     <string name="overview_level">Nivell: %1$s</string>
     <string name="overview_days">Dies: %1$s</string>

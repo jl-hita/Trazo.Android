@@ -69,6 +69,7 @@
     <string name="overview_phases">المراحل</string>
     <string name="overview_future_note">ترى الكتلة الحالية (نحو شهر) بالتفصيل: تُنشأ الكتل اللاحقة وتُعدَّل أثناء تدريبك.</string>
     <string name="overview_profile">ملفك الشخصي</string>
+    <string name="overview_adjust">ضبط خطتي</string>
     <string name="overview_goal">الهدف: %1$s</string>
     <string name="overview_level">المستوى: %1$s</string>
     <string name="overview_days">الأيام: %1$s</string>

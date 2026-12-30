@@ -69,6 +69,7 @@
     <string name="overview_phases">Fases</string>
     <string name="overview_future_note">Je ziet het huidige blok (ongeveer een maand) in detail: latere blokken worden gemaakt en aangepast terwijl je traint.</string>
     <string name="overview_profile">Jouw profiel</string>
+    <string name="overview_adjust">Mijn plan aanpassen</string>
     <string name="overview_goal">Doel: %1$s</string>
     <string name="overview_level">Niveau: %1$s</string>
     <string name="overview_days">Dagen: %1$s</string>

@@ -8,11 +8,18 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.collapse
+import androidx.compose.ui.semantics.expand
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
@@ -314,6 +321,7 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
     var editPriorities by remember { mutableStateOf(false) }
     var editInjuries by remember { mutableStateOf(false) }
     var editMinutes by remember { mutableStateOf(false) }
+    var settingsOpen by rememberSaveable { mutableStateOf(false) }
     state.plan?.takeIf { editMinutes }?.let { plan ->
         var draft by remember(plan.maxSessionMinutes) { mutableStateOf(plan.maxSessionMinutes) }
         AlertDialog(
@@ -424,11 +432,38 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                         color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
                     )
                 }
-                if (plan.origin == "Generated") item {
-                    Text(stringResource(R.string.onb_minutes, plan.maxSessionMinutes))
-                    TrazoLink(onClick = { editMinutes = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.overview_minutes_edit)) }
-                    state.error?.let { InlineError(it) }
+                item { PlanSettingsHeader(plan, settingsOpen) { settingsOpen = !settingsOpen } }
+                if (settingsOpen) item {
+                    TrazoCard {
+                        // Ordered by how much each one changes the plan.
+                        if (plan.schedulingMode == "Sequence") Text(stringResource(R.string.overview_sessions_per_cycle, plan.sessionsPerPeriod))
+                        else Text(stringResource(R.string.overview_days, Labels.inWeekOrder(plan.trainingDays).joinToString(", ") { Labels.day(it) }))
+                        if (plan.canChangeTrainingDays) TrazoLink(onClick = onChangeDays, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.days_change_title)) }
+                        Text(limitationsText(plan))
+                        if (plan.origin == "Generated") {
+                            TrazoLink(onClick = { editInjuries = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.injury_report)) }
+                            Text(stringResource(R.string.onb_minutes, plan.maxSessionMinutes))
+                            TrazoLink(onClick = { editMinutes = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.overview_minutes_edit)) }
+                        }
+                        if (plan.origin == "Generated" && plan.goal == "Hypertrophy") {
+                            val chosen = plan.priorities
+                            Text(
+                                stringResource(
+                                    R.string.overview_priorities,
+                                    // map is inline, so stringResource may be read inside it; joinToString is not.
+                                    chosen.entries.sortedBy { it.key }.map { "${Labels.muscle(it.key)}: ${stringResource(MusclePriorities.label(it.value))}" }
+                                        .takeIf { it.isNotEmpty() }?.joinToString(", ") ?: stringResource(R.string.overview_none)
+                                )
+                            )
+                            TrazoLink(onClick = { editPriorities = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.overview_priorities_edit)) }
+                        }
+                        Text(stringResource(R.string.overview_goal, if (plan.goal == NOT_DECLARED) stringResource(R.string.not_declared) else Labels.goal(plan.goal)))
+                        Text(stringResource(R.string.overview_level, if (plan.experience == NOT_DECLARED) stringResource(R.string.not_declared) else Labels.experience(plan.experience)))
+                        if (plan.origin == "Generated" && plan.lifts.isNotEmpty()) PriorityLiftSummary(plan)
+                    }
                 }
+                // Outside the collapsible: a failed change must show even when it is closed.
+                state.error?.let { error -> item { InlineError(error) } }
                 item {
                     SectionTitle(stringResource(if (load.load?.periodKind == "Rotation") R.string.overview_load_title_rotation else R.string.overview_load_title))
                     TrazoCard {
@@ -454,42 +489,38 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                     }
                 }
                 item { Notice(stringResource(if (plan.origin == "Manual") R.string.overview_future_note_manual else R.string.overview_future_note)) }
-                item { SectionTitle(stringResource(R.string.overview_profile)) }
-                item {
-                    TrazoCard {
-                        Text(stringResource(R.string.overview_goal, if (plan.goal == NOT_DECLARED) stringResource(R.string.not_declared) else Labels.goal(plan.goal)))
-                        Text(stringResource(R.string.overview_level, if (plan.experience == NOT_DECLARED) stringResource(R.string.not_declared) else Labels.experience(plan.experience)))
-                        if (plan.schedulingMode == "Sequence") Text(stringResource(R.string.overview_sessions_per_cycle, plan.sessionsPerPeriod))
-                        else Text(stringResource(R.string.overview_days, Labels.inWeekOrder(plan.trainingDays).joinToString(", ") { Labels.day(it) }))
-                        if (plan.canChangeTrainingDays) TrazoLink(onClick = onChangeDays, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.days_change_title)) }
-                        Text(
-                            stringResource(
-                                R.string.overview_limitations,
-                                plan.limitations.takeIf { it.isNotEmpty() }?.joinToString(", ") { Labels.limitation(it) } ?: stringResource(R.string.overview_none)
-                            )
-                        )
-                        if (plan.origin == "Generated") {
-                            TrazoLink(onClick = { editInjuries = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.injury_report)) }
-                            state.error?.let { ErrorBox(it, null) }
-                        }
-                        if (plan.origin == "Generated" && plan.lifts.isNotEmpty()) PriorityLiftSummary(plan)
-                        if (plan.origin == "Generated" && plan.goal == "Hypertrophy") {
-                            val chosen = plan.priorities
-                            Text(
-                                stringResource(
-                                    R.string.overview_priorities,
-                                    // map is inline, so stringResource may be read inside it; joinToString is not.
-                                    chosen.entries.sortedBy { it.key }.map { "${Labels.muscle(it.key)}: ${stringResource(MusclePriorities.label(it.value))}" }
-                                        .takeIf { it.isNotEmpty() }?.joinToString(", ") ?: stringResource(R.string.overview_none)
-                                )
-                            )
-                            TrazoLink(onClick = { editPriorities = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.overview_priorities_edit)) }
-                        }
-                    }
-                }
                 plan.notices?.forEach { notice -> item { Notice(notice) } }
                 item { Text(plan.disclaimer, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
             }
+        }
+    }
+}
+
+@Composable
+private fun limitationsText(plan: PlanView) = stringResource(
+    R.string.overview_limitations,
+    plan.limitations.takeIf { it.isNotEmpty() }?.joinToString(", ") { Labels.limitation(it) } ?: stringResource(R.string.overview_none)
+)
+
+/** Closed, it already shows the current values, so the user can tell what can be changed without opening it. */
+@Composable
+private fun PlanSettingsHeader(plan: PlanView, open: Boolean, onToggle: () -> Unit) {
+    val editable = plan.origin == "Generated" || plan.canChangeTrainingDays
+    val days = if (plan.schedulingMode == "Sequence") stringResource(R.string.overview_sessions_per_cycle, plan.sessionsPerPeriod)
+    else Labels.inWeekOrder(plan.trainingDays).joinToString(", ") { Labels.dayShort(it) }
+    val minutes = if (plan.origin == "Generated") stringResource(R.string.plan_session_minutes, plan.maxSessionMinutes) else null
+    val summary = listOfNotNull(days, minutes, limitationsText(plan)).joinToString(" · ")
+    val toggle = { onToggle(); true }
+    TrazoCard(
+        modifier = Modifier.semantics { if (open) collapse(action = toggle) else expand(action = toggle) },
+        onClick = onToggle
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(stringResource(if (editable) R.string.overview_adjust else R.string.overview_profile), style = MaterialTheme.typography.titleMedium)
+                Text(summary, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            }
+            Icon(if (open) Icons.Filled.KeyboardArrowUp else Icons.Filled.KeyboardArrowDown, contentDescription = null)
         }
     }
 }

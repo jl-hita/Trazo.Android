@@ -69,6 +69,7 @@
     <string name="overview_phases">Phases</string>
     <string name="overview_future_note">Tu vois le bloc en cours (environ un mois) en détail : les blocs suivants sont générés et adaptés au fil de tes entraînements.</string>
     <string name="overview_profile">Ton profil</string>
+    <string name="overview_adjust">Ajuster mon programme</string>
     <string name="overview_goal">Objectif : %1$s</string>
     <string name="overview_level">Niveau : %1$s</string>
     <string name="overview_days">Jours : %1$s</string>

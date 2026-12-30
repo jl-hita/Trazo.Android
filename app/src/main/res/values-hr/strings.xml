@@ -69,6 +69,7 @@
     <string name="overview_phases">Faze</string>
     <string name="overview_future_note">Trenutačni blok (otprilike mjesec dana) vidiš detaljno: sljedeći se blokovi izrađuju i prilagođavaju dok treniraš.</string>
     <string name="overview_profile">Tvoj profil</string>
+    <string name="overview_adjust">Prilagodi moj plan</string>
     <string name="overview_goal">Cilj: %1$s</string>
     <string name="overview_level">Razina: %1$s</string>
     <string name="overview_days">Dani: %1$s</string>

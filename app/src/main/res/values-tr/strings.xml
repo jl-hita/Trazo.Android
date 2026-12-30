@@ -69,6 +69,7 @@
     <string name="overview_phases">Aşamalar</string>
     <string name="overview_future_note">Mevcut bloğu (yaklaşık bir ay) ayrıntılı görürsün: sonraki bloklar sen antrenman yaptıkça oluşturulur ve uyarlanır.</string>
     <string name="overview_profile">Profilin</string>
+    <string name="overview_adjust">Planımı ayarla</string>
     <string name="overview_goal">Hedef: %1$s</string>
     <string name="overview_level">Seviye: %1$s</string>
     <string name="overview_days">Günler: %1$s</string>
