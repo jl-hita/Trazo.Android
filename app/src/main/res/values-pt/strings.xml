@@ -1088,7 +1088,11 @@
     <string name="community_unavailable">A Comunidade ainda não está disponível.</string>
     <string name="community_suspended">Não podes usar a Comunidade com esta conta.</string>
     <string name="community_intro">Grupos privados e pequenos para manter a regularidade em companhia. Sem classificações nem perfis públicos.</string>
-    <string name="community_share_help">O grupo vê em que dias treinaste e os teus marcos. Nunca pesos, exercícios, séries, notas, dor nem dados corporais ou de saúde. Só a partir do momento em que o ativas, e podes desativar.</string>
+    <string name="community_share_help">O grupo vê em que dias treinaste e os teus marcos. Nunca pesos, séries, notas, dor nem dados corporais ou de saúde. Só a partir do momento em que o ativas, e podes desativar.</string>
+    <string name="community_detail">Mostrar também o que treinei</string>
+    <string name="community_detail_help">O grupo vê também os músculos e exercícios de cada dia, a partir de agora. Nunca pesos, repetições, séries, notas nem dor.</string>
+    <string name="community_show_all">Ver todos (%1$d)</string>
+    <string name="community_show_less">Ver menos</string>
     <string name="community_rules">Trata os outros com respeito: sem nomes ofensivos, assédio nem spam. Podes denunciar e bloquear, e as denúncias são analisadas.</string>
     <string name="community_age">Tenho 16 anos ou mais</string>
     <string name="community_accept_rules">Aceito estas regras</string>

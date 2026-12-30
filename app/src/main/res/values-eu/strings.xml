@@ -1083,7 +1083,11 @@
     <string name="community_unavailable">Komunitatea ez dago oraindik erabilgarri.</string>
     <string name="community_suspended">Ezin duzu Komunitatea erabili kontu honekin.</string>
     <string name="community_intro">Talde pribatu txikiak, elkarrekin etenik gabe aritzeko. Ez sailkapenik ez profil publikorik.</string>
-    <string name="community_share_help">Taldeak zein egunetan entrenatu duzun eta zure mugarriak ikusten ditu. Inoiz ez pisuak, ariketak, serieak, oharrak, mina, gorputzeko edo osasuneko datuak. Aktibatzen duzunetik aurrera bakarrik, eta desaktiba dezakezu.</string>
+    <string name="community_share_help">Taldeak zein egunetan entrenatu duzun eta zure mugarriak ikusten ditu. Inoiz ez pisuak, serieak, oharrak, mina, gorputzeko edo osasuneko datuak. Aktibatzen duzunetik aurrera bakarrik, eta desaktiba dezakezu.</string>
+    <string name="community_detail">Erakutsi zer entrenatu dudan ere</string>
+    <string name="community_detail_help">Taldeak egun bakoitzeko muskuluak eta ariketak ere ikusten ditu, hemendik aurrera. Inoiz ez pisuak, errepikapenak, serieak, oharrak edo mina.</string>
+    <string name="community_show_all">Ikusi denak (%1$d)</string>
+    <string name="community_show_less">Ikusi gutxiago</string>
     <string name="community_rules">Izan errespetuz: izen iraingarririk, jazarpenik eta spamik ez. Salatu eta blokeatu dezakezu, eta salaketak berrikusten dira.</string>
     <string name="community_age">16 urte edo gehiago ditut</string>
     <string name="community_accept_rules">Arauak onartzen ditut</string>

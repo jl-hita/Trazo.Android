@@ -41,6 +41,8 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
         }
         TrazoCard {
             SwitchRow(stringResource(R.string.community_share), me.sharing, enabled = !state.busy, help = stringResource(R.string.community_share_help)) { viewModel.setSharing(it) }
+            val detail = me.detail
+            if (me.sharing && detail != null) SwitchRow(stringResource(R.string.community_detail), detail, enabled = !state.busy, help = stringResource(R.string.community_detail_help)) { viewModel.setDetail(it) }
         }
 
         SectionTitle(stringResource(R.string.community_challenges))

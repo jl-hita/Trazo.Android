@@ -1,5 +1,10 @@
 package com.trazo.android.ui.community
 
+import com.trazo.android.data.community.WorkoutDetail
+import androidx.compose.ui.graphics.Color
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.*
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
@@ -52,7 +57,7 @@ fun ChallengeCard(challenge: Challenge, showGroup: Boolean, onClick: (() -> Unit
     }
 }
 
-/** One thing that happened: a day trained, a milestone, someone joining or a challenge reached. Never anything about the training itself. */
+/** One thing that happened: a day trained, a milestone, someone joining or a challenge reached. Never a figure about the training itself. */
 @Composable
 fun ActivityCard(item: Activity, showGroup: Boolean, busy: Boolean, onKudos: () -> Unit) {
     TrazoCard {
@@ -69,6 +74,7 @@ fun ActivityCard(item: Activity, showGroup: Boolean, busy: Boolean, onKudos: () 
             formatDate(item.date) + if (showGroup) " · ${item.groupName}" else "",
             color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
         )
+        item.workout?.let { WorkoutSummary(it, "${item.groupId}|${item.id}") }
         if (item.kudosBy.isNotEmpty()) Text(
             stringResource(R.string.community_kudos_by, item.kudosBy.joinToString(", ")),
             color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
@@ -78,5 +84,35 @@ fun ActivityCard(item: Activity, showGroup: Boolean, busy: Boolean, onKudos: () 
                 Text((if (item.myKudos) "✓ " else "👏 ") + stringResource(R.string.community_kudos) + if (item.kudos > 0) " · ${item.kudos}" else "")
             }
         }
+    }
+}
+
+private const val TITLE_MUSCLES = 3
+private const val SHOWN_EXERCISES = 3
+
+/** What was trained: the main muscles as a title, the others as labels, and the exercises, a few until asked for all. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun WorkoutSummary(workout: WorkoutDetail, key: String) {
+    var open by rememberSaveable(key) { mutableStateOf(false) }
+    if (workout.primaryMuscles.isNotEmpty()) Text(
+        Labels.muscles(workout.primaryMuscles.take(TITLE_MUSCLES)), fontWeight = FontWeight.SemiBold,
+        style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp)
+    )
+    val others = workout.primaryMuscles.drop(TITLE_MUSCLES) + workout.secondaryMuscles
+    if (others.isNotEmpty()) FlowRow(
+        Modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
+        others.forEach {
+            Surface(shape = MaterialTheme.shapes.small, color = Color.Transparent, border = BorderStroke(1.dp, TrazoPalette.TextSecondary.copy(alpha = 0.4f))) {
+                Text(Labels.muscle(it), Modifier.padding(horizontal = 8.dp, vertical = 2.dp), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            }
+        }
+    }
+    Column(Modifier.padding(top = 8.dp)) {
+        (if (open) workout.exercises else workout.exercises.take(SHOWN_EXERCISES)).forEach { Text(it) }
+    }
+    if (workout.exercises.size > SHOWN_EXERCISES) TrazoLink(onClick = { open = !open }, modifier = Modifier.heightIn(min = MinTouch)) {
+        Text(if (open) stringResource(R.string.community_show_less) else stringResource(R.string.community_show_all, workout.exercises.size))
     }
 }

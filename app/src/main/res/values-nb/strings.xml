@@ -1083,7 +1083,11 @@
     <string name="community_unavailable">Fellesskapet er ikke tilgjengelig ennå.</string>
     <string name="community_suspended">Du kan ikke bruke Fellesskapet med denne kontoen.</string>
     <string name="community_intro">Små private grupper som holder ut sammen. Ingen rangeringer og ingen offentlige profiler.</string>
-    <string name="community_share_help">Gruppen ser hvilke dager du har trent og milepælene dine. Aldri vekter, øvelser, sett, notater, smerter, kropps- eller helsedata. Bare fra du slår det på, og du kan slå det av.</string>
+    <string name="community_share_help">Gruppen ser hvilke dager du har trent og milepælene dine. Aldri vekter, sett, notater, smerter, kropps- eller helsedata. Bare fra du slår det på, og du kan slå det av.</string>
+    <string name="community_detail">Vis også hva jeg har trent</string>
+    <string name="community_detail_help">Gruppen ser også musklene og øvelsene for hver dag, fra nå av. Aldri vekter, repetisjoner, sett, notater eller smerter.</string>
+    <string name="community_show_all">Vis alle (%1$d)</string>
+    <string name="community_show_less">Vis færre</string>
     <string name="community_rules">Vis respekt: ingen støtende navn, trakassering eller spam. Du kan rapportere og blokkere, og rapporter gjennomgås.</string>
     <string name="community_age">Jeg er minst 16 år</string>
     <string name="community_accept_rules">Jeg godtar reglene</string>

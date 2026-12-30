@@ -1088,7 +1088,11 @@
     <string name="community_unavailable">Zajednica još nije dostupna.</string>
     <string name="community_suspended">Sa ovim nalogom ne možete koristiti Zajednicu.</string>
     <string name="community_intro">Male privatne grupe za zajedničku istrajnost. Bez rang-lista i javnih profila.</string>
-    <string name="community_share_help">Grupa vidi kojim ste danima trenirali i vaše prekretnice. Nikada tegove, vežbe, serije, beleške, bol niti podatke o telu ili zdravlju. Samo od trenutka kad uključite, a možete i da isključite.</string>
+    <string name="community_share_help">Grupa vidi kojim ste danima trenirali i vaše prekretnice. Nikada tegove, serije, beleške, bol niti podatke o telu ili zdravlju. Samo od trenutka kad uključite, a možete i da isključite.</string>
+    <string name="community_detail">Prikaži i šta sam trenirao</string>
+    <string name="community_detail_help">Grupa vidi i mišiće i vežbe svakog dana, od sada. Nikada tegove, ponavljanja, serije, beleške ni bol.</string>
+    <string name="community_show_all">Prikaži sve (%1$d)</string>
+    <string name="community_show_less">Prikaži manje</string>
     <string name="community_rules">Budite pristojni: bez uvredljivih imena, uznemiravanja i neželjenih poruka. Možete da prijavite i blokirate, a prijave pregledamo.</string>
     <string name="community_age">Imam najmanje 16 godina</string>
     <string name="community_accept_rules">Prihvatam ova pravila</string>

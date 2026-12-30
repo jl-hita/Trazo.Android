@@ -1083,7 +1083,11 @@
     <string name="community_unavailable">Gemenskapen är inte tillgänglig än.</string>
     <string name="community_suspended">Du kan inte använda Gemenskapen med det här kontot.</string>
     <string name="community_intro">Små privata grupper som håller i gång tillsammans. Inga topplistor och inga offentliga profiler.</string>
-    <string name="community_share_help">Gruppen ser vilka dagar du har tränat och dina milstolpar. Aldrig vikter, övningar, set, anteckningar, smärta, kropps- eller hälsodata. Först från att du slår på det, och du kan slå av det.</string>
+    <string name="community_share_help">Gruppen ser vilka dagar du har tränat och dina milstolpar. Aldrig vikter, set, anteckningar, smärta, kropps- eller hälsodata. Först från att du slår på det, och du kan slå av det.</string>
+    <string name="community_detail">Visa även vad jag har tränat</string>
+    <string name="community_detail_help">Gruppen ser även musklerna och övningarna för varje dag, från och med nu. Aldrig vikter, repetitioner, set, anteckningar eller smärta.</string>
+    <string name="community_show_all">Visa alla (%1$d)</string>
+    <string name="community_show_less">Visa färre</string>
     <string name="community_rules">Visa respekt: inga kränkande namn, trakasserier eller skräppost. Du kan anmäla och blockera, och anmälningar granskas.</string>
     <string name="community_age">Jag är minst 16 år</string>
     <string name="community_accept_rules">Jag godkänner reglerna</string>

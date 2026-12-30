@@ -34,7 +34,10 @@ data class GroupDetail(
     val members: List<Member> = emptyList(), val challenges: List<Challenge> = emptyList(), val templates: List<ChallengeTemplate> = emptyList()
 )
 
-data class Me(val memberId: String = "", val alias: String = "", val role: String = "", val sharing: Boolean = false, val muted: Boolean = false) {
+data class Me(val memberId: String = "", val alias: String = "", val role: String = "", val sharing: Boolean = false, val muted: Boolean = false,
+    /** Whether the muscles and exercises are shown too. Null: the server does not offer it yet. */
+    val detail: Boolean? = null
+) {
     val isAdmin: Boolean get() = role == ROLE_ADMIN
 }
 
@@ -54,7 +57,14 @@ data class Challenge(
 data class Activity(
     val id: String = "", val type: String = "", val groupId: String = "", val groupName: String = "", val memberId: String? = null,
     val alias: String? = null, val date: String = "", val value: Int? = null, val challengeKind: String? = null, val mine: Boolean = false,
-    val kudos: Int = 0, val kudosBy: List<String> = emptyList(), val myKudos: Boolean = false, val canKudos: Boolean = false
+    val kudos: Int = 0, val kudosBy: List<String> = emptyList(), val myKudos: Boolean = false, val canKudos: Boolean = false,
+    /** Only for a member who chose to show what they trained. */
+    val workout: WorkoutDetail? = null
+)
+
+/** Muscle codes and exercise names, already in the viewer's language. There is no weight, repetition or set here. */
+data class WorkoutDetail(
+    val primaryMuscles: List<String> = emptyList(), val secondaryMuscles: List<String> = emptyList(), val exercises: List<String> = emptyList()
 )
 
 data class ActivityPage(val items: List<Activity> = emptyList(), val nextCursor: String? = null)
@@ -77,7 +87,7 @@ data class Created(val id: String = "")
 data class AcceptRulesRequest(val ageConfirmed: Boolean, val rulesAccepted: Boolean)
 data class NotificationsRequest(val kudos: Boolean, val members: Boolean, val challenges: Boolean)
 data class GroupRequest(val name: String, val description: String?, val alias: String? = null, val share: Boolean = false)
-data class MeRequest(val alias: String? = null, val sharing: Boolean? = null, val muted: Boolean? = null)
+data class MeRequest(val alias: String? = null, val sharing: Boolean? = null, val muted: Boolean? = null, val detail: Boolean? = null)
 data class CodeRequest(val code: String)
 data class JoinRequest(val code: String, val alias: String, val share: Boolean)
 data class ReportRequest(val memberId: String?, val reason: String)
@@ -129,6 +139,7 @@ class CommunityRepository(private val api: CommunityApi) {
     suspend fun updateGroup(group: String, name: String, description: String) = apiCall { api.updateGroup(group, GroupRequest(name, description.ifBlank { null })) }
     suspend fun deleteGroup(group: String) = apiCall { api.deleteGroup(group) }
     suspend fun setSharing(group: String, sharing: Boolean) = apiCall { api.updateMe(group, MeRequest(sharing = sharing)) }
+    suspend fun setDetail(group: String, detail: Boolean) = apiCall { api.updateMe(group, MeRequest(detail = detail)) }
     suspend fun setMuted(group: String, muted: Boolean) = apiCall { api.updateMe(group, MeRequest(muted = muted)) }
     suspend fun setAlias(group: String, alias: String) = apiCall { api.updateMe(group, MeRequest(alias = alias)) }
     suspend fun leave(group: String) = apiCall { api.leave(group) }
