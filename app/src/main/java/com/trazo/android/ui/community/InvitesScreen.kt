@@ -56,7 +56,8 @@ fun InvitesScreen(viewModel: InvitesViewModel, onBack: () -> Unit) {
                     ),
                     fontWeight = FontWeight.SemiBold
                 )
-                Text(stringResource(R.string.community_expires, formatDate(invite.expiresAt.take(10))), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                // A spent invitation has no date to run out: showing one reads as if the link still worked.
+                if (invite.status == "active") Text(stringResource(R.string.community_expires, formatDate(invite.expiresAt.take(10))), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                 if (invite.status == "active") TrazoLink(onClick = { viewModel.revoke(invite) }, enabled = !state.busy, modifier = Modifier.heightIn(min = MinTouch)) {
                     Text(stringResource(R.string.community_revoke))
                 }
