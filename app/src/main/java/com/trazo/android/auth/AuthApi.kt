@@ -16,6 +16,7 @@ data class EmailRequest(val email:String)
 data class EmailTokenRequest(val token:String)
 data class ResetPasswordRequest(val token:String,val newPassword:String)
 data class TwoFactorCodeRequest(val code:String)
+data class TwoFactorSetupRequest(val password: String?, val idToken: String?)
 data class UserSummary(val id:String,val email:String,val displayName:String,val role:String,val twoFactorEnabled:Boolean,val googleLinked:Boolean=false,val language:String?=null,val hasPassword:Boolean=false)
 data class TwoFactorSetupResponse(val secret:String,val provisioningUri:String)
 data class TwoFactorEnableResponse(val enabled:Boolean,val recoveryCodes:List<String>)
@@ -30,7 +31,7 @@ interface AuthApi {
  @GET("api/v1/auth/me") suspend fun me(@Header("Authorization") authorization:String):Response<UserSummary>
  @POST("api/v1/auth/logout-all") suspend fun logoutAll(@Header("Authorization") authorization:String):Response<Unit>
  @POST("api/v1/auth/google/link") suspend fun linkGoogle(@Header("Authorization") authorization:String,@Body request:GoogleLinkRequest):Response<Unit>
- @POST("api/v1/auth/2fa/setup") suspend fun setupTwoFactor(@Header("Authorization") authorization:String):Response<TwoFactorSetupResponse>
+ @POST("api/v1/auth/2fa/setup") suspend fun setupTwoFactor(@Header("Authorization") authorization:String,@Body request:TwoFactorSetupRequest):Response<TwoFactorSetupResponse>
  @POST("api/v1/auth/2fa/enable") suspend fun enableTwoFactor(@Header("Authorization") authorization:String,@Body request:TwoFactorCodeRequest):Response<TwoFactorEnableResponse>
  @POST("api/v1/auth/2fa/disable") suspend fun disableTwoFactor(@Header("Authorization") authorization:String,@Body request:TwoFactorCodeRequest):Response<Unit>
  @POST("api/v1/auth/email/resend") suspend fun resendVerification(@Body request:EmailRequest):Response<Unit>

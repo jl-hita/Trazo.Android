@@ -55,7 +55,7 @@
     <string name="adjustments_after">Tras: %1$s</string>
     <string name="adjustments_empty">Aún no hay ajustes. Cada vez que registres una sesión, TRAZO la revisará y verás aquí qué ha cambiado y por qué, o que el plan se mantiene.</string>
     <string name="adjustments_empty_manual">Aquí verás las sesiones que omitas o recoloques y las recomendaciones que aceptes. TRAZO no cambia por su cuenta las series, cargas ni descargas de los planes manuales.</string>
-    <string name="workout_proposal_estimate">Propuesta de hoy: %1$s kg (estimada con tus últimas %2$d sesiones de este ejercicio)</string>
+    <string name="workout_proposal_estimate">Propuesta de hoy: %1$s kg (estimada con tus últimas %2$d sesiones de este ejercicio)</string>
     <string name="finish_recalculated">TRAZO ha recalculado tus próximas sesiones con este entrenamiento. Ajustes: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO ha revisado esta sesión y tu plan se mantiene: no hacía falta cambiar nada.</string>
     <string name="plan_session_minutes">%1$d min</string>
@@ -135,7 +135,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Descanso %1$s</string>
-    <string name="session_target_load">Objetivo: %1$s kg</string>
+    <string name="session_target_load">Objetivo: %1$s kg</string>
     <string name="session_warmup">Series de calentamiento: %1$d</string>
     <string name="session_first_load">Aún sin peso objetivo: lo eliges tú en la primera serie.</string>
     <string name="workout_first_load">Primera vez con este ejercicio: elige un peso con el que hagas %1$d–%2$d repeticiones dejando un par en reserva.</string>
@@ -305,7 +305,7 @@
     <string name="premium_get">Hazte Premium</string>
     <string name="finish_adaptation_locked">Tu plan manual sigue bajo tu control. Premium ofrece recomendaciones avanzadas, que solo se aplican si tú las aceptas.</string>
     <string name="finish_session_reading">Lectura de la sesión</string>
-    <string name="finish_suggested_load">Carga sugerida: %1$s kg</string>
+    <string name="finish_suggested_load">Carga sugerida: %1$s kg</string>
 
     <!-- Plan finished -->
     <string name="plan_next_plan">Crear el siguiente plan</string>
@@ -322,7 +322,6 @@
     <string name="login_sign_in">Entrar</string>
     <string name="login_create_account">Crear cuenta</string>
     <string name="login_have_account">Ya tengo cuenta</string>
-    <string name="login_resend">Reenviar verificación</string>
     <string name="login_forgot">He olvidado mi contraseña</string>
     <string name="login_google">Continuar con Google</string>
     <string name="login_google_missing">Google Sign-In requiere configurar googleWebClientId.</string>
@@ -481,8 +480,8 @@
     <string name="feature_analytics">estadísticas de uso</string>
     <string name="workout_last_time">Última vez (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Última vez con %1$s, el ejercicio al que sustituye este (%2$s): %3$s. Solo como referencia.</string>
-    <string name="workout_proposal_increase">Propuesta de hoy: %1$s kg (llegaste al máximo de repeticiones: sube un poco)</string>
-    <string name="workout_proposal_repeat">Propuesta de hoy: %1$s kg (repite la carga y busca más repeticiones)</string>
+    <string name="workout_proposal_increase">Propuesta de hoy: %1$s kg (llegaste al máximo de repeticiones: sube un poco)</string>
+    <string name="workout_proposal_repeat">Propuesta de hoy: %1$s kg (repite la carga y busca más repeticiones)</string>
     <string name="workout_proposal_recalibrate">Hace tiempo que no lo haces: empieza ligero y busca la carga de hoy por las repeticiones que te queden en reserva</string>
     <string name="plan_block_button">Ver el bloque</string>
     <string name="block_title">Tu bloque</string>
@@ -503,7 +502,7 @@
     <string name="progress_volume">Volumen total</string>
     <string name="progress_records">Récords recientes</string>
     <string name="progress_new_record">¡Nuevo récord!</string>
-    <string name="progress_best_1rm">1RM estimado: %1$s kg</string>
+    <string name="progress_best_1rm">1RM estimado: %1$s kg</string>
     <string name="progress_best_reps">Máx. %1$d rep.</string>
     <string name="progress_muscles">Series por músculo</string>
     <string name="progress_muscles_note">Cada serie cuenta 1 para cada músculo que de verdad la trabaja; las partes de una serie suman 0,5 entre todas. La barra verde es esta semana.</string>
@@ -881,8 +880,8 @@
     <string name="pain_hold_question">¿Sigue doliendo? (%1$s)</string>
     <string name="pain_hold_gone">Ya no me duele</string>
     <string name="pain_hold_still">Sigue doliendo</string>
-    <string name="load_advice_link">TRAZO propone %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO propone %1$s kg de ayuda</string>
+    <string name="load_advice_link">TRAZO propone %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO propone %1$s kg de ayuda</string>
     <string name="load_advice_review">Revisar</string>
     <string name="load_advice_title">Recomendación de carga</string>
     <string name="load_advice_none">sin carga fijada</string>
@@ -892,17 +891,17 @@
     <string name="load_advice_field">Carga a guardar (kg)</string>
     <string name="load_advice_field_added">Lastre a guardar (kg)</string>
     <string name="load_advice_field_assisted">Ayuda a guardar (kg)</string>
-    <string name="load_advice_limit">Por ahora puedes guardar %1$s kg como máximo.</string>
-    <string name="load_advice_limit_assisted">Por ahora necesitas al menos %1$s kg de ayuda.</string>
+    <string name="load_advice_limit">Por ahora puedes guardar %1$s kg como máximo.</string>
+    <string name="load_advice_limit_assisted">Por ahora necesitas al menos %1$s kg de ayuda.</string>
     <string name="load_advice_control">Solo cambia esa sesión. Tú decides: edita el valor o deja tu plan como está.</string>
     <string name="load_advice_save">Guardar en tu plan</string>
     <string name="load_advice_not_now">Ahora no</string>
-    <string name="load_advice_saved">Guardado en tu plan: %1$s kg</string>
+    <string name="load_advice_saved">Guardado en tu plan: %1$s kg</string>
     <string name="load_advice_unconfirmed">No se ha podido confirmar. Revisa la conexión y vuelve a intentarlo; no se aplicará dos veces.</string>
     <string name="load_advice_outdated">Ha cambiado desde que la viste. No se ha modificado nada: revisa los valores nuevos.</string>
     <string name="load_advice_gone">Esta recomendación ya no vale. No se ha modificado nada.</string>
-    <string name="workout_proposal_decrease">Propuesta: bajar a %1$s kg</string>
-    <string name="workout_proposal_less_help">Propuesta: menos ayuda, %1$s kg</string>
+    <string name="workout_proposal_decrease">Propuesta: bajar a %1$s kg</string>
+    <string name="workout_proposal_less_help">Propuesta: menos ayuda, %1$s kg</string>
     <string name="adjustments_title_manual">Cambios de tu plan</string>
     <string name="adjustments_accepted">Recomendaciones que aceptaste: %1$d</string>
     <string name="block_note_manual">Así se reparte este bloque. Es tu plan: TRAZO no cambia sus ejercicios, series ni cargas por su cuenta.</string>
@@ -924,17 +923,17 @@
     <string name="load_q_heavier">¿Cuál es el siguiente peso más alto que tienes?</string>
     <string name="load_q_lighter">¿Cuál es el siguiente peso más ligero que tienes?</string>
     <string name="load_q_less_help">¿Cuál es el siguiente nivel con menos ayuda que tienes?</string>
-    <string name="load_q_current">Ahora: %1$s kg. Escríbelo como anotas tus series.</string>
+    <string name="load_q_current">Ahora: %1$s kg. Escríbelo como anotas tus series.</string>
     <string name="load_q_field">Siguiente peso (kg)</string>
     <string name="load_q_save">Guardar</string>
     <string name="load_q_unknown">No lo sé</string>
     <string name="load_q_change">Cambiar</string>
-    <string name="load_q_err_heavier">Tiene que ser más de %1$s kg.</string>
-    <string name="load_q_err_lighter">Tiene que ser menos de %1$s kg.</string>
-    <string name="load_q_err_far">Queda muy lejos de %1$s kg: comprueba que esté en kg.</string>
-    <string name="load_q_done">Anotado: tu siguiente peso es %1$s kg.</string>
-    <string name="load_q_big">Anotado: %1$s kg es un salto grande. De momento mantén %2$s kg y suma repeticiones.</string>
-    <string name="load_q_manual">Anotado: %1$s kg. Si sigue tocando el cambio, tu plan te lo recomendará para que lo aceptes.</string>
+    <string name="load_q_err_heavier">Tiene que ser más de %1$s kg.</string>
+    <string name="load_q_err_lighter">Tiene que ser menos de %1$s kg.</string>
+    <string name="load_q_err_far">Queda muy lejos de %1$s kg: comprueba que esté en kg.</string>
+    <string name="load_q_done">Anotado: tu siguiente peso es %1$s kg.</string>
+    <string name="load_q_big">Anotado: %1$s kg es un salto grande. De momento mantén %2$s kg y suma repeticiones.</string>
+    <string name="load_q_manual">Anotado: %1$s kg. Si sigue tocando el cambio, tu plan te lo recomendará para que lo aceptes.</string>
     <string name="load_q_dunno">De acuerdo: usa el siguiente que encuentres.</string>
     <string name="program_minutes_flexible">Máximo previsto %1$d min; las sesiones pueden pasarlo</string>
     <string name="program_session_over">Supera tu máximo de %1$d min: es la duración real estimada. El entrenamiento no se recorta para ajustarlo.</string>
@@ -1262,4 +1261,8 @@
     <string name="community_global_join">Apuntarme</string>
     <string name="community_global_leave">Dejar el reto</string>
     <string name="community_global_earned">Conseguida el %1$s</string>
+    <string name="password_show">Mostrar contraseña</string>
+    <string name="password_hide">Ocultar contraseña</string>
+    <string name="login_use_recovery_code">Usar un código de recuperación</string>
+    <string name="login_use_app_code">Usar el código de la aplicación</string>
 </resources>

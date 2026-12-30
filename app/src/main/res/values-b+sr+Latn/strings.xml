@@ -52,7 +52,7 @@
     <string name="adjustments_after">Posle: %1$s</string>
     <string name="adjustments_empty">Još nema prilagođavanja. Svaki put kad zabeležiš trening, TRAZO ga pregleda i ovde vidiš šta se promenilo i zašto, ili da plan ostaje kakav jeste.</string>
     <string name="adjustments_empty_manual">Ovde ćeš videti treninge koje preskočiš ili pomeriš i preporuke koje prihvatiš. TRAZO sam ne menja serije, opterećenja ni rasterećenja ručnih planova.</string>
-    <string name="workout_proposal_estimate">Predložena težina: %1$s kg (procenjeno prema tvojim poslednjim treninzima sa ovom vežbom: %2$d)</string>
+    <string name="workout_proposal_estimate">Predložena težina: %1$s kg (procenjeno prema tvojim poslednjim treninzima sa ovom vežbom: %2$d)</string>
     <string name="finish_recalculated">TRAZO je ponovo izračunao tvoje predstojeće treninge prema ovom treningu: prilagođavanja %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO je pregledao ovaj trening i tvoj plan ostaje kakav jeste: ništa nije trebalo menjati.</string>
     <string name="plan_session_minutes">%1$d min</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Odmor %1$s</string>
-    <string name="session_target_load">Cilj: %1$s kg</string>
+    <string name="session_target_load">Cilj: %1$s kg</string>
     <string name="session_warmup">Serije zagrevanja: %1$d</string>
     <string name="session_first_load">Još nema ciljne težine: biraš je sam u prvoj seriji.</string>
     <string name="workout_first_load">Prvi put s ovom vežbom: izaberi težinu uz koju radiš %1$d–%2$d ponavljanja, a da ti ostanu dva u rezervi.</string>
@@ -306,7 +306,7 @@
     <string name="premium_get">Nabavi Premium</string>
     <string name="finish_adaptation_locked">Tvoj ručni plan ostaje pod tvojom kontrolom. Premium nudi napredne preporuke, koje se primenjuju samo ako ih prihvatiš.</string>
     <string name="finish_session_reading">Pregled treninga</string>
-    <string name="finish_suggested_load">Predložena težina: %1$s kg</string>
+    <string name="finish_suggested_load">Predložena težina: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRENIRAJ · NAPREDUJ · IDI DALJE</string>
     <string name="login_email">Imejl</string>
@@ -315,7 +315,6 @@
     <string name="login_sign_in">Prijava</string>
     <string name="login_create_account">Napravi račun</string>
     <string name="login_have_account">Već imam račun</string>
-    <string name="login_resend">Ponovo pošalji potvrdu</string>
     <string name="login_forgot">Zaboravio sam lozinku</string>
     <string name="login_google">Nastavi sa Google-om</string>
     <string name="login_google_missing">Prijava preko Google-a zahteva podešen googleWebClientId.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">statistika korišćenja</string>
     <string name="workout_last_time">Prošli put (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Poslednji put sa vežbom %1$s, koju ova zamenjuje (%2$s): %3$s. Samo za poređenje.</string>
-    <string name="workout_proposal_increase">Predložena težina: %1$s kg (došao si do gornje granice raspona: dodaj malo težine)</string>
-    <string name="workout_proposal_repeat">Predložena težina: %1$s kg (ponovi težinu i ciljaj na više ponavljanja)</string>
+    <string name="workout_proposal_increase">Predložena težina: %1$s kg (došao si do gornje granice raspona: dodaj malo težine)</string>
+    <string name="workout_proposal_repeat">Predložena težina: %1$s kg (ponovi težinu i ciljaj na više ponavljanja)</string>
     <string name="workout_proposal_recalibrate">Prošlo je dosta vremena: počni lagano i nađi današnju težinu prema ponavljanjima u rezervi</string>
     <string name="plan_block_button">Prikaži blok</string>
     <string name="block_title">Tvoj blok</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">Ukupan obim</string>
     <string name="progress_records">Nedavni rekordi</string>
     <string name="progress_new_record">Novi rekord!</string>
-    <string name="progress_best_1rm">Procenjeni 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Procenjeni 1RM: %1$s kg</string>
     <string name="progress_best_reps">Najbolje: %1$d pon.</string>
     <string name="progress_muscles">Serije po mišiću</string>
     <string name="progress_muscles_note">Svaka serija računa 1 za svaki mišić koji zaista radi; delovi serije zajedno dodaju 0,5. Zelena traka je ova nedelja.</string>
@@ -863,8 +862,8 @@
     <string name="pain_hold_question">Da li i dalje boli? (%1$s)</string>
     <string name="pain_hold_gone">Više me ne boli</string>
     <string name="pain_hold_still">Još uvek boli</string>
-    <string name="load_advice_link">TRAZO predlaže %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO predlaže pomoć od %1$s kg</string>
+    <string name="load_advice_link">TRAZO predlaže %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO predlaže pomoć od %1$s kg</string>
     <string name="load_advice_review">Pregledaj</string>
     <string name="load_advice_title">Preporuka opterećenja</string>
     <string name="load_advice_none">bez zadatog opterećenja</string>
@@ -874,17 +873,17 @@
     <string name="load_advice_field">Opterećenje za čuvanje (kg)</string>
     <string name="load_advice_field_added">Dodatni teg za čuvanje (kg)</string>
     <string name="load_advice_field_assisted">Pomoć za čuvanje (kg)</string>
-    <string name="load_advice_limit">Za sada možeš da sačuvaš najviše %1$s kg.</string>
-    <string name="load_advice_limit_assisted">Za sada ti treba najmanje %1$s kg pomoći.</string>
+    <string name="load_advice_limit">Za sada možeš da sačuvaš najviše %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Za sada ti treba najmanje %1$s kg pomoći.</string>
     <string name="load_advice_control">Menja se samo taj trening. Ti odlučuješ: izmeni vrednost ili ostavi plan kakav jeste.</string>
     <string name="load_advice_save">Sačuvaj u plan</string>
     <string name="load_advice_not_now">Ne sada</string>
-    <string name="load_advice_saved">Sačuvano u plan: %1$s kg</string>
+    <string name="load_advice_saved">Sačuvano u plan: %1$s kg</string>
     <string name="load_advice_unconfirmed">Nije bilo moguće potvrditi. Proveri vezu i pokušaj ponovo; neće se primeniti dvaput.</string>
     <string name="load_advice_outdated">Promenilo se otkako si video. Ništa nije izmenjeno: pogledaj nove vrednosti.</string>
     <string name="load_advice_gone">Ova preporuka više ne važi. Ništa nije izmenjeno.</string>
-    <string name="workout_proposal_decrease">Predlog: smanji na %1$s kg</string>
-    <string name="workout_proposal_less_help">Predlog: manje pomoći, %1$s kg</string>
+    <string name="workout_proposal_decrease">Predlog: smanji na %1$s kg</string>
+    <string name="workout_proposal_less_help">Predlog: manje pomoći, %1$s kg</string>
     <string name="adjustments_title_manual">Promene tvog plana</string>
     <string name="adjustments_accepted">Preporuke koje si prihvatio: %1$d</string>
     <string name="block_note_manual">Ovako je raspoređen ovaj blok. To je tvoj plan: TRAZO ne menja sam njegove vežbe, serije ni opterećenja.</string>
@@ -906,17 +905,17 @@
     <string name="load_q_heavier">Koja je sledeća veća težina koju imaš?</string>
     <string name="load_q_lighter">Koja je sledeća manja težina koju imaš?</string>
     <string name="load_q_less_help">Koji je sledeći nivo sa manje pomoći?</string>
-    <string name="load_q_current">Sada: %1$s kg. Upiši je onako kako beležiš serije.</string>
+    <string name="load_q_current">Sada: %1$s kg. Upiši je onako kako beležiš serije.</string>
     <string name="load_q_field">Sledeća težina (kg)</string>
     <string name="load_q_save">Sačuvaj</string>
     <string name="load_q_unknown">Ne znam</string>
     <string name="load_q_change">Promeni</string>
-    <string name="load_q_err_heavier">Mora biti više od %1$s kg.</string>
-    <string name="load_q_err_lighter">Mora biti manje od %1$s kg.</string>
-    <string name="load_q_err_far">To je veoma daleko od %1$s kg: proveri da li je u kg.</string>
-    <string name="load_q_done">Zabeleženo: tvoja sledeća težina je %1$s kg.</string>
-    <string name="load_q_big">Zabeleženo: %1$s kg je veliki skok. Za sada zadrži %2$s kg i dodaj ponavljanja.</string>
-    <string name="load_q_manual">Zabeleženo: %1$s kg. Ako promena i dalje bude opravdana, plan će ti je preporučiti da je prihvatiš.</string>
+    <string name="load_q_err_heavier">Mora biti više od %1$s kg.</string>
+    <string name="load_q_err_lighter">Mora biti manje od %1$s kg.</string>
+    <string name="load_q_err_far">To je veoma daleko od %1$s kg: proveri da li je u kg.</string>
+    <string name="load_q_done">Zabeleženo: tvoja sledeća težina je %1$s kg.</string>
+    <string name="load_q_big">Zabeleženo: %1$s kg je veliki skok. Za sada zadrži %2$s kg i dodaj ponavljanja.</string>
+    <string name="load_q_manual">Zabeleženo: %1$s kg. Ako promena i dalje bude opravdana, plan će ti je preporučiti da je prihvatiš.</string>
     <string name="load_q_dunno">U redu: uzmi sledeću koju nađeš.</string>
     <string name="program_minutes_flexible">Planirani maksimum %1$d min; treninzi mogu trajati duže</string>
     <string name="program_session_over">Duže od tvog maksimuma od %1$d min: ovo je procenjeno stvarno trajanje. Trening se ne skraćuje da bi stao.</string>
@@ -1244,4 +1243,8 @@
     <string name="community_global_join">Pridruži se</string>
     <string name="community_global_leave">Napusti izazov</string>
     <string name="community_global_earned">Osvojeno %1$s</string>
+    <string name="password_show">Prikaži lozinku</string>
+    <string name="password_hide">Sakrij lozinku</string>
+    <string name="login_use_recovery_code">Upotrebi kôd za oporavak</string>
+    <string name="login_use_app_code">Upotrebi kôd iz aplikacije</string>
 </resources>

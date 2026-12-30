@@ -18,8 +18,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.autofill.ContentType
+import androidx.compose.ui.semantics.contentType
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.trazo.android.BuildConfig
 import com.trazo.android.R
@@ -98,6 +100,7 @@ fun LoginScreen(
     var message by remember { mutableStateOf<String?>(null) }
     // Set when the account still has to be verified (or the link failed): offers a prominent resend button under the message.
     var offerResend by remember { mutableStateOf(false) }
+    var recoveryCode by remember { mutableStateOf(false) }
     fun str(id: Int) = context.getString(id)
 
     LaunchedEffect(actionType, actionToken) {
@@ -134,7 +137,7 @@ fun LoginScreen(
                 Spacer(Modifier.height(24.dp))
                 if (actionType == "reset-password" && !actionToken.isNullOrBlank()) {
                     Text(stringResource(R.string.login_reset_title), style = MaterialTheme.typography.titleLarge)
-                    TrazoField(newPassword, { newPassword = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_new_password)) }, visualTransformation = PasswordVisualTransformation())
+                    TrazoPasswordField(newPassword, { newPassword = it }, stringResource(R.string.login_new_password), Modifier.fillMaxWidth(), isNewPassword = true)
                     PasswordRules(newPassword)
                     TrazoButton(enabled = !busy && isAcceptablePassword(newPassword), modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
                         busy = true
@@ -145,15 +148,19 @@ fun LoginScreen(
                         }
                     }) { Text(stringResource(R.string.login_save_password)) }
                 } else if (challenge != null) {
-                    TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_2fa_code)) })
+                    TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_2fa_code)) },
+                        if (recoveryCode) RecoveryCodeKeyboard else DigitCodeKeyboard)
                     TrazoButton(enabled = !busy && code.isNotBlank(), modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
                         busy = true
                         scope.launch { try { handle(repo.verify(challenge!!, code)) } catch (e: Exception) { Diagnostics.report(e); message = str(R.string.login_2fa_failed) } finally { busy = false } }
                     }) { Text(stringResource(R.string.login_verify)) }
+                    TrazoLink(onClick = { recoveryCode = !recoveryCode; code = "" }, modifier = Modifier.heightIn(min = 48.dp)) {
+                        Text(stringResource(if (recoveryCode) R.string.login_use_app_code else R.string.login_use_recovery_code))
+                    }
                 } else {
                     if (register) TrazoField(name, { name = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_name)) })
-                    TrazoField(email, { email = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_email)) }, KeyboardOptions(keyboardType = KeyboardType.Email))
-                    TrazoField(password, { password = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.login_password)) }, visualTransformation = PasswordVisualTransformation())
+                    TrazoField(email, { email = it }, Modifier.fillMaxWidth().semantics { contentType = ContentType.EmailAddress }, { Text(stringResource(R.string.login_email)) }, KeyboardOptions(keyboardType = KeyboardType.Email))
+                    TrazoPasswordField(password, { password = it }, stringResource(R.string.login_password), Modifier.fillMaxWidth(), isNewPassword = register)
                     if (register) PasswordRules(password)
                     if (register) TrazoField(referralCode, { referralCode = it.take(20) }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.referral_code_field)) })
                     Spacer(Modifier.height(12.dp))
@@ -172,11 +179,6 @@ fun LoginScreen(
                     TrazoLink(onClick = { register = !register; message = null }, modifier = Modifier.heightIn(min = 48.dp)) {
                         Text(stringResource(if (register) R.string.login_have_account else R.string.login_create_account))
                     }
-                    TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
-                        scope.launch {
-                            message = try { accountRequestText(context, repo.resendVerification(email).code(), R.string.login_resend_sent, R.string.login_resend_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_resend_failed) }
-                        }
-                    }) { Text(stringResource(R.string.login_resend)) }
                     TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
                         scope.launch {
                             message = try { accountRequestText(context, repo.forgotPassword(email).code(), R.string.login_forgot_sent, R.string.login_forgot_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_forgot_failed) }

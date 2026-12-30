@@ -229,9 +229,11 @@ fun TrazoField(
     visualTransformation: VisualTransformation = VisualTransformation.None,
     singleLine: Boolean = true,
     minLines: Int = 1,
-    isError: Boolean = false
+    isError: Boolean = false,
+    trailingIcon: @Composable (() -> Unit)? = null
 ) = OutlinedTextField(
     value = value,
+    trailingIcon = trailingIcon,
     isError = isError,
     onValueChange = onValueChange,
     modifier = modifier,

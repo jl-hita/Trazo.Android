@@ -315,7 +315,6 @@
     <string name="login_sign_in">تسجيل الدخول</string>
     <string name="login_create_account">إنشاء حساب</string>
     <string name="login_have_account">لدي حساب بالفعل</string>
-    <string name="login_resend">إعادة إرسال التحقق</string>
     <string name="login_forgot">نسيت كلمة المرور</string>
     <string name="login_google">المتابعة عبر Google</string>
     <string name="login_google_missing">يتطلب تسجيل الدخول عبر Google ضبط googleWebClientId.</string>
@@ -1259,4 +1258,8 @@
     <string name="community_global_join">انضم</string>
     <string name="community_global_leave">مغادرة التحدي</string>
     <string name="community_global_earned">حصلت عليها في %1$s</string>
+    <string name="password_show">إظهار كلمة المرور</string>
+    <string name="password_hide">إخفاء كلمة المرور</string>
+    <string name="login_use_recovery_code">استخدام رمز استرداد</string>
+    <string name="login_use_app_code">استخدام رمز التطبيق</string>
 </resources>

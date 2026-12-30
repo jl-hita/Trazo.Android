@@ -52,7 +52,7 @@
     <string name="adjustments_after">Sonrasında: %1$s</string>
     <string name="adjustments_empty">Henüz ayarlama yok. Her seansı kaydettiğinde TRAZO onu inceler ve burada neyin neden değiştiğini ya da planın olduğu gibi kaldığını görürsün.</string>
     <string name="adjustments_empty_manual">Atladığın veya taşıdığın antrenmanları ve kabul ettiğin önerileri burada göreceksin. TRAZO elle oluşturulan planların setlerini, yüklerini ve hafifletme haftalarını kendiliğinden değiştirmez.</string>
-    <string name="workout_proposal_estimate">Önerilen yük: %1$s kg (bu egzersizdeki son %2$d seansından tahmin edildi)</string>
+    <string name="workout_proposal_estimate">Önerilen yük: %1$s kg (bu egzersizdeki son %2$d seansından tahmin edildi)</string>
     <string name="finish_recalculated">TRAZO yaklaşan seanslarını bu antrenmanla yeniden hesapladı: %1$d ayarlama.</string>
     <string name="finish_reviewed_kept">TRAZO bu seansı inceledi ve planın olduğu gibi kalıyor: hiçbir şeyin değişmesi gerekmedi.</string>
     <string name="plan_session_minutes">%1$d dk</string>
@@ -130,7 +130,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Dinlenme %1$s</string>
-    <string name="session_target_load">Hedef: %1$s kg</string>
+    <string name="session_target_load">Hedef: %1$s kg</string>
     <string name="session_warmup">Isınma setleri: %1$d</string>
     <string name="session_first_load">Henüz hedef ağırlık yok: ilk sette kendin seçersin.</string>
     <string name="workout_first_load">Bu hareketle ilk kez: %1$d–%2$d tekrar yapabileceğin, yedekte iki tekrar bırakacağın bir ağırlık seç.</string>
@@ -299,7 +299,7 @@
     <string name="premium_get">Premium\'u edin</string>
     <string name="finish_adaptation_locked">Elle hazırladığın plan senin kontrolünde kalır. Premium gelişmiş öneriler sunar; bu öneriler yalnızca sen kabul edersen uygulanır.</string>
     <string name="finish_session_reading">Seans değerlendirmesi</string>
-    <string name="finish_suggested_load">Önerilen yük: %1$s kg</string>
+    <string name="finish_suggested_load">Önerilen yük: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">ANTRENMAN YAP · GELİŞ · İLERLE</string>
     <string name="login_email">E-posta</string>
@@ -308,7 +308,6 @@
     <string name="login_sign_in">Giriş yap</string>
     <string name="login_create_account">Hesap oluştur</string>
     <string name="login_have_account">Zaten bir hesabım var</string>
-    <string name="login_resend">Doğrulamayı yeniden gönder</string>
     <string name="login_forgot">Parolamı unuttum</string>
     <string name="login_google">Google ile devam et</string>
     <string name="login_google_missing">Google ile giriş için googleWebClientId yapılandırılmış olmalı.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">kullanım istatistikleri</string>
     <string name="workout_last_time">Geçen sefer (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Bunun yerini aldığı %1$s egzersizinde son sefer (%2$s): %3$s. Yalnızca bilgi için.</string>
-    <string name="workout_proposal_increase">Önerilen yük: %1$s kg (aralığın üst sınırına ulaştın: biraz daha ağır git)</string>
-    <string name="workout_proposal_repeat">Önerilen yük: %1$s kg (yükü tekrarla ve daha fazla tekrar hedefle)</string>
+    <string name="workout_proposal_increase">Önerilen yük: %1$s kg (aralığın üst sınırına ulaştın: biraz daha ağır git)</string>
+    <string name="workout_proposal_repeat">Önerilen yük: %1$s kg (yükü tekrarla ve daha fazla tekrar hedefle)</string>
     <string name="workout_proposal_recalibrate">Uzun zaman oldu: hafif başla ve bugünün yükünü yedekte kalan tekrarlara göre bul</string>
     <string name="plan_block_button">Bloğu gör</string>
     <string name="block_title">Bloğun</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">Toplam hacim</string>
     <string name="progress_records">Son rekorlar</string>
     <string name="progress_new_record">Yeni rekor!</string>
-    <string name="progress_best_1rm">Tahmini 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Tahmini 1RM: %1$s kg</string>
     <string name="progress_best_reps">En iyi: %1$d tekrar</string>
     <string name="progress_muscles">Kas başına set</string>
     <string name="progress_muscles_note">Her set, gerçekten çalışan her kas için 1 sayılır; bir setin parçaları toplamda 0,5 ekler. Yeşil çubuk bu haftadır.</string>
@@ -858,8 +857,8 @@
     <string name="pain_hold_question">Hâlâ ağrıyor mu? (%1$s)</string>
     <string name="pain_hold_gone">Artık ağrımıyor</string>
     <string name="pain_hold_still">Hâlâ ağrıyor</string>
-    <string name="load_advice_link">TRAZO %1$s kg öneriyor</string>
-    <string name="load_advice_link_assisted">TRAZO %1$s kg yardım öneriyor</string>
+    <string name="load_advice_link">TRAZO %1$s kg öneriyor</string>
+    <string name="load_advice_link_assisted">TRAZO %1$s kg yardım öneriyor</string>
     <string name="load_advice_review">İncele</string>
     <string name="load_advice_title">Yük önerisi</string>
     <string name="load_advice_none">belirlenmiş yük yok</string>
@@ -869,17 +868,17 @@
     <string name="load_advice_field">Kaydedilecek yük (kg)</string>
     <string name="load_advice_field_added">Kaydedilecek ek ağırlık (kg)</string>
     <string name="load_advice_field_assisted">Kaydedilecek yardım (kg)</string>
-    <string name="load_advice_limit">Şimdilik en fazla %1$s kg kaydedebilirsin.</string>
-    <string name="load_advice_limit_assisted">Şimdilik en az %1$s kg yardıma ihtiyacın var.</string>
+    <string name="load_advice_limit">Şimdilik en fazla %1$s kg kaydedebilirsin.</string>
+    <string name="load_advice_limit_assisted">Şimdilik en az %1$s kg yardıma ihtiyacın var.</string>
     <string name="load_advice_control">Yalnızca o antrenman değişir. Karar senin: değeri düzenle ya da planını olduğu gibi bırak.</string>
     <string name="load_advice_save">Planına kaydet</string>
     <string name="load_advice_not_now">Şimdi değil</string>
-    <string name="load_advice_saved">Planına kaydedildi: %1$s kg</string>
+    <string name="load_advice_saved">Planına kaydedildi: %1$s kg</string>
     <string name="load_advice_unconfirmed">Doğrulanamadı. Bağlantını kontrol edip tekrar dene; iki kez uygulanmaz.</string>
     <string name="load_advice_outdated">Sen gördükten sonra değişti. Hiçbir şey değiştirilmedi: yeni değerlere bak.</string>
     <string name="load_advice_gone">Bu öneri artık geçerli değil. Hiçbir şey değiştirilmedi.</string>
-    <string name="workout_proposal_decrease">Öneri: %1$s kg\'a düşür</string>
-    <string name="workout_proposal_less_help">Öneri: daha az yardım, %1$s kg</string>
+    <string name="workout_proposal_decrease">Öneri: %1$s kg\'a düşür</string>
+    <string name="workout_proposal_less_help">Öneri: daha az yardım, %1$s kg</string>
     <string name="adjustments_title_manual">Planındaki değişiklikler</string>
     <string name="adjustments_accepted">Kabul ettiğin öneriler: %1$d</string>
     <string name="block_note_manual">Bu blok böyle dağılıyor. Bu senin planın: TRAZO egzersizlerini, setlerini veya ağırlıklarını kendiliğinden değiştirmez.</string>
@@ -901,17 +900,17 @@
     <string name="load_q_heavier">Elindeki bir sonraki daha ağır ağırlık kaç?</string>
     <string name="load_q_lighter">Elindeki bir sonraki daha hafif ağırlık kaç?</string>
     <string name="load_q_less_help">Daha az desteğin olduğu bir sonraki seviye kaç?</string>
-    <string name="load_q_current">Şu an: %1$s kg. Setlerini nasıl yazıyorsan öyle yaz.</string>
+    <string name="load_q_current">Şu an: %1$s kg. Setlerini nasıl yazıyorsan öyle yaz.</string>
     <string name="load_q_field">Sonraki ağırlık (kg)</string>
     <string name="load_q_save">Kaydet</string>
     <string name="load_q_unknown">Bilmiyorum</string>
     <string name="load_q_change">Değiştir</string>
-    <string name="load_q_err_heavier">%1$s kg\'dan fazla olmalı.</string>
-    <string name="load_q_err_lighter">%1$s kg\'dan az olmalı.</string>
-    <string name="load_q_err_far">%1$s kg\'dan çok uzak: kg cinsinden olduğunu kontrol et.</string>
-    <string name="load_q_done">Not edildi: sonraki ağırlığın %1$s kg.</string>
-    <string name="load_q_big">Not edildi: %1$s kg büyük bir sıçrama. Şimdilik %2$s kg\'da kal ve tekrar ekle.</string>
-    <string name="load_q_manual">Not edildi: %1$s kg. Değişiklik hâlâ uygunsa planın onaylaman için önerecek.</string>
+    <string name="load_q_err_heavier">%1$s kg\'dan fazla olmalı.</string>
+    <string name="load_q_err_lighter">%1$s kg\'dan az olmalı.</string>
+    <string name="load_q_err_far">%1$s kg\'dan çok uzak: kg cinsinden olduğunu kontrol et.</string>
+    <string name="load_q_done">Not edildi: sonraki ağırlığın %1$s kg.</string>
+    <string name="load_q_big">Not edildi: %1$s kg büyük bir sıçrama. Şimdilik %2$s kg\'da kal ve tekrar ekle.</string>
+    <string name="load_q_manual">Not edildi: %1$s kg. Değişiklik hâlâ uygunsa planın onaylaman için önerecek.</string>
     <string name="load_q_dunno">Tamam: bulduğun bir sonrakini kullan.</string>
     <string name="program_minutes_flexible">Planlanan üst sınır %1$d dk; antrenmanlar daha uzun sürebilir</string>
     <string name="program_session_over">%1$d dk üst sınırından uzun: bu tahmini gerçek süredir. Antrenman sığdırmak için kısaltılmaz.</string>
@@ -1239,4 +1238,8 @@
     <string name="community_global_join">Katıl</string>
     <string name="community_global_leave">Meydan okumadan ayrıl</string>
     <string name="community_global_earned">%1$s tarihinde kazanıldı</string>
+    <string name="password_show">Şifreyi göster</string>
+    <string name="password_hide">Şifreyi gizle</string>
+    <string name="login_use_recovery_code">Kurtarma kodu kullan</string>
+    <string name="login_use_app_code">Uygulama kodunu kullan</string>
 </resources>

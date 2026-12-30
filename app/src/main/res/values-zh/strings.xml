@@ -52,7 +52,7 @@
     <string name="adjustments_after">之后：%1$s</string>
     <string name="adjustments_empty">暂无调整。每次你记录训练，TRAZO 都会进行检查，你可以在这里看到有哪些改动及原因，或计划保持不变。</string>
     <string name="adjustments_empty_manual">这里会显示你跳过或移动的训练，以及你采纳的建议。TRAZO 不会自行更改手动计划的组数、重量或减量周。</string>
-    <string name="workout_proposal_estimate">建议重量：%1$s kg（根据你最近 %2$d 次该动作的训练估算）</string>
+    <string name="workout_proposal_estimate">建议重量：%1$s kg（根据你最近 %2$d 次该动作的训练估算）</string>
     <string name="finish_recalculated">TRAZO 已根据本次训练重新计算你接下来的训练：%1$d 项调整。</string>
     <string name="finish_reviewed_kept">TRAZO 已检查本次训练，你的计划保持不变：无需任何更改。</string>
     <string name="plan_session_minutes">%1$d 分钟</string>
@@ -130,7 +130,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">休息 %1$s</string>
-    <string name="session_target_load">目标：%1$s kg</string>
+    <string name="session_target_load">目标：%1$s kg</string>
     <string name="session_warmup">热身组：%1$d</string>
     <string name="session_first_load">暂无目标重量：在第一组由你自己选择。</string>
     <string name="workout_first_load">第一次做这个动作：选一个能完成%1$d–%2$d次、并留有约两次余力的重量。</string>
@@ -308,7 +308,6 @@
     <string name="login_sign_in">登录</string>
     <string name="login_create_account">创建账户</string>
     <string name="login_have_account">我已有账户</string>
-    <string name="login_resend">重新发送验证</string>
     <string name="login_forgot">忘记密码</string>
     <string name="login_google">使用 Google 继续</string>
     <string name="login_google_missing">使用 Google 登录需要先配置 googleWebClientId。</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">使用统计</string>
     <string name="workout_last_time">上次（%1$s）：%2$s</string>
     <string name="workout_replaced_reference">被本动作替换的 %1$s 上次记录（%2$s）：%3$s。仅供参考。</string>
-    <string name="workout_proposal_increase">建议重量：%1$s kg（你已达到次数范围上限：可以稍微加重）</string>
-    <string name="workout_proposal_repeat">建议重量：%1$s kg（保持重量，争取做更多次数）</string>
+    <string name="workout_proposal_increase">建议重量：%1$s kg（你已达到次数范围上限：可以稍微加重）</string>
+    <string name="workout_proposal_repeat">建议重量：%1$s kg（保持重量，争取做更多次数）</string>
     <string name="workout_proposal_recalibrate">已经有一段时间没练了：从轻重量开始，按还能做的次数找到今天的重量</string>
     <string name="plan_block_button">查看阶段</string>
     <string name="block_title">你的阶段</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">总训练量</string>
     <string name="progress_records">最近的纪录</string>
     <string name="progress_new_record">新纪录！</string>
-    <string name="progress_best_1rm">估算 1RM：%1$s kg</string>
+    <string name="progress_best_1rm">估算 1RM：%1$s kg</string>
     <string name="progress_best_reps">最佳：%1$d 次</string>
     <string name="progress_muscles">各肌群组数</string>
     <string name="progress_muscles_note">每组对实际发力的每块肌肉计 1；一组中的附加部分合计加 0.5。绿色柱为本周。</string>
@@ -896,17 +895,17 @@
     <string name="load_q_heavier">你有的下一个更重的重量是多少？</string>
     <string name="load_q_lighter">你有的下一个更轻的重量是多少？</string>
     <string name="load_q_less_help">辅助更少的下一档是多少？</string>
-    <string name="load_q_current">当前：%1$s kg。按你记录组数的方式填写。</string>
+    <string name="load_q_current">当前：%1$s kg。按你记录组数的方式填写。</string>
     <string name="load_q_field">下一个重量 (kg)</string>
     <string name="load_q_save">保存</string>
     <string name="load_q_unknown">我不知道</string>
     <string name="load_q_change">修改</string>
-    <string name="load_q_err_heavier">必须大于 %1$s kg。</string>
-    <string name="load_q_err_lighter">必须小于 %1$s kg。</string>
-    <string name="load_q_err_far">与 %1$s kg 相差太大：请确认单位是 kg。</string>
-    <string name="load_q_done">已记录：你的下一个重量是 %1$s kg。</string>
-    <string name="load_q_big">已记录：%1$s kg 跨度较大。暂时保持 %2$s kg 并增加次数。</string>
-    <string name="load_q_manual">已记录：%1$s kg。如果仍需调整，你的计划会推荐给你确认。</string>
+    <string name="load_q_err_heavier">必须大于 %1$s kg。</string>
+    <string name="load_q_err_lighter">必须小于 %1$s kg。</string>
+    <string name="load_q_err_far">与 %1$s kg 相差太大：请确认单位是 kg。</string>
+    <string name="load_q_done">已记录：你的下一个重量是 %1$s kg。</string>
+    <string name="load_q_big">已记录：%1$s kg 跨度较大。暂时保持 %2$s kg 并增加次数。</string>
+    <string name="load_q_manual">已记录：%1$s kg。如果仍需调整，你的计划会推荐给你确认。</string>
     <string name="load_q_dunno">好的：用你找到的下一个即可。</string>
     <string name="program_minutes_flexible">预定上限 %1$d 分钟，实际可能更长</string>
     <string name="program_session_over">超过你设定的 %1$d 分钟上限：这是预计的实际时长。训练不会为了凑时间而删减。</string>
@@ -1234,4 +1233,8 @@
     <string name="community_global_join">参加</string>
     <string name="community_global_leave">退出挑战</string>
     <string name="community_global_earned">%1$s 获得</string>
+    <string name="password_show">显示密码</string>
+    <string name="password_hide">隐藏密码</string>
+    <string name="login_use_recovery_code">使用恢复代码</string>
+    <string name="login_use_app_code">使用应用中的代码</string>
 </resources>

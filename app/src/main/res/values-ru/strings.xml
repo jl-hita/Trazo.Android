@@ -315,7 +315,6 @@
     <string name="login_sign_in">Войти</string>
     <string name="login_create_account">Создать аккаунт</string>
     <string name="login_have_account">У меня уже есть аккаунт</string>
-    <string name="login_resend">Отправить подтверждение ещё раз</string>
     <string name="login_forgot">Я забыл пароль</string>
     <string name="login_google">Продолжить через Google</string>
     <string name="login_google_missing">Для входа через Google необходимо настроить googleWebClientId.</string>
@@ -1249,4 +1248,8 @@
     <string name="community_global_join">Участвовать</string>
     <string name="community_global_leave">Выйти из челленджа</string>
     <string name="community_global_earned">Получен: %1$s</string>
+    <string name="password_show">Показать пароль</string>
+    <string name="password_hide">Скрыть пароль</string>
+    <string name="login_use_recovery_code">Использовать резервный код</string>
+    <string name="login_use_app_code">Использовать код из приложения</string>
 </resources>

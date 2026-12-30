@@ -52,7 +52,7 @@
     <string name="adjustments_after">이후: %1$s</string>
     <string name="adjustments_empty">아직 조정이 없습니다. 운동을 기록할 때마다 TRAZO가 검토하고, 무엇이 왜 바뀌었는지 또는 플랜이 그대로인지 여기에 표시됩니다.</string>
     <string name="adjustments_empty_manual">건너뛰거나 옮긴 세션과 수락한 권장 사항이 여기에 표시됩니다. TRAZO는 수동 플랜의 세트, 중량, 디로드를 스스로 바꾸지 않습니다.</string>
-    <string name="workout_proposal_estimate">제안 중량: %1$s kg (이 운동의 최근 %2$d회 기록으로 추정)</string>
+    <string name="workout_proposal_estimate">제안 중량: %1$s kg (이 운동의 최근 %2$d회 기록으로 추정)</string>
     <string name="finish_recalculated">TRAZO가 이번 운동을 반영해 앞으로의 운동을 다시 계산했습니다: 조정 %1$d건.</string>
     <string name="finish_reviewed_kept">TRAZO가 이 운동을 검토했고 플랜은 그대로입니다. 바꿀 필요가 없었습니다.</string>
     <string name="plan_session_minutes">%1$d분</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">휴식 %1$s</string>
-    <string name="session_target_load">목표: %1$s kg</string>
+    <string name="session_target_load">목표: %1$s kg</string>
     <string name="session_warmup">워밍업 세트: %1$d</string>
     <string name="session_first_load">아직 목표 중량이 없습니다. 첫 세트에서 직접 정하세요.</string>
     <string name="workout_first_load">이 운동은 처음입니다. 2회 정도 여유를 남기고 %1$d–%2$d회 할 수 있는 무게를 고르세요.</string>
@@ -306,7 +306,7 @@
     <string name="premium_get">Premium 받기</string>
     <string name="finish_adaptation_locked">수동 플랜은 계속 직접 관리합니다. Premium은 고급 추천을 제공하며, 추천은 직접 수락한 경우에만 적용됩니다.</string>
     <string name="finish_session_reading">운동 분석</string>
-    <string name="finish_suggested_load">추천 중량: %1$s kg</string>
+    <string name="finish_suggested_load">추천 중량: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">운동 · 향상 · 전진</string>
     <string name="login_email">이메일</string>
@@ -315,7 +315,6 @@
     <string name="login_sign_in">로그인</string>
     <string name="login_create_account">계정 만들기</string>
     <string name="login_have_account">이미 계정이 있어요</string>
-    <string name="login_resend">인증 다시 보내기</string>
     <string name="login_forgot">비밀번호를 잊었어요</string>
     <string name="login_google">Google로 계속</string>
     <string name="login_google_missing">Google 로그인을 사용하려면 googleWebClientId 설정이 필요합니다.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">사용 통계</string>
     <string name="workout_last_time">지난번(%1$s): %2$s</string>
     <string name="workout_replaced_reference">이 운동으로 바꾸기 전 %1$s의 지난 기록(%2$s): %3$s. 참고용입니다.</string>
-    <string name="workout_proposal_increase">제안 중량: %1$s kg (횟수 범위의 상한에 도달했습니다. 중량을 조금 올려 보세요)</string>
-    <string name="workout_proposal_repeat">제안 중량: %1$s kg (같은 중량으로 더 많은 횟수를 목표로 하세요)</string>
+    <string name="workout_proposal_increase">제안 중량: %1$s kg (횟수 범위의 상한에 도달했습니다. 중량을 조금 올려 보세요)</string>
+    <string name="workout_proposal_repeat">제안 중량: %1$s kg (같은 중량으로 더 많은 횟수를 목표로 하세요)</string>
     <string name="workout_proposal_recalibrate">오랜만입니다. 가볍게 시작해 남은 반복 여유로 오늘의 중량을 찾으세요</string>
     <string name="plan_block_button">블록 보기</string>
     <string name="block_title">내 블록</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">총 운동량</string>
     <string name="progress_records">최근 기록</string>
     <string name="progress_new_record">신기록!</string>
-    <string name="progress_best_1rm">추정 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">추정 1RM: %1$s kg</string>
     <string name="progress_best_reps">최고: %1$d회</string>
     <string name="progress_muscles">근육별 세트</string>
     <string name="progress_muscles_note">각 세트는 실제로 쓰이는 근육마다 1로 계산하고, 세트의 추가 부분은 합쳐서 0.5를 더합니다. 초록 막대가 이번 주입니다.</string>
@@ -853,8 +852,8 @@
     <string name="pain_hold_question">아직 아픈가요? (%1$s)</string>
     <string name="pain_hold_gone">이제 안 아파요</string>
     <string name="pain_hold_still">아직 아파요</string>
-    <string name="load_advice_link">TRAZO 제안: %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO 제안: 보조 %1$s kg</string>
+    <string name="load_advice_link">TRAZO 제안: %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO 제안: 보조 %1$s kg</string>
     <string name="load_advice_review">검토</string>
     <string name="load_advice_title">중량 권장</string>
     <string name="load_advice_none">설정된 중량 없음</string>
@@ -869,12 +868,12 @@
     <string name="load_advice_control">해당 세션만 바뀝니다. 값을 수정하거나 플랜을 그대로 둘지는 직접 결정하세요.</string>
     <string name="load_advice_save">플랜에 저장</string>
     <string name="load_advice_not_now">나중에</string>
-    <string name="load_advice_saved">플랜에 저장됨: %1$s kg</string>
+    <string name="load_advice_saved">플랜에 저장됨: %1$s kg</string>
     <string name="load_advice_unconfirmed">확인할 수 없었습니다. 연결을 확인하고 다시 시도하세요. 두 번 적용되지 않습니다.</string>
     <string name="load_advice_outdated">확인한 이후 내용이 바뀌었습니다. 아무것도 변경되지 않았습니다. 새 값을 확인하세요.</string>
     <string name="load_advice_gone">이 권장 사항은 더 이상 유효하지 않습니다. 아무것도 변경되지 않았습니다.</string>
     <string name="workout_proposal_decrease">제안: %1$s kg으로 낮추기</string>
-    <string name="workout_proposal_less_help">제안: 보조 줄이기, %1$s kg</string>
+    <string name="workout_proposal_less_help">제안: 보조 줄이기, %1$s kg</string>
     <string name="adjustments_title_manual">플랜 변경 내역</string>
     <string name="adjustments_accepted">수락한 권장 사항: %1$d</string>
     <string name="block_note_manual">이 블록은 이렇게 구성됩니다. 회원님의 플랜이므로 TRAZO가 임의로 운동, 세트, 중량을 바꾸지 않습니다.</string>
@@ -896,7 +895,7 @@
     <string name="load_q_heavier">다음으로 무거운 중량은 얼마인가요?</string>
     <string name="load_q_lighter">다음으로 가벼운 중량은 얼마인가요?</string>
     <string name="load_q_less_help">보조가 더 적은 다음 단계는 얼마인가요?</string>
-    <string name="load_q_current">현재: %1$s kg. 세트를 기록하는 방식 그대로 입력하세요.</string>
+    <string name="load_q_current">현재: %1$s kg. 세트를 기록하는 방식 그대로 입력하세요.</string>
     <string name="load_q_field">다음 중량 (kg)</string>
     <string name="load_q_save">저장</string>
     <string name="load_q_unknown">모르겠어요</string>
@@ -906,7 +905,7 @@
     <string name="load_q_err_far">%1$s kg와 차이가 너무 큽니다. kg 단위인지 확인하세요.</string>
     <string name="load_q_done">기록했어요: 다음 중량은 %1$s kg입니다.</string>
     <string name="load_q_big">기록했어요: %1$s kg는 큰 폭의 증량입니다. 당분간 %2$s kg를 유지하고 반복 횟수를 늘리세요.</string>
-    <string name="load_q_manual">기록했어요: %1$s kg. 변경이 여전히 필요하면 플랜이 추천하니 수락하세요.</string>
+    <string name="load_q_manual">기록했어요: %1$s kg. 변경이 여전히 필요하면 플랜이 추천하니 수락하세요.</string>
     <string name="load_q_dunno">좋아요: 다음에 찾는 것을 사용하세요.</string>
     <string name="program_minutes_flexible">예정 최대 %1$d분, 더 길어질 수 있음</string>
     <string name="program_session_over">설정한 최대 %1$d분을 넘습니다. 실제 예상 시간이며, 맞추려고 운동을 줄이지 않습니다.</string>
@@ -1234,4 +1233,8 @@
     <string name="community_global_join">참여하기</string>
     <string name="community_global_leave">챌린지 나가기</string>
     <string name="community_global_earned">%1$s 획득</string>
+    <string name="password_show">비밀번호 표시</string>
+    <string name="password_hide">비밀번호 숨기기</string>
+    <string name="login_use_recovery_code">복구 코드 사용</string>
+    <string name="login_use_app_code">앱 코드 사용</string>
 </resources>

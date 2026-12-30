@@ -52,7 +52,7 @@
     <string name="adjustments_after">Efteråt: %1$s</string>
     <string name="adjustments_empty">Inga justeringar ännu. Varje gång du loggar ett pass går TRAZO igenom det och du ser här vad som ändrats och varför, eller att planen förblir som den är.</string>
     <string name="adjustments_empty_manual">Här ser du passen du hoppar över eller flyttar och rekommendationerna du godkänner. TRAZO ändrar aldrig set, belastningar eller avlastningar i manuella program på egen hand.</string>
-    <string name="workout_proposal_estimate">Föreslagen vikt: %1$s kg (uppskattad utifrån dina senaste %2$d pass med den här övningen)</string>
+    <string name="workout_proposal_estimate">Föreslagen vikt: %1$s kg (uppskattad utifrån dina senaste %2$d pass med den här övningen)</string>
     <string name="finish_recalculated">TRAZO har räknat om dina kommande pass med det här träningspasset. Justeringar: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO har gått igenom det här passet och din plan förblir som den är: inget behövde ändras.</string>
     <string name="plan_session_minutes">%1$d min</string>
@@ -130,7 +130,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Vila %1$s</string>
-    <string name="session_target_load">Mål: %1$s kg</string>
+    <string name="session_target_load">Mål: %1$s kg</string>
     <string name="session_warmup">Uppvärmningsset: %1$d</string>
     <string name="session_first_load">Ingen målvikt ännu: du väljer den själv i första setet.</string>
     <string name="workout_first_load">Första gången med den här övningen: välj en vikt du klarar %1$d–%2$d repetitioner med och har ett par kvar i reserv.</string>
@@ -299,7 +299,7 @@
     <string name="premium_get">Skaffa Premium</string>
     <string name="finish_adaptation_locked">Din manuella plan förblir under din kontroll. Premium erbjuder avancerade rekommendationer, som bara tillämpas om du godkänner dem.</string>
     <string name="finish_session_reading">Genomgång av passet</string>
-    <string name="finish_suggested_load">Föreslagen vikt: %1$s kg</string>
+    <string name="finish_suggested_load">Föreslagen vikt: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRÄNA · FÖRBÄTTRA · KOM FRAMÅT</string>
     <string name="login_email">E-post</string>
@@ -308,7 +308,6 @@
     <string name="login_sign_in">Logga in</string>
     <string name="login_create_account">Skapa konto</string>
     <string name="login_have_account">Jag har redan ett konto</string>
-    <string name="login_resend">Skicka verifieringen igen</string>
     <string name="login_forgot">Jag har glömt mitt lösenord</string>
     <string name="login_google">Fortsätt med Google</string>
     <string name="login_google_missing">Inloggning med Google kräver att googleWebClientId är konfigurerat.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">användningsstatistik</string>
     <string name="workout_last_time">Förra gången (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Förra gången med %1$s, övningen som den här ersätter (%2$s): %3$s. Endast som referens.</string>
-    <string name="workout_proposal_increase">Föreslagen vikt: %1$s kg (du nådde toppen av intervallet: gå upp lite i vikt)</string>
-    <string name="workout_proposal_repeat">Föreslagen vikt: %1$s kg (upprepa vikten och sikta på fler reps)</string>
+    <string name="workout_proposal_increase">Föreslagen vikt: %1$s kg (du nådde toppen av intervallet: gå upp lite i vikt)</string>
+    <string name="workout_proposal_repeat">Föreslagen vikt: %1$s kg (upprepa vikten och sikta på fler reps)</string>
     <string name="workout_proposal_recalibrate">Det var ett tag sedan: börja lätt och hitta dagens vikt utifrån hur många reps du har kvar</string>
     <string name="plan_block_button">Visa blocket</string>
     <string name="block_title">Ditt block</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">Total volym</string>
     <string name="progress_records">Senaste rekord</string>
     <string name="progress_new_record">Nytt rekord!</string>
-    <string name="progress_best_1rm">Uppskattat 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Uppskattat 1RM: %1$s kg</string>
     <string name="progress_best_reps">Bäst: %1$d reps</string>
     <string name="progress_muscles">Set per muskel</string>
     <string name="progress_muscles_note">Varje set räknas som 1 för varje muskel som verkligen arbetar; delarna av ett set ger 0,5 tillsammans. Den gröna stapeln är den här veckan.</string>
@@ -858,8 +857,8 @@
     <string name="pain_hold_question">Gör det fortfarande ont? (%1$s)</string>
     <string name="pain_hold_gone">Det gör inte ont längre</string>
     <string name="pain_hold_still">Det gör fortfarande ont</string>
-    <string name="load_advice_link">TRAZO föreslår %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO föreslår %1$s kg hjälp</string>
+    <string name="load_advice_link">TRAZO föreslår %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO föreslår %1$s kg hjälp</string>
     <string name="load_advice_review">Granska</string>
     <string name="load_advice_title">Belastningsförslag</string>
     <string name="load_advice_none">ingen belastning inställd</string>
@@ -869,17 +868,17 @@
     <string name="load_advice_field">Belastning att spara (kg)</string>
     <string name="load_advice_field_added">Extravikt att spara (kg)</string>
     <string name="load_advice_field_assisted">Hjälp att spara (kg)</string>
-    <string name="load_advice_limit">Just nu kan du spara högst %1$s kg.</string>
-    <string name="load_advice_limit_assisted">Just nu behöver du minst %1$s kg hjälp.</string>
+    <string name="load_advice_limit">Just nu kan du spara högst %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Just nu behöver du minst %1$s kg hjälp.</string>
     <string name="load_advice_control">Bara det passet ändras. Du bestämmer: ändra värdet eller låt programmet vara.</string>
     <string name="load_advice_save">Spara i programmet</string>
     <string name="load_advice_not_now">Inte nu</string>
-    <string name="load_advice_saved">Sparat i programmet: %1$s kg</string>
+    <string name="load_advice_saved">Sparat i programmet: %1$s kg</string>
     <string name="load_advice_unconfirmed">Det kunde inte bekräftas. Kontrollera anslutningen och försök igen; det tillämpas inte två gånger.</string>
     <string name="load_advice_outdated">Det har ändrats sedan du såg det. Inget ändrades: kontrollera de nya värdena.</string>
     <string name="load_advice_gone">Förslaget gäller inte längre. Inget ändrades.</string>
-    <string name="workout_proposal_decrease">Förslag: sänk till %1$s kg</string>
-    <string name="workout_proposal_less_help">Förslag: mindre hjälp, %1$s kg</string>
+    <string name="workout_proposal_decrease">Förslag: sänk till %1$s kg</string>
+    <string name="workout_proposal_less_help">Förslag: mindre hjälp, %1$s kg</string>
     <string name="adjustments_title_manual">Ändringar i ditt program</string>
     <string name="adjustments_accepted">Godkända rekommendationer: %1$d</string>
     <string name="block_note_manual">Så här är blocket upplagt. Det är din plan: TRAZO ändrar inte övningar, set eller belastningar på egen hand.</string>
@@ -901,17 +900,17 @@
     <string name="load_q_heavier">Vilken är nästa tyngre vikt du har?</string>
     <string name="load_q_lighter">Vilken är nästa lättare vikt du har?</string>
     <string name="load_q_less_help">Vilken är nästa nivå med mindre hjälp?</string>
-    <string name="load_q_current">Nu: %1$s kg. Skriv den som du antecknar dina set.</string>
+    <string name="load_q_current">Nu: %1$s kg. Skriv den som du antecknar dina set.</string>
     <string name="load_q_field">Nästa vikt (kg)</string>
     <string name="load_q_save">Spara</string>
     <string name="load_q_unknown">Jag vet inte</string>
     <string name="load_q_change">Ändra</string>
-    <string name="load_q_err_heavier">Den måste vara mer än %1$s kg.</string>
-    <string name="load_q_err_lighter">Den måste vara mindre än %1$s kg.</string>
-    <string name="load_q_err_far">Det är långt från %1$s kg: kontrollera att det är i kg.</string>
-    <string name="load_q_done">Noterat: din nästa vikt är %1$s kg.</string>
-    <string name="load_q_big">Noterat: %1$s kg är ett stort hopp. Ligg kvar på %2$s kg tills vidare och lägg till repetitioner.</string>
-    <string name="load_q_manual">Noterat: %1$s kg. Om ändringen fortfarande är aktuell rekommenderar din plan den så att du kan godkänna.</string>
+    <string name="load_q_err_heavier">Den måste vara mer än %1$s kg.</string>
+    <string name="load_q_err_lighter">Den måste vara mindre än %1$s kg.</string>
+    <string name="load_q_err_far">Det är långt från %1$s kg: kontrollera att det är i kg.</string>
+    <string name="load_q_done">Noterat: din nästa vikt är %1$s kg.</string>
+    <string name="load_q_big">Noterat: %1$s kg är ett stort hopp. Ligg kvar på %2$s kg tills vidare och lägg till repetitioner.</string>
+    <string name="load_q_manual">Noterat: %1$s kg. Om ändringen fortfarande är aktuell rekommenderar din plan den så att du kan godkänna.</string>
     <string name="load_q_dunno">Okej: använd nästa du hittar.</string>
     <string name="program_minutes_flexible">Planerat max %1$d min; passen kan bli längre</string>
     <string name="program_session_over">Längre än ditt max på %1$d min: det här är den uppskattade verkliga längden. Träningen kortas inte för att passa.</string>
@@ -1239,4 +1238,8 @@
     <string name="community_global_join">Gå med</string>
     <string name="community_global_leave">Lämna utmaningen</string>
     <string name="community_global_earned">Uppnått %1$s</string>
+    <string name="password_show">Visa lösenord</string>
+    <string name="password_hide">Dölj lösenord</string>
+    <string name="login_use_recovery_code">Använd en återställningskod</string>
+    <string name="login_use_app_code">Använd koden från appen</string>
 </resources>

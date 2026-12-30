@@ -52,7 +52,7 @@
     <string name="adjustments_after">Potom: %1$s</string>
     <string name="adjustments_empty">Zatiaľ žiadne úpravy. Zakaždým, keď zapíšeš tréning, TRAZO ho skontroluje a tu uvidíš, čo sa zmenilo a prečo, alebo že plán zostáva bez zmeny.</string>
     <string name="adjustments_empty_manual">Tu uvidíš tréningy, ktoré preskočíš alebo presunieš, a odporúčania, ktoré prijmeš. TRAZO samo nemení série, záťaže ani odľahčenia v ručných plánoch.</string>
-    <string name="workout_proposal_estimate">Navrhnutá záťaž: %1$s kg (odhadnuté z tvojich posledných tréningov s týmto cvikom: %2$d)</string>
+    <string name="workout_proposal_estimate">Navrhnutá záťaž: %1$s kg (odhadnuté z tvojich posledných tréningov s týmto cvikom: %2$d)</string>
     <string name="finish_recalculated">TRAZO prepočítalo tvoje nadchádzajúce tréningy podľa tohto tréningu: úprav %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO tento tréning skontrolovalo a tvoj plán zostáva bez zmeny: nebolo treba nič meniť.</string>
     <string name="plan_session_minutes">%1$d min</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Pauza %1$s</string>
-    <string name="session_target_load">Cieľ: %1$s kg</string>
+    <string name="session_target_load">Cieľ: %1$s kg</string>
     <string name="session_warmup">Zahrievacie série: %1$d</string>
     <string name="session_first_load">Zatiaľ bez cieľovej váhy: zvolíš si ju v prvej sérii.</string>
     <string name="workout_first_load">Prvýkrát s týmto cvikom: zvoľ váhu, s ktorou zvládneš %1$d–%2$d opakovaní a ešte ti ostanú dve v rezerve.</string>
@@ -306,7 +306,7 @@
     <string name="premium_get">Získať Premium</string>
     <string name="finish_adaptation_locked">Tvoj ručný plán zostáva pod tvojou kontrolou. Premium ponúka pokročilé odporúčania, ktoré sa použijú, len ak ich prijmeš.</string>
     <string name="finish_session_reading">Rozbor tréningu</string>
-    <string name="finish_suggested_load">Navrhovaná záťaž: %1$s kg</string>
+    <string name="finish_suggested_load">Navrhovaná záťaž: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TRÉNUJ · ZLEPŠUJ SA · POSÚVAJ SA</string>
     <string name="login_email">E-mail</string>
@@ -315,7 +315,6 @@
     <string name="login_sign_in">Prihlásiť sa</string>
     <string name="login_create_account">Vytvoriť účet</string>
     <string name="login_have_account">Už mám účet</string>
-    <string name="login_resend">Znova odoslať overenie</string>
     <string name="login_forgot">Zabudol(a) som heslo</string>
     <string name="login_google">Pokračovať cez Google</string>
     <string name="login_google_missing">Prihlásenie cez Google vyžaduje nastavený googleWebClientId.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">štatistiky používania</string>
     <string name="workout_last_time">Naposledy (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Naposledy pri cviku %1$s, ktorý tento nahrádza (%2$s): %3$s. Len na porovnanie.</string>
-    <string name="workout_proposal_increase">Navrhnutá záťaž: %1$s kg (dosiahol(a) si hornú hranicu rozsahu: pridaj trochu váhy)</string>
-    <string name="workout_proposal_repeat">Navrhnutá záťaž: %1$s kg (zopakuj záťaž a skús viac opakovaní)</string>
+    <string name="workout_proposal_increase">Navrhnutá záťaž: %1$s kg (dosiahol(a) si hornú hranicu rozsahu: pridaj trochu váhy)</string>
+    <string name="workout_proposal_repeat">Navrhnutá záťaž: %1$s kg (zopakuj záťaž a skús viac opakovaní)</string>
     <string name="workout_proposal_recalibrate">Už je to dávno: začni zľahka a nájdi dnešnú záťaž podľa opakovaní v zálohe</string>
     <string name="plan_block_button">Zobraziť blok</string>
     <string name="block_title">Tvoj blok</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">Celkový objem</string>
     <string name="progress_records">Posledné rekordy</string>
     <string name="progress_new_record">Nový rekord!</string>
-    <string name="progress_best_1rm">Odhadované 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Odhadované 1RM: %1$s kg</string>
     <string name="progress_best_reps">Najlepšie: %1$d opak.</string>
     <string name="progress_muscles">Série na sval</string>
     <string name="progress_muscles_note">Každá séria sa počíta 1 pre každý sval, ktorý naozaj pracuje; časti série spolu pridajú 0,5. Zelený stĺpec je tento týždeň.</string>
@@ -868,8 +867,8 @@
     <string name="pain_hold_question">Bolí to ešte? (%1$s)</string>
     <string name="pain_hold_gone">Už ma to nebolí</string>
     <string name="pain_hold_still">Stále to bolí</string>
-    <string name="load_advice_link">TRAZO navrhuje %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO navrhuje dopomoc %1$s kg</string>
+    <string name="load_advice_link">TRAZO navrhuje %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO navrhuje dopomoc %1$s kg</string>
     <string name="load_advice_review">Skontrolovať</string>
     <string name="load_advice_title">Odporúčanie záťaže</string>
     <string name="load_advice_none">záťaž nenastavená</string>
@@ -879,17 +878,17 @@
     <string name="load_advice_field">Záťaž na uloženie (kg)</string>
     <string name="load_advice_field_added">Prídavná záťaž na uloženie (kg)</string>
     <string name="load_advice_field_assisted">Dopomoc na uloženie (kg)</string>
-    <string name="load_advice_limit">Zatiaľ môžeš uložiť najviac %1$s kg.</string>
-    <string name="load_advice_limit_assisted">Zatiaľ potrebuješ dopomoc aspoň %1$s kg.</string>
+    <string name="load_advice_limit">Zatiaľ môžeš uložiť najviac %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Zatiaľ potrebuješ dopomoc aspoň %1$s kg.</string>
     <string name="load_advice_control">Zmení sa len tento tréning. Rozhoduješ ty: uprav hodnotu alebo nechaj plán tak.</string>
     <string name="load_advice_save">Uložiť do plánu</string>
     <string name="load_advice_not_now">Teraz nie</string>
-    <string name="load_advice_saved">Uložené do plánu: %1$s kg</string>
+    <string name="load_advice_saved">Uložené do plánu: %1$s kg</string>
     <string name="load_advice_unconfirmed">Nepodarilo sa potvrdiť. Skontroluj pripojenie a skús to znova; nepoužije sa dvakrát.</string>
     <string name="load_advice_outdated">Od zobrazenia sa to zmenilo. Nič sa neupravilo: skontroluj nové hodnoty.</string>
     <string name="load_advice_gone">Toto odporúčanie už neplatí. Nič sa neupravilo.</string>
-    <string name="workout_proposal_decrease">Návrh: znížiť na %1$s kg</string>
-    <string name="workout_proposal_less_help">Návrh: menej dopomoci, %1$s kg</string>
+    <string name="workout_proposal_decrease">Návrh: znížiť na %1$s kg</string>
+    <string name="workout_proposal_less_help">Návrh: menej dopomoci, %1$s kg</string>
     <string name="adjustments_title_manual">Zmeny tvojho plánu</string>
     <string name="adjustments_accepted">Prijaté odporúčania: %1$d</string>
     <string name="block_note_manual">Takto je tento blok rozvrhnutý. Je to tvoj plán: TRAZO sám nemení jeho cviky, série ani záťaže.</string>
@@ -911,17 +910,17 @@
     <string name="load_q_heavier">Aká je najbližšia ťažšia váha, ktorú máš?</string>
     <string name="load_q_lighter">Aká je najbližšia ľahšia váha, ktorú máš?</string>
     <string name="load_q_less_help">Aký je ďalší stupeň s menšou dopomocou?</string>
-    <string name="load_q_current">Teraz: %1$s kg. Zapíš ju tak, ako zapisuješ série.</string>
+    <string name="load_q_current">Teraz: %1$s kg. Zapíš ju tak, ako zapisuješ série.</string>
     <string name="load_q_field">Ďalšia váha (kg)</string>
     <string name="load_q_save">Uložiť</string>
     <string name="load_q_unknown">Neviem</string>
     <string name="load_q_change">Zmeniť</string>
-    <string name="load_q_err_heavier">Musí to byť viac než %1$s kg.</string>
-    <string name="load_q_err_lighter">Musí to byť menej než %1$s kg.</string>
-    <string name="load_q_err_far">To je veľmi ďaleko od %1$s kg: skontroluj, či je to v kg.</string>
-    <string name="load_q_done">Zapísané: tvoja ďalšia váha je %1$s kg.</string>
-    <string name="load_q_big">Zapísané: %1$s kg je veľký skok. Zatiaľ nechaj %2$s kg a pridávaj opakovania.</string>
-    <string name="load_q_manual">Zapísané: %1$s kg. Ak bude zmena stále na mieste, plán ti ju odporučí na prijatie.</string>
+    <string name="load_q_err_heavier">Musí to byť viac než %1$s kg.</string>
+    <string name="load_q_err_lighter">Musí to byť menej než %1$s kg.</string>
+    <string name="load_q_err_far">To je veľmi ďaleko od %1$s kg: skontroluj, či je to v kg.</string>
+    <string name="load_q_done">Zapísané: tvoja ďalšia váha je %1$s kg.</string>
+    <string name="load_q_big">Zapísané: %1$s kg je veľký skok. Zatiaľ nechaj %2$s kg a pridávaj opakovania.</string>
+    <string name="load_q_manual">Zapísané: %1$s kg. Ak bude zmena stále na mieste, plán ti ju odporučí na prijatie.</string>
     <string name="load_q_dunno">Dobre: použi ďalšiu, ktorú nájdeš.</string>
     <string name="program_minutes_flexible">Plánované maximum %1$d min; tréningy môžu trvať dlhšie</string>
     <string name="program_session_over">Dlhšie než tvoje maximum %1$d min: toto je odhad skutočnej dĺžky. Tréning sa preň neskracuje.</string>
@@ -1249,4 +1248,8 @@
     <string name="community_global_join">Zapojiť sa</string>
     <string name="community_global_leave">Opustiť výzvu</string>
     <string name="community_global_earned">Získané %1$s</string>
+    <string name="password_show">Zobraziť heslo</string>
+    <string name="password_hide">Skryť heslo</string>
+    <string name="login_use_recovery_code">Použiť záložný kód</string>
+    <string name="login_use_app_code">Použiť kód z aplikácie</string>
 </resources>

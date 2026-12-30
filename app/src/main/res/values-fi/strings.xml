@@ -52,7 +52,7 @@
     <string name="adjustments_after">Sen jälkeen: %1$s</string>
     <string name="adjustments_empty">Ei vielä muutoksia. Aina kun kirjaat treenin, TRAZO tarkistaa sen, ja täällä näet mikä muuttui ja miksi, tai että ohjelma pysyy ennallaan.</string>
     <string name="adjustments_empty_manual">Täällä näet ohittamasi tai siirtämäsi treenit ja hyväksymäsi suositukset. TRAZO ei muuta itse manuaalisten ohjelmien sarjoja, kuormia tai kevennyksiä.</string>
-    <string name="workout_proposal_estimate">Ehdotettu paino: %1$s kg (arvioitu viimeisen %2$d tämän liikkeen treenin perusteella)</string>
+    <string name="workout_proposal_estimate">Ehdotettu paino: %1$s kg (arvioitu viimeisen %2$d tämän liikkeen treenin perusteella)</string>
     <string name="finish_recalculated">TRAZO laski tulevat treenisi uudelleen tämän treenin perusteella. Muutokset: %1$d.</string>
     <string name="finish_reviewed_kept">TRAZO tarkisti tämän treenin, ja ohjelmasi pysyy ennallaan: mitään ei tarvinnut muuttaa.</string>
     <string name="plan_session_minutes">%1$d min</string>
@@ -137,7 +137,7 @@
     <string name="session_sets_reps">%1$d × %2$d–%3$d</string>
     <string name="session_rir">RIR %1$s</string>
     <string name="session_rest">Lepo %1$s</string>
-    <string name="session_target_load">Tavoite: %1$s kg</string>
+    <string name="session_target_load">Tavoite: %1$s kg</string>
     <string name="session_warmup">Lämmittelysetit: %1$d</string>
     <string name="session_first_load">Tavoitepainoa ei vielä ole: valitset sen itse ensimmäisessä sarjassa.</string>
     <string name="workout_first_load">Ensimmäinen kerta tällä liikkeellä: valitse paino, jolla jaksat %1$d–%2$d toistoa ja jolla jää pari toistoa varaan.</string>
@@ -306,7 +306,7 @@
     <string name="premium_get">Hanki Premium</string>
     <string name="finish_adaptation_locked">Käsin tehty ohjelmasi pysyy sinun hallinnassasi. Premium tarjoaa edistyneitä suosituksia, jotka otetaan käyttöön vain, jos hyväksyt ne.</string>
     <string name="finish_session_reading">Treenin yhteenveto</string>
-    <string name="finish_suggested_load">Ehdotettu paino: %1$s kg</string>
+    <string name="finish_suggested_load">Ehdotettu paino: %1$s kg</string>
     <!-- Login -->
     <string name="login_tagline">TREENAA · KEHITY · ETENE</string>
     <string name="login_email">Sähköposti</string>
@@ -315,7 +315,6 @@
     <string name="login_sign_in">Kirjaudu sisään</string>
     <string name="login_create_account">Luo tili</string>
     <string name="login_have_account">Minulla on jo tili</string>
-    <string name="login_resend">Lähetä vahvistus uudelleen</string>
     <string name="login_forgot">Unohdin salasanani</string>
     <string name="login_google">Jatka Googlella</string>
     <string name="login_google_missing">Googlella kirjautuminen edellyttää, että googleWebClientId on määritetty.</string>
@@ -464,8 +463,8 @@
     <string name="feature_analytics">käyttötilastot</string>
     <string name="workout_last_time">Viime kerralla (%1$s): %2$s</string>
     <string name="workout_replaced_reference">Viime kerta liikkeellä %1$s, jonka tämä korvaa (%2$s): %3$s. Vain viitteeksi.</string>
-    <string name="workout_proposal_increase">Ehdotettu paino: %1$s kg (saavutit vaihteluvälin ylärajan: nosta painoa hieman)</string>
-    <string name="workout_proposal_repeat">Ehdotettu paino: %1$s kg (toista paino ja tavoittele enemmän toistoja)</string>
+    <string name="workout_proposal_increase">Ehdotettu paino: %1$s kg (saavutit vaihteluvälin ylärajan: nosta painoa hieman)</string>
+    <string name="workout_proposal_repeat">Ehdotettu paino: %1$s kg (toista paino ja tavoittele enemmän toistoja)</string>
     <string name="workout_proposal_recalibrate">Edellisestä on aikaa: aloita kevyesti ja etsi päivän paino varalle jäävien toistojen mukaan</string>
     <string name="plan_block_button">Näytä jakso</string>
     <string name="block_title">Jaksosi</string>
@@ -486,7 +485,7 @@
     <string name="progress_volume">Kokonaismäärä</string>
     <string name="progress_records">Viimeisimmät ennätykset</string>
     <string name="progress_new_record">Uusi ennätys!</string>
-    <string name="progress_best_1rm">Arvioitu 1RM: %1$s kg</string>
+    <string name="progress_best_1rm">Arvioitu 1RM: %1$s kg</string>
     <string name="progress_best_reps">Paras: %1$d toistoa</string>
     <string name="progress_muscles">Setit lihasta kohti</string>
     <string name="progress_muscles_note">Jokainen sarja on 1 jokaiselle todella työskentelevälle lihakselle; sarjan osat lisäävät yhteensä 0,5. Vihreä palkki on tämä viikko.</string>
@@ -858,8 +857,8 @@
     <string name="pain_hold_question">Sattuuko vielä? (%1$s)</string>
     <string name="pain_hold_gone">Ei satu enää</string>
     <string name="pain_hold_still">Sattuu yhä</string>
-    <string name="load_advice_link">TRAZO ehdottaa %1$s kg</string>
-    <string name="load_advice_link_assisted">TRAZO ehdottaa %1$s kg avustusta</string>
+    <string name="load_advice_link">TRAZO ehdottaa %1$s kg</string>
+    <string name="load_advice_link_assisted">TRAZO ehdottaa %1$s kg avustusta</string>
     <string name="load_advice_review">Tarkista</string>
     <string name="load_advice_title">Kuormasuositus</string>
     <string name="load_advice_none">kuormaa ei asetettu</string>
@@ -869,17 +868,17 @@
     <string name="load_advice_field">Tallennettava kuorma (kg)</string>
     <string name="load_advice_field_added">Tallennettava lisäpaino (kg)</string>
     <string name="load_advice_field_assisted">Tallennettava avustus (kg)</string>
-    <string name="load_advice_limit">Toistaiseksi voit tallentaa enintään %1$s kg.</string>
-    <string name="load_advice_limit_assisted">Toistaiseksi tarvitset vähintään %1$s kg avustusta.</string>
+    <string name="load_advice_limit">Toistaiseksi voit tallentaa enintään %1$s kg.</string>
+    <string name="load_advice_limit_assisted">Toistaiseksi tarvitset vähintään %1$s kg avustusta.</string>
     <string name="load_advice_control">Vain se treeni muuttuu. Sinä päätät: muokkaa arvoa tai jätä ohjelma ennalleen.</string>
     <string name="load_advice_save">Tallenna ohjelmaan</string>
     <string name="load_advice_not_now">Ei nyt</string>
-    <string name="load_advice_saved">Tallennettu ohjelmaan: %1$s kg</string>
+    <string name="load_advice_saved">Tallennettu ohjelmaan: %1$s kg</string>
     <string name="load_advice_unconfirmed">Vahvistusta ei saatu. Tarkista yhteys ja yritä uudelleen; sitä ei tehdä kahdesti.</string>
     <string name="load_advice_outdated">Tämä on muuttunut näkemäsi jälkeen. Mitään ei muutettu: katso uudet arvot.</string>
     <string name="load_advice_gone">Suositus ei enää päde. Mitään ei muutettu.</string>
-    <string name="workout_proposal_decrease">Ehdotus: laske %1$s kg:aan</string>
-    <string name="workout_proposal_less_help">Ehdotus: vähemmän avustusta, %1$s kg</string>
+    <string name="workout_proposal_decrease">Ehdotus: laske %1$s kg:aan</string>
+    <string name="workout_proposal_less_help">Ehdotus: vähemmän avustusta, %1$s kg</string>
     <string name="adjustments_title_manual">Ohjelmasi muutokset</string>
     <string name="adjustments_accepted">Hyväksymäsi suositukset: %1$d</string>
     <string name="block_note_manual">Näin tämä jakso jakautuu. Se on sinun ohjelmasi: TRAZO ei muuta sen liikkeitä, sarjoja tai kuormia omin päin.</string>
@@ -901,17 +900,17 @@
     <string name="load_q_heavier">Mikä on seuraava raskaampi paino, joka sinulla on?</string>
     <string name="load_q_lighter">Mikä on seuraava kevyempi paino, joka sinulla on?</string>
     <string name="load_q_less_help">Mikä on seuraava taso, jossa on vähemmän avustusta?</string>
-    <string name="load_q_current">Nyt: %1$s kg. Kirjaa se samalla tavalla kuin sarjasi.</string>
+    <string name="load_q_current">Nyt: %1$s kg. Kirjaa se samalla tavalla kuin sarjasi.</string>
     <string name="load_q_field">Seuraava paino (kg)</string>
     <string name="load_q_save">Tallenna</string>
     <string name="load_q_unknown">En tiedä</string>
     <string name="load_q_change">Muuta</string>
-    <string name="load_q_err_heavier">Sen täytyy olla yli %1$s kg.</string>
-    <string name="load_q_err_lighter">Sen täytyy olla alle %1$s kg.</string>
-    <string name="load_q_err_far">Se on kaukana arvosta %1$s kg: tarkista, että se on kiloina.</string>
-    <string name="load_q_done">Kirjattu: seuraava painosi on %1$s kg.</string>
-    <string name="load_q_big">Kirjattu: %1$s kg on iso hyppy. Pidä toistaiseksi %2$s kg ja lisää toistoja.</string>
-    <string name="load_q_manual">Kirjattu: %1$s kg. Jos muutos on yhä ajankohtainen, ohjelmasi suosittelee sitä hyväksyttäväksi.</string>
+    <string name="load_q_err_heavier">Sen täytyy olla yli %1$s kg.</string>
+    <string name="load_q_err_lighter">Sen täytyy olla alle %1$s kg.</string>
+    <string name="load_q_err_far">Se on kaukana arvosta %1$s kg: tarkista, että se on kiloina.</string>
+    <string name="load_q_done">Kirjattu: seuraava painosi on %1$s kg.</string>
+    <string name="load_q_big">Kirjattu: %1$s kg on iso hyppy. Pidä toistaiseksi %2$s kg ja lisää toistoja.</string>
+    <string name="load_q_manual">Kirjattu: %1$s kg. Jos muutos on yhä ajankohtainen, ohjelmasi suosittelee sitä hyväksyttäväksi.</string>
     <string name="load_q_dunno">Selvä: käytä seuraavaa, jonka löydät.</string>
     <string name="program_minutes_flexible">Suunniteltu enimmäiskesto %1$d min; harjoitukset voivat kestää pidempään</string>
     <string name="program_session_over">Pidempi kuin %1$d minuutin enimmäiskestosi: tämä on arvioitu todellinen kesto. Harjoitusta ei lyhennetä sen vuoksi.</string>
@@ -1239,4 +1238,8 @@
     <string name="community_global_join">Osallistu</string>
     <string name="community_global_leave">Poistu haasteesta</string>
     <string name="community_global_earned">Saavutettu %1$s</string>
+    <string name="password_show">Näytä salasana</string>
+    <string name="password_hide">Piilota salasana</string>
+    <string name="login_use_recovery_code">Käytä palautuskoodia</string>
+    <string name="login_use_app_code">Käytä sovelluksen koodia</string>
 </resources>

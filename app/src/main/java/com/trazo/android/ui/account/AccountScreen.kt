@@ -1,5 +1,10 @@
 package com.trazo.android.ui.account
 
+import com.trazo.android.auth.GoogleResult
+import com.trazo.android.auth.requestGoogleIdToken
+import com.trazo.android.ui.theme.TrazoPasswordField
+import com.trazo.android.ui.theme.DigitCodeKeyboard
+import com.trazo.android.ui.theme.RecoveryCodeKeyboard
 import com.trazo.android.data.local.ThemeSettings
 import com.trazo.android.data.local.ThemeChoice
 import androidx.activity.compose.BackHandler
@@ -263,6 +268,7 @@ private fun SecuritySection(auth: AuthRepository, initialUser: UserSummary, onLo
     var message by remember { mutableStateOf<String?>(null) }
     var setup by remember { mutableStateOf<TwoFactorSetupResponse?>(null) }
     var recovery by remember { mutableStateOf<List<String>>(emptyList()) }
+    var password by remember { mutableStateOf("") }
     var confirmAll by remember { mutableStateOf(false) }
     fun str(id: Int) = context.getString(id)
     fun fail(e: Exception, fallback: Int) { Diagnostics.report(e); message = (e as? AuthException)?.let { authErrorText(context, it.code) } ?: str(fallback) }
@@ -270,7 +276,7 @@ private fun SecuritySection(auth: AuthRepository, initialUser: UserSummary, onLo
     TrazoCard {
         Text(stringResource(if (user.twoFactorEnabled) R.string.sec_2fa_on else R.string.sec_2fa_off))
         if (user.twoFactorEnabled) {
-            TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.sec_2fa_disable_code)) })
+            TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.sec_2fa_disable_code)) }, RecoveryCodeKeyboard)
             TrazoButton(enabled = !busy && code.isNotBlank(), modifier = Modifier.heightIn(min = MinTouch), onClick = {
                 busy = true
                 scope.launch {
@@ -279,16 +285,28 @@ private fun SecuritySection(auth: AuthRepository, initialUser: UserSummary, onLo
                 }
             }) { Text(stringResource(R.string.sec_2fa_disable)) }
         } else {
-            TrazoButton(enabled = !busy, modifier = Modifier.heightIn(min = MinTouch), onClick = {
+            if (setup == null && user.hasPassword) {
+                TrazoPasswordField(password, { password = it }, stringResource(R.string.login_password), Modifier.fillMaxWidth())
+            }
+            TrazoButton(enabled = !busy && (!user.hasPassword || password.isNotEmpty() || setup != null), modifier = Modifier.heightIn(min = MinTouch), onClick = {
                 busy = true
                 scope.launch {
-                    try { setup = auth.setupTwoFactor(); message = str(R.string.sec_2fa_setup_hint) }
+                    try {
+                        setup = if (user.hasPassword) auth.setupTwoFactor(password = password) else {
+                            when (val result = requestGoogleIdToken(context, BuildConfig.GOOGLE_WEB_CLIENT_ID, BuildConfig.DEBUG, auth.googleNonce())) {
+                                is GoogleResult.Token -> auth.setupTwoFactor(idToken = result.idToken)
+                                else -> { message = googleResultText(context, result); null }
+                            }
+                        }
+                        if (setup != null) { password = ""; message = str(R.string.sec_2fa_setup_hint) }
+                    }
+                    catch (e: kotlinx.coroutines.CancellationException) { throw e }
                     catch (e: Exception) { fail(e, R.string.auth_err_2fa_setup) } finally { busy = false }
                 }
             }) { Text(stringResource(R.string.sec_2fa_setup)) }
             setup?.let { details ->
                 TwoFactorKey(details, onMessage = { message = it }, onError = { fail(it, R.string.sec_2fa_open_failed) })
-                TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.sec_2fa_six_digits)) })
+                TrazoField(code, { code = it }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.sec_2fa_six_digits)) }, DigitCodeKeyboard)
                 TrazoButton(enabled = !busy && code.isNotBlank(), modifier = Modifier.heightIn(min = MinTouch), onClick = {
                     busy = true
                     scope.launch {

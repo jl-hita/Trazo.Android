@@ -59,7 +59,11 @@ import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
 
 private val SetTitleWidth = 52.dp
-/** The column of "Set 1" grows with the text size, up to a point: beyond it the fields would be left without room. */
+/** From this text size on, "Set 1" goes on its own line so the fields keep the whole width. */
+private const val StackedSetsFontScale = 1.5f
+@Composable
+private fun stackedSets() = LocalDensity.current.fontScale >= StackedSetsFontScale
+/** The column of "Set 1" grows with the text size, up to the point where it moves above the fields. */
 @Composable
 private fun setTitleWidth() = SetTitleWidth * LocalDensity.current.fontScale.coerceIn(1f, 1.4f)
 // Lower than a button to keep the exercise compact; Compose still gives a small clickable the minimum touch target.
@@ -428,7 +432,7 @@ private fun ReplacedInfo(exercise: ExerciseView, last: LastPerformanceView, exer
 @Composable
 private fun SetHeader(mode: LoadMode, onRirHelp: () -> Unit, perSide: Boolean = false, dumbbells: Int? = null, onWeightHelp: () -> Unit = {}) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Spacer(Modifier.width(setTitleWidth()))
+        if (!stackedSets()) Spacer(Modifier.width(setTitleWidth()))
         if (mode.asksForWeight) {
             if (dumbbells == null) ColumnName(weightName(mode), Modifier.weight(0.95f))
             else {
@@ -523,8 +527,10 @@ private fun RirRow(value: String, meaning: String, style: TextStyle) {
 @Composable
 private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
     val haptics = LocalHapticFeedback.current
+    val stacked = stackedSets()
+    if (stacked) Text(title, style = MaterialTheme.typography.bodySmall)
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        Text(title, Modifier.width(setTitleWidth()), style = MaterialTheme.typography.bodySmall)
+        if (!stacked) Text(title, Modifier.width(setTitleWidth()), style = MaterialTheme.typography.bodySmall)
         // The column names are above the first set; each field still says its own to a screen reader.
         val weight = "$title, ${weightName(mode)}"
         val reps = "$title, ${stringResource(R.string.workout_reps)}"
