@@ -1230,4 +1230,18 @@
     <string name="fb_hint_access">Opcional. TRAZO ajusta les sèries a partir de les teves respostes. Marcar molèsties no canvia els teus exercicis.</string>
     <string name="research_summary">Les teves dades d\'entrenament, sense nom ni correu, s\'utilitzarien només per millorar els generadors de plans. No es venen ni se cedeixen, i ho pots desactivar quan vulguis.</string>
     <string name="research_read_all">Llegir-ho tot</string>
+    <string name="community_global_title">Reptes globals</string>
+    <string name="community_global_badges">Les meves insígnies</string>
+    <string name="community_global_starts">Comença el %1$s</string>
+    <string name="community_global_days">Dies d’entrenament</string>
+    <string name="community_global_weeks">Setmanes amb almenys %1$d dies d’entrenament</string>
+    <string name="community_global_cardio_days">Dies de cardio</string>
+    <string name="community_global_cardio_minutes">Minuts de cardio</string>
+    <string name="community_global_cardio_km">Quilòmetres de cardio</string>
+    <string name="community_global_bronze">Bronze</string>
+    <string name="community_global_silver">Plata</string>
+    <string name="community_global_gold">Or</string>
+    <string name="community_global_join">Apunta’m</string>
+    <string name="community_global_leave">Deixa el repte</string>
+    <string name="community_global_earned">Aconseguida el %1$s</string>
 </resources>

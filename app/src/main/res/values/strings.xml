@@ -1271,4 +1271,18 @@
     <string name="fb_hint_access">Optional. TRAZO adjusts your sets from your answers. Marking discomfort does not change your exercises.</string>
     <string name="research_summary">Your training data, without your name or email, would be used only to improve the plan generators. It is not sold or shared, and you can turn this off at any time.</string>
     <string name="research_read_all">Read it all</string>
+    <string name="community_global_title">Global challenges</string>
+    <string name="community_global_badges">My badges</string>
+    <string name="community_global_starts">Starts on %1$s</string>
+    <string name="community_global_days">Training days</string>
+    <string name="community_global_weeks">Weeks with at least %1$d training days</string>
+    <string name="community_global_cardio_days">Cardio days</string>
+    <string name="community_global_cardio_minutes">Cardio minutes</string>
+    <string name="community_global_cardio_km">Cardio kilometres</string>
+    <string name="community_global_bronze">Bronze</string>
+    <string name="community_global_silver">Silver</string>
+    <string name="community_global_gold">Gold</string>
+    <string name="community_global_join">Join</string>
+    <string name="community_global_leave">Leave challenge</string>
+    <string name="community_global_earned">Earned on %1$s</string>
 </resources>

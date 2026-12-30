@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Opcional. TRAZO axusta as series a partir das túas respostas. Marcar molestias non cambia os teus exercicios.</string>
     <string name="research_summary">Os teus datos de adestramento, sen nome nin correo, usaríanse só para mellorar os xeradores de plans. Non se venden nin se ceden, e podes desactivalo cando queiras.</string>
     <string name="research_read_all">Ler todo</string>
+    <string name="community_global_title">Retos globais</string>
+    <string name="community_global_badges">As miñas insignias</string>
+    <string name="community_global_starts">Comeza o %1$s</string>
+    <string name="community_global_days">Días de adestramento</string>
+    <string name="community_global_weeks">Semanas con polo menos %1$d días de adestramento</string>
+    <string name="community_global_cardio_days">Días de cardio</string>
+    <string name="community_global_cardio_minutes">Minutos de cardio</string>
+    <string name="community_global_cardio_km">Quilómetros de cardio</string>
+    <string name="community_global_bronze">Bronce</string>
+    <string name="community_global_silver">Prata</string>
+    <string name="community_global_gold">Ouro</string>
+    <string name="community_global_join">Apuntarme</string>
+    <string name="community_global_leave">Deixar o reto</string>
+    <string name="community_global_earned">Conseguida o %1$s</string>
 </resources>

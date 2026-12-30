@@ -136,6 +136,15 @@ class CommunityTest {
         assertNull(invites.code)
     }
 
+    @Test fun `the global challenges are read and a server without them hides the section`() {
+        fun home(answer: () -> Response<GlobalView>) = CommunityHomeViewModel(
+            CommunityRepository(api("global" to { answer() })), Invites()
+        ).also { it.loadGlobal() }
+        val shown = home { Response.success(GlobalView(listOf(GlobalChallenge(id = "c", targets = listOf(2, 5), level = 1)))) }
+        assertEquals(5, shown.global.value!!.challenges.single().nextTarget)
+        assertNull(home { httpError(404) }.global.value)
+    }
+
     @Test fun `the history of a month is read`() {
         val group = GroupViewModel(CommunityRepository(api("history" to { Response.success(ActivityMonth("2026-11", "2026-10", listOf(Activity(id = "w1", type = "workout")))) })), "g")
         group.loadHistory("2026-11")

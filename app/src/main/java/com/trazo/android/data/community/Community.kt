@@ -68,6 +68,16 @@ data class WorkoutDetail(
 )
 
 data class ActivityPage(val items: List<Activity> = emptyList(), val nextCursor: String? = null)
+/** A challenge for everyone, as this account sees it. [level] is how many of the targets it has reached. */
+data class GlobalChallenge(val id: String = "", val title: String = "", val text: String = "", val icon: String = "", val color: String = "",
+    val metric: String = "", val minPerWeek: Int = 1, val startsOn: String = "", val endsOn: String = "", val targets: List<Int> = emptyList(),
+    val status: String = "", val joined: Boolean = false, val progress: Int = 0, val level: Int = 0) {
+    /** The target being worked towards; the last one once all are reached. */
+    val nextTarget: Int get() = targets.getOrNull(level) ?: targets.lastOrNull() ?: 0
+}
+data class Badge(val id: String = "", val title: String = "", val text: String = "", val icon: String = "", val color: String = "",
+    val level: Int = 1, val levels: Int = 1, val achievedAt: String = "")
+data class GlobalView(val challenges: List<GlobalChallenge> = emptyList(), val badges: List<Badge> = emptyList())
 /** A whole month of a group's activity ("yyyy-MM"), and the first month there is anything to see. */
 data class ActivityMonth(val month: String = "", val firstMonth: String = "", val items: List<Activity> = emptyList())
 data class Kudos(val kudos: Int = 0, val kudosBy: List<String> = emptyList(), val myKudos: Boolean = false)
@@ -117,6 +127,9 @@ interface CommunityApi {
     @DELETE("$ROOT/blocks/{block}") suspend fun unblock(@Path("block") block: String): Response<Unit>
     @POST("$ROOT/groups/{group}/reports") suspend fun report(@Path("group") group: String, @Body request: ReportRequest): Response<Unit>
     @GET("$ROOT/groups/{group}/activity") suspend fun activity(@Path("group") group: String, @Query("cursor") cursor: String?): Response<ActivityPage>
+    @GET("$ROOT/global") suspend fun global(): Response<GlobalView>
+    @POST("$ROOT/global/{challenge}/me") suspend fun joinGlobal(@Path("challenge") challenge: String): Response<Unit>
+    @DELETE("$ROOT/global/{challenge}/me") suspend fun leaveGlobal(@Path("challenge") challenge: String): Response<Unit>
     @GET("$ROOT/groups/{group}/history") suspend fun history(@Path("group") group: String, @Query("month") month: String?): Response<ActivityMonth>
     @PUT("$ROOT/groups/{group}/activity/{activity}/kudos") suspend fun giveKudos(@Path("group") group: String, @Path("activity") activity: String): Response<Kudos>
     @DELETE("$ROOT/groups/{group}/activity/{activity}/kudos") suspend fun takeKudos(@Path("group") group: String, @Path("activity") activity: String): Response<Kudos>
@@ -152,6 +165,9 @@ class CommunityRepository(private val api: CommunityApi) {
     suspend fun unblock(block: String) = apiCall { api.unblock(block) }
     suspend fun report(group: String, member: String?, reason: String) = apiCall { api.report(group, ReportRequest(member, reason)) }
     suspend fun activity(group: String, cursor: String?) = apiCallWithBody("GET /api/v1/community/activity") { api.activity(group, cursor) }
+    suspend fun global() = apiCallWithBody("GET /api/v1/community/global") { api.global() }
+    suspend fun joinGlobal(challenge: String) = apiCall { api.joinGlobal(challenge) }
+    suspend fun leaveGlobal(challenge: String) = apiCall { api.leaveGlobal(challenge) }
     suspend fun history(group: String, month: String?) = apiCallWithBody("GET /api/v1/community/history") { api.history(group, month) }
     suspend fun kudos(group: String, activity: String, give: Boolean) =
         apiCallWithBody("kudos /api/v1/community") { if (give) api.giveKudos(group, activity) else api.takeKudos(group, activity) }

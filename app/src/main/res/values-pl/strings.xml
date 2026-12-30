@@ -1235,4 +1235,18 @@
     <string name="fb_hint_access">Opcjonalne. TRAZO dostosowuje serie na podstawie Twoich odpowiedzi. Zaznaczenie dyskomfortu nie zmienia ćwiczeń.</string>
     <string name="research_summary">Twoje dane treningowe, bez imienia i e-maila, służyłyby wyłącznie do ulepszania generatorów planów. Nie są sprzedawane ani udostępniane i możesz to wyłączyć w każdej chwili.</string>
     <string name="research_read_all">Przeczytaj całość</string>
+    <string name="community_global_title">Wyzwania globalne</string>
+    <string name="community_global_badges">Moje odznaki</string>
+    <string name="community_global_starts">Start: %1$s</string>
+    <string name="community_global_days">Dni treningowe</string>
+    <string name="community_global_weeks">Tygodnie z co najmniej %1$d dniami treningu</string>
+    <string name="community_global_cardio_days">Dni cardio</string>
+    <string name="community_global_cardio_minutes">Minuty cardio</string>
+    <string name="community_global_cardio_km">Kilometry cardio</string>
+    <string name="community_global_bronze">Brąz</string>
+    <string name="community_global_silver">Srebro</string>
+    <string name="community_global_gold">Złoto</string>
+    <string name="community_global_join">Dołącz</string>
+    <string name="community_global_leave">Opuść wyzwanie</string>
+    <string name="community_global_earned">Zdobyta: %1$s</string>
 </resources>

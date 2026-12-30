@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">İsteğe bağlı. TRAZO setleri yanıtlarına göre ayarlar. Rahatsızlık işaretlemek egzersizlerini değiştirmez.</string>
     <string name="research_summary">Antrenman verilerin, adın ve e-postan olmadan, yalnızca plan oluşturucuları geliştirmek için kullanılır. Satılmaz ve paylaşılmaz; istediğin zaman kapatabilirsin.</string>
     <string name="research_read_all">Tamamını oku</string>
+    <string name="community_global_title">Küresel meydan okumalar</string>
+    <string name="community_global_badges">Rozetlerim</string>
+    <string name="community_global_starts">%1$s tarihinde başlıyor</string>
+    <string name="community_global_days">Antrenman günü</string>
+    <string name="community_global_weeks">En az %1$d antrenman günü olan haftalar</string>
+    <string name="community_global_cardio_days">Kardiyo günü</string>
+    <string name="community_global_cardio_minutes">Kardiyo dakikası</string>
+    <string name="community_global_cardio_km">Kardiyo kilometresi</string>
+    <string name="community_global_bronze">Bronz</string>
+    <string name="community_global_silver">Gümüş</string>
+    <string name="community_global_gold">Altın</string>
+    <string name="community_global_join">Katıl</string>
+    <string name="community_global_leave">Meydan okumadan ayrıl</string>
+    <string name="community_global_earned">%1$s tarihinde kazanıldı</string>
 </resources>

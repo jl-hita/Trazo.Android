@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Optional. TRAZO passt die Sätze anhand deiner Antworten an. Beschwerden zu markieren ändert deine Übungen nicht.</string>
     <string name="research_summary">Deine Trainingsdaten, ohne Namen und E-Mail, würden nur zur Verbesserung der Plangeneratoren genutzt. Sie werden weder verkauft noch weitergegeben, und du kannst das jederzeit abschalten.</string>
     <string name="research_read_all">Alles lesen</string>
+    <string name="community_global_title">Globale Challenges</string>
+    <string name="community_global_badges">Meine Abzeichen</string>
+    <string name="community_global_starts">Beginnt am %1$s</string>
+    <string name="community_global_days">Trainingstage</string>
+    <string name="community_global_weeks">Wochen mit mindestens %1$d Trainingstagen</string>
+    <string name="community_global_cardio_days">Cardiotage</string>
+    <string name="community_global_cardio_minutes">Cardiominuten</string>
+    <string name="community_global_cardio_km">Cardiokilometer</string>
+    <string name="community_global_bronze">Bronze</string>
+    <string name="community_global_silver">Silber</string>
+    <string name="community_global_gold">Gold</string>
+    <string name="community_global_join">Teilnehmen</string>
+    <string name="community_global_leave">Challenge verlassen</string>
+    <string name="community_global_earned">Erhalten am %1$s</string>
 </resources>

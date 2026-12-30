@@ -1235,4 +1235,18 @@
     <string name="fb_hint_access">Volitelné. TRAZO upravuje série podle tvých odpovědí. Označení nepohodlí nemění tvoje cviky.</string>
     <string name="research_summary">Tvá tréninková data, bez jména a e-mailu, by se použila jen ke zlepšení generátorů plánů. Neprodávají se ani nesdílejí a můžeš to kdykoli vypnout.</string>
     <string name="research_read_all">Přečíst vše</string>
+    <string name="community_global_title">Globální výzvy</string>
+    <string name="community_global_badges">Moje odznaky</string>
+    <string name="community_global_starts">Začíná %1$s</string>
+    <string name="community_global_days">Tréninkové dny</string>
+    <string name="community_global_weeks">Týdny s alespoň %1$d tréninkovými dny</string>
+    <string name="community_global_cardio_days">Dny kardia</string>
+    <string name="community_global_cardio_minutes">Minuty kardia</string>
+    <string name="community_global_cardio_km">Kilometry kardia</string>
+    <string name="community_global_bronze">Bronz</string>
+    <string name="community_global_silver">Stříbro</string>
+    <string name="community_global_gold">Zlato</string>
+    <string name="community_global_join">Zapojit se</string>
+    <string name="community_global_leave">Opustit výzvu</string>
+    <string name="community_global_earned">Získáno %1$s</string>
 </resources>

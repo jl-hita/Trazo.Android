@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Aukerakoa. TRAZOk serieak zure erantzunen arabera doitzen ditu. Ondoeza markatzeak ez ditu zure ariketak aldatzen.</string>
     <string name="research_summary">Zure entrenamendu-datuak, izen eta posta elektronikorik gabe, plan-sortzaileak hobetzeko soilik erabiliko lirateke. Ez dira saltzen ez lagatzen, eta nahi duzunean desaktiba dezakezu.</string>
     <string name="research_read_all">Dena irakurri</string>
+    <string name="community_global_title">Erronka globalak</string>
+    <string name="community_global_badges">Nire intsigniak</string>
+    <string name="community_global_starts">Hasiera: %1$s</string>
+    <string name="community_global_days">Entrenamendu egunak</string>
+    <string name="community_global_weeks">Gutxienez %1$d entrenamendu egun dituzten asteak</string>
+    <string name="community_global_cardio_days">Kardio egunak</string>
+    <string name="community_global_cardio_minutes">Kardio minutuak</string>
+    <string name="community_global_cardio_km">Kardio kilometroak</string>
+    <string name="community_global_bronze">Brontzea</string>
+    <string name="community_global_silver">Zilarra</string>
+    <string name="community_global_gold">Urrea</string>
+    <string name="community_global_join">Izena eman</string>
+    <string name="community_global_leave">Utzi erronka</string>
+    <string name="community_global_earned">Lortua: %1$s</string>
 </resources>
