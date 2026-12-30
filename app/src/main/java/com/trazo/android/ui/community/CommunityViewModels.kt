@@ -147,6 +147,10 @@ class JoinGroupViewModel(private val repository: CommunityRepository, private va
 
 data class GroupScreen(val group: GroupDetail, val activity: List<Activity>, val nextCursor: String?)
 
+/** The month being looked at. [unavailable]: the server has no history yet, so only the recent activity can be shown. */
+data class HistoryState(val month: String? = null, val firstMonth: String? = null, val items: List<Activity> = emptyList(),
+    val loading: Boolean = false, val error: ApiError? = null, val unavailable: Boolean = false)
+
 class GroupViewModel(private val repository: CommunityRepository, val groupId: String) : CommunityScreenViewModel<GroupScreen>({
     when (val group = repository.group(groupId)) {
         is ApiResult.Failure -> group
@@ -158,6 +162,26 @@ class GroupViewModel(private val repository: CommunityRepository, val groupId: S
 }) {
     private val reportSent = MutableStateFlow(false)
     val reported: StateFlow<Boolean> = reportSent.asStateFlow()
+    private val month = MutableStateFlow(HistoryState())
+    val history: StateFlow<HistoryState> = month.asStateFlow()
+    private var historyJob: Job? = null
+
+    /** Asks for a month (by default, the one on screen or the current one). The last request wins. */
+    fun loadHistory(wanted: String? = month.value.month) {
+        historyJob?.cancel()
+        month.update { it.copy(loading = true, error = null) }
+        historyJob = viewModelScope.launchGuarded(R.string.nav_community, onFailure = { month.update { it.copy(loading = false) } }) {
+            when (val result = repository.history(groupId, wanted)) {
+                is ApiResult.Success -> month.value = HistoryState(result.value.month, result.value.firstMonth, result.value.items)
+                is ApiResult.Failure ->
+                    // A 404 that does not say the group is gone comes from a server without this route.
+                    if (result.error.kind == ErrorKind.NotFound && result.error.code != "community_not_found") month.value = HistoryState(unavailable = true)
+                    else month.update { it.copy(loading = false, error = result.error) }
+            }
+        }
+    }
+
+    fun refreshHistory(): Job { loadHistory(); return historyJob!! }
 
     fun loadMore() {
         val cursor = state.value.data?.nextCursor ?: return
@@ -168,6 +192,7 @@ class GroupViewModel(private val repository: CommunityRepository, val groupId: S
 
     fun kudos(item: Activity) = act({ repository.kudos(groupId, item.id, !item.myKudos) }, reload = false) { result ->
         mutable.update { s -> s.copy(data = s.data?.let { d -> d.copy(activity = d.activity.map { if (it.id == item.id) it.with(result) else it }) }) }
+        month.update { m -> m.copy(items = m.items.map { if (it.id == item.id) it.with(result) else it }) }
     }
 
     fun setSharing(value: Boolean) = act({ repository.setSharing(groupId, value) })

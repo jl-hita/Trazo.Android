@@ -11,6 +11,7 @@ import com.trazo.android.data.referral.ReferralCodes
 import com.trazo.android.push.PushKinds
 import com.trazo.android.ui.community.CommunityHomeViewModel
 import com.trazo.android.ui.community.JoinGroupViewModel
+import com.trazo.android.ui.community.GroupViewModel
 import com.trazo.android.ui.community.meansNoCommunity
 import com.trazo.android.ui.nav.Routes
 import com.trazo.android.ui.nav.TABS
@@ -133,6 +134,21 @@ class CommunityTest {
         val join = JoinGroupViewModel(CommunityRepository(api("preview" to { httpError<InvitePreview>(409, problem(409, "community_already_member")) })), invites)
         assertEquals("community_already_member", join.state.value.error?.code)
         assertNull(invites.code)
+    }
+
+    @Test fun `the history of a month is read`() {
+        val group = GroupViewModel(CommunityRepository(api("history" to { Response.success(ActivityMonth("2026-11", "2026-10", listOf(Activity(id = "w1", type = "workout")))) })), "g")
+        group.loadHistory("2026-11")
+        assertEquals("2026-11", group.history.value.month)
+        assertEquals("2026-10", group.history.value.firstMonth)
+        assertEquals(1, group.history.value.items.size)
+        assertFalse(group.history.value.unavailable)
+    }
+
+    @Test fun `a server without history leaves the recent activity`() {
+        val group = GroupViewModel(CommunityRepository(api("history" to { httpError<ActivityMonth>(404) })), "g")
+        group.loadHistory()
+        assertTrue(group.history.value.unavailable)
     }
 
     @Test fun `someone who has not accepted the rules is asked for them and then sees the invitation`() {
