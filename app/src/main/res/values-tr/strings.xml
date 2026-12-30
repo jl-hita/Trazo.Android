@@ -1202,6 +1202,7 @@
     <string name="push_community_joined">Grubuna biri katıldı.</string>
     <string name="push_community_goal">Grubun bir meydan okumayı tamamladı.</string>
     <string name="push_community_kudos">Bir tebrik aldın.</string>
+    <string name="push_community_ending">Grubunuzun meydan okuması birkaç gün içinde bitiyor.</string>
     <string name="workout_previous_exercise">Önceki egzersiz</string>
     <string name="workout_next_exercise">Sonraki egzersiz</string>
     <string name="workout_exercise_of">Egzersiz %1$d / %2$d</string>

@@ -30,7 +30,8 @@ object PushKinds {
         "test" to R.string.push_test,
         "community-joined" to R.string.push_community_joined,
         "community-goal" to R.string.push_community_goal,
-        "community-kudos" to R.string.push_community_kudos
+        "community-kudos" to R.string.push_community_kudos,
+        "community-ending" to R.string.push_community_ending
     )
 
     /** The app's own text for [kind], or null when the server's text is the one to show (announcements, newer kinds). */

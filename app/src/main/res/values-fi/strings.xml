@@ -1202,6 +1202,7 @@
     <string name="push_community_joined">Joku liittyi ryhmääsi.</string>
     <string name="push_community_goal">Ryhmäsi suoritti haasteen.</string>
     <string name="push_community_kudos">Sait kannustuksen.</string>
+    <string name="push_community_ending">Ryhmäsi haaste päättyy muutaman päivän kuluttua.</string>
     <string name="workout_previous_exercise">Edellinen liike</string>
     <string name="workout_next_exercise">Seuraava liike</string>
     <string name="workout_exercise_of">Liike %1$d/%2$d</string>

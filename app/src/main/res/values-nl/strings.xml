@@ -1202,6 +1202,7 @@
     <string name="push_community_joined">Iemand is lid geworden van je groep.</string>
     <string name="push_community_goal">Je groep heeft een uitdaging gehaald.</string>
     <string name="push_community_kudos">Je hebt applaus gekregen.</string>
+    <string name="push_community_ending">De uitdaging van je groep eindigt over een paar dagen.</string>
     <string name="workout_previous_exercise">Vorige oefening</string>
     <string name="workout_next_exercise">Volgende oefening</string>
     <string name="workout_exercise_of">Oefening %1$d van %2$d</string>

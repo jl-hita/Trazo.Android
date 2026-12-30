@@ -1197,6 +1197,7 @@
     <string name="push_community_joined">グループに新しいメンバーが参加しました。</string>
     <string name="push_community_goal">グループがチャレンジを達成しました。</string>
     <string name="push_community_kudos">応援が届きました。</string>
+    <string name="push_community_ending">グループのチャレンジはあと数日で終了します。</string>
     <string name="workout_previous_exercise">前の種目</string>
     <string name="workout_next_exercise">次の種目</string>
     <string name="workout_exercise_of">種目 %1$d/%2$d</string>

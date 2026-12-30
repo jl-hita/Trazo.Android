@@ -91,7 +91,7 @@ class CommunityTest {
     }
 
     @Test fun `community notices have their own text and open Community`() {
-        for (kind in listOf("community-joined", "community-goal", "community-kudos")) {
+        for (kind in listOf("community-joined", "community-goal", "community-kudos", "community-ending")) {
             assertNotNull(kind, PushKinds.bodyRes(kind))
             assertTrue(PushKinds.opensCommunity(kind))
             assertFalse(PushKinds.opensAccount(kind))
