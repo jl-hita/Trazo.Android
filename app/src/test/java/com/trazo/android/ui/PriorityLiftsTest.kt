@@ -111,4 +111,12 @@ class PriorityLiftsTest : ViewModelTestBase() {
         base.add("priorityLiftDelivery", gson.toJsonTree(delivery))
         assertEquals(delivery, gson.fromJson(base, PlanView::class.java).priorityLiftDelivery)
     }
+
+    @Test
+    fun buildingMuscleKeepsTheLiftsFoldedUntilAskedFor() {
+        assertEquals(false, PriorityLifts.expanded("Hypertrophy", emptyList(), false))
+        assertEquals(true, PriorityLifts.expanded("Hypertrophy", emptyList(), true))
+        assertEquals(true, PriorityLifts.expanded("Hypertrophy", listOf("Squat"), false))
+        assertEquals(true, PriorityLifts.expanded("Strength", emptyList(), false))
+    }
 }

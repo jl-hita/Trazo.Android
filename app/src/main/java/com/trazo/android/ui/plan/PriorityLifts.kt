@@ -25,6 +25,9 @@ object PriorityLifts {
     fun offered(goal: String, options: PriorityLiftOptions?, program: Boolean): Boolean =
         !program && options != null && goal in options.goals
 
+    /** Whether the choice is open: always for strength; for the rest, once asked for or when something is already chosen. */
+    fun expanded(goal: String, chosen: List<String>, opened: Boolean): Boolean = goal == "Strength" || opened || chosen.isNotEmpty()
+
     /** The list after tapping [family]: tapping a chosen one removes it, and a family beyond the maximum changes nothing. */
     fun toggle(chosen: List<String>, family: String, options: PriorityLiftOptions?): List<String> = when {
         options == null || family !in options.families -> chosen

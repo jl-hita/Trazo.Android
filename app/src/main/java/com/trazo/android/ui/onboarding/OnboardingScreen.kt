@@ -286,10 +286,10 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                             SectionTitle(stringResource(R.string.onb_split))
                             Text(stringResource(R.string.onb_split_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                             val count = if (state.isSequence) state.sessionsPerPeriod else state.days.size
-                    DropdownSelect(
-                        SplitChoices.offered(options.splits, options.splitSupport, state.isSequence, count),
-                        SplitChoices.effective(state.split, options.splitSupport, state.isSequence, count), Labels::split, viewModel::setSplit
-                    )
+                            DropdownSelect(
+                                SplitChoices.offered(options.splits, options.splitSupport, state.isSequence, count),
+                                SplitChoices.effective(state.split, options.splitSupport, state.isSequence, count), Labels::split, viewModel::setSplit
+                            )
                         }
 
                         Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
@@ -318,7 +318,16 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                             MusclePriorityEditor(state.musclePriorities, viewModel::setMusclePriority)
                         }
 
-                        if (PriorityLifts.offered(state.goal, options.priorityLifts, program = program != null)) {
+                        // Building muscle does not ask which lifts to get stronger at unless the person wants to: it stays folded away.
+                        var liftsOpened by rememberSaveable { mutableStateOf(false) }
+                        val liftsOffered = PriorityLifts.offered(state.goal, options.priorityLifts, program = program != null)
+                        val liftsShown = liftsOffered && PriorityLifts.expanded(state.goal, state.priorityLifts, liftsOpened)
+                        if (liftsOffered && !liftsShown) {
+                            TrazoLink(onClick = { liftsOpened = true }, modifier = Modifier.heightIn(min = MinTouch)) {
+                                Text(stringResource(R.string.onb_lifts_optional) + "  ▾")
+                            }
+                        }
+                        if (liftsShown) {
                             SectionTitle(stringResource(R.string.onb_lifts))
                             Text(
                                 stringResource(R.string.onb_lifts_hint, options.priorityLifts!!.maximum),

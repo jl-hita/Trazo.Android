@@ -886,6 +886,7 @@
     <string name="manual_goal_title">Hedef (isteğe bağlı)</string>
     <string name="manual_level_title">Seviye (isteğe bağlı)</string>
     <string name="not_declared">Belirtilmedi</string>
+    <string name="onb_lifts_optional">Kaldırış rekorlarımı da geliştirmek istiyorum</string>
     <string name="onb_lifts">Daha güçlü olmak istediğin hareketler</string>
     <string name="onb_lifts_hint">İsteğe bağlı. En fazla %1$d seç. Her biri haftada en fazla iki antrenmanı yönlendirir (deadlift bir), daha ağır setlerle. Kısa antrenmanlarda diğer hareketler daha az set alabilir. Hareketin kendisi veya barlı bir varyasyonu gerekir: ekipmanın veya seviyen buna izin vermiyorsa plan bunu söyler. Bir plan hareketlerini korur; yeni bir plan başkalarını seçebilir.</string>
     <string name="overview_lifts">Daha güçlü olmak istediğin hareketler: %1$s</string>
