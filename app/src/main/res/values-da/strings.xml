@@ -1084,7 +1084,11 @@
     <string name="community_unavailable">Fællesskabet er ikke tilgængeligt endnu.</string>
     <string name="community_suspended">Du kan ikke bruge Fællesskabet med denne konto.</string>
     <string name="community_intro">Små private grupper, der holder ved sammen. Ingen ranglister og ingen offentlige profiler.</string>
-    <string name="community_share_help">Din gruppe ser, hvilke dage du har trænet, og dine milepæle. Aldrig vægte, øvelser, sæt, noter, smerter, krops- eller helbredsdata. Kun fra du slår det til, og du kan slå det fra.</string>
+    <string name="community_share_help">Din gruppe ser, hvilke dage du har trænet, og dine milepæle. Aldrig vægte, sæt, noter, smerter, krops- eller helbredsdata. Kun fra du slår det til, og du kan slå det fra.</string>
+    <string name="community_detail">Vis også hvad jeg har trænet</string>
+    <string name="community_detail_help">Din gruppe ser også muskler og øvelser for hver dag, fra nu af. Aldrig vægte, gentagelser, sæt, noter eller smerter.</string>
+    <string name="community_show_all">Vis alle (%1$d)</string>
+    <string name="community_show_less">Vis færre</string>
     <string name="community_rules">Vis respekt: ingen stødende navne, chikane eller spam. Du kan anmelde og blokere, og anmeldelser gennemgås.</string>
     <string name="community_age">Jeg er mindst 16 år</string>
     <string name="community_accept_rules">Jeg accepterer reglerne</string>

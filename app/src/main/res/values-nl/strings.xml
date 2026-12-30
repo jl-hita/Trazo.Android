@@ -1084,7 +1084,11 @@
     <string name="community_unavailable">De community is nog niet beschikbaar.</string>
     <string name="community_suspended">Je kunt de community niet gebruiken met dit account.</string>
     <string name="community_intro">Kleine besloten groepen om samen vol te houden. Geen ranglijsten en geen openbare profielen.</string>
-    <string name="community_share_help">Je groep ziet op welke dagen je hebt getraind en je mijlpalen. Nooit gewichten, oefeningen, sets, notities, pijn, lichaams- of gezondheidsgegevens. Pas vanaf het moment dat je het aanzet, en je kunt het uitzetten.</string>
+    <string name="community_share_help">Je groep ziet op welke dagen je hebt getraind en je mijlpalen. Nooit gewichten, sets, notities, pijn, lichaams- of gezondheidsgegevens. Pas vanaf het moment dat je het aanzet, en je kunt het uitzetten.</string>
+    <string name="community_detail">Ook tonen wat ik heb getraind</string>
+    <string name="community_detail_help">Je groep ziet ook de spieren en oefeningen van elke dag, vanaf nu. Nooit gewichten, herhalingen, sets, notities of pijn.</string>
+    <string name="community_show_all">Alles tonen (%1$d)</string>
+    <string name="community_show_less">Minder tonen</string>
     <string name="community_rules">Wees respectvol: geen kwetsende namen, intimidatie of spam. Je kunt melden en blokkeren, meldingen worden beoordeeld.</string>
     <string name="community_age">Ik ben 16 jaar of ouder</string>
     <string name="community_accept_rules">Ik ga akkoord met deze regels</string>

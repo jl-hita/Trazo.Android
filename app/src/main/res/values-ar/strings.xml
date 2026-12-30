@@ -1104,7 +1104,11 @@
     <string name="community_unavailable">المجتمع غير متاح بعد.</string>
     <string name="community_suspended">لا يمكنك استخدام المجتمع بهذا الحساب.</string>
     <string name="community_intro">مجموعات خاصة صغيرة للمواظبة معًا. بلا تصنيفات ولا ملفات شخصية عامة.</string>
-    <string name="community_share_help">ترى مجموعتك الأيام التي تمرّنت فيها وإنجازاتك البارزة. لا ترى أبدًا الأوزان أو التمارين أو المجموعات أو الملاحظات أو الألم أو بيانات الجسم أو الصحة. ولا يبدأ ذلك إلا عند تفعيله، ويمكنك إيقافه.</string>
+    <string name="community_share_help">ترى مجموعتك الأيام التي تمرّنت فيها وإنجازاتك البارزة. لا ترى أبدًا الأوزان أو المجموعات أو الملاحظات أو الألم أو بيانات الجسم أو الصحة. ولا يبدأ ذلك إلا عند تفعيله، ويمكنك إيقافه.</string>
+    <string name="community_detail">أظهر أيضًا ما تمرّنت عليه</string>
+    <string name="community_detail_help">ترى مجموعتك أيضًا العضلات والتمارين لكل يوم، من الآن. لا ترى أبدًا الأوزان أو التكرارات أو المجموعات أو الملاحظات أو الألم.</string>
+    <string name="community_show_all">عرض الكل (%1$d)</string>
+    <string name="community_show_less">عرض أقل</string>
     <string name="community_rules">احترم الآخرين: لا أسماء مسيئة ولا مضايقة ولا رسائل مزعجة. يمكنك الإبلاغ والحظر، وتُراجَع البلاغات.</string>
     <string name="community_age">عمري 16 عامًا أو أكثر</string>
     <string name="community_accept_rules">أوافق على هذه القواعد</string>

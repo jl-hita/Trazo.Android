@@ -1084,7 +1084,11 @@
     <string name="community_unavailable">Topluluk henüz kullanıma açık değil.</string>
     <string name="community_suspended">Bu hesapla Topluluk’u kullanamazsın.</string>
     <string name="community_intro">Birlikte düzenli kalmak için küçük özel gruplar. Sıralama ve herkese açık profil yok.</string>
-    <string name="community_share_help">Grubun hangi günlerde antrenman yaptığını ve kilometre taşlarını görür. Ağırlıkları, hareketleri, setleri, notları, ağrıyı, vücut veya sağlık verilerini asla görmez. Yalnızca açtığın andan itibaren; istediğinde kapatabilirsin.</string>
+    <string name="community_share_help">Grubun hangi günlerde antrenman yaptığını ve kilometre taşlarını görür. Ağırlıkları, setleri, notları, ağrıyı, vücut veya sağlık verilerini asla görmez. Yalnızca açtığın andan itibaren; istediğinde kapatabilirsin.</string>
+    <string name="community_detail">Ne çalıştığımı da göster</string>
+    <string name="community_detail_help">Grubun artık her günün kaslarını ve hareketlerini de görür. Ağırlıkları, tekrarları, setleri, notları veya ağrıyı asla görmez.</string>
+    <string name="community_show_all">Tümünü göster (%1$d)</string>
+    <string name="community_show_less">Daha az göster</string>
     <string name="community_rules">Saygılı ol: hakaret içeren ad, taciz veya spam yok. Şikâyet edip engelleyebilirsin; şikâyetler incelenir.</string>
     <string name="community_age">16 yaşında veya daha büyüğüm</string>
     <string name="community_accept_rules">Bu kuralları kabul ediyorum</string>

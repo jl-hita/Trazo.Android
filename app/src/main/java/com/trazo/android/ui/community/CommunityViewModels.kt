@@ -171,6 +171,7 @@ class GroupViewModel(private val repository: CommunityRepository, val groupId: S
     }
 
     fun setSharing(value: Boolean) = act({ repository.setSharing(groupId, value) })
+    fun setDetail(value: Boolean) = act({ repository.setDetail(groupId, value) })
     fun setMuted(value: Boolean) = act({ repository.setMuted(groupId, value) })
     fun rename(alias: String) = act({ repository.setAlias(groupId, alias.trim()) })
     fun update(name: String, description: String) = act({ repository.updateGroup(groupId, name.trim(), description.trim()) })

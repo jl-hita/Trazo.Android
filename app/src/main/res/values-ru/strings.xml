@@ -1094,7 +1094,11 @@
     <string name="community_unavailable">Сообщество пока недоступно.</string>
     <string name="community_suspended">С этой учётной записью нельзя пользоваться Сообществом.</string>
     <string name="community_intro">Небольшие закрытые группы, чтобы вместе не бросать тренировки. Без рейтингов и публичных профилей.</string>
-    <string name="community_share_help">Группа видит, в какие дни вы тренировались, и ваши достижения. Никогда — веса, упражнения, подходы, заметки, боль, данные о теле и здоровье. Только с момента включения, и это можно отключить.</string>
+    <string name="community_share_help">Группа видит, в какие дни вы тренировались, и ваши достижения. Никогда — веса, подходы, заметки, боль, данные о теле и здоровье. Только с момента включения, и это можно отключить.</string>
+    <string name="community_detail">Показывать также, что я тренировал</string>
+    <string name="community_detail_help">С этого момента группа видит также мышцы и упражнения за каждый день. Никогда — веса, повторения, подходы, заметки и боль.</string>
+    <string name="community_show_all">Показать все (%1$d)</string>
+    <string name="community_show_less">Свернуть</string>
     <string name="community_rules">Уважайте других: никаких оскорбительных имён, травли и спама. Можно пожаловаться и заблокировать, жалобы проверяются.</string>
     <string name="community_age">Мне 16 лет или больше</string>
     <string name="community_accept_rules">Я принимаю эти правила</string>

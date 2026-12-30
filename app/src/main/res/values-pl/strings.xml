@@ -1094,7 +1094,11 @@
     <string name="community_unavailable">Społeczność nie jest jeszcze dostępna.</string>
     <string name="community_suspended">Nie możesz korzystać ze Społeczności z tym kontem.</string>
     <string name="community_intro">Małe prywatne grupy, które pomagają wytrwać razem. Bez rankingów i publicznych profili.</string>
-    <string name="community_share_help">Grupa widzi, w które dni trenowałeś, oraz twoje kamienie milowe. Nigdy ciężarów, ćwiczeń, serii, notatek, bólu ani danych o ciele czy zdrowiu. Tylko od chwili włączenia, a udostępnianie można wyłączyć.</string>
+    <string name="community_share_help">Grupa widzi, w które dni trenowałeś, oraz twoje kamienie milowe. Nigdy ciężarów, serii, notatek, bólu ani danych o ciele czy zdrowiu. Tylko od chwili włączenia, a udostępnianie można wyłączyć.</string>
+    <string name="community_detail">Pokazuj też, co trenowałem</string>
+    <string name="community_detail_help">Grupa widzi też mięśnie i ćwiczenia z każdego dnia, od teraz. Nigdy ciężarów, powtórzeń, serii, notatek ani bólu.</string>
+    <string name="community_show_all">Pokaż wszystkie (%1$d)</string>
+    <string name="community_show_less">Pokaż mniej</string>
     <string name="community_rules">Zachowuj szacunek: żadnych obraźliwych nazw, nękania ani spamu. Możesz zgłaszać i blokować, a zgłoszenia są sprawdzane.</string>
     <string name="community_age">Mam co najmniej 16 lat</string>
     <string name="community_accept_rules">Akceptuję te zasady</string>

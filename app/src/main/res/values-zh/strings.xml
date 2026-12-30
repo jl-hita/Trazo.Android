@@ -1079,7 +1079,11 @@
     <string name="community_unavailable">社区尚未开放。</string>
     <string name="community_suspended">此账号无法使用社区。</string>
     <string name="community_intro">小型私密小组，一起坚持训练。没有排名，也没有公开资料。</string>
-    <string name="community_share_help">小组能看到你哪些天训练过以及你的里程碑。绝不会看到重量、动作、组数、备注、疼痛、身体或健康数据。只从你开启时起分享，并可随时关闭。</string>
+    <string name="community_share_help">小组能看到你哪些天训练过以及你的里程碑。绝不会看到重量、组数、备注、疼痛、身体或健康数据。只从你开启时起分享，并可随时关闭。</string>
+    <string name="community_detail">同时显示我练了什么</string>
+    <string name="community_detail_help">从现在起，小组还能看到每天训练的肌肉和动作。绝不会看到重量、次数、组数、备注或疼痛。</string>
+    <string name="community_show_all">显示全部（%1$d）</string>
+    <string name="community_show_less">收起</string>
     <string name="community_rules">请尊重他人：不得使用冒犯性名称、骚扰或发送垃圾信息。你可以举报和屏蔽，举报会被审核。</string>
     <string name="community_age">我已年满 16 岁</string>
     <string name="community_accept_rules">我接受这些规则</string>

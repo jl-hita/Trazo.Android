@@ -1094,7 +1094,11 @@
     <string name="community_unavailable">Skupnost še ni na voljo.</string>
     <string name="community_suspended">S tem računom ne morete uporabljati Skupnosti.</string>
     <string name="community_intro">Majhne zasebne skupine za vztrajnost v družbi. Brez lestvic in javnih profilov.</string>
-    <string name="community_share_help">Skupina vidi, katere dni ste vadili, in vaše mejnike. Nikoli uteži, vaj, serij, zapiskov, bolečin ter podatkov o telesu ali zdravju. Le od trenutka, ko to vklopite, in lahko izklopite.</string>
+    <string name="community_share_help">Skupina vidi, katere dni ste vadili, in vaše mejnike. Nikoli uteži, serij, zapiskov, bolečin ter podatkov o telesu ali zdravju. Le od trenutka, ko to vklopite, in lahko izklopite.</string>
+    <string name="community_detail">Pokaži tudi, kaj sem vadil</string>
+    <string name="community_detail_help">Skupina vidi tudi mišice in vaje posameznega dne, od zdaj naprej. Nikoli uteži, ponovitev, serij, zapiskov ali bolečin.</string>
+    <string name="community_show_all">Pokaži vse (%1$d)</string>
+    <string name="community_show_less">Pokaži manj</string>
     <string name="community_rules">Bodite spoštljivi: brez žaljivih imen, nadlegovanja ali vsiljene pošte. Lahko prijavite in blokirate, prijave pregledamo.</string>
     <string name="community_age">Star sem najmanj 16 let</string>
     <string name="community_accept_rules">Sprejemam ta pravila</string>
