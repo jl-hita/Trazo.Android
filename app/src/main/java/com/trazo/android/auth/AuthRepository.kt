@@ -85,8 +85,9 @@ class AuthRepository(
         if (!response.isSuccessful) throw AuthException(AuthError.LinkGoogle, response.code())
     }
 
-    suspend fun setupTwoFactor(): TwoFactorSetupResponse {
-        val response = api.setupTwoFactor(bearer())
+    /** The server asks who it is again: the password, or a fresh Google ID token. */
+    suspend fun setupTwoFactor(password: String? = null, idToken: String? = null): TwoFactorSetupResponse {
+        val response = api.setupTwoFactor(bearer(), TwoFactorSetupRequest(password, idToken))
         return response.body() ?: throw AuthException(AuthError.TwoFactorSetup, response.code())
     }
 
