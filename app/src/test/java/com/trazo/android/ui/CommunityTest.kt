@@ -70,6 +70,17 @@ class CommunityTest {
         assertEquals(3, Gson().fromJson(fixture["activity"], ActivityPage::class.java).items.size)
     }
 
+    @Test fun `what was trained is read when the server sends it, and absent otherwise`() {
+        assertNull(overview.activity.first().workout)
+        val item = Gson().fromJson(
+            """{"id":"w","type":"workout","workout":{"primaryMuscles":["Chest"],"secondaryMuscles":["Triceps"],"exercises":["Bench press"]}}""", Activity::class.java
+        )
+        assertEquals(listOf("Chest"), item.workout?.primaryMuscles)
+        assertEquals(listOf("Bench press"), item.workout?.exercises)
+        // A server that does not offer it yet says nothing about the permission: the switch is not shown.
+        assertNull(Gson().fromJson("""{"sharing":true}""", Me::class.java).detail)
+    }
+
     @Test fun `group invitation links and referral links do not clash`() {
         assertEquals("ABCD234567", GroupInviteCodes.fromPath(listOf("invite", "group", "abcd234567")))
         assertNull(GroupInviteCodes.fromPath(listOf("invite", "ABCD234567")))

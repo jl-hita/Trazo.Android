@@ -1129,7 +1129,11 @@
     <string name="community_unavailable">Community is not available yet.</string>
     <string name="community_suspended">You cannot use Community with this account.</string>
     <string name="community_intro">Small private groups to train consistently together. No rankings and no public profiles.</string>
-    <string name="community_share_help">Your group sees which days you trained and your milestones. Never weights, exercises, sets, notes, pain, body or health data. Only from the moment you turn it on, and you can turn it off.</string>
+    <string name="community_share_help">Your group sees which days you trained and your milestones. Never weights, sets, notes, pain, body or health data. Only from the moment you turn it on, and you can turn it off.</string>
+    <string name="community_detail">Also show what I trained</string>
+    <string name="community_detail_help">Your group also sees the muscles and exercises of each day, from now on. Never weights, repetitions, sets, notes or pain.</string>
+    <string name="community_show_all">Show all (%1$d)</string>
+    <string name="community_show_less">Show less</string>
     <string name="community_rules">Be respectful: no offensive names, harassment or spam. You can report and block, and reports are reviewed.</string>
     <string name="community_age">I am 16 or older</string>
     <string name="community_accept_rules">I accept these rules</string>

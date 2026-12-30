@@ -1083,7 +1083,11 @@
     <string name="community_unavailable">Yhteisö ei ole vielä käytössä.</string>
     <string name="community_suspended">Et voi käyttää Yhteisöä tällä tilillä.</string>
     <string name="community_intro">Pienet yksityiset ryhmät, joissa pysytään yhdessä mukana. Ei sijoituksia eikä julkisia profiileja.</string>
-    <string name="community_share_help">Ryhmäsi näkee, minä päivinä olet harjoitellut, ja virstanpylväsi. Ei koskaan painoja, liikkeitä, sarjoja, muistiinpanoja, kipuja eikä keho- tai terveystietoja. Vain siitä alkaen, kun otat jakamisen käyttöön, ja voit poistaa sen käytöstä.</string>
+    <string name="community_share_help">Ryhmäsi näkee, minä päivinä olet harjoitellut, ja virstanpylväsi. Ei koskaan painoja, sarjoja, muistiinpanoja, kipuja eikä keho- tai terveystietoja. Vain siitä alkaen, kun otat jakamisen käyttöön, ja voit poistaa sen käytöstä.</string>
+    <string name="community_detail">Näytä myös, mitä harjoittelin</string>
+    <string name="community_detail_help">Ryhmäsi näkee lisäksi kunkin päivän lihakset ja liikkeet tästä alkaen. Ei koskaan painoja, toistoja, sarjoja, muistiinpanoja eikä kipuja.</string>
+    <string name="community_show_all">Näytä kaikki (%1$d)</string>
+    <string name="community_show_less">Näytä vähemmän</string>
     <string name="community_rules">Kohtele muita kunnioittavasti: ei loukkaavia nimiä, häirintää eikä roskapostia. Voit ilmoittaa ja estää, ja ilmoitukset tarkistetaan.</string>
     <string name="community_age">Olen vähintään 16-vuotias</string>
     <string name="community_accept_rules">Hyväksyn säännöt</string>

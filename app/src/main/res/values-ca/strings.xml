@@ -1088,7 +1088,11 @@
     <string name="community_unavailable">La Comunitat encara no està disponible.</string>
     <string name="community_suspended">No pots fer servir la Comunitat amb aquest compte.</string>
     <string name="community_intro">Grups privats i petits per mantenir la constància en companyia. Sense classificacions ni perfils públics.</string>
-    <string name="community_share_help">El grup veu quins dies has entrenat i les teves fites. Mai pesos, exercicis, sèries, notes, dolor ni dades corporals o de salut. Només des que ho actives, i ho pots desactivar.</string>
+    <string name="community_share_help">El grup veu quins dies has entrenat i les teves fites. Mai pesos, sèries, notes, dolor ni dades corporals o de salut. Només des que ho actives, i ho pots desactivar.</string>
+    <string name="community_detail">Mostra també què he entrenat</string>
+    <string name="community_detail_help">El grup veu també els músculs i exercicis de cada dia, des d’ara. Mai pesos, repeticions, sèries, notes ni dolor.</string>
+    <string name="community_show_all">Mostra-ho tot (%1$d)</string>
+    <string name="community_show_less">Mostra menys</string>
     <string name="community_rules">Tracta els altres amb respecte: res de noms ofensius, assetjament ni correu brossa. Pots denunciar i bloquejar, i les denúncies es revisen.</string>
     <string name="community_age">Tinc 16 anys o més</string>
     <string name="community_accept_rules">Accepto aquestes normes</string>

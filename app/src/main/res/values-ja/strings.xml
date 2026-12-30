@@ -1078,7 +1078,11 @@
     <string name="community_unavailable">コミュニティはまだ利用できません。</string>
     <string name="community_suspended">このアカウントではコミュニティを利用できません。</string>
     <string name="community_intro">一緒にトレーニングを続けるための少人数の非公開グループ。順位付けも公開プロフィールもありません。</string>
-    <string name="community_share_help">グループに表示されるのは、トレーニングした日と節目の記録だけです。重量、種目、セット、メモ、痛み、身体や健康のデータは表示されません。オンにした時点から共有され、いつでもオフにできます。</string>
+    <string name="community_share_help">グループに表示されるのは、トレーニングした日と節目の記録だけです。重量、セット、メモ、痛み、身体や健康のデータは表示されません。オンにした時点から共有され、いつでもオフにできます。</string>
+    <string name="community_detail">トレーニング内容も表示する</string>
+    <string name="community_detail_help">これ以降、各日の筋肉と種目もグループに表示されます。重量、回数、セット、メモ、痛みは表示されません。</string>
+    <string name="community_show_all">すべて表示（%1$d）</string>
+    <string name="community_show_less">閉じる</string>
     <string name="community_rules">お互いを尊重してください。不快な名前、嫌がらせ、スパムは禁止です。通報とブロックができ、通報内容は確認されます。</string>
     <string name="community_age">16歳以上です</string>
     <string name="community_accept_rules">このルールに同意します</string>

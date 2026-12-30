@@ -1093,7 +1093,11 @@
     <string name="community_unavailable">Komunita zatiaľ nie je dostupná.</string>
     <string name="community_suspended">S týmto účtom nemôžete Komunitu používať.</string>
     <string name="community_intro">Malé súkromné skupiny, ktoré spolu vydržia cvičiť. Žiadne rebríčky ani verejné profily.</string>
-    <string name="community_share_help">Skupina vidí, v ktoré dni ste trénovali, a vaše míľniky. Nikdy váhy, cviky, série, poznámky, bolesť ani údaje o tele či zdraví. Len od chvíle, keď to zapnete, a môžete to vypnúť.</string>
+    <string name="community_share_help">Skupina vidí, v ktoré dni ste trénovali, a vaše míľniky. Nikdy váhy, série, poznámky, bolesť ani údaje o tele či zdraví. Len od chvíle, keď to zapnete, a môžete to vypnúť.</string>
+    <string name="community_detail">Zobraziť aj to, čo som trénoval</string>
+    <string name="community_detail_help">Skupina uvidí aj svaly a cviky z každého dňa, od tejto chvíle. Nikdy váhy, opakovania, série, poznámky ani bolesť.</string>
+    <string name="community_show_all">Zobraziť všetko (%1$d)</string>
+    <string name="community_show_less">Zobraziť menej</string>
     <string name="community_rules">Správajte sa slušne: žiadne urážlivé mená, obťažovanie ani spam. Môžete nahlasovať a blokovať a hlásenia preverujeme.</string>
     <string name="community_age">Mám aspoň 16 rokov</string>
     <string name="community_accept_rules">Súhlasím s pravidlami</string>
