@@ -1202,6 +1202,7 @@
     <string name="push_community_joined">Noen ble med i gruppen din.</string>
     <string name="push_community_goal">Gruppen din fullførte en utfordring.</string>
     <string name="push_community_kudos">Du har fått et heiarop.</string>
+    <string name="push_community_ending">Gruppens utfordring avsluttes om få dager.</string>
     <string name="workout_previous_exercise">Forrige øvelse</string>
     <string name="workout_next_exercise">Neste øvelse</string>
     <string name="workout_exercise_of">Øvelse %1$d av %2$d</string>

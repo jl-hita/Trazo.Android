@@ -1202,6 +1202,7 @@
     <string name="push_community_joined">Некој се придружи на вашата група.</string>
     <string name="push_community_goal">Вашата група исполни предизвик.</string>
     <string name="push_community_kudos">Добивте пофалба.</string>
+    <string name="push_community_ending">Предизвикот на вашата група завршува за неколку дена.</string>
     <string name="workout_previous_exercise">Претходна вежба</string>
     <string name="workout_next_exercise">Следна вежба</string>
     <string name="workout_exercise_of">Вежба %1$d од %2$d</string>

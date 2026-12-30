@@ -1225,6 +1225,7 @@
     <string name="push_community_joined">Alguien se ha unido a tu grupo.</string>
     <string name="push_community_goal">Tu grupo ha conseguido un reto.</string>
     <string name="push_community_kudos">Has recibido ánimos.</string>
+    <string name="push_community_ending">El reto de tu grupo termina en unos días.</string>
     <string name="workout_previous_exercise">Ejercicio anterior</string>
     <string name="workout_next_exercise">Siguiente ejercicio</string>
     <string name="workout_exercise_of">Ejercicio %1$d de %2$d</string>

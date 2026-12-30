@@ -1212,6 +1212,7 @@
     <string name="push_community_joined">Někdo se připojil k vaší skupině.</string>
     <string name="push_community_goal">Vaše skupina splnila výzvu.</string>
     <string name="push_community_kudos">Dostali jste ocenění.</string>
+    <string name="push_community_ending">Výzva vaší skupiny za několik dní končí.</string>
     <string name="workout_previous_exercise">Předchozí cvik</string>
     <string name="workout_next_exercise">Další cvik</string>
     <string name="workout_exercise_of">Cvik %1$d z %2$d</string>

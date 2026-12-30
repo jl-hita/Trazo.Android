@@ -1207,6 +1207,7 @@
     <string name="push_community_joined">Algú s’ha unit al teu grup.</string>
     <string name="push_community_goal">El teu grup ha aconseguit un repte.</string>
     <string name="push_community_kudos">Has rebut ànims.</string>
+    <string name="push_community_ending">El repte del teu grup s\'acaba d\'aquí a uns dies.</string>
     <string name="workout_previous_exercise">Exercici anterior</string>
     <string name="workout_next_exercise">Exercici següent</string>
     <string name="workout_exercise_of">Exercici %1$d de %2$d</string>

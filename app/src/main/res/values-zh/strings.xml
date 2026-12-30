@@ -1197,6 +1197,7 @@
     <string name="push_community_joined">有人加入了你的小组。</string>
     <string name="push_community_goal">你的小组完成了一项挑战。</string>
     <string name="push_community_kudos">你收到了鼓励。</string>
+    <string name="push_community_ending">你所在小组的挑战将在几天后结束。</string>
     <string name="workout_previous_exercise">上一个动作</string>
     <string name="workout_next_exercise">下一个动作</string>
     <string name="workout_exercise_of">动作 %1$d/%2$d</string>

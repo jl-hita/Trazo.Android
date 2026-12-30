@@ -1202,6 +1202,7 @@
     <string name="push_community_joined">Norbait zure taldera batu da.</string>
     <string name="push_community_goal">Zure taldeak erronka bat lortu du.</string>
     <string name="push_community_kudos">Animoak jaso dituzu.</string>
+    <string name="push_community_ending">Zure taldearen erronka egun gutxi barru amaitzen da.</string>
     <string name="workout_previous_exercise">Aurreko ariketa</string>
     <string name="workout_next_exercise">Hurrengo ariketa</string>
     <string name="workout_exercise_of">%1$d/%2$d ariketa</string>

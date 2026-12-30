@@ -1197,6 +1197,7 @@
     <string name="push_community_joined">그룹에 새 멤버가 참여했습니다.</string>
     <string name="push_community_goal">그룹이 챌린지를 달성했습니다.</string>
     <string name="push_community_kudos">응원을 받았습니다.</string>
+    <string name="push_community_ending">그룹 챌린지가 며칠 후 종료됩니다.</string>
     <string name="workout_previous_exercise">이전 운동</string>
     <string name="workout_next_exercise">다음 운동</string>
     <string name="workout_exercise_of">운동 %1$d/%2$d</string>

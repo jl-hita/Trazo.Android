@@ -1212,6 +1212,7 @@
     <string name="push_community_joined">Nekdo se je pridružil vaši skupini.</string>
     <string name="push_community_goal">Vaša skupina je opravila izziv.</string>
     <string name="push_community_kudos">Prejeli ste pohvalo.</string>
+    <string name="push_community_ending">Izziv vaše skupine se konča čez nekaj dni.</string>
     <string name="workout_previous_exercise">Prejšnja vaja</string>
     <string name="workout_next_exercise">Naslednja vaja</string>
     <string name="workout_exercise_of">Vaja %1$d od %2$d</string>
