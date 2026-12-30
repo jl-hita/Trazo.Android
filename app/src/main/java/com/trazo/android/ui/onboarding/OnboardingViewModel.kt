@@ -14,6 +14,7 @@ import com.trazo.android.data.net.ApiResult
 import com.trazo.android.data.repo.PlanRepository
 import com.trazo.android.ui.plan.MusclePriorities
 import com.trazo.android.ui.plan.PriorityLifts
+import com.trazo.android.ui.plan.SplitChoices
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -309,11 +310,14 @@ class OnboardingViewModel(
             readiness = s.readiness.takeIf { options.preparation != null && s.preparationWeeks > 0 },
             preparationWeeks = s.preparationWeeks.takeIf { options.preparation != null && it > 0 },
             longBreak = true.takeIf { options.preparation != null && s.preparationWeeks > 0 && s.readiness == PreparationChoice.RETURNING && s.longBreak },
-            split = when {
-                s.split != "Automatic" -> s.split
-                (if (s.isSequence) s.sessionsPerPeriod else s.days.size) == 5 -> "Hybrid"
-                (if (s.isSequence) s.sessionsPerPeriod else s.days.size) > 5 -> "PushPullLegs"
-                else -> s.split
+            split = (if (s.isSequence) s.sessionsPerPeriod else s.days.size).let { count ->
+                val chosen = SplitChoices.effective(s.split, options.splitSupport, s.isSequence, count)
+                when {
+                    chosen != SplitChoices.AUTOMATIC -> chosen
+                    count == 5 -> "Hybrid"
+                    count > 5 -> "PushPullLegs"
+                    else -> chosen
+                }
             }
         )
     }

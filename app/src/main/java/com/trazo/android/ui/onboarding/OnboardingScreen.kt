@@ -20,6 +20,7 @@ import com.trazo.android.data.model.PlanPreview
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.plan.MusclePriorities
 import com.trazo.android.ui.plan.PriorityLifts
+import com.trazo.android.ui.plan.SplitChoices
 import com.trazo.android.ui.plan.MusclePriorityEditor
 import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoLink
@@ -284,7 +285,11 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                         if (program == null) {
                             SectionTitle(stringResource(R.string.onb_split))
                             Text(stringResource(R.string.onb_split_hint), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                            DropdownSelect((listOf("Automatic") + options.splits).distinct(), state.split, Labels::split, viewModel::setSplit)
+                            val count = if (state.isSequence) state.sessionsPerPeriod else state.days.size
+                    DropdownSelect(
+                        SplitChoices.offered(options.splits, options.splitSupport, state.isSequence, count),
+                        SplitChoices.effective(state.split, options.splitSupport, state.isSequence, count), Labels::split, viewModel::setSplit
+                    )
                         }
 
                         Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
