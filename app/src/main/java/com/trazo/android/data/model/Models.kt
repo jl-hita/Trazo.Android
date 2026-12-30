@@ -295,8 +295,12 @@ data class PlanOptions(
     /** Null on a server that does not know priority lifts: the wizard then does not ask for them. */
     val priorityLifts: PriorityLiftOptions? = null,
     /** True where the server can show the first week before creating the plan. */
-    val preview: Boolean = false
+    val preview: Boolean = false,
+    /** The days and sessions per cycle each split supports. Null on a server that does not declare them. */
+    val splitSupport: List<SplitSupport>? = null
 )
+
+data class SplitSupport(val split: String, val calendarDays: List<Int>, val sequenceSessions: List<Int>)
 
 /** The first week of a plan that does not exist yet; creating with [seed] gives that same week. */
 data class PlanPreview(val seed: Int, val sessions: List<PreviewSession>, val notices: List<String>? = null)
