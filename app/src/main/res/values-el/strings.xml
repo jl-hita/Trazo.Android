@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Προαιρετικό. Το TRAZO προσαρμόζει τα σετ με βάση τις απαντήσεις σας. Η σήμανση ενόχλησης δεν αλλάζει τις ασκήσεις σας.</string>
     <string name="research_summary">Τα δεδομένα προπόνησής σας, χωρίς όνομα και email, θα χρησιμοποιούνταν μόνο για τη βελτίωση των γεννητριών προγραμμάτων. Δεν πωλούνται ούτε κοινοποιούνται, και μπορείτε να το απενεργοποιήσετε όποτε θέλετε.</string>
     <string name="research_read_all">Διαβάστε τα όλα</string>
+    <string name="community_global_title">Παγκόσμιες προκλήσεις</string>
+    <string name="community_global_badges">Τα σήματά μου</string>
+    <string name="community_global_starts">Ξεκινά στις %1$s</string>
+    <string name="community_global_days">Ημέρες προπόνησης</string>
+    <string name="community_global_weeks">Εβδομάδες με τουλάχιστον %1$d ημέρες προπόνησης</string>
+    <string name="community_global_cardio_days">Ημέρες αερόβιας</string>
+    <string name="community_global_cardio_minutes">Λεπτά αερόβιας</string>
+    <string name="community_global_cardio_km">Χιλιόμετρα αερόβιας</string>
+    <string name="community_global_bronze">Χάλκινο</string>
+    <string name="community_global_silver">Ασημένιο</string>
+    <string name="community_global_gold">Χρυσό</string>
+    <string name="community_global_join">Συμμετοχή</string>
+    <string name="community_global_leave">Αποχώρηση από την πρόκληση</string>
+    <string name="community_global_earned">Κερδήθηκε στις %1$s</string>
 </resources>

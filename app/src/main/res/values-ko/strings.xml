@@ -1220,4 +1220,18 @@
     <string name="fb_hint_access">선택 사항입니다. TRAZO는 답변을 바탕으로 세트를 조정합니다. 불편함을 표시해도 운동은 바뀌지 않습니다.</string>
     <string name="research_summary">이름과 이메일을 제외한 훈련 데이터는 플랜 생성기를 개선하는 데에만 사용됩니다. 판매하거나 제공하지 않으며 언제든지 끌 수 있습니다.</string>
     <string name="research_read_all">전체 읽기</string>
+    <string name="community_global_title">글로벌 챌린지</string>
+    <string name="community_global_badges">내 배지</string>
+    <string name="community_global_starts">%1$s 시작</string>
+    <string name="community_global_days">운동일 수</string>
+    <string name="community_global_weeks">운동일이 %1$d일 이상인 주</string>
+    <string name="community_global_cardio_days">유산소 운동일</string>
+    <string name="community_global_cardio_minutes">유산소 시간(분)</string>
+    <string name="community_global_cardio_km">유산소 거리(km)</string>
+    <string name="community_global_bronze">브론즈</string>
+    <string name="community_global_silver">실버</string>
+    <string name="community_global_gold">골드</string>
+    <string name="community_global_join">참여하기</string>
+    <string name="community_global_leave">챌린지 나가기</string>
+    <string name="community_global_earned">%1$s 획득</string>
 </resources>

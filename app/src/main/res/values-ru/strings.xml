@@ -1235,4 +1235,18 @@
     <string name="fb_hint_access">Необязательно. TRAZO корректирует подходы по вашим ответам. Отметка о дискомфорте не меняет упражнения.</string>
     <string name="research_summary">Ваши данные тренировок без имени и email будут использоваться только для улучшения генераторов планов. Они не продаются и не передаются, и это можно отключить в любой момент.</string>
     <string name="research_read_all">Читать полностью</string>
+    <string name="community_global_title">Глобальные челленджи</string>
+    <string name="community_global_badges">Мои значки</string>
+    <string name="community_global_starts">Начало: %1$s</string>
+    <string name="community_global_days">Дни тренировок</string>
+    <string name="community_global_weeks">Недели минимум с %1$d днями тренировок</string>
+    <string name="community_global_cardio_days">Дни кардио</string>
+    <string name="community_global_cardio_minutes">Минуты кардио</string>
+    <string name="community_global_cardio_km">Километры кардио</string>
+    <string name="community_global_bronze">Бронза</string>
+    <string name="community_global_silver">Серебро</string>
+    <string name="community_global_gold">Золото</string>
+    <string name="community_global_join">Участвовать</string>
+    <string name="community_global_leave">Выйти из челленджа</string>
+    <string name="community_global_earned">Получен: %1$s</string>
 </resources>

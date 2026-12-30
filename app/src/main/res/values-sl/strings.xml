@@ -1235,4 +1235,18 @@
     <string name="fb_hint_access">Neobvezno. TRAZO prilagodi serije glede na tvoje odgovore. Označevanje nelagodja ne spremeni vaj.</string>
     <string name="research_summary">Tvoji podatki o vadbi, brez imena in e-pošte, bi se uporabili le za izboljšanje generatorjev načrtov. Ne prodajamo in ne posredujemo jih, to pa lahko kadar koli izklopiš.</string>
     <string name="research_read_all">Preberi vse</string>
+    <string name="community_global_title">Globalni izzivi</string>
+    <string name="community_global_badges">Moje značke</string>
+    <string name="community_global_starts">Začne se %1$s</string>
+    <string name="community_global_days">Dnevi treninga</string>
+    <string name="community_global_weeks">Tedni z vsaj %1$d dnevi treninga</string>
+    <string name="community_global_cardio_days">Dnevi kardia</string>
+    <string name="community_global_cardio_minutes">Minute kardia</string>
+    <string name="community_global_cardio_km">Kilometri kardia</string>
+    <string name="community_global_bronze">Bron</string>
+    <string name="community_global_silver">Srebro</string>
+    <string name="community_global_gold">Zlato</string>
+    <string name="community_global_join">Pridruži se</string>
+    <string name="community_global_leave">Zapusti izziv</string>
+    <string name="community_global_earned">Doseženo %1$s</string>
 </resources>

@@ -1230,4 +1230,18 @@
     <string name="fb_hint_access">Opcional. A TRAZO ajusta as séries a partir das tuas respostas. Assinalar desconforto não muda os teus exercícios.</string>
     <string name="research_summary">Os teus dados de treino, sem nome nem e-mail, seriam usados apenas para melhorar os geradores de planos. Não são vendidos nem cedidos, e podes desativar quando quiseres.</string>
     <string name="research_read_all">Ler tudo</string>
+    <string name="community_global_title">Desafios globais</string>
+    <string name="community_global_badges">As minhas insígnias</string>
+    <string name="community_global_starts">Começa a %1$s</string>
+    <string name="community_global_days">Dias de treino</string>
+    <string name="community_global_weeks">Semanas com pelo menos %1$d dias de treino</string>
+    <string name="community_global_cardio_days">Dias de cardio</string>
+    <string name="community_global_cardio_minutes">Minutos de cardio</string>
+    <string name="community_global_cardio_km">Quilómetros de cardio</string>
+    <string name="community_global_bronze">Bronze</string>
+    <string name="community_global_silver">Prata</string>
+    <string name="community_global_gold">Ouro</string>
+    <string name="community_global_join">Participar</string>
+    <string name="community_global_leave">Sair do desafio</string>
+    <string name="community_global_earned">Conquistada a %1$s</string>
 </resources>

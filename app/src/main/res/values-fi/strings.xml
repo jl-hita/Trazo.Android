@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Valinnainen. TRAZO säätää sarjoja vastaustesi perusteella. Vaivan merkitseminen ei muuta liikkeitäsi.</string>
     <string name="research_summary">Treenitietojasi ilman nimeä ja sähköpostia käytettäisiin vain ohjelmageneraattorien parantamiseen. Niitä ei myydä eikä luovuteta, ja voit kytkeä tämän pois milloin tahansa.</string>
     <string name="research_read_all">Lue kaikki</string>
+    <string name="community_global_title">Maailmanlaajuiset haasteet</string>
+    <string name="community_global_badges">Omat merkit</string>
+    <string name="community_global_starts">Alkaa %1$s</string>
+    <string name="community_global_days">Treenipäivät</string>
+    <string name="community_global_weeks">Viikot, joilla vähintään %1$d treenipäivää</string>
+    <string name="community_global_cardio_days">Kardiopäivät</string>
+    <string name="community_global_cardio_minutes">Kardiominuutit</string>
+    <string name="community_global_cardio_km">Kardiokilometrit</string>
+    <string name="community_global_bronze">Pronssi</string>
+    <string name="community_global_silver">Hopea</string>
+    <string name="community_global_gold">Kulta</string>
+    <string name="community_global_join">Osallistu</string>
+    <string name="community_global_leave">Poistu haasteesta</string>
+    <string name="community_global_earned">Saavutettu %1$s</string>
 </resources>

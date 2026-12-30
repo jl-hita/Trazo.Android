@@ -1220,4 +1220,18 @@
     <string name="fb_hint_access">任意です。TRAZOは回答をもとにセットを調整します。違和感を記録しても種目は変わりません。</string>
     <string name="research_summary">トレーニングデータは、氏名やメールアドレスを含めずに、プラン生成の改善にのみ使われます。販売も提供もされず、いつでもオフにできます。</string>
     <string name="research_read_all">全文を読む</string>
+    <string name="community_global_title">グローバルチャレンジ</string>
+    <string name="community_global_badges">マイバッジ</string>
+    <string name="community_global_starts">%1$s開始</string>
+    <string name="community_global_days">トレーニング日数</string>
+    <string name="community_global_weeks">トレーニング日が%1$d日以上の週</string>
+    <string name="community_global_cardio_days">有酸素運動の日数</string>
+    <string name="community_global_cardio_minutes">有酸素運動の分数</string>
+    <string name="community_global_cardio_km">有酸素運動の距離（km）</string>
+    <string name="community_global_bronze">ブロンズ</string>
+    <string name="community_global_silver">シルバー</string>
+    <string name="community_global_gold">ゴールド</string>
+    <string name="community_global_join">参加する</string>
+    <string name="community_global_leave">チャレンジをやめる</string>
+    <string name="community_global_earned">%1$sに獲得</string>
 </resources>

@@ -14,6 +14,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
 import com.trazo.android.data.community.CommunityOverview
+import com.trazo.android.data.community.GlobalView
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoLink
@@ -30,6 +31,7 @@ fun CommunityHomeScreen(
 ) {
     val state by viewModel.state.collectAsStateWithLifecycle()
     val pending by viewModel.pendingInvite.collectAsStateWithLifecycle()
+    val global by viewModel.global.collectAsStateWithLifecycle()
     // Membership and activity change on other phones: asked again every time the tab is shown.
     LaunchedEffect(Unit) { viewModel.reload() }
     Column(Modifier.fillMaxSize().statusBarsPadding()) {
@@ -42,7 +44,7 @@ fun CommunityHomeScreen(
             !data.accepted -> Welcome(state, viewModel::acceptRules)
             else -> {
                 OfflineCopyNotice()
-                Refreshable(viewModel::reload) { Home(data, state, pending != null, viewModel, onGroup, onChallenge, onCreate, onJoin, onSettings) }
+                Refreshable(viewModel::reload) { Home(data, state, global, pending != null, viewModel, onGroup, onChallenge, onCreate, onJoin, onSettings) }
             }
         }
     }
@@ -69,7 +71,7 @@ private fun Welcome(state: Loaded<CommunityOverview>, onAccept: () -> Unit) {
 
 @Composable
 private fun Home(
-    data: CommunityOverview, state: Loaded<CommunityOverview>, hasInvite: Boolean, viewModel: CommunityHomeViewModel,
+    data: CommunityOverview, state: Loaded<CommunityOverview>, global: GlobalView?, hasInvite: Boolean, viewModel: CommunityHomeViewModel,
     onGroup: (String) -> Unit, onChallenge: (String, String) -> Unit, onCreate: () -> Unit, onJoin: () -> Unit, onSettings: () -> Unit
 ) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -101,6 +103,17 @@ private fun Home(
                 if (data.groups.size < data.maxGroups) WideButton(stringResource(R.string.community_create_group), onCreate, secondary = data.groups.isNotEmpty())
                 WideButton(stringResource(R.string.community_join_code), onJoin)
             }
+        }
+
+        if (global != null && global.challenges.isNotEmpty()) {
+            item { SectionTitle(stringResource(R.string.community_global_title)) }
+            items(global.challenges, key = { "gc-" + it.id }) { c ->
+                GlobalChallengeCard(c, state.busy, onJoin = { viewModel.joinGlobal(c.id) }, onLeave = { viewModel.leaveGlobal(c.id) })
+            }
+        }
+        if (global != null && global.badges.isNotEmpty()) {
+            item { SectionTitle(stringResource(R.string.community_global_badges)) }
+            item { BadgeShelf(global.badges) }
         }
 
         if (data.groups.isNotEmpty()) {

@@ -68,8 +68,24 @@ class CommunityHomeViewModel(private val repository: CommunityRepository, privat
     private val pending = MutableStateFlow(invites.peek())
     val pendingInvite: StateFlow<String?> = pending.asStateFlow()
 
-    fun reload(): Job { pending.value = invites.peek(); return load() }
-    fun acceptRules() = act({ repository.accept() })
+    private val everyone = MutableStateFlow<GlobalView?>(null)
+    /** The challenges for everyone and the badges. Null until known, and with a server that does not have them yet. */
+    val global: StateFlow<GlobalView?> = everyone.asStateFlow()
+
+    fun reload(): Job { pending.value = invites.peek(); loadGlobal(); return load() }
+
+    fun loadGlobal() {
+        viewModelScope.launchGuarded(R.string.nav_community) {
+            when (val result = repository.global()) {
+                is ApiResult.Success -> everyone.value = result.value
+                is ApiResult.Failure -> if (result.error.kind == ErrorKind.NotFound) everyone.value = null
+            }
+        }
+    }
+
+    fun joinGlobal(id: String) = act({ repository.joinGlobal(id) }) { loadGlobal() }
+    fun leaveGlobal(id: String) = act({ repository.leaveGlobal(id) }) { loadGlobal() }
+    fun acceptRules() = act({ repository.accept() }) { loadGlobal() }
 
     fun kudos(item: Activity) = act({ repository.kudos(item.groupId, item.id, !item.myKudos) }, reload = false) { state ->
         mutable.update { s -> s.copy(data = s.data?.let { o -> o.copy(activity = o.activity.map { if (it.groupId == item.groupId && it.id == item.id) it.with(state) else it }) }) }

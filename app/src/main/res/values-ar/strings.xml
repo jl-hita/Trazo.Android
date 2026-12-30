@@ -1245,4 +1245,18 @@
     <string name="fb_hint_access">اختياري. يضبط TRAZO المجموعات حسب إجاباتك. تحديد الانزعاج لا يغيّر تمارينك.</string>
     <string name="research_summary">ستُستخدم بيانات تدريبك، دون اسمك أو بريدك، لتحسين مولّدات الخطط فقط. لا تُباع ولا تُشارك، ويمكنك إيقاف ذلك في أي وقت.</string>
     <string name="research_read_all">قراءة النص كاملاً</string>
+    <string name="community_global_title">التحديات العالمية</string>
+    <string name="community_global_badges">شاراتي</string>
+    <string name="community_global_starts">يبدأ في %1$s</string>
+    <string name="community_global_days">أيام التمرين</string>
+    <string name="community_global_weeks">أسابيع فيها %1$d أيام تمرين على الأقل</string>
+    <string name="community_global_cardio_days">أيام الكارديو</string>
+    <string name="community_global_cardio_minutes">دقائق الكارديو</string>
+    <string name="community_global_cardio_km">كيلومترات الكارديو</string>
+    <string name="community_global_bronze">برونزية</string>
+    <string name="community_global_silver">فضية</string>
+    <string name="community_global_gold">ذهبية</string>
+    <string name="community_global_join">انضم</string>
+    <string name="community_global_leave">مغادرة التحدي</string>
+    <string name="community_global_earned">حصلت عليها في %1$s</string>
 </resources>

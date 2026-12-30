@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Valfritt. TRAZO justerar dina set utifrån dina svar. Att markera obehag ändrar inte dina övningar.</string>
     <string name="research_summary">Dina träningsdata, utan namn och e-post, skulle bara användas för att förbättra plangeneratorerna. De säljs eller delas inte, och du kan stänga av det när du vill.</string>
     <string name="research_read_all">Läs allt</string>
+    <string name="community_global_title">Globala utmaningar</string>
+    <string name="community_global_badges">Mina märken</string>
+    <string name="community_global_starts">Börjar %1$s</string>
+    <string name="community_global_days">Träningsdagar</string>
+    <string name="community_global_weeks">Veckor med minst %1$d träningsdagar</string>
+    <string name="community_global_cardio_days">Konditionsdagar</string>
+    <string name="community_global_cardio_minutes">Konditionsminuter</string>
+    <string name="community_global_cardio_km">Konditionskilometer</string>
+    <string name="community_global_bronze">Brons</string>
+    <string name="community_global_silver">Silver</string>
+    <string name="community_global_gold">Guld</string>
+    <string name="community_global_join">Gå med</string>
+    <string name="community_global_leave">Lämna utmaningen</string>
+    <string name="community_global_earned">Uppnått %1$s</string>
 </resources>

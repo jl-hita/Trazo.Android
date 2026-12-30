@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Optioneel. TRAZO past je sets aan op basis van je antwoorden. Ongemak markeren verandert je oefeningen niet.</string>
     <string name="research_summary">Je trainingsgegevens, zonder naam en e-mailadres, worden alleen gebruikt om de schemagenerators te verbeteren. Ze worden niet verkocht of gedeeld, en je kunt dit altijd uitzetten.</string>
     <string name="research_read_all">Alles lezen</string>
+    <string name="community_global_title">Wereldwijde uitdagingen</string>
+    <string name="community_global_badges">Mijn badges</string>
+    <string name="community_global_starts">Begint op %1$s</string>
+    <string name="community_global_days">Trainingsdagen</string>
+    <string name="community_global_weeks">Weken met minstens %1$d trainingsdagen</string>
+    <string name="community_global_cardio_days">Cardiodagen</string>
+    <string name="community_global_cardio_minutes">Cardiominuten</string>
+    <string name="community_global_cardio_km">Cardiokilometers</string>
+    <string name="community_global_bronze">Brons</string>
+    <string name="community_global_silver">Zilver</string>
+    <string name="community_global_gold">Goud</string>
+    <string name="community_global_join">Meedoen</string>
+    <string name="community_global_leave">Uitdaging verlaten</string>
+    <string name="community_global_earned">Behaald op %1$s</string>
 </resources>

@@ -1225,4 +1225,18 @@
     <string name="fb_hint_access">Изборно. TRAZO ги приспособува сериите според вашите одговори. Означувањето непријатност не ги менува вежбите.</string>
     <string name="research_summary">Вашите податоци за тренинг, без име и е-пошта, би се користеле само за подобрување на генераторите на планови. Не се продаваат ниту споделуваат и можете да го исклучите кога сакате.</string>
     <string name="research_read_all">Прочитај сè</string>
+    <string name="community_global_title">Глобални предизвици</string>
+    <string name="community_global_badges">Мои значки</string>
+    <string name="community_global_starts">Почнува на %1$s</string>
+    <string name="community_global_days">Денови на тренинг</string>
+    <string name="community_global_weeks">Недели со најмалку %1$d дена тренинг</string>
+    <string name="community_global_cardio_days">Денови кардио</string>
+    <string name="community_global_cardio_minutes">Минути кардио</string>
+    <string name="community_global_cardio_km">Километри кардио</string>
+    <string name="community_global_bronze">Бронза</string>
+    <string name="community_global_silver">Сребро</string>
+    <string name="community_global_gold">Злато</string>
+    <string name="community_global_join">Приклучи се</string>
+    <string name="community_global_leave">Напушти го предизвикот</string>
+    <string name="community_global_earned">Освоена на %1$s</string>
 </resources>
