@@ -133,8 +133,8 @@ class JoinGroupViewModel(private val repository: CommunityRepository, private va
             when (val result = block()) {
                 is ApiResult.Success -> { mutable.update { it.copy(busy = false) }; done(result.value) }
                 is ApiResult.Failure -> {
-                    // A dead invitation is not offered again.
-                    if (result.error.code == "community_invite_invalid") invites.clear()
+                    // A dead invitation, or one for a group already joined, is not offered again.
+                    if (result.error.code == "community_invite_invalid" || result.error.code == "community_already_member") invites.clear()
                     if (result.error.code == "community_rules_required" && retry != null) {
                         afterRules = retry
                         mutable.update { it.copy(busy = false, needsRules = true) }

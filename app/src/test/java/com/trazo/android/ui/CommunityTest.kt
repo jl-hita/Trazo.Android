@@ -128,6 +128,13 @@ class CommunityTest {
         assertNull(invites.code)
     }
 
+    @Test fun `an invitation to a group already joined is forgotten`() {
+        val invites = Invites("ABCD234567")
+        val join = JoinGroupViewModel(CommunityRepository(api("preview" to { httpError<InvitePreview>(409, problem(409, "community_already_member")) })), invites)
+        assertEquals("community_already_member", join.state.value.error?.code)
+        assertNull(invites.code)
+    }
+
     @Test fun `someone who has not accepted the rules is asked for them and then sees the invitation`() {
         val invites = Invites("ABCD234567")
         var accepted = false
