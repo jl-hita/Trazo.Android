@@ -1281,4 +1281,8 @@
     <string name="plates_none">Alleen de stang.</string>
     <string name="plates_closest">Dichtstbij mogelijk: %1$s</string>
     <string name="login_need_email">Vul eerst je e-mailadres in.</string>
+    <string name="load_same_as_last">Zelfde gewicht als de vorige keer.</string>
+    <string name="load_more_than_last">%1$s kg meer dan de vorige keer.</string>
+    <string name="load_less_than_last">%1$s kg minder dan de vorige keer.</string>
+    <string name="onb_preview_first_week">Dit is de eerste week; de minuten zijn een schatting met warming-up en rust. Latere weken veranderen sets en inspanning en volgen wat je registreert.</string>
 </resources>

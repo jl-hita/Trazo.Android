@@ -1327,4 +1327,8 @@
     <string name="plates_none">Just the bar.</string>
     <string name="plates_closest">Closest possible: %1$s</string>
     <string name="login_need_email">Enter your email first.</string>
+    <string name="load_same_as_last">Same load as last time.</string>
+    <string name="load_more_than_last">%1$s kg more than last time.</string>
+    <string name="load_less_than_last">%1$s kg less than last time.</string>
+    <string name="onb_preview_first_week">This is the first week; the minutes are estimates that include warm-up and rest. Later weeks change sets and effort, and follow what you log.</string>
 </resources>

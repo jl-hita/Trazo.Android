@@ -200,6 +200,15 @@ fun WorkoutScreen(
             )
             ex.targetLoadKg?.let {
                 Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), style = MaterialTheme.typography.titleLarge, color = TrazoPalette.Accent)
+                val before = ex.lastPerformance?.sets?.mapNotNull { set -> set.weightKg }?.maxOrNull()
+                if (before != null && ex.mode == LoadMode.External) Text(
+                    when {
+                        it > before -> stringResource(R.string.load_more_than_last, WorkoutViewModel.formatKg(it - before))
+                        it < before -> stringResource(R.string.load_less_than_last, WorkoutViewModel.formatKg(before - it))
+                        else -> stringResource(R.string.load_same_as_last)
+                    },
+                    color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                )
             }
             ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode, state.session?.manual == true) }
             ex.replacedPerformance?.let { ReplacedInfo(ex, it, viewModel.catalog) }

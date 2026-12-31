@@ -1281,4 +1281,8 @@
     <string name="plates_none">Bara stången.</string>
     <string name="plates_closest">Närmast möjliga: %1$s</string>
     <string name="login_need_email">Skriv först din e-postadress.</string>
+    <string name="load_same_as_last">Samma vikt som senast.</string>
+    <string name="load_more_than_last">%1$s kg mer än senast.</string>
+    <string name="load_less_than_last">%1$s kg mindre än senast.</string>
+    <string name="onb_preview_first_week">Det här är första veckan; minuterna är en uppskattning med uppvärmning och vila. Senare veckor ändrar set och ansträngning och följer det du loggar.</string>
 </resources>

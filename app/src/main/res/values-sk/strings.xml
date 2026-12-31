@@ -1291,4 +1291,8 @@
     <string name="plates_none">Len os.</string>
     <string name="plates_closest">Najbližšie možné: %1$s</string>
     <string name="login_need_email">Najprv zadajte svoj e-mail.</string>
+    <string name="load_same_as_last">Rovnaká záťaž ako minule.</string>
+    <string name="load_more_than_last">O %1$s kg viac ako minule.</string>
+    <string name="load_less_than_last">O %1$s kg menej ako minule.</string>
+    <string name="onb_preview_first_week">Toto je prvý týždeň; minúty sú odhad vrátane rozcvičenia a prestávok. Ďalšie týždne menia série a úsilie a riadia sa tým, čo zaznamenáte.</string>
 </resources>

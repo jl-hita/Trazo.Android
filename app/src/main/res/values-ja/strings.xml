@@ -1276,4 +1276,8 @@
     <string name="plates_none">バーのみ。</string>
     <string name="plates_closest">最も近い重量：%1$s</string>
     <string name="login_need_email">先にメールアドレスを入力してください。</string>
+    <string name="load_same_as_last">前回と同じ重量です。</string>
+    <string name="load_more_than_last">前回より%1$s kg重くなっています。</string>
+    <string name="load_less_than_last">前回より%1$s kg軽くなっています。</string>
+    <string name="onb_preview_first_week">これは最初の週です。分数はウォームアップと休憩を含む目安です。以降の週はセット数と強度が変わり、記録内容に合わせて調整されます。</string>
 </resources>

@@ -1281,4 +1281,8 @@
     <string name="plates_none">Sadece bar.</string>
     <string name="plates_closest">En yakını: %1$s</string>
     <string name="login_need_email">Önce e-posta adresinizi yazın.</string>
+    <string name="load_same_as_last">Geçen seferle aynı ağırlık.</string>
+    <string name="load_more_than_last">Geçen seferden %1$s kg fazla.</string>
+    <string name="load_less_than_last">Geçen seferden %1$s kg az.</string>
+    <string name="onb_preview_first_week">Bu ilk hafta; dakikalar ısınma ve dinlenmeyle birlikte bir tahmindir. Sonraki haftalarda setler ve efor değişir ve kaydettiklerinizi izler.</string>
 </resources>

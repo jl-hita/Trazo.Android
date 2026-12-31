@@ -1,5 +1,9 @@
 package com.trazo.android.ui.plan
 
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.Alignment
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -74,7 +78,25 @@ fun BlockScreen(viewModel: BlockViewModel, onBack: () -> Unit) {
                         )
                     }
                 }
+                if (block.weeks.size > 1) item { WeekSets(block.weeks) }
                 items(block.weeks, key = { it.weekNumber }) { WeekSection(it) }
+            }
+        }
+    }
+}
+
+/** How the sets go up and down along the block, the current week in the accent. Each week says its figure in its own heading. */
+@Composable
+private fun WeekSets(weeks: List<BlockWeekView>) {
+    val sets = weeks.map { w -> w.sessions.sumOf { s -> s.exercises.sumOf { it.sets } } }
+    val top = (sets.maxOrNull() ?: 0).coerceAtLeast(1)
+    Row(Modifier.fillMaxWidth().clearAndSetSemantics {}, horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.Bottom) {
+        weeks.forEachIndexed { i, week ->
+            val color = if (week.isCurrent) TrazoPalette.Accent else TrazoPalette.InputBorder
+            Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(sets[i].toString(), style = MaterialTheme.typography.labelMedium, color = TrazoPalette.TextSecondary)
+                Box(Modifier.fillMaxWidth().height((48 * sets[i] / top).coerceAtLeast(2).dp).background(color, RoundedCornerShape(4.dp)))
+                Text(week.weekNumber.toString(), style = MaterialTheme.typography.labelSmall, color = TrazoPalette.Muted)
             }
         }
     }

@@ -1286,4 +1286,8 @@
     <string name="plates_none">Samo šipka.</string>
     <string name="plates_closest">Najbliže moguće: %1$s</string>
     <string name="login_need_email">Prvo upiši svoju e-poštu.</string>
+    <string name="load_same_as_last">Isto opterećenje kao prošli put.</string>
+    <string name="load_more_than_last">%1$s kg više nego prošli put.</string>
+    <string name="load_less_than_last">%1$s kg manje nego prošli put.</string>
+    <string name="onb_preview_first_week">Ovo je prva sedmica; minute su procjena sa zagrijavanjem i odmorima. Naredne sedmice mijenjaju serije i napor i prate ono što zabilježiš.</string>
 </resources>

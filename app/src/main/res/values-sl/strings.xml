@@ -1291,4 +1291,8 @@
     <string name="plates_none">Samo drog.</string>
     <string name="plates_closest">Najbližje možno: %1$s</string>
     <string name="login_need_email">Najprej vnesite svoj e-poštni naslov.</string>
+    <string name="load_same_as_last">Enako breme kot zadnjič.</string>
+    <string name="load_more_than_last">%1$s kg več kot zadnjič.</string>
+    <string name="load_less_than_last">%1$s kg manj kot zadnjič.</string>
+    <string name="onb_preview_first_week">To je prvi teden; minute so ocena z ogrevanjem in odmori. Naslednji tedni spreminjajo serije in napor ter sledijo vašim vnosom.</string>
 </resources>

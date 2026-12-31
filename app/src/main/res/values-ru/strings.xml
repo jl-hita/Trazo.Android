@@ -1291,4 +1291,8 @@
     <string name="plates_none">Только гриф.</string>
     <string name="plates_closest">Ближайшее: %1$s</string>
     <string name="login_need_email">Сначала введите адрес эл. почты.</string>
+    <string name="load_same_as_last">Тот же вес, что и в прошлый раз.</string>
+    <string name="load_more_than_last">На %1$s кг больше, чем в прошлый раз.</string>
+    <string name="load_less_than_last">На %1$s кг меньше, чем в прошлый раз.</string>
+    <string name="onb_preview_first_week">Это первая неделя; минуты указаны примерно, с разминкой и отдыхом. В следующих неделях меняются подходы и усилие с учётом ваших записей.</string>
 </resources>
