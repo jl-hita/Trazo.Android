@@ -1266,4 +1266,5 @@
     <string name="expl_f_left_out_goal">Παραλείφθηκαν ασκήσεις που δεν ταιριάζουν στον στόχο σας.</string>
     <string name="expl_f_other">Υπάρχει ακόμη ένα καταγεγραμμένο στοιχείο που αυτή η έκδοση δεν μπορεί να εμφανίσει.</string>
     <string name="paywall_cancel">Ακυρώστε όποτε θέλετε από το Google Play.</string>
+    <string name="workout_reps_needed">Γράψτε τις επαναλήψεις για να σημειώσετε το σετ.</string>
 </resources>

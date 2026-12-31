@@ -64,4 +64,21 @@ class CompletedSetTest : ViewModelTestBase() {
         vm.toggleDone(id, 0)
         assertEquals(1, vm.state.value.doneSets)
     }
+
+    @Test fun `the weight lifted is offered in the sets that were not touched`() = runTest(dispatcher) {
+        val repo = plansRepo(FakePlansApi())
+        repo.currentWeek()
+        val vm = WorkoutViewModel(repo, WorkoutDraftStore(JsonFileStore(File(tmp.root, "drafts2"))), "s1", dispatcher)
+        val id = vm.state.value.entries.first().exercise.exerciseId
+        fun weights() = vm.state.value.entries.first().sets.map { it.weight }
+        vm.updateSet(id, 0) { it.copy(weight = "77", reps = "10") }
+        vm.toggleDone(id, 0)
+        assertTrue(weights().toString(), weights().all { it == "77" })
+
+        // A set given its own weight keeps it.
+        vm.updateSet(id, 2) { it.copy(weight = "60") }
+        vm.updateSet(id, 1) { it.copy(weight = "80", reps = "8") }
+        vm.toggleDone(id, 1)
+        assertEquals("60", weights()[2])
+    }
 }

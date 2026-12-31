@@ -1276,4 +1276,5 @@
     <string name="expl_f_left_out_goal">Упражнения, плохо подходящие для вашей цели, исключены.</string>
     <string name="expl_f_other">Есть ещё одна записанная деталь, которую эта версия не может показать.</string>
     <string name="paywall_cancel">Отменить можно в любой момент в Google Play.</string>
+    <string name="workout_reps_needed">Введите повторения, чтобы отметить подход.</string>
 </resources>

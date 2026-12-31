@@ -1312,4 +1312,5 @@
     <string name="expl_f_left_out_goal">Exercises not suited to your goal were left out.</string>
     <string name="expl_f_other">There is one more recorded detail that this version can\'t show.</string>
     <string name="paywall_cancel">Cancel any time in Google Play.</string>
+    <string name="workout_reps_needed">Write the repetitions to mark this set.</string>
 </resources>

@@ -1261,4 +1261,5 @@
     <string name="expl_f_left_out_goal">目標に合わない種目は除外しました。</string>
     <string name="expl_f_other">このバージョンでは表示できない記録がほかにもあります。</string>
     <string name="paywall_cancel">Google Play からいつでも解約できます。</string>
+    <string name="workout_reps_needed">セットを記録するには回数を入力してください。</string>
 </resources>

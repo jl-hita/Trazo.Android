@@ -1266,4 +1266,5 @@
     <string name="expl_f_left_out_goal">Øvelser som passer dårlig til målet ditt, er utelatt.</string>
     <string name="expl_f_other">Det finnes enda en registrert opplysning som denne versjonen ikke kan vise.</string>
     <string name="paywall_cancel">Si opp når som helst i Google Play.</string>
+    <string name="workout_reps_needed">Skriv inn repetisjonene for å markere settet.</string>
 </resources>

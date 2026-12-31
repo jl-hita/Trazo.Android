@@ -1261,4 +1261,5 @@
     <string name="expl_f_left_out_goal">已排除不适合您目标的动作。</string>
     <string name="expl_f_other">还有一条记录是此版本无法显示的。</string>
     <string name="paywall_cancel">可随时在 Google Play 中取消。</string>
+    <string name="workout_reps_needed">填写次数后才能标记该组。</string>
 </resources>

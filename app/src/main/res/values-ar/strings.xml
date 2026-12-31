@@ -1286,4 +1286,5 @@
     <string name="expl_f_left_out_goal">استُبعدت تمارين لا تناسب هدفك.</string>
     <string name="expl_f_other">توجد معلومة مسجلة أخرى لا يستطيع هذا الإصدار عرضها.</string>
     <string name="paywall_cancel">يمكنك الإلغاء في أي وقت من Google Play.</string>
+    <string name="workout_reps_needed">اكتب عدد التكرارات لتعليم المجموعة.</string>
 </resources>
