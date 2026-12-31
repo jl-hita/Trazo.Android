@@ -1286,4 +1286,8 @@
     <string name="plates_none">Només la barra.</string>
     <string name="plates_closest">El més proper possible: %1$s</string>
     <string name="login_need_email">Escriu primer el teu correu.</string>
+    <string name="load_same_as_last">La mateixa càrrega que l\'última vegada.</string>
+    <string name="load_more_than_last">%1$s kg més que l\'última vegada.</string>
+    <string name="load_less_than_last">%1$s kg menys que l\'última vegada.</string>
+    <string name="onb_preview_first_week">Aquesta és la primera setmana; els minuts són una estimació amb escalfament i descansos. Les següents canvien sèries i esforç, i segueixen el que registris.</string>
 </resources>

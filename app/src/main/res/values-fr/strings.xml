@@ -1286,4 +1286,8 @@
     <string name="plates_none">La barre seule.</string>
     <string name="plates_closest">Au plus proche : %1$s</string>
     <string name="login_need_email">Saisissez d\'abord votre e-mail.</string>
+    <string name="load_same_as_last">Même charge que la dernière fois.</string>
+    <string name="load_more_than_last">%1$s kg de plus que la dernière fois.</string>
+    <string name="load_less_than_last">%1$s kg de moins que la dernière fois.</string>
+    <string name="onb_preview_first_week">Voici la première semaine ; les minutes sont une estimation, échauffement et repos compris. Les suivantes changent les séries et l\'effort, et suivent ce que vous enregistrez.</string>
 </resources>

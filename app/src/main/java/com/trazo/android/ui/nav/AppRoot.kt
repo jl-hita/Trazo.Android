@@ -316,6 +316,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         recap = {
                             val recapVm: com.trazo.android.ui.journal.RecapViewModel = containerViewModel { com.trazo.android.ui.journal.RecapViewModel(it.journal) }
                             com.trazo.android.ui.journal.WeekRecap(recapVm, version = delivered, onOpen = { nav.navigateTab(Routes.PROGRESS) })
+                            androidx.compose.foundation.layout.Spacer(Modifier.height(12.dp))
                             com.trazo.android.ui.account.ResearchCard(c.researchPrompt)
                         },
                         weekExtra = { week -> com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) }) }

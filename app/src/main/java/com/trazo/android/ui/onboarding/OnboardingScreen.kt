@@ -382,7 +382,9 @@ private fun PreviewWeek(preview: PlanPreview, error: com.trazo.android.data.net.
         Text(stringResource(R.string.onb_preview_title), style = MaterialTheme.typography.titleLarge)
         Text(stringResource(R.string.onb_preview_intro), color = TrazoPalette.TextSecondary)
         preview.notices?.forEach { Notice(it) }
-        preview.sessions.forEach { session ->
+        Text(stringResource(R.string.onb_preview_first_week), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        val order = Labels.inWeekOrder(preview.sessions.mapNotNull { it.day }.distinct())
+        preview.sessions.sortedBy { order.indexOf(it.day) }.forEach { session ->
             TrazoCard {
                 Text(session.title, style = MaterialTheme.typography.titleMedium)
                 Text(

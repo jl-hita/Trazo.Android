@@ -190,7 +190,24 @@ private fun MuscleRow(m: MuscleVolume) {
             }
         }
     }
+    m.prescribedPerSevenDays?.takeIf { it > 0 }?.let { PlannedBar(m.setsByWeek.lastOrNull() ?: 0.0, it) }
     if (breakdown != null) VolumeBreakdownDetail(breakdown, detail) { detail = !detail }
+    }
+}
+
+/** This week's sets as a line against what the plan asks: the figures are written above, so the bar says nothing more to a screen reader. */
+@Composable
+private fun PlannedBar(done: Double, planned: Double) {
+    val track = TrazoPalette.Border
+    val fill = TrazoPalette.Accent
+    val mark = TrazoPalette.Text
+    val top = (maxOf(done, planned) * 1.15).toFloat()
+    Canvas(Modifier.fillMaxWidth().padding(bottom = 6.dp).height(8.dp)) {
+        val y = size.height / 2
+        drawLine(track, Offset(0f, y), Offset(size.width, y), strokeWidth = 4.dp.toPx(), cap = StrokeCap.Round)
+        if (done > 0) drawLine(fill, Offset(0f, y), Offset(size.width * (done.toFloat() / top), y), strokeWidth = 4.dp.toPx(), cap = StrokeCap.Round)
+        val x = size.width * (planned.toFloat() / top)
+        drawLine(mark, Offset(x, 0f), Offset(x, size.height), strokeWidth = 2.dp.toPx())
     }
 }
 

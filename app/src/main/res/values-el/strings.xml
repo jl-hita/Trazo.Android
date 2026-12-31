@@ -1281,4 +1281,8 @@
     <string name="plates_none">Μόνο η μπάρα.</string>
     <string name="plates_closest">Το πλησιέστερο: %1$s</string>
     <string name="login_need_email">Γράψτε πρώτα το email σας.</string>
+    <string name="load_same_as_last">Ίδιο φορτίο με την προηγούμενη φορά.</string>
+    <string name="load_more_than_last">%1$s kg περισσότερα από την προηγούμενη φορά.</string>
+    <string name="load_less_than_last">%1$s kg λιγότερα από την προηγούμενη φορά.</string>
+    <string name="onb_preview_first_week">Αυτή είναι η πρώτη εβδομάδα· τα λεπτά είναι εκτίμηση με ζέσταμα και διαλείμματα. Οι επόμενες αλλάζουν σετ και προσπάθεια και ακολουθούν όσα καταγράφετε.</string>
 </resources>

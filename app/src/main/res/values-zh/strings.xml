@@ -1276,4 +1276,8 @@
     <string name="plates_none">仅杠铃杆。</string>
     <string name="plates_closest">最接近：%1$s</string>
     <string name="login_need_email">请先输入邮箱。</string>
+    <string name="load_same_as_last">与上次重量相同。</string>
+    <string name="load_more_than_last">比上次多 %1$s kg。</string>
+    <string name="load_less_than_last">比上次少 %1$s kg。</string>
+    <string name="onb_preview_first_week">这是第一周；时长为包含热身和休息的估算值。之后几周的组数和强度会变化，并根据你的记录调整。</string>
 </resources>

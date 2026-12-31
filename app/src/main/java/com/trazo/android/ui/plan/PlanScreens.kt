@@ -1,5 +1,7 @@
 package com.trazo.android.ui.plan
 
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.background
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.clickable
@@ -482,6 +484,7 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                     }
                 }
                 item { SectionTitle(stringResource(R.string.overview_phases)) }
+                item { PhaseStrip(plan.macrocycle.phases, plan.currentPhase) }
                 items(plan.macrocycle.phases, key = { it.sequence }) { phase ->
                     TrazoCard {
                         Text(phase.name, style = MaterialTheme.typography.titleMedium)
@@ -558,9 +561,12 @@ fun AdaptationsScreen(viewModel: AdaptationsViewModel, onBack: () -> Unit) {
                 }
                 items(history.entries, key = { it.id }) { entry ->
                     TrazoCard {
+                        Text(formatDate(entry.at.take(10)), color = TrazoPalette.Muted, style = MaterialTheme.typography.labelMedium)
                         Text(entry.summary, style = MaterialTheme.typography.titleMedium, color = if (entry.changed) TrazoPalette.Text else TrazoPalette.TextSecondary)
                         if (entry.explanation.isNotBlank() && entry.explanation != entry.summary)
                             Text(entry.explanation, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                        val touched = entry.exercises.map { it.name }.filterNot { entry.summary.contains(it) || entry.explanation.contains(it) }
+                        if (entry.changed && touched.isNotEmpty()) Text(touched.joinToString(", "), style = MaterialTheme.typography.bodySmall)
                         val source = listOfNotNull(entry.sourceSession, entry.sourceDate?.let { formatDate(it) }).joinToString(" · ")
                         if (source.isNotBlank()) Text(stringResource(R.string.adjustments_after, source), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
                     }
@@ -612,5 +618,22 @@ private fun PriorityLiftSummary(plan: PlanView) {
                 else -> stringResource(R.string.overview_lift_applied, name(item.family), exercises, item.sessionsPerWeek)
             }
         )
+    }
+}
+
+/**
+ * The whole plan at a glance: one segment per phase, as long as it lasts, the current one in the accent. The cards below name
+ * and date each one, so the line is decoration for a screen reader.
+ */
+@Composable
+private fun PhaseStrip(phases: List<com.trazo.android.data.model.PhaseView>, current: Int?) {
+    Row(Modifier.fillMaxWidth().clearAndSetSemantics {}, horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+        phases.forEach { phase ->
+            val length = (phase.endPeriod - phase.startPeriod + 1).coerceAtLeast(1)
+            Column(Modifier.weight(length.toFloat()), horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally) {
+                Box(Modifier.fillMaxWidth().height(8.dp).background(if (phase.sequence == current) TrazoPalette.Accent else TrazoPalette.InputBorder, RoundedCornerShape(4.dp)))
+                Text(phase.sequence.toString(), color = if (phase.sequence == current) TrazoPalette.Accent else TrazoPalette.Muted, style = MaterialTheme.typography.labelSmall)
+            }
+        }
     }
 }

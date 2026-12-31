@@ -1276,4 +1276,8 @@
     <string name="plates_none">바만.</string>
     <string name="plates_closest">가장 가까운 무게: %1$s</string>
     <string name="login_need_email">먼저 이메일을 입력하세요.</string>
+    <string name="load_same_as_last">지난번과 같은 중량입니다.</string>
+    <string name="load_more_than_last">지난번보다 %1$s kg 늘었습니다.</string>
+    <string name="load_less_than_last">지난번보다 %1$s kg 줄었습니다.</string>
+    <string name="onb_preview_first_week">첫 주입니다. 시간은 워밍업과 휴식을 포함한 예상치입니다. 이후 주에는 세트와 강도가 바뀌며 기록에 맞춰 조정됩니다.</string>
 </resources>
