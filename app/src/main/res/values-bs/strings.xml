@@ -1271,4 +1271,5 @@
     <string name="expl_f_left_out_goal">Izostavljene su vježbe neprikladne za vaš cilj.</string>
     <string name="expl_f_other">Zabilježen je još jedan podatak koji ova verzija ne može prikazati.</string>
     <string name="paywall_cancel">Otkažite bilo kada u Google Playu.</string>
+    <string name="workout_reps_needed">Upišite ponavljanja da biste označili seriju.</string>
 </resources>

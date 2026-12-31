@@ -237,7 +237,19 @@ class WorkoutViewModel(
         if (!set.done && parseReps(set.reps) == null) return
         updateSet(exerciseId, index) { it.copy(done = !it.done) }
         if (set.done) return
+        carryWeight(exerciseId, index)
         if (carried(entry, index) != null) continueTechnique(exerciseId, index) else restAfter(exerciseId, index)
+    }
+
+    /** The weight just lifted is offered in the sets that follow and were not touched: empty, or still with the starting proposal. */
+    private fun carryWeight(exerciseId: String, index: Int) {
+        val entry = entryOf(exerciseId) ?: return
+        val weight = entry.sets.getOrNull(index)?.weight?.takeIf { entry.exercise.mode.asksForWeight && parseWeight(it) != null } ?: return
+        val proposed = proposedLoad(entry.exercise, _state.value.session?.manual == true)?.let(::formatKg).orEmpty()
+        entry.sets.forEachIndexed { i, set ->
+            if (i > index && !set.done && set.weight != weight && (set.weight.isBlank() || set.weight == proposed))
+                updateSet(exerciseId, i) { it.copy(weight = weight) }
+        }
     }
 
     /**

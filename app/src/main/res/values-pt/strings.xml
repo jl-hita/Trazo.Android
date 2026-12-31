@@ -1271,4 +1271,5 @@
     <string name="expl_f_left_out_goal">Ficaram de fora exercícios pouco adequados ao seu objetivo.</string>
     <string name="expl_f_other">Há outro dado registado que esta versão não consegue mostrar.</string>
     <string name="paywall_cancel">Cancele quando quiser no Google Play.</string>
+    <string name="workout_reps_needed">Escreva as repetições para marcar a série.</string>
 </resources>

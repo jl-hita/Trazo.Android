@@ -1266,4 +1266,5 @@
     <string name="expl_f_left_out_goal">Oefeningen die niet goed bij je doel passen, zijn weggelaten.</string>
     <string name="expl_f_other">Er is nog een gegeven vastgelegd dat deze versie niet kan tonen.</string>
     <string name="paywall_cancel">Altijd opzegbaar via Google Play.</string>
+    <string name="workout_reps_needed">Vul de herhalingen in om de set af te vinken.</string>
 </resources>

@@ -1276,4 +1276,5 @@
     <string name="expl_f_left_out_goal">Vaje, neprimerne za vaš cilj, so izpuščene.</string>
     <string name="expl_f_other">Zabeležen je še en podatek, ki ga ta različica ne zna prikazati.</string>
     <string name="paywall_cancel">Kadar koli prekličete v Google Play.</string>
+    <string name="workout_reps_needed">Vpišite ponovitve, da označite serijo.</string>
 </resources>

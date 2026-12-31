@@ -32,10 +32,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -309,7 +314,8 @@ fun WorkoutScreen(
             onAllow = exactAlarm.allow, onDecline = { exactAlarm.decline(); exactAlarmDeclined = true }
         )
         state.rest?.let { RestBar(it, viewModel::adjustRest, viewModel::skipRest) }
-        if (!typing) TrazoButton(onClick = { showFinish = true }, modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_finish)) }
+        // It stands out once there is nothing left to do; before that it does not compete with the sets.
+        if (!typing) TrazoButton(onClick = { showFinish = true }, secondary = state.doneSets < state.allSets, modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_finish)) }
     }
 
     if (confirmLeave) AlertDialog(
@@ -430,6 +436,8 @@ private fun QuickActions(entry: ExerciseEntry, onStep: (Double) -> Unit, onRepea
     val repeatable = WorkoutViewModel.repeatable(entry, index) != null
     if (!weighs && !repeatable) return
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        // Which set the buttons change.
+        Text(stringResource(R.string.workout_set, index + 1), Modifier.align(Alignment.CenterVertically), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelMedium)
         if (weighs) listOf(-WorkoutViewModel.WEIGHT_STEP, WorkoutViewModel.WEIGHT_STEP).forEach { step ->
             val label = (if (step > 0) "+" else "−") + WorkoutViewModel.formatKg(kotlin.math.abs(step)) + "\u00A0kg"
             OutlinedButton(onClick = { onStep(step) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(label) }
@@ -566,6 +574,9 @@ private fun RirRow(value: String, meaning: String, style: TextStyle) {
 private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
     val haptics = LocalHapticFeedback.current
     val stacked = stackedSets()
+    // Marking a set with no repetitions says what is missing and takes the person to the field.
+    var missing by remember { mutableStateOf(false) }
+    val repsField = remember { FocusRequester() }
     if (stacked) Text(title, style = MaterialTheme.typography.bodySmall)
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         if (!stacked) Text(title, Modifier.width(setTitleWidth()), style = MaterialTheme.typography.bodySmall)
@@ -576,18 +587,27 @@ private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: 
         // A value out of range is not sent: it is shown as wrong instead of being dropped without a word.
         // An exercise with no weight to say has no field for it.
         if (mode.asksForWeight) TrazoField(set.weight, { v -> onChange { it.copy(weight = v) } }, Modifier.weight(1.2f).semantics { contentDescription = weight },
-            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal, imeAction = ImeAction.Next),
             isError = set.weight.isNotBlank() && WorkoutViewModel.parseWeight(set.weight) == null)
-        TrazoField(set.reps, { v -> onChange { it.copy(reps = v.filter(Char::isDigit).take(3)) } }, Modifier.weight(0.9f).semantics { contentDescription = reps },
-            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-            isError = set.reps.isNotBlank() && WorkoutViewModel.parseReps(set.reps) == null)
+        TrazoField(set.reps, { v -> onChange { it.copy(reps = v.filter(Char::isDigit).take(3)) } }, Modifier.weight(0.9f).focusRequester(repsField).semantics { contentDescription = reps },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Next),
+            isError = (missing && set.reps.isBlank()) || (set.reps.isNotBlank() && WorkoutViewModel.parseReps(set.reps) == null))
         TrazoField(set.rir, { v -> onChange { it.copy(rir = v) } }, Modifier.weight(0.8f).semantics { contentDescription = rir },
-            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal, imeAction = ImeAction.Done),
             isError = set.rir.isNotBlank() && WorkoutViewModel.parseRir(set.rir) == null)
         val label = if (set.done) doneLabel else markLabel
         FilledIconToggleButton(
             checked = set.done,
-            onCheckedChange = { on -> if (on) haptics.performHapticFeedback(HapticFeedbackType.Confirm); onToggle() },
+            onCheckedChange = { on ->
+                if (on && WorkoutViewModel.parseReps(set.reps) == null) {
+                    missing = true
+                    repsField.requestFocus()
+                } else {
+                    missing = false
+                    if (on) haptics.performHapticFeedback(HapticFeedbackType.Confirm)
+                    onToggle()
+                }
+            },
             modifier = Modifier.size(MinTouch).semantics { contentDescription = label },
             colors = IconButtonDefaults.filledIconToggleButtonColors(
                 containerColor = TrazoPalette.SecondaryButton, contentColor = TrazoPalette.TextSecondary,
@@ -595,6 +615,9 @@ private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: 
             )
         ) { Icon(Icons.Filled.Check, contentDescription = null) }
     }
+    if (missing && set.reps.isBlank())
+        Text(stringResource(R.string.workout_reps_needed), color = TrazoPalette.Error, style = MaterialTheme.typography.bodySmall,
+            modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
 }
 
 @Composable

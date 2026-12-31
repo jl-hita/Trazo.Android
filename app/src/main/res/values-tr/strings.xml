@@ -1266,4 +1266,5 @@
     <string name="expl_f_left_out_goal">Hedefinize uygun olmayan egzersizler dışarıda bırakıldı.</string>
     <string name="expl_f_other">Bu sürümün gösteremediği bir kayıtlı ayrıntı daha var.</string>
     <string name="paywall_cancel">İstediğiniz zaman Google Play\'den iptal edebilirsiniz.</string>
+    <string name="workout_reps_needed">Seti işaretlemek için tekrar sayısını yazın.</string>
 </resources>
