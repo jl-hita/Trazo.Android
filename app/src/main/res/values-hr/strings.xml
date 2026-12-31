@@ -1277,4 +1277,12 @@
     <string name="manual_need_day">Dodajte barem jedan dan treninga.</string>
     <string name="manual_need_exercise">Svaka rutina treba barem jednu vježbu.</string>
     <string name="expl_f_lost_more">Razmatrane su, među ostalima: %1$s.</string>
+    <string name="finish_minutes">Minute</string>
+    <string name="exercise_options">Mogućnosti vježbe</string>
+    <string name="workout_warmup_suggested">Prijedlog: %1$s</string>
+    <string name="plates_title">Utezi</string>
+    <string name="plates_bar">Šipka</string>
+    <string name="plates_per_side">Sa svake strane: %1$s</string>
+    <string name="plates_none">Samo šipka.</string>
+    <string name="plates_closest">Najbliže moguće: %1$s</string>
 </resources>

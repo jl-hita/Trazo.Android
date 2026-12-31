@@ -4,6 +4,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
@@ -169,12 +171,6 @@ fun LoadModeTag(mode: LoadMode) {
     Text(stringResource(text), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
 }
 
-/** "Series de calentamiento: 2 — nota", or null when the exercise has none. Shared by the session and the workout. */
-@Composable
-fun warmupText(ex: ExerciseView): String? = ex.warmupSets?.takeIf { it > 0 }?.let {
-    stringResource(R.string.session_warmup, it) + (ex.warmupNote?.takeIf(String::isNotBlank)?.let { n -> " — $n" } ?: "")
-}
-
 @Composable
 fun ExercisePrescription(
     ex: ExerciseView, onExercise: (String) -> Unit, onSwap: (() -> Unit)? = null, onInfo: (() -> Unit)? = null,
@@ -194,10 +190,21 @@ fun ExercisePrescription(
                 exerciseImageUrl(ex.exerciseId), ex.name, 56.dp,
                 if (onInfo != null) Modifier.clickable(onClickLabel = explain, onClick = onInfo) else Modifier
             )
-            Column {
+            Column(Modifier.weight(1f)) {
                 Text(ex.name, style = MaterialTheme.typography.titleMedium)
                 Text(Labels.muscles(ex.primaryMuscles), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                 LoadModeTag(ex.mode)
+            }
+            // The actions of an exercise wait in one menu instead of a row of links under every card.
+            var menu by remember { mutableStateOf(false) }
+            Box {
+                val options = stringResource(R.string.exercise_options)
+                IconButton(onClick = { menu = true }, modifier = Modifier.size(MinTouch)) { Icon(Icons.Filled.MoreVert, contentDescription = options) }
+                DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                    if (onSwap != null) DropdownMenuItem(text = { Text(stringResource(R.string.workout_swap)) }, onClick = { menu = false; onSwap() })
+                    DropdownMenuItem(text = { Text(stringResource(R.string.session_view_exercise)) }, onClick = { menu = false; onExercise(ex.exerciseId) })
+                    if (onExplain != null) DropdownMenuItem(text = { Text(stringResource(R.string.expl_link)) }, onClick = { menu = false; onExplain() })
+                }
             }
         }
         val parts = buildList {
@@ -205,7 +212,7 @@ fun ExercisePrescription(
             ex.targetRir?.let { add(stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it))) }
             add(stringResource(R.string.session_rest, Labels.clock(ex.restSeconds)))
         }
-        Text(parts.joinToString(" · "))
+        Text(parts.joinToString(" · "), style = MaterialTheme.typography.titleSmall)
         supersetText?.let { Text(it, color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall) }
         ex.technique?.let {
             Text(techniqueSummary(it), color = TrazoPalette.Link)
@@ -216,7 +223,8 @@ fun ExercisePrescription(
         // Never done and no target: the weight is the person's to choose today (only for a load that is moved).
         if (ex.targetLoadKg == null && ex.lastPerformance == null && ex.mode == LoadMode.External) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         advice()
-        warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
+        // The count here; how to do them is said once, on the screen of the workout.
+        ex.warmupSets?.takeIf { it > 0 }?.let { Text(stringResource(R.string.session_warmup, it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
         if (ex.swappedFromExerciseId != null) Text(stringResource(R.string.session_swapped), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         if (!done.isNullOrEmpty()) {
             SectionTitle(stringResource(R.string.session_done_sets))
@@ -231,12 +239,6 @@ fun ExercisePrescription(
                     color = if (set.completed) TrazoPalette.Text else TrazoPalette.TextSecondary
                 )
             }
-        }
-        @OptIn(ExperimentalLayoutApi::class)
-        FlowRow {
-            if (onSwap != null) TrazoLink(onClick = onSwap, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_swap)) }
-            TrazoLink(onClick = { onExercise(ex.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.session_view_exercise)) }
-            if (onExplain != null) TrazoLink(onClick = onExplain, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.expl_link)) }
         }
     }
 }

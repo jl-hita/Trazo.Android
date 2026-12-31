@@ -64,7 +64,7 @@ data class AddExerciseState(
 sealed interface FinishState {
     data object Idle : FinishState
     data object Sending : FinishState
-    data class Done(val result: LogResult?, val queued: Boolean) : FinishState
+    data class Done(val result: LogResult?, val queued: Boolean, val summary: WorkoutSummary? = null) : FinishState
     data class Failed(val error: ApiError) : FinishState
 }
 
@@ -121,6 +121,8 @@ class WorkoutViewModel(
     val state: StateFlow<WorkoutState> = _state.asStateFlow()
     private var timer: Job? = null
     private var restEndsAt = 0L
+    /** When the first set was marked in this run of the screen; unknown after the app was closed. */
+    private var startedAt = 0L
 
     /** Whether anything was ever logged, as far as the phone knows; when it cannot tell, it says yes and the question is asked. */
     val hasTrainedBefore: Boolean
@@ -237,6 +239,7 @@ class WorkoutViewModel(
         if (!set.done && parseReps(set.reps) == null) return
         updateSet(exerciseId, index) { it.copy(done = !it.done) }
         if (set.done) return
+        if (startedAt == 0L) startedAt = clock()
         carryWeight(exerciseId, index)
         if (carried(entry, index) != null) continueTechnique(exerciseId, index) else restAfter(exerciseId, index)
     }
@@ -451,13 +454,19 @@ class WorkoutViewModel(
             val request = buildLogRequest(s.entries, form, muscles = s.muscles, discomfort = s.discomfort, loadAnswers = s.loadAnswers)
             val outcome = plans.submitLog(session.id, request)
             val next = when (outcome) {
-                is LogOutcome.Sent -> FinishState.Done(outcome.result, queued = false)
-                LogOutcome.Queued -> FinishState.Done(null, queued = true)
+                is LogOutcome.Sent -> FinishState.Done(outcome.result, queued = false, summary = summaryOf(s, form))
+                LogOutcome.Queued -> FinishState.Done(null, queued = true, summary = summaryOf(s, form))
                 is LogOutcome.Rejected -> FinishState.Failed(outcome.error)
             }
             if (next is FinishState.Done) { withContext(draftWriter) { drafts.delete(session.id) }; timer?.cancel(); alarms.cancel() }
             _state.update { it.copy(finish = next, rest = if (next is FinishState.Done) null else it.rest) }
         }
+    }
+
+    private fun summaryOf(state: WorkoutState, form: FinishForm): WorkoutSummary {
+        // A workout registered on another day says nothing about how long it took.
+        val minutes = startedAt.takeIf { it > 0 && form.performedOn == null }?.let { ((clock() - it) / 60_000).toInt() }?.takeIf { it in 1..600 }
+        return WorkoutSummaries.of(state.entries, minutes)
     }
 
     fun dismissFinishError() = _state.update { it.copy(finish = FinishState.Idle) }

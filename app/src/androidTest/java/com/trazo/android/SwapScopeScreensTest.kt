@@ -83,6 +83,13 @@ class SwapScopeScreensTest {
     private fun waitUntilGone(text: String) =
         compose.waitUntil(10_000) { compose.onAllNodes(androidx.compose.ui.test.hasText(text)).fetchSemanticsNodes().isEmpty() }
 
+    /** In the session detail the swap waits in the menu of the exercise. */
+    private fun openOptions() {
+        val options = androidx.compose.ui.test.hasContentDescription(text(R.string.exercise_options))
+        compose.waitUntil(10_000) { compose.onAllNodes(options).fetchSemanticsNodes().isNotEmpty() }
+        compose.onNode(options).performScrollTo().performClick()
+    }
+
     private fun chooseReplacement() {
         waitFor(text(R.string.workout_swap))
         compose.onNodeWithText(text(R.string.workout_swap)).performScrollTo().performClick()
@@ -124,11 +131,11 @@ class SwapScopeScreensTest {
 
     @Test fun workoutCancelChangesNothing() { showWorkout(); chooseReplacement(); cancelled() }
 
-    @Test fun sessionSwapsThisSessionOnly() { showSession(); chooseReplacement(); answer(R.string.workout_swap_scope_session); sent(false) }
+    @Test fun sessionSwapsThisSessionOnly() { showSession(); openOptions(); chooseReplacement(); answer(R.string.workout_swap_scope_session); sent(false) }
 
-    @Test fun sessionSwapsTheRestOfTheBlock() { showSession(); chooseReplacement(); answer(R.string.workout_swap_scope_block); sent(true) }
+    @Test fun sessionSwapsTheRestOfTheBlock() { showSession(); openOptions(); chooseReplacement(); answer(R.string.workout_swap_scope_block); sent(true) }
 
-    @Test fun sessionCancelChangesNothing() { showSession(); chooseReplacement(); cancelled() }
+    @Test fun sessionCancelChangesNothing() { showSession(); openOptions(); chooseReplacement(); cancelled() }
 
     private companion object {
         const val REPLACEMENT_ID = "machine-chest-press"

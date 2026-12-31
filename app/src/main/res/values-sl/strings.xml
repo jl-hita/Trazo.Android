@@ -1282,4 +1282,12 @@
     <string name="manual_need_day">Dodajte vsaj en dan vadbe.</string>
     <string name="manual_need_exercise">Vsaka rutina potrebuje vsaj eno vajo.</string>
     <string name="expl_f_lost_more">Med drugim so bile upoštevane tudi: %1$s.</string>
+    <string name="finish_minutes">Minute</string>
+    <string name="exercise_options">Možnosti vaje</string>
+    <string name="workout_warmup_suggested">Predlog: %1$s</string>
+    <string name="plates_title">Uteži</string>
+    <string name="plates_bar">Drog</string>
+    <string name="plates_per_side">Na vsaki strani: %1$s</string>
+    <string name="plates_none">Samo drog.</string>
+    <string name="plates_closest">Najbližje možno: %1$s</string>
 </resources>

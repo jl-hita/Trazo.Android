@@ -1318,4 +1318,12 @@
     <string name="manual_need_day">Add at least one training day.</string>
     <string name="manual_need_exercise">Every routine needs at least one exercise.</string>
     <string name="expl_f_lost_more">Also considered, among others: %1$s.</string>
+    <string name="finish_minutes">Minutes</string>
+    <string name="exercise_options">Exercise options</string>
+    <string name="workout_warmup_suggested">Suggested: %1$s</string>
+    <string name="plates_title">Plates</string>
+    <string name="plates_bar">Bar</string>
+    <string name="plates_per_side">On each side: %1$s</string>
+    <string name="plates_none">Just the bar.</string>
+    <string name="plates_closest">Closest possible: %1$s</string>
 </resources>

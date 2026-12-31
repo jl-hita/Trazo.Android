@@ -1282,4 +1282,12 @@
     <string name="manual_need_day">Добавьте хотя бы один тренировочный день.</string>
     <string name="manual_need_exercise">В каждой тренировке нужно хотя бы одно упражнение.</string>
     <string name="expl_f_lost_more">Рассматривались также, среди прочих: %1$s.</string>
+    <string name="finish_minutes">Минуты</string>
+    <string name="exercise_options">Действия с упражнением</string>
+    <string name="workout_warmup_suggested">Предлагаем: %1$s</string>
+    <string name="plates_title">Блины</string>
+    <string name="plates_bar">Гриф</string>
+    <string name="plates_per_side">С каждой стороны: %1$s</string>
+    <string name="plates_none">Только гриф.</string>
+    <string name="plates_closest">Ближайшее: %1$s</string>
 </resources>

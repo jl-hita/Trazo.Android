@@ -1277,4 +1277,12 @@
     <string name="manual_need_day">Aggiungi almeno un giorno di allenamento.</string>
     <string name="manual_need_exercise">Ogni routine richiede almeno un esercizio.</string>
     <string name="expl_f_lost_more">Sono stati valutati anche, tra gli altri: %1$s.</string>
+    <string name="finish_minutes">Minuti</string>
+    <string name="exercise_options">Opzioni esercizio</string>
+    <string name="workout_warmup_suggested">Suggerimento: %1$s</string>
+    <string name="plates_title">Dischi</string>
+    <string name="plates_bar">Bilanciere</string>
+    <string name="plates_per_side">Su ogni lato: %1$s</string>
+    <string name="plates_none">Solo il bilanciere.</string>
+    <string name="plates_closest">Il più vicino possibile: %1$s</string>
 </resources>

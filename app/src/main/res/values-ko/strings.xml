@@ -1267,4 +1267,12 @@
     <string name="manual_need_day">훈련일을 하루 이상 추가하세요.</string>
     <string name="manual_need_exercise">각 루틴에 운동을 하나 이상 추가하세요.</string>
     <string name="expl_f_lost_more">그 밖에 %1$s 등도 검토했습니다.</string>
+    <string name="finish_minutes">분</string>
+    <string name="exercise_options">운동 옵션</string>
+    <string name="workout_warmup_suggested">추천: %1$s</string>
+    <string name="plates_title">원판</string>
+    <string name="plates_bar">바</string>
+    <string name="plates_per_side">한쪽: %1$s</string>
+    <string name="plates_none">바만.</string>
+    <string name="plates_closest">가장 가까운 무게: %1$s</string>
 </resources>

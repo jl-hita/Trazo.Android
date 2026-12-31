@@ -1292,4 +1292,12 @@
     <string name="manual_need_day">أضف يوم تمرين واحدًا على الأقل.</string>
     <string name="manual_need_exercise">يحتاج كل روتين إلى تمرين واحد على الأقل.</string>
     <string name="expl_f_lost_more">كما أُخذت في الاعتبار، من بين تمارين أخرى: %1$s.</string>
+    <string name="finish_minutes">دقائق</string>
+    <string name="exercise_options">خيارات التمرين</string>
+    <string name="workout_warmup_suggested">اقتراح: %1$s</string>
+    <string name="plates_title">الأقراص</string>
+    <string name="plates_bar">البار</string>
+    <string name="plates_per_side">على كل جانب: %1$s</string>
+    <string name="plates_none">البار فقط.</string>
+    <string name="plates_closest">أقرب وزن ممكن: %1$s</string>
 </resources>

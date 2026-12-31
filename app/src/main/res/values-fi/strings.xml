@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">Lisää vähintään yksi harjoituspäivä.</string>
     <string name="manual_need_exercise">Jokaisessa rutiinissa on oltava vähintään yksi liike.</string>
     <string name="expl_f_lost_more">Myös harkittiin muun muassa: %1$s.</string>
+    <string name="finish_minutes">Minuuttia</string>
+    <string name="exercise_options">Liikkeen toiminnot</string>
+    <string name="workout_warmup_suggested">Ehdotus: %1$s</string>
+    <string name="plates_title">Levypainot</string>
+    <string name="plates_bar">Tanko</string>
+    <string name="plates_per_side">Kummallekin puolelle: %1$s</string>
+    <string name="plates_none">Pelkkä tanko.</string>
+    <string name="plates_closest">Lähin mahdollinen: %1$s</string>
 </resources>

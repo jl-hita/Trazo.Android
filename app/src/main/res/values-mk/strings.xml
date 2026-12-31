@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">Додајте барем еден ден за тренинг.</string>
     <string name="manual_need_exercise">Секоја рутина треба барем една вежба.</string>
     <string name="expl_f_lost_more">Беа разгледани и, меѓу другите: %1$s.</string>
+    <string name="finish_minutes">Минути</string>
+    <string name="exercise_options">Опции за вежбата</string>
+    <string name="workout_warmup_suggested">Предлог: %1$s</string>
+    <string name="plates_title">Тегови</string>
+    <string name="plates_bar">Шипка</string>
+    <string name="plates_per_side">На секоја страна: %1$s</string>
+    <string name="plates_none">Само шипката.</string>
+    <string name="plates_closest">Најблиску можно: %1$s</string>
 </resources>

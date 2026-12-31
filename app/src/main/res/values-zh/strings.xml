@@ -1267,4 +1267,12 @@
     <string name="manual_need_day">请至少添加一个训练日。</string>
     <string name="manual_need_exercise">每个训练日程至少需要一个动作。</string>
     <string name="expl_f_lost_more">还考虑过：%1$s 等。</string>
+    <string name="finish_minutes">分钟</string>
+    <string name="exercise_options">动作选项</string>
+    <string name="workout_warmup_suggested">建议：%1$s</string>
+    <string name="plates_title">杠铃片</string>
+    <string name="plates_bar">杠铃杆</string>
+    <string name="plates_per_side">每侧：%1$s</string>
+    <string name="plates_none">仅杠铃杆。</string>
+    <string name="plates_closest">最接近：%1$s</string>
 </resources>

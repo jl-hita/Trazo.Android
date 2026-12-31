@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">Voeg minstens één trainingsdag toe.</string>
     <string name="manual_need_exercise">Elke routine heeft minstens één oefening nodig.</string>
     <string name="expl_f_lost_more">Ook overwogen, onder andere: %1$s.</string>
+    <string name="finish_minutes">Minuten</string>
+    <string name="exercise_options">Opties voor de oefening</string>
+    <string name="workout_warmup_suggested">Voorstel: %1$s</string>
+    <string name="plates_title">Schijven</string>
+    <string name="plates_bar">Stang</string>
+    <string name="plates_per_side">Per kant: %1$s</string>
+    <string name="plates_none">Alleen de stang.</string>
+    <string name="plates_closest">Dichtstbij mogelijk: %1$s</string>
 </resources>

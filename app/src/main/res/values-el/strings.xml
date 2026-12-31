@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">Προσθέστε τουλάχιστον μία ημέρα προπόνησης.</string>
     <string name="manual_need_exercise">Κάθε ρουτίνα χρειάζεται τουλάχιστον μία άσκηση.</string>
     <string name="expl_f_lost_more">Εξετάστηκαν επίσης, μεταξύ άλλων: %1$s.</string>
+    <string name="finish_minutes">Λεπτά</string>
+    <string name="exercise_options">Επιλογές άσκησης</string>
+    <string name="workout_warmup_suggested">Πρόταση: %1$s</string>
+    <string name="plates_title">Δίσκοι</string>
+    <string name="plates_bar">Μπάρα</string>
+    <string name="plates_per_side">Σε κάθε πλευρά: %1$s</string>
+    <string name="plates_none">Μόνο η μπάρα.</string>
+    <string name="plates_closest">Το πλησιέστερο: %1$s</string>
 </resources>
