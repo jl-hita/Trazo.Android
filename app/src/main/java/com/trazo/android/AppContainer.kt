@@ -81,10 +81,11 @@ class AppContainer(context: Context) {
         CoroutineScope(SupervisorJob() + Dispatchers.IO)
     )
 
-    /** The oldest version the server still supports and the one it suggests (see [com.trazo.android.ui.common.UpdateGate]). */
+    /** The oldest version the server still supports and the newer one Play offers (see [com.trazo.android.ui.common.UpdateGate]). */
     val appVersions = com.trazo.android.data.repo.AppVersionRepository(
         network.createAnonymous(com.trazo.android.data.api.AppVersionApi::class.java),
-        com.trazo.android.data.repo.SharedPreferencesAppVersionStore(appContext), BuildConfig.VERSION_CODE
+        com.trazo.android.data.repo.SharedPreferencesAppVersionStore(appContext),
+        com.trazo.android.data.repo.PlayStoreUpdates(appContext), BuildConfig.VERSION_CODE
     )
 
     val journal = com.trazo.android.data.repo.JournalRepository(network.create(com.trazo.android.data.api.JournalApi::class.java))

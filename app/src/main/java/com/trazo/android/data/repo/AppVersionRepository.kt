@@ -20,39 +20,40 @@ sealed interface UpdateNotice {
 interface AppVersionStore {
     fun policy(): AppVersionPolicy
     fun save(policy: AppVersionPolicy)
-    /** The recommended version the user last dismissed, 0 if none. */
+    /** The suggested version the user last dismissed, 0 if none. */
     fun dismissed(): Int
     fun dismiss(versionCode: Int)
 }
 
 class SharedPreferencesAppVersionStore(context: Context) : AppVersionStore {
     private val prefs = context.applicationContext.getSharedPreferences("app_version", Context.MODE_PRIVATE)
-    override fun policy() = AppVersionPolicy(prefs.getInt(MINIMUM, 0), prefs.getInt(RECOMMENDED, 0))
-    override fun save(policy: AppVersionPolicy) =
-        prefs.edit().putInt(MINIMUM, policy.minimumAndroidVersionCode).putInt(RECOMMENDED, policy.recommendedAndroidVersionCode).apply()
+    override fun policy() = AppVersionPolicy(prefs.getInt(MINIMUM, 0))
+    override fun save(policy: AppVersionPolicy) = prefs.edit().putInt(MINIMUM, policy.minimumAndroidVersionCode).apply()
     override fun dismissed() = prefs.getInt(DISMISSED, 0)
     override fun dismiss(versionCode: Int) = prefs.edit().putInt(DISMISSED, versionCode).apply()
 
     private companion object {
         const val MINIMUM = "minimum"
-        const val RECOMMENDED = "recommended"
         const val DISMISSED = "dismissed"
     }
 }
 
 /**
- * The version policy of the server, kept on the phone so it also applies without a connection. It is asked when the app
- * opens and, after an answer, not again while the process lives. A failed request changes nothing.
+ * The minimum version comes from the server and is kept on the phone, so it also applies without a connection: it is asked when
+ * the app opens and, after an answer, not again while the process lives, and a failed request changes nothing. The suggestion to
+ * update comes from the store: whatever newer version it offers, with nothing to configure.
  */
-class AppVersionRepository(private val api: AppVersionApi, private val store: AppVersionStore, private val versionCode: Int) {
+class AppVersionRepository(
+    private val api: AppVersionApi, private val store: AppVersionStore, private val updates: StoreUpdates, private val versionCode: Int
+) {
     private var answered = false
+    private var available = 0
 
     fun notice(): UpdateNotice {
         val policy = store.policy()
         return when {
             versionCode < policy.minimumAndroidVersionCode -> UpdateNotice.Required
-            versionCode < policy.recommendedAndroidVersionCode && store.dismissed() < policy.recommendedAndroidVersionCode ->
-                UpdateNotice.Recommended(policy.recommendedAndroidVersionCode)
+            versionCode < available && store.dismissed() < available -> UpdateNotice.Recommended(available)
             else -> UpdateNotice.None
         }
     }
@@ -65,6 +66,7 @@ class AppVersionRepository(private val api: AppVersionApi, private val store: Ap
                 answered = true
             }
         }
+        available = updates.availableVersionCode() ?: 0
         return notice()
     }
 

@@ -26,45 +26,56 @@ class AppVersionRepositoryTest {
         override suspend fun versionPolicy(): Response<AppVersionPolicy> { calls++; return answer() }
     }
 
-    private fun answering(minimum: Int, recommended: Int) = Api { Response.success(AppVersionPolicy(minimum, recommended)) }
+    private fun answering(minimum: Int) = Api { Response.success(AppVersionPolicy(minimum)) }
+
+    private fun repository(api: AppVersionApi, store: AppVersionStore = Store(), offered: Int? = null) =
+        AppVersionRepository(api, store, { offered }, 100)
 
     @Test
-    fun `nothing is shown while the policy is off`() = runBlocking {
-        assertEquals(UpdateNotice.None, AppVersionRepository(answering(0, 0), Store(), 100).refresh())
+    fun `nothing is shown without a minimum or a newer version`() = runBlocking {
+        assertEquals(UpdateNotice.None, repository(answering(0)).refresh())
+        assertEquals(UpdateNotice.None, repository(answering(0), offered = 100).refresh())
     }
 
     @Test
     fun `an older version than the minimum has to update, the minimum itself does not`() = runBlocking {
-        assertEquals(UpdateNotice.Required, AppVersionRepository(answering(101, 0), Store(), 100).refresh())
-        assertEquals(UpdateNotice.None, AppVersionRepository(answering(100, 0), Store(), 100).refresh())
+        assertEquals(UpdateNotice.Required, repository(answering(101)).refresh())
+        assertEquals(UpdateNotice.None, repository(answering(100)).refresh())
     }
 
     @Test
-    fun `a suggestion is dismissed until a newer one is recommended`() = runBlocking {
+    fun `the newer version of the store is suggested until dismissed, and again when there is a newer one`() = runBlocking {
         val store = Store()
-        val repository = AppVersionRepository(answering(0, 110), store, 100)
-        assertEquals(UpdateNotice.Recommended(110), repository.refresh())
+        val first = repository(answering(0), store, offered = 110)
+        assertEquals(UpdateNotice.Recommended(110), first.refresh())
 
-        repository.dismiss(110)
-        assertEquals(UpdateNotice.None, repository.notice())
+        first.dismiss(110)
+        assertEquals(UpdateNotice.None, first.notice())
 
-        assertEquals(UpdateNotice.Recommended(120), AppVersionRepository(answering(0, 120), store, 100).refresh())
+        assertEquals(UpdateNotice.Recommended(120), repository(answering(0), store, offered = 120).refresh())
     }
 
     @Test
     fun `dismissing never hides a required update`() = runBlocking {
         val store = Store().apply { dismissedCode = 200 }
 
-        assertEquals(UpdateNotice.Required, AppVersionRepository(answering(150, 200), store, 100).refresh())
+        assertEquals(UpdateNotice.Required, repository(answering(150), store, offered = 200).refresh())
     }
 
     @Test
-    fun `without a connection the last answer still applies`() = runBlocking {
-        val store = Store(AppVersionPolicy(minimumAndroidVersionCode = 101))
+    fun `without a connection the last minimum still applies`() = runBlocking {
+        val store = Store(AppVersionPolicy(101))
         val offline = Api { throw IOException("offline") }
 
-        assertEquals(UpdateNotice.Required, AppVersionRepository(offline, store, 100).refresh())
-        assertEquals(AppVersionPolicy(101, 0), store.saved)
+        assertEquals(UpdateNotice.Required, repository(offline, store).refresh())
+        assertEquals(AppVersionPolicy(101), store.saved)
+    }
+
+    @Test
+    fun `the store is suggested from even when the server does not answer`() = runBlocking {
+        val offline = Api { throw IOException("offline") }
+
+        assertEquals(UpdateNotice.Recommended(110), repository(offline, offered = 110).refresh())
     }
 
     @Test
@@ -72,14 +83,14 @@ class AppVersionRepositoryTest {
         val failing = Api { Response.error(404, "".toResponseBody(null)) }
         val store = Store()
 
-        assertEquals(UpdateNotice.None, AppVersionRepository(failing, store, 100).refresh())
+        assertEquals(UpdateNotice.None, repository(failing, store).refresh())
         assertEquals(AppVersionPolicy(), store.saved)
     }
 
     @Test
     fun `the server is asked once per process, and again only after a failure`() = runBlocking {
         val api = Api { throw IOException("offline") }
-        val repository = AppVersionRepository(api, Store(), 100)
+        val repository = repository(api)
         repository.refresh()
 
         api.answer = { Response.success(AppVersionPolicy()) }
@@ -91,8 +102,8 @@ class AppVersionRepositoryTest {
 
     @Test
     fun `lowering the minimum lifts the block`() = runBlocking {
-        val store = Store(AppVersionPolicy(minimumAndroidVersionCode = 101))
+        val store = Store(AppVersionPolicy(101))
 
-        assertEquals(UpdateNotice.None, AppVersionRepository(answering(0, 0), store, 100).refresh())
+        assertEquals(UpdateNotice.None, repository(answering(0), store).refresh())
     }
 }
