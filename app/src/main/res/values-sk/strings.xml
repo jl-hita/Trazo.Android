@@ -1290,4 +1290,5 @@
     <string name="plates_per_side">Na každú stranu: %1$s</string>
     <string name="plates_none">Len os.</string>
     <string name="plates_closest">Najbližšie možné: %1$s</string>
+    <string name="login_need_email">Najprv zadajte svoj e-mail.</string>
 </resources>

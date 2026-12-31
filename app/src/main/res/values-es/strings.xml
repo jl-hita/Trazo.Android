@@ -1303,4 +1303,5 @@
     <string name="plates_per_side">En cada lado: %1$s</string>
     <string name="plates_none">Solo la barra.</string>
     <string name="plates_closest">Lo más cercano posible: %1$s</string>
+    <string name="login_need_email">Escribe primero tu correo.</string>
 </resources>

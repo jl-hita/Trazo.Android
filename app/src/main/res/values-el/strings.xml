@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">Σε κάθε πλευρά: %1$s</string>
     <string name="plates_none">Μόνο η μπάρα.</string>
     <string name="plates_closest">Το πλησιέστερο: %1$s</string>
+    <string name="login_need_email">Γράψτε πρώτα το email σας.</string>
 </resources>

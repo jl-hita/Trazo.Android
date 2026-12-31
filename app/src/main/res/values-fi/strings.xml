@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">Kummallekin puolelle: %1$s</string>
     <string name="plates_none">Pelkkä tanko.</string>
     <string name="plates_closest">Lähin mahdollinen: %1$s</string>
+    <string name="login_need_email">Kirjoita ensin sähköpostiosoitteesi.</string>
 </resources>

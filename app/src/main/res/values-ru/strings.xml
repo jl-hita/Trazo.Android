@@ -1290,4 +1290,5 @@
     <string name="plates_per_side">С каждой стороны: %1$s</string>
     <string name="plates_none">Только гриф.</string>
     <string name="plates_closest">Ближайшее: %1$s</string>
+    <string name="login_need_email">Сначала введите адрес эл. почты.</string>
 </resources>

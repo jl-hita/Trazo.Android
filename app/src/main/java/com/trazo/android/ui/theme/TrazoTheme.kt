@@ -12,6 +12,7 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
@@ -40,6 +41,8 @@ class TrazoColors(
     val Muted: Color,
     val Eyebrow: Color,
     val Link: Color,
+    /** The teal of the logo, used only for what TRAZO decides: the load and the warm-up it proposes, and the brand line. */
+    val Accent: Color,
     val PrimaryButton: Color,
     val PrimaryButtonBorder: Color,
     val SecondaryButton: Color,
@@ -66,6 +69,7 @@ internal val TrazoDarkColors = TrazoColors(
     Muted = Color(0xFF7F8DA0),
     Eyebrow = Color(0xFF8291A6),
     Link = Color(0xFF8FB0D6),
+    Accent = Color(0xFF00D4B4),
     PrimaryButton = Color(0xFF3B6EA8),
     PrimaryButtonBorder = Color(0xFF6D9BD2),
     SecondaryButton = Color(0xFF1B2A3E),
@@ -92,6 +96,7 @@ internal val TrazoLightColors = TrazoColors(
     Muted = Color(0xFF5B6A80),
     Eyebrow = Color(0xFF56657B),
     Link = Color(0xFF2A5C93),
+    Accent = Color(0xFF00705F),
     PrimaryButton = Color(0xFF3B6EA8),
     PrimaryButtonBorder = Color(0xFF2F5A8A),
     SecondaryButton = Color(0xFFE8EEF6),
@@ -203,9 +208,23 @@ fun TrazoTheme(dark: Boolean = true, content: @Composable () -> Unit) {
                 medium = RoundedCornerShape(8.dp),
                 large = RoundedCornerShape(10.dp)
             ),
+            typography = TrazoType,
             content = content
         )
     }
+}
+
+/** The system font with tabular figures everywhere; titles and figures carry more weight than text. */
+private val TrazoType = Typography().run {
+    fun TextStyle.tabular() = copy(fontFeatureSettings = "tnum")
+    fun TextStyle.strong() = copy(fontFeatureSettings = "tnum", fontWeight = FontWeight.SemiBold)
+    Typography(
+        displayLarge = displayLarge.strong(), displayMedium = displayMedium.strong(), displaySmall = displaySmall.strong(),
+        headlineLarge = headlineLarge.strong(), headlineMedium = headlineMedium.strong(), headlineSmall = headlineSmall.strong(),
+        titleLarge = titleLarge.strong(), titleMedium = titleMedium.strong(), titleSmall = titleSmall.strong(),
+        bodyLarge = bodyLarge.tabular(), bodyMedium = bodyMedium.tabular(), bodySmall = bodySmall.tabular(),
+        labelLarge = labelLarge.tabular(), labelMedium = labelMedium.tabular(), labelSmall = labelSmall.tabular()
+    )
 }
 
 /** Small uppercase label with wide tracking, shown above titles (the "eyebrow" of the web app). */
@@ -230,11 +249,13 @@ fun TrazoField(
     singleLine: Boolean = true,
     minLines: Int = 1,
     isError: Boolean = false,
+    placeholder: String? = null,
     trailingIcon: @Composable (() -> Unit)? = null
 ) = OutlinedTextField(
     value = value,
     trailingIcon = trailingIcon,
     isError = isError,
+    placeholder = placeholder?.let { text -> { Text(text, color = TrazoPalette.Muted) } },
     onValueChange = onValueChange,
     modifier = modifier,
     label = label,

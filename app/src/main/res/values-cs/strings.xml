@@ -1290,4 +1290,5 @@
     <string name="plates_per_side">Na každou stranu: %1$s</string>
     <string name="plates_none">Jen osa.</string>
     <string name="plates_closest">Nejblíže možné: %1$s</string>
+    <string name="login_need_email">Nejprve zadejte svůj e-mail.</string>
 </resources>

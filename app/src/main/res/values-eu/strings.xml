@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">Alde bakoitzean: %1$s</string>
     <string name="plates_none">Barra bakarrik.</string>
     <string name="plates_closest">Hurbilena: %1$s</string>
+    <string name="login_need_email">Idatzi lehenik zure helbide elektronikoa.</string>
 </resources>

@@ -20,6 +20,8 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.autofill.ContentType
 import androidx.compose.ui.semantics.contentType
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -133,6 +135,8 @@ fun LoginScreen(
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Image(painterResource(if (TrazoPalette.isDark) R.drawable.trazo_wordmark_dark else R.drawable.trazo_wordmark_light), contentDescription = stringResource(R.string.app_name), modifier = Modifier.height(64.dp))
+                // The brand line, the same in every language.
+                Text("Strength, engineered.", color = TrazoPalette.Accent, style = MaterialTheme.typography.titleMedium)
                 Eyebrow(stringResource(R.string.login_tagline))
                 Spacer(Modifier.height(24.dp))
                 if (actionType == "reset-password" && !actionToken.isNullOrBlank()) {
@@ -163,7 +167,16 @@ fun LoginScreen(
                     TrazoPasswordField(password, { password = it }, stringResource(R.string.login_password), Modifier.fillMaxWidth(), isNewPassword = register)
                     if (register) PasswordRules(password)
                     if (register) TrazoField(referralCode, { referralCode = it.take(20) }, Modifier.fillMaxWidth(), { Text(stringResource(R.string.referral_code_field)) })
-                    Spacer(Modifier.height(12.dp))
+                    if (!register) TrazoLink(modifier = Modifier.heightIn(min = 48.dp).align(Alignment.End), onClick = {
+                        // Never a dead link: without an address it says what to write.
+                        if (email.isBlank()) message = str(R.string.login_need_email)
+                        else scope.launch {
+                            message = try { accountRequestText(context, repo.forgotPassword(email).code(), R.string.login_forgot_sent, R.string.login_forgot_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_forgot_failed) }
+                        }
+                    }) { Text(stringResource(R.string.login_forgot)) }
+                    // What went wrong is said next to the fields, above the button that was pressed.
+                    message?.let { Text(it, color = TrazoPalette.WarningText, modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }) }
+                    Spacer(Modifier.height(4.dp))
                     TrazoButton(
                         enabled = !busy && email.isNotBlank() && password.isNotBlank() &&
                             (!register || (name.trim().length >= 2 && isAcceptablePassword(password))),
@@ -176,14 +189,6 @@ fun LoginScreen(
                             }
                         }
                     ) { Text(stringResource(if (register) R.string.login_create_account else R.string.login_sign_in)) }
-                    TrazoLink(onClick = { register = !register; message = null }, modifier = Modifier.heightIn(min = 48.dp)) {
-                        Text(stringResource(if (register) R.string.login_have_account else R.string.login_create_account))
-                    }
-                    TrazoLink(enabled = email.isNotBlank(), modifier = Modifier.heightIn(min = 48.dp), onClick = {
-                        scope.launch {
-                            message = try { accountRequestText(context, repo.forgotPassword(email).code(), R.string.login_forgot_sent, R.string.login_forgot_failed) } catch (e: Exception) { Diagnostics.report(e); str(R.string.login_forgot_failed) }
-                        }
-                    }) { Text(stringResource(R.string.login_forgot)) }
                     if (googleClientId.isNotBlank()) {
                         TrazoButton(enabled = !busy, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
                             busy = true
@@ -197,8 +202,12 @@ fun LoginScreen(
                             }
                         }) { Text(stringResource(R.string.login_google)) }
                     } else Text(stringResource(R.string.login_google_missing), style = MaterialTheme.typography.bodySmall)
+                    TrazoLink(onClick = { register = !register; message = null }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                        Text(stringResource(if (register) R.string.login_have_account else R.string.login_create_account))
+                    }
                 }
-                message?.let { Spacer(Modifier.height(12.dp)); Text(it) }
+                // The other steps (new password, second factor) have no fields to sit by.
+                if (challenge != null || actionType == "reset-password") message?.let { Spacer(Modifier.height(12.dp)); Text(it) }
                 if (offerResend && challenge == null && actionType != "reset-password") {
                     TrazoButton(enabled = !busy && email.isNotBlank(), secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), onClick = {
                         busy = true

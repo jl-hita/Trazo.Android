@@ -1300,4 +1300,5 @@
     <string name="plates_per_side">على كل جانب: %1$s</string>
     <string name="plates_none">البار فقط.</string>
     <string name="plates_closest">أقرب وزن ممكن: %1$s</string>
+    <string name="login_need_email">اكتب بريدك الإلكتروني أولًا.</string>
 </resources>
