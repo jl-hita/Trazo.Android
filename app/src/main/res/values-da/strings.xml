@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg mere end sidst.</string>
     <string name="load_less_than_last">%1$s kg mindre end sidst.</string>
     <string name="onb_preview_first_week">Dette er den første uge; minutterne er et skøn med opvarmning og pauser. Senere uger ændrer sæt og anstrengelse og følger det, du registrerer.</string>
+    <string name="records_show_all">Se alle (%1$d)</string>
+    <string name="records_show_less">Vis færre</string>
+    <string name="paywall_free_title">Gratis</string>
+    <string name="paywall_free_manual">Planer, du selv skriver</string>
+    <string name="paywall_free_log">Logning, historik og analyse</string>
+    <string name="paywall_premium_title">Premium tilføjer</string>
+    <string name="paywall_premium_plans">Planer lavet til dig</string>
+    <string name="paywall_premium_adapt">Justeringer efter dine træninger</string>
+    <string name="paywall_premium_loads">Anbefalede vægte</string>
+    <string name="paywall_example">Eksempel: du klarer alle sæt bænkpres øverst i intervallet med gentagelser til overs; næste gang foreslår planen lidt mere vægt.</string>
+    <string name="equipment_profile_gym">Fuldt fitnesscenter</string>
+    <string name="equipment_profile_dumbbells">Håndvægte derhjemme</string>
+    <string name="equipment_profile_none">Uden udstyr</string>
+    <string name="priorities_more">Alle muskler og vedligeholdelse</string>
+    <string name="priorities_less">Skjul hele listen</string>
+    <string name="community_ch_none_offered">Der kan ikke oprettes en udfordring lige nu.</string>
 </resources>

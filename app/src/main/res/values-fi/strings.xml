@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg enemmän kuin viimeksi.</string>
     <string name="load_less_than_last">%1$s kg vähemmän kuin viimeksi.</string>
     <string name="onb_preview_first_week">Tämä on ensimmäinen viikko; minuutit ovat arvio, jossa on lämmittely ja tauot. Myöhemmät viikot muuttavat sarjoja ja rasitusta ja seuraavat kirjauksiasi.</string>
+    <string name="records_show_all">Näytä kaikki (%1$d)</string>
+    <string name="records_show_less">Näytä vähemmän</string>
+    <string name="paywall_free_title">Ilmaiseksi</string>
+    <string name="paywall_free_manual">Itse kirjoittamasi ohjelmat</string>
+    <string name="paywall_free_log">Kirjaus, historia ja analyysi</string>
+    <string name="paywall_premium_title">Premium lisää</string>
+    <string name="paywall_premium_plans">Sinulle luodut ohjelmat</string>
+    <string name="paywall_premium_adapt">Säädöt harjoitusten jälkeen</string>
+    <string name="paywall_premium_loads">Suositellut kuormat</string>
+    <string name="paywall_example">Esimerkki: teet kaikki penkkipunnerrussarjat alueen yläpäässä ja toistoja jää varaan; seuraavalla kerralla ohjelma ehdottaa hieman lisää painoa.</string>
+    <string name="equipment_profile_gym">Täysi kuntosali</string>
+    <string name="equipment_profile_dumbbells">Käsipainot kotona</string>
+    <string name="equipment_profile_none">Ilman välineitä</string>
+    <string name="priorities_more">Kaikki lihakset ja ylläpito</string>
+    <string name="priorities_less">Piilota koko luettelo</string>
+    <string name="community_ch_none_offered">Haastetta ei voi luoda juuri nyt.</string>
 </resources>

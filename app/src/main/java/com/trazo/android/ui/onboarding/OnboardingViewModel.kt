@@ -206,6 +206,8 @@ class OnboardingViewModel(
         val next = if (item == NO_EQUIPMENT) if (item in it.equipment) emptySet() else setOf(item) else (it.equipment - NO_EQUIPMENT).toggle(item)
         it.copy(equipment = next)
     }
+    /** A quick profile replaces the whole choice; the list below stays there to adjust it. */
+    fun chooseEquipment(items: Set<String>) = _state.update { it.copy(equipment = items) }
     fun toggleLimitation(area: String) = _state.update { it.copy(limitations = it.limitations.toggle(area)) }
 
     fun nextStep() = _state.update { if (it.canContinue) it.copy(step = (it.step + 1).coerceAtMost(OnboardingState.STEPS - 1), error = null) else it }

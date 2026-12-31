@@ -1290,4 +1290,20 @@
     <string name="load_more_than_last">Mais %1$s kg do que da última vez.</string>
     <string name="load_less_than_last">Menos %1$s kg do que da última vez.</string>
     <string name="onb_preview_first_week">Esta é a primeira semana; os minutos são uma estimativa com aquecimento e descansos. As seguintes mudam séries e esforço, e seguem o que registar.</string>
+    <string name="records_show_all">Ver todos (%1$d)</string>
+    <string name="records_show_less">Ver menos</string>
+    <string name="paywall_free_title">Grátis</string>
+    <string name="paywall_free_manual">Planos escritos por si</string>
+    <string name="paywall_free_log">Registo, histórico e análise</string>
+    <string name="paywall_premium_title">O Premium acrescenta</string>
+    <string name="paywall_premium_plans">Planos gerados para si</string>
+    <string name="paywall_premium_adapt">Ajustes depois das sessões</string>
+    <string name="paywall_premium_loads">Cargas recomendadas</string>
+    <string name="paywall_example">Exemplo: faz todas as séries de supino no topo do intervalo e com repetições de reserva; da próxima vez o plano propõe um pouco mais de peso.</string>
+    <string name="equipment_profile_gym">Ginásio completo</string>
+    <string name="equipment_profile_dumbbells">Halteres em casa</string>
+    <string name="equipment_profile_none">Sem material</string>
+    <string name="priorities_more">Todos os músculos e manutenção</string>
+    <string name="priorities_less">Ocultar a lista completa</string>
+    <string name="community_ch_none_offered">De momento não é possível criar nenhum desafio.</string>
 </resources>

@@ -62,12 +62,10 @@ fun AnalysisContent(viewModel: AnalysisViewModel) {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun PeriodRow(periods: List<String>, selected: String, names: Map<String, String>, onSelect: (String) -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically
-    ) {
+    FlowRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         periods.forEach { period ->
             FilterChip(
                 selected = period == selected, onClick = { onSelect(period) }, label = { Text(names.getValue(period)) },

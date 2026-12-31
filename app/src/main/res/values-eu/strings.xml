@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">Azken aldian baino %1$s kg gehiago.</string>
     <string name="load_less_than_last">Azken aldian baino %1$s kg gutxiago.</string>
     <string name="onb_preview_first_week">Hau lehen astea da; minutuak estimazioa dira, beroketa eta atsedenak barne. Hurrengoek serieak eta ahalegina aldatzen dituzte, eta erregistratzen duzunari jarraitzen diote.</string>
+    <string name="records_show_all">Ikusi denak (%1$d)</string>
+    <string name="records_show_less">Ikusi gutxiago</string>
+    <string name="paywall_free_title">Doan</string>
+    <string name="paywall_free_manual">Zuk idatzitako planak</string>
+    <string name="paywall_free_log">Erregistroa, historia eta analisia</string>
+    <string name="paywall_premium_title">Premiumek gehitzen du</string>
+    <string name="paywall_premium_plans">Zuretzat sortutako planak</string>
+    <string name="paywall_premium_adapt">Saioen ondorengo doikuntzak</string>
+    <string name="paywall_premium_loads">Gomendatutako kargak</string>
+    <string name="paywall_example">Adibidez: banku-pressaren serie guztiak tartearen goialdean egiten dituzu, errepikapenak soberan dituzula; hurrengoan planak pisu pixka bat gehiago proposatzen du.</string>
+    <string name="equipment_profile_gym">Gimnasio osoa</string>
+    <string name="equipment_profile_dumbbells">Mankuernak etxean</string>
+    <string name="equipment_profile_none">Materialik gabe</string>
+    <string name="priorities_more">Muskulu guztiak eta mantentzea</string>
+    <string name="priorities_less">Ezkutatu zerrenda osoa</string>
+    <string name="community_ch_none_offered">Une honetan ezin da erronkarik sortu.</string>
 </resources>

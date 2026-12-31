@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg máis que a última vez.</string>
     <string name="load_less_than_last">%1$s kg menos que a última vez.</string>
     <string name="onb_preview_first_week">Esta é a primeira semana; os minutos son unha estimación con quecemento e descansos. As seguintes cambian series e esforzo, e seguen o que rexistres.</string>
+    <string name="records_show_all">Ver todos (%1$d)</string>
+    <string name="records_show_less">Ver menos</string>
+    <string name="paywall_free_title">Gratis</string>
+    <string name="paywall_free_manual">Plans que escribes ti</string>
+    <string name="paywall_free_log">Rexistro, historial e análise</string>
+    <string name="paywall_premium_title">Premium engade</string>
+    <string name="paywall_premium_plans">Plans xerados para ti</string>
+    <string name="paywall_premium_adapt">Axustes despois das túas sesións</string>
+    <string name="paywall_premium_loads">Cargas recomendadas</string>
+    <string name="paywall_example">Exemplo: fas todas as series de press de banca no alto do rango e con repeticións en reserva; a seguinte vez o plan propón un pouco máis de peso.</string>
+    <string name="equipment_profile_gym">Ximnasio completo</string>
+    <string name="equipment_profile_dumbbells">Mancornas na casa</string>
+    <string name="equipment_profile_none">Sen material</string>
+    <string name="priorities_more">Todos os músculos e mantemento</string>
+    <string name="priorities_less">Agochar a lista completa</string>
+    <string name="community_ch_none_offered">Agora mesmo non se pode crear ningún reto.</string>
 </resources>

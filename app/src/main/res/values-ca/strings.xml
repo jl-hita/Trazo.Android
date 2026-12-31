@@ -1290,4 +1290,20 @@
     <string name="load_more_than_last">%1$s kg més que l\'última vegada.</string>
     <string name="load_less_than_last">%1$s kg menys que l\'última vegada.</string>
     <string name="onb_preview_first_week">Aquesta és la primera setmana; els minuts són una estimació amb escalfament i descansos. Les següents canvien sèries i esforç, i segueixen el que registris.</string>
+    <string name="records_show_all">Veure\'ls tots (%1$d)</string>
+    <string name="records_show_less">Veure\'n menys</string>
+    <string name="paywall_free_title">Gratuït</string>
+    <string name="paywall_free_manual">Plans que escrius tu</string>
+    <string name="paywall_free_log">Registre, historial i anàlisi</string>
+    <string name="paywall_premium_title">Premium afegeix</string>
+    <string name="paywall_premium_plans">Plans generats per a tu</string>
+    <string name="paywall_premium_adapt">Ajustos després de les teves sessions</string>
+    <string name="paywall_premium_loads">Càrregues recomanades</string>
+    <string name="paywall_example">Exemple: fas totes les sèries de press de banca a la part alta del rang i amb repeticions en reserva; la vegada següent el pla proposa una mica més de pes.</string>
+    <string name="equipment_profile_gym">Gimnàs complet</string>
+    <string name="equipment_profile_dumbbells">Manuelles a casa</string>
+    <string name="equipment_profile_none">Sense material</string>
+    <string name="priorities_more">Tots els músculs i manteniment</string>
+    <string name="priorities_less">Amagar la llista completa</string>
+    <string name="community_ch_none_offered">Ara mateix no es pot crear cap repte.</string>
 </resources>

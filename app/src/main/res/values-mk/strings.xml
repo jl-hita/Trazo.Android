@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg повеќе од минатиот пат.</string>
     <string name="load_less_than_last">%1$s kg помалку од минатиот пат.</string>
     <string name="onb_preview_first_week">Ова е првата недела; минутите се проценка со загревање и одмори. Следните недели ги менуваат сериите и напорот и го следат тоа што го запишувате.</string>
+    <string name="records_show_all">Прикажи ги сите (%1$d)</string>
+    <string name="records_show_less">Прикажи помалку</string>
+    <string name="paywall_free_title">Бесплатно</string>
+    <string name="paywall_free_manual">Планови што ги пишувате сами</string>
+    <string name="paywall_free_log">Запишување, историја и анализа</string>
+    <string name="paywall_premium_title">Premium додава</string>
+    <string name="paywall_premium_plans">Планови создадени за вас</string>
+    <string name="paywall_premium_adapt">Прилагодувања по тренинзите</string>
+    <string name="paywall_premium_loads">Препорачани оптоварувања</string>
+    <string name="paywall_example">Пример: ги правите сите серии на бенч прес на горната граница од опсегот со повторувања во резерва; следниот пат планот предлага малку поголема тежина.</string>
+    <string name="equipment_profile_gym">Целосна теретана</string>
+    <string name="equipment_profile_dumbbells">Бучки дома</string>
+    <string name="equipment_profile_none">Без опрема</string>
+    <string name="priorities_more">Сите мускули и одржување</string>
+    <string name="priorities_less">Сокриј ја целата листа</string>
+    <string name="community_ch_none_offered">Моментално не може да се создаде предизвик.</string>
 </resources>

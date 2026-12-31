@@ -1280,4 +1280,20 @@
     <string name="load_more_than_last">지난번보다 %1$s kg 늘었습니다.</string>
     <string name="load_less_than_last">지난번보다 %1$s kg 줄었습니다.</string>
     <string name="onb_preview_first_week">첫 주입니다. 시간은 워밍업과 휴식을 포함한 예상치입니다. 이후 주에는 세트와 강도가 바뀌며 기록에 맞춰 조정됩니다.</string>
+    <string name="records_show_all">모두 보기 (%1$d)</string>
+    <string name="records_show_less">간단히 보기</string>
+    <string name="paywall_free_title">무료</string>
+    <string name="paywall_free_manual">직접 작성하는 플랜</string>
+    <string name="paywall_free_log">기록, 내역, 분석</string>
+    <string name="paywall_premium_title">Premium 추가 기능</string>
+    <string name="paywall_premium_plans">나를 위해 생성되는 플랜</string>
+    <string name="paywall_premium_adapt">세션 후 조정</string>
+    <string name="paywall_premium_loads">추천 중량</string>
+    <string name="paywall_example">예: 벤치 프레스 모든 세트를 범위 상한에서 여유를 남기고 해내면 다음에는 플랜이 조금 더 무거운 중량을 제안합니다.</string>
+    <string name="equipment_profile_gym">풀 헬스장</string>
+    <string name="equipment_profile_dumbbells">집에서 덤벨</string>
+    <string name="equipment_profile_none">기구 없음</string>
+    <string name="priorities_more">모든 근육 및 유지</string>
+    <string name="priorities_less">전체 목록 숨기기</string>
+    <string name="community_ch_none_offered">지금은 챌린지를 만들 수 없습니다.</string>
 </resources>

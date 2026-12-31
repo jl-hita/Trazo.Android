@@ -1290,4 +1290,20 @@
     <string name="load_more_than_last">%1$s kg in più dell\'ultima volta.</string>
     <string name="load_less_than_last">%1$s kg in meno dell\'ultima volta.</string>
     <string name="onb_preview_first_week">Questa è la prima settimana; i minuti sono una stima con riscaldamento e recuperi. Le successive cambiano serie e sforzo, e seguono ciò che registri.</string>
+    <string name="records_show_all">Vedi tutti (%1$d)</string>
+    <string name="records_show_less">Vedi meno</string>
+    <string name="paywall_free_title">Gratis</string>
+    <string name="paywall_free_manual">I piani che scrivi tu</string>
+    <string name="paywall_free_log">Registro, cronologia e analisi</string>
+    <string name="paywall_premium_title">Premium aggiunge</string>
+    <string name="paywall_premium_plans">Piani generati per te</string>
+    <string name="paywall_premium_adapt">Adattamenti dopo le sessioni</string>
+    <string name="paywall_premium_loads">Carichi consigliati</string>
+    <string name="paywall_example">Esempio: fai tutte le serie di panca nella parte alta dell\'intervallo con ripetizioni di riserva; la volta dopo il piano propone un po\' più di peso.</string>
+    <string name="equipment_profile_gym">Palestra completa</string>
+    <string name="equipment_profile_dumbbells">Manubri a casa</string>
+    <string name="equipment_profile_none">Senza attrezzi</string>
+    <string name="priorities_more">Tutti i muscoli e mantenimento</string>
+    <string name="priorities_less">Nascondi l\'elenco completo</string>
+    <string name="community_ch_none_offered">Al momento non si può creare nessuna sfida.</string>
 </resources>

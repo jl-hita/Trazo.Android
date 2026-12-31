@@ -1295,4 +1295,20 @@
     <string name="load_more_than_last">O %1$s kg więcej niż ostatnio.</string>
     <string name="load_less_than_last">O %1$s kg mniej niż ostatnio.</string>
     <string name="onb_preview_first_week">To pierwszy tydzień; minuty są szacunkiem z rozgrzewką i przerwami. Kolejne tygodnie zmieniają serie i wysiłek oraz uwzględniają Twoje wpisy.</string>
+    <string name="records_show_all">Zobacz wszystkie (%1$d)</string>
+    <string name="records_show_less">Pokaż mniej</string>
+    <string name="paywall_free_title">Za darmo</string>
+    <string name="paywall_free_manual">Plany, które piszesz samodzielnie</string>
+    <string name="paywall_free_log">Zapisy, historia i analiza</string>
+    <string name="paywall_premium_title">Premium dodaje</string>
+    <string name="paywall_premium_plans">Plany tworzone dla Ciebie</string>
+    <string name="paywall_premium_adapt">Korekty po treningach</string>
+    <string name="paywall_premium_loads">Zalecane obciążenia</string>
+    <string name="paywall_example">Przykład: wykonujesz wszystkie serie wyciskania na górze zakresu z zapasem powtórzeń; następnym razem plan proponuje trochę więcej ciężaru.</string>
+    <string name="equipment_profile_gym">Pełna siłownia</string>
+    <string name="equipment_profile_dumbbells">Hantle w domu</string>
+    <string name="equipment_profile_none">Bez sprzętu</string>
+    <string name="priorities_more">Wszystkie mięśnie i utrzymanie</string>
+    <string name="priorities_less">Ukryj pełną listę</string>
+    <string name="community_ch_none_offered">Teraz nie można utworzyć żadnego wyzwania.</string>
 </resources>

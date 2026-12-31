@@ -1295,4 +1295,20 @@
     <string name="load_more_than_last">На %1$s кг больше, чем в прошлый раз.</string>
     <string name="load_less_than_last">На %1$s кг меньше, чем в прошлый раз.</string>
     <string name="onb_preview_first_week">Это первая неделя; минуты указаны примерно, с разминкой и отдыхом. В следующих неделях меняются подходы и усилие с учётом ваших записей.</string>
+    <string name="records_show_all">Показать все (%1$d)</string>
+    <string name="records_show_less">Показать меньше</string>
+    <string name="paywall_free_title">Бесплатно</string>
+    <string name="paywall_free_manual">Планы, которые вы составляете сами</string>
+    <string name="paywall_free_log">Записи, история и анализ</string>
+    <string name="paywall_premium_title">Premium добавляет</string>
+    <string name="paywall_premium_plans">Планы, созданные для вас</string>
+    <string name="paywall_premium_adapt">Корректировки после тренировок</string>
+    <string name="paywall_premium_loads">Рекомендуемые веса</string>
+    <string name="paywall_example">Пример: вы делаете все подходы жима лёжа на верхней границе диапазона с запасом повторений; в следующий раз план предложит чуть больший вес.</string>
+    <string name="equipment_profile_gym">Полный тренажёрный зал</string>
+    <string name="equipment_profile_dumbbells">Гантели дома</string>
+    <string name="equipment_profile_none">Без оборудования</string>
+    <string name="priorities_more">Все мышцы и поддержание</string>
+    <string name="priorities_less">Скрыть полный список</string>
+    <string name="community_ch_none_offered">Сейчас нельзя создать вызов.</string>
 </resources>

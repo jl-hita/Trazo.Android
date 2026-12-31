@@ -99,6 +99,7 @@ private fun ProgressContent(
     val s = progress.summary
     val records = progress.exercises.filter { it.newRecord }
     var open by rememberSaveable { mutableStateOf<String?>(null) }
+    var allRecords by rememberSaveable { mutableStateOf(false) }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -122,12 +123,17 @@ private fun ProgressContent(
         }
         if (records.isNotEmpty()) {
             item { SectionTitle(stringResource(R.string.progress_records)) }
-            items(records, key = { "record-" + it.exerciseId }) { e ->
+            items(if (allRecords) records else records.take(RECORDS_SHOWN), key = { "record-" + it.exerciseId }) { e ->
                 TrazoCard {
                     Text(stringResource(R.string.progress_new_record), color = TrazoPalette.Ok, style = MaterialTheme.typography.labelLarge)
                     Text(e.name, style = MaterialTheme.typography.titleMedium)
                     Text(stringResource(R.string.progress_best_1rm, formatKgText(e.bestEstimatedOneRepMaxKg)), color = TrazoPalette.TextSecondary)
                 }
+            }
+        }
+        if (records.size > RECORDS_SHOWN) item {
+            TrazoLink(onClick = { allRecords = !allRecords }, modifier = Modifier.heightIn(min = MinTouch)) {
+                Text(if (allRecords) stringResource(R.string.records_show_less) else stringResource(R.string.records_show_all, records.size))
             }
         }
         if (progress.muscles.isNotEmpty()) {
@@ -150,6 +156,8 @@ private fun ProgressContent(
         }
     }
 }
+
+private const val RECORDS_SHOWN = 3
 
 @Composable
 private fun StatCard(modifier: Modifier, label: String, value: String) {

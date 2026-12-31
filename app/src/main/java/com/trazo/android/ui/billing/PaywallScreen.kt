@@ -40,7 +40,18 @@ fun PaywallScreen(viewModel: PaywallViewModel, onClose: () -> Unit) {
         Text(stringResource(R.string.paywall_title), style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(8.dp))
         Text(stringResource(R.string.paywall_text), color = TrazoPalette.TextSecondary)
-        Spacer(Modifier.height(24.dp))
+        Spacer(Modifier.height(16.dp))
+        TrazoCard {
+            Text(stringResource(R.string.paywall_free_title), style = MaterialTheme.typography.titleSmall)
+            listOf(R.string.paywall_free_manual, R.string.paywall_free_log).forEach { Text("\u2022 " + stringResource(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
+            Spacer(Modifier.height(8.dp))
+            Text(stringResource(R.string.paywall_premium_title), style = MaterialTheme.typography.titleSmall, color = TrazoPalette.Accent)
+            listOf(R.string.paywall_premium_plans, R.string.paywall_premium_adapt, R.string.paywall_premium_loads).forEach { Text("\u2022 " + stringResource(it), style = MaterialTheme.typography.bodySmall) }
+            Spacer(Modifier.height(8.dp))
+            // An example, and said to be one: it is not this person's data.
+            Text(stringResource(R.string.paywall_example), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        }
+        Spacer(Modifier.height(16.dp))
         when {
             state.loading -> CircularProgressIndicator(color = TrazoPalette.Link)
             state.offer != null -> TrazoCard {

@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg περισσότερα από την προηγούμενη φορά.</string>
     <string name="load_less_than_last">%1$s kg λιγότερα από την προηγούμενη φορά.</string>
     <string name="onb_preview_first_week">Αυτή είναι η πρώτη εβδομάδα· τα λεπτά είναι εκτίμηση με ζέσταμα και διαλείμματα. Οι επόμενες αλλάζουν σετ και προσπάθεια και ακολουθούν όσα καταγράφετε.</string>
+    <string name="records_show_all">Προβολή όλων (%1$d)</string>
+    <string name="records_show_less">Προβολή λιγότερων</string>
+    <string name="paywall_free_title">Δωρεάν</string>
+    <string name="paywall_free_manual">Προγράμματα που γράφετε εσείς</string>
+    <string name="paywall_free_log">Καταγραφή, ιστορικό και ανάλυση</string>
+    <string name="paywall_premium_title">Το Premium προσθέτει</string>
+    <string name="paywall_premium_plans">Προγράμματα φτιαγμένα για εσάς</string>
+    <string name="paywall_premium_adapt">Προσαρμογές μετά τις προπονήσεις</string>
+    <string name="paywall_premium_loads">Προτεινόμενα φορτία</string>
+    <string name="paywall_example">Παράδειγμα: κάνετε όλα τα σετ πιέσεων πάγκου στο πάνω όριο του εύρους με επαναλήψεις σε εφεδρεία· την επόμενη φορά το πρόγραμμα προτείνει λίγο περισσότερο βάρος.</string>
+    <string name="equipment_profile_gym">Πλήρες γυμναστήριο</string>
+    <string name="equipment_profile_dumbbells">Αλτήρες στο σπίτι</string>
+    <string name="equipment_profile_none">Χωρίς εξοπλισμό</string>
+    <string name="priorities_more">Όλοι οι μύες και συντήρηση</string>
+    <string name="priorities_less">Απόκρυψη πλήρους λίστας</string>
+    <string name="community_ch_none_offered">Αυτή τη στιγμή δεν μπορεί να δημιουργηθεί πρόκληση.</string>
 </resources>
