@@ -1295,4 +1295,12 @@
     <string name="manual_need_day">Añade al menos un día de entrenamiento.</string>
     <string name="manual_need_exercise">Cada rutina necesita al menos un ejercicio.</string>
     <string name="expl_f_lost_more">También se valoraron, entre otros: %1$s.</string>
+    <string name="finish_minutes">Minutos</string>
+    <string name="exercise_options">Opciones del ejercicio</string>
+    <string name="workout_warmup_suggested">Sugerencia: %1$s</string>
+    <string name="plates_title">Discos</string>
+    <string name="plates_bar">Barra</string>
+    <string name="plates_per_side">En cada lado: %1$s</string>
+    <string name="plates_none">Solo la barra.</string>
+    <string name="plates_closest">Lo más cercano posible: %1$s</string>
 </resources>

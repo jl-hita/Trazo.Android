@@ -55,7 +55,6 @@ import com.trazo.android.rest.ExactAlarmOffer
 import com.trazo.android.ui.plan.formatDate
 import com.trazo.android.ui.plan.LoadModeTag
 import com.trazo.android.ui.plan.supersetHint
-import com.trazo.android.ui.plan.warmupText
 import com.trazo.android.ui.catalog.ExerciseInfoDialog
 import com.trazo.android.ui.plan.LoadAdviceLine
 import com.trazo.android.ui.plan.LoadAdviceSheet
@@ -68,6 +67,7 @@ import com.trazo.android.ui.theme.TrazoPalette
 
 private val SetTitleWidth = 52.dp
 private val CardPadding = PaddingValues(16.dp)
+private const val ShortScreenDp = 500
 /** From this text size on, "Set 1" goes on its own line so the fields keep the whole width. */
 private const val StackedSetsFontScale = 1.5f
 @Composable
@@ -146,7 +146,9 @@ fun WorkoutScreen(
             Notice(stringResource(R.string.session_needs_review_text))
             return@Column
         }
-        Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+        // On a short screen every line counts: the count of sets gives way to the sets.
+        val short = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < ShortScreenDp
+        if (!short) Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(
                 stringResource(R.string.workout_progress, state.doneSets, state.allSets),
                 Modifier.weight(1f), color = TrazoPalette.TextSecondary
@@ -195,7 +197,7 @@ fun WorkoutScreen(
                 stringResource(R.string.session_sets_reps, ex.sets, ex.minRepetitions, ex.maxRepetitions) +
                     (ex.targetRir?.let { " · " + stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it)) } ?: "") +
                     (ex.targetLoadKg?.let { " · " + stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)) } ?: ""),
-                color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
+                style = MaterialTheme.typography.titleLarge
             )
             ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode, state.session?.manual == true) }
             ex.replacedPerformance?.let { ReplacedInfo(ex, it, viewModel.catalog) }
@@ -220,7 +222,10 @@ fun WorkoutScreen(
                 ),
                 color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
             )
-            warmupText(ex)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
+            // In a plan the person wrote a load is only proposed with Premium and on request, so no warm-up loads there.
+            val working = if (state.session?.manual != true && ex.mode == LoadMode.External)
+                WorkoutViewModel.parseWeight(entry.sets.firstOrNull()?.weight.orEmpty()) else null
+            WarmupLine(ex, working)
             val position = state.entries.indexOf(entry)
             ex.technique?.let {
                 Text(techniqueSummary(it), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
@@ -264,6 +269,7 @@ fun WorkoutScreen(
                 val index = entry.sets.indexOfFirst { !it.done }
                 if (!showAll && WorkoutViewModel.carried(entry, index) == null) WorkoutViewModel.supersetTurn(state.entries, position, index)?.let { chosen = it }
             })
+            PlateLink(entry, viewModel.catalog)
             FirstSetLoadHint.of(entry, state.discomfort[ex.exerciseId] != null, state.session?.adviceWithheld == true)?.let { hint ->
                 Text(
                     stringResource(if (hint == LoadHint.Heavier) R.string.workout_next_heavier else R.string.workout_next_lighter),
@@ -302,20 +308,27 @@ fun WorkoutScreen(
                 }
             }
         }
-        if (showAll || state.entries.size <= 1) LazyColumn(Modifier.weight(1f), state = list, contentPadding = CardPadding, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            items(state.entries, key = { it.exercise.exerciseId }) { card(it) }
-        } else ExercisePager(state.entries, current, onSwiped = { chosen = it }, Modifier.weight(1f), card)
+        // On a short screen (a phone held sideways) the actions under the sets scroll with them, so the sets stay in sight.
         // While typing, the keyboard leaves little room: the actions that are not part of a set step aside.
         // The height, not WindowInsets.isImeVisible: that one says true until the system sends the insets, which on Android 14
         // and older may never happen, and it hid these actions with no keyboard on the screen.
         val typing = WindowInsets.ime.getBottom(LocalDensity.current) > 0
-        if (!typing && state.rest == null) TrazoLink(onClick = viewModel::openAddExercise, modifier = Modifier.padding(horizontal = 16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_add_exercise)) }
-        if (!typing && offerExactAlarm && exactAlarm != null) ExactAlarmCard(
-            onAllow = exactAlarm.allow, onDecline = { exactAlarm.decline(); exactAlarmDeclined = true }
-        )
+        val actions: @Composable () -> Unit = {
+            val side = if (short) 0.dp else 16.dp
+            if (!typing && state.rest == null) TrazoLink(onClick = viewModel::openAddExercise, modifier = Modifier.padding(horizontal = side).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_add_exercise)) }
+            if (!typing && offerExactAlarm && exactAlarm != null) ExactAlarmCard(
+                onAllow = exactAlarm.allow, onDecline = { exactAlarm.decline(); exactAlarmDeclined = true }
+            )
+            // It stands out once there is nothing left to do; before that it does not compete with the sets.
+            if (!typing) TrazoButton(onClick = { showFinish = true }, secondary = state.doneSets < state.allSets, modifier = Modifier.fillMaxWidth().padding(side).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_finish)) }
+        }
+        val below: @Composable () -> Unit = { if (short) Column(Modifier.padding(top = 8.dp)) { actions() } }
+        if (showAll || state.entries.size <= 1) LazyColumn(Modifier.weight(1f), state = list, contentPadding = CardPadding, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            items(state.entries, key = { it.exercise.exerciseId }) { card(it) }
+            item { below() }
+        } else ExercisePager(state.entries, current, onSwiped = { chosen = it }, Modifier.weight(1f), { card(it); below() })
         state.rest?.let { RestBar(it, viewModel::adjustRest, viewModel::skipRest) }
-        // It stands out once there is nothing left to do; before that it does not compete with the sets.
-        if (!typing) TrazoButton(onClick = { showFinish = true }, secondary = state.doneSets < state.allSets, modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_finish)) }
+        if (!short) actions()
     }
 
     if (confirmLeave) AlertDialog(
@@ -364,6 +377,26 @@ private fun ExercisePager(
     }
     HorizontalPager(pager, modifier, key = { entries[it].exercise.exerciseId }, verticalAlignment = Alignment.Top) { page ->
         LazyColumn(Modifier.fillMaxSize(), contentPadding = CardPadding) { item { card(entries[page]) } }
+    }
+}
+
+/** The warm-up in one line, with loads to work up with when the working weight is known; the explanation is one tap away. */
+@Composable
+private fun WarmupLine(ex: ExerciseView, working: Double?) {
+    val sets = ex.warmupSets?.takeIf { it > 0 } ?: return
+    var open by rememberSaveable(ex.exerciseId) { mutableStateOf(false) }
+    val note = ex.warmupNote?.takeIf(String::isNotBlank)
+    Column(Modifier.fillMaxWidth().then(if (note != null) Modifier.clickable { open = !open } else Modifier).padding(vertical = 4.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.session_warmup, sets), Modifier.weight(1f), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            if (note != null) Icon(Icons.Filled.Info, contentDescription = null, tint = TrazoPalette.Link, modifier = Modifier.size(14.dp))
+        }
+        val loads = working?.let { WarmupLoads.of(it, sets) }.orEmpty()
+        if (loads.isNotEmpty()) Text(
+            stringResource(R.string.workout_warmup_suggested, loads.joinToString(" · ") { (kg, reps) -> WorkoutViewModel.formatKg(kg) + "\u00A0kg\u00A0×\u00A0" + reps }),
+            style = MaterialTheme.typography.bodySmall
+        )
+        if (open && note != null) Text(note, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
     }
 }
 
@@ -444,6 +477,45 @@ private fun QuickActions(entry: ExerciseEntry, onStep: (Double) -> Unit, onRepea
         }
         if (repeatable) OutlinedButton(onClick = onRepeat, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_same_as_last)) }
     }
+}
+
+/** For a barbell: what to put on each side for the weight of the next set. Nothing for other equipment. */
+@Composable
+private fun PlateLink(entry: ExerciseEntry, exercises: ExerciseRepository?) {
+    val id = entry.exercise.exerciseId
+    val barbell by produceState(false, id, exercises) { value = exercises?.cataloged(id)?.requiredEquipment?.contains("barbell") == true }
+    val target = entry.sets.firstOrNull { !it.done }?.let { WorkoutViewModel.parseWeight(it.weight) }
+    var open by rememberSaveable(id) { mutableStateOf(false) }
+    if (!barbell || target == null || target <= 0) return
+    TrazoLink(onClick = { open = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.plates_title)) }
+    if (open) PlatesDialog(target) { open = false }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun PlatesDialog(target: Double, onDismiss: () -> Unit) {
+    var bar by rememberSaveable { mutableStateOf(Plates.BARS.first()) }
+    val result = Plates.of(target, bar)
+    val kg = @Composable { value: Double -> WorkoutViewModel.formatKg(value) + "\u00A0kg" }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.plates_title)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Text(stringResource(R.string.plates_bar))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Plates.BARS.forEach { option -> FilterChip(selected = bar == option, onClick = { bar = option }, label = { Text(kg(option)) }) }
+                }
+                Text(
+                    if (result.perSide.isEmpty()) stringResource(R.string.plates_none)
+                    else stringResource(R.string.plates_per_side, result.perSide.map { kg(it) }.joinToString(" + ")),
+                    style = MaterialTheme.typography.titleMedium
+                )
+                if (kotlin.math.abs(result.total - target) > 0.01) Text(stringResource(R.string.plates_closest, kg(result.total)), color = TrazoPalette.TextSecondary)
+            }
+        },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
+    )
 }
 
 /**
@@ -635,25 +707,25 @@ private fun ExactAlarmCard(onAllow: () -> Unit, onDecline: () -> Unit) {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun RestBar(rest: RestTimer, onAdjust: (Int) -> Unit, onSkip: () -> Unit) {
     Surface(color = TrazoPalette.Sidebar, modifier = Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(stringResource(R.string.workout_rest), Modifier.weight(1f), color = TrazoPalette.TextSecondary)
-                Text(
-                    Labels.clock(rest.remainingSeconds), style = MaterialTheme.typography.headlineMedium,
-                    color = if (rest.remainingSeconds == 0) TrazoPalette.Ok else TrazoPalette.Text
-                )
-            }
+        Column(Modifier.padding(horizontal = 16.dp)) {
             LinearProgressIndicator(
                 progress = { if (rest.totalSeconds == 0) 0f else 1f - rest.remainingSeconds / rest.totalSeconds.toFloat() },
                 modifier = Modifier.fillMaxWidth(), color = TrazoPalette.Link, trackColor = TrazoPalette.Border
             )
-            Row {
+            // Time and controls on one line, wrapping only when the text is large.
+            FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, itemVerticalAlignment = Alignment.CenterVertically) {
+                val label = stringResource(R.string.workout_rest)
+                Text(
+                    Labels.clock(rest.remainingSeconds), Modifier.semantics { contentDescription = label + " " + Labels.clock(rest.remainingSeconds) },
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = if (rest.remainingSeconds == 0) TrazoPalette.Ok else TrazoPalette.Text
+                )
                 TrazoLink(onClick = { onAdjust(-15) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_rest_minus)) }
                 TrazoLink(onClick = { onAdjust(15) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_rest_plus)) }
-                Spacer(Modifier.weight(1f))
                 TrazoLink(onClick = onSkip, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(if (rest.remainingSeconds == 0) R.string.close else R.string.workout_rest_skip)) }
             }
         }
@@ -692,6 +764,7 @@ private fun AddExerciseDialog(state: AddExerciseState, vm: WorkoutViewModel) {
  * The replacements the engine proposes for an exercise. Each one can be opened to read how it is done before choosing. Choosing one
  * asks how far the change reaches; nothing is sent until that is answered, and cancelling there closes the whole flow.
  */
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AlternativesDialog(
     state: AlternativesState, swapError: com.trazo.android.data.net.ApiError?,
@@ -706,31 +779,30 @@ fun AlternativesDialog(
         )
         return
     }
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.workout_alternatives_title)) },
-        text = {
-            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                when {
-                    state.loading -> LoadingBox(Modifier.height(100.dp))
-                    state.error != null -> InlineError(state.error)
-                    state.items.isEmpty() -> Text(state.message ?: stringResource(R.string.workout_alternatives_empty))
-                    else -> {
-                        state.items.forEach { alt ->
-                            TrazoCard(onClick = { chosen = alt }) {
-                                Text(alt.name, style = MaterialTheme.typography.titleSmall)
-                                Text(Labels.muscles(alt.primaryMuscles) + " · " + Labels.pattern(alt.movementPattern), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                                AlternativeDifference(alt)
-                                TrazoLink(onClick = { onInfo(alt.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.exercise_see_detail)) }
-                            }
+    ModalBottomSheet(onDismissRequest = onDismiss, containerColor = TrazoPalette.Card, contentColor = TrazoPalette.Text) {
+        Column(Modifier.verticalScroll(rememberScrollState()).padding(horizontal = 16.dp).padding(bottom = 24.dp)) {
+            Text(stringResource(R.string.workout_alternatives_title), style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(bottom = 8.dp))
+            when {
+                state.loading -> LoadingBox(Modifier.height(100.dp))
+                state.error != null -> InlineError(state.error)
+                state.items.isEmpty() -> Text(state.message ?: stringResource(R.string.workout_alternatives_empty))
+                else -> state.items.forEach { alt ->
+                    // The row chooses; the "i" opens how it is done.
+                    Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { chosen = alt }.padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(alt.name, style = MaterialTheme.typography.titleSmall)
+                            Text(Labels.muscles(alt.primaryMuscles) + " · " + Labels.pattern(alt.movementPattern), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            AlternativeDifference(alt)
                         }
+                        val detail = stringResource(R.string.exercise_see_detail)
+                        IconButton(onClick = { onInfo(alt.exerciseId) }, modifier = Modifier.size(MinTouch)) { Icon(Icons.Filled.Info, contentDescription = detail, tint = TrazoPalette.Link) }
                     }
+                    HorizontalDivider(color = TrazoPalette.Border)
                 }
-                swapError?.let { InlineError(it) }
             }
-        },
-        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
-    )
+            swapError?.let { InlineError(it) }
+        }
+    }
 }
 
 /** How a replacement compares with what it replaces, and what is lost with it; nothing when the server does not say. */
@@ -758,15 +830,11 @@ private fun AlternativeSuitability(alt: AlternativeView, p: SuitabilityPresentat
     val context = androidx.compose.ui.platform.LocalContext.current
     val secondary = TrazoPalette.TextSecondary
     Text(stringResource(p.label), style = MaterialTheme.typography.labelMedium)
-    p.hint?.let { Text(stringResource(it), color = secondary, style = MaterialTheme.typography.bodySmall) }
     val lost = lostWork(alt, Labels::muscle) { context.getString(it) }
     if (lost.isNotEmpty()) Text(stringResource(R.string.swap_loses, lost.joinToString(", ")), color = secondary, style = MaterialTheme.typography.bodySmall)
     else if (p.keepsMuscles.isNotEmpty()) Text(stringResource(R.string.suit_keeps_muscles, Labels.muscles(p.keepsMuscles)), color = secondary, style = MaterialTheme.typography.bodySmall)
-    if (p.keepsFunctions && lost.isEmpty()) Text(stringResource(R.string.suit_keeps_functions), color = secondary, style = MaterialTheme.typography.bodySmall)
     if (p.patternDiffers) Text(stringResource(R.string.suit_pattern_differs), color = secondary, style = MaterialTheme.typography.bodySmall)
     if (p.lessLoadable) Text(stringResource(R.string.swap_less_load), color = secondary, style = MaterialTheme.typography.bodySmall)
-    if (p.notCompared.isNotEmpty())
-        Text(stringResource(R.string.suit_not_compared, p.notCompared.joinToString(", ") { context.getString(it) }), color = TrazoPalette.Muted, style = MaterialTheme.typography.labelSmall)
 }
 
 /** The muscles a replacement stops training as primary, plus the functions lost of the muscles that stay (a side delt for a rear one). */
@@ -898,9 +966,13 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
         if (advice != null) advice.refresh()
     }
     advice?.let { LoadAdviceSheet(it) }
+    // The end of a workout is felt, not only read.
+    val haptics = LocalHapticFeedback.current
+    LaunchedEffect(Unit) { haptics.performHapticFeedback(HapticFeedbackType.Confirm) }
     Column(Modifier.fillMaxSize()) {
         TrazoTopBar(stringResource(R.string.finish_sent))
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            done.summary?.let { SummaryCard(it) }
             if (done.queued) Notice(stringResource(R.string.finish_queued)) else energy()
             val report = done.result?.adaptation
             if (report != null) {
@@ -942,6 +1014,27 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
             }
         }
         TrazoButton(onClick = onExit, modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)) { Text(stringResource(R.string.finish_back_to_plan)) }
+    }
+}
+
+@Composable
+private fun SummaryCard(summary: WorkoutSummary) {
+    TrazoCard {
+        Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            SummaryFigure(summary.sets.toString(), stringResource(if (summary.sets == 1) R.string.xp_stat_sets_one else R.string.xp_stat_sets), Modifier.weight(1f))
+            SummaryFigure(summary.exercises.toString(), stringResource(R.string.xp_stat_exercises), Modifier.weight(1f))
+            summary.minutes?.let { SummaryFigure(it.toString(), stringResource(R.string.finish_minutes), Modifier.weight(1f)) }
+        }
+        if (summary.volumeKg > 0)
+            SummaryFigure(WorkoutViewModel.formatKg(summary.volumeKg.toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth())
+    }
+}
+
+@Composable
+private fun SummaryFigure(value: String, label: String, modifier: Modifier) {
+    Column(modifier.padding(vertical = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(value, style = MaterialTheme.typography.headlineMedium)
+        Text(label, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
     }
 }
 

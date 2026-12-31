@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">Gehitu gutxienez entrenamendu egun bat.</string>
     <string name="manual_need_exercise">Errutina bakoitzak gutxienez ariketa bat behar du.</string>
     <string name="expl_f_lost_more">Besteak beste, hauek ere baloratu dira: %1$s.</string>
+    <string name="finish_minutes">Minutu</string>
+    <string name="exercise_options">Ariketaren aukerak</string>
+    <string name="workout_warmup_suggested">Iradokizuna: %1$s</string>
+    <string name="plates_title">Diskoak</string>
+    <string name="plates_bar">Barra</string>
+    <string name="plates_per_side">Alde bakoitzean: %1$s</string>
+    <string name="plates_none">Barra bakarrik.</string>
+    <string name="plates_closest">Hurbilena: %1$s</string>
 </resources>

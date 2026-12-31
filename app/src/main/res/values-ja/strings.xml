@@ -1267,4 +1267,12 @@
     <string name="manual_need_day">トレーニング日を1日以上追加してください。</string>
     <string name="manual_need_exercise">各ルーティンに種目を1つ以上入れてください。</string>
     <string name="expl_f_lost_more">ほかにも%1$sなどを検討しました。</string>
+    <string name="finish_minutes">分</string>
+    <string name="exercise_options">種目のメニュー</string>
+    <string name="workout_warmup_suggested">目安：%1$s</string>
+    <string name="plates_title">プレート</string>
+    <string name="plates_bar">バー</string>
+    <string name="plates_per_side">片側：%1$s</string>
+    <string name="plates_none">バーのみ。</string>
+    <string name="plates_closest">最も近い重量：%1$s</string>
 </resources>

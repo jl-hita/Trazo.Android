@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">En az bir antrenman günü ekleyin.</string>
     <string name="manual_need_exercise">Her rutinde en az bir egzersiz olmalı.</string>
     <string name="expl_f_lost_more">Diğerlerinin yanında şunlar da değerlendirildi: %1$s.</string>
+    <string name="finish_minutes">Dakika</string>
+    <string name="exercise_options">Egzersiz seçenekleri</string>
+    <string name="workout_warmup_suggested">Öneri: %1$s</string>
+    <string name="plates_title">Plakalar</string>
+    <string name="plates_bar">Bar</string>
+    <string name="plates_per_side">Her tarafa: %1$s</string>
+    <string name="plates_none">Sadece bar.</string>
+    <string name="plates_closest">En yakını: %1$s</string>
 </resources>

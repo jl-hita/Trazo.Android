@@ -1282,4 +1282,12 @@
     <string name="manual_need_day">Přidejte alespoň jeden tréninkový den.</string>
     <string name="manual_need_exercise">Každá rutina potřebuje alespoň jeden cvik.</string>
     <string name="expl_f_lost_more">Zvažovaly se mimo jiné: %1$s.</string>
+    <string name="finish_minutes">Minuty</string>
+    <string name="exercise_options">Možnosti cviku</string>
+    <string name="workout_warmup_suggested">Návrh: %1$s</string>
+    <string name="plates_title">Kotouče</string>
+    <string name="plates_bar">Osa</string>
+    <string name="plates_per_side">Na každou stranu: %1$s</string>
+    <string name="plates_none">Jen osa.</string>
+    <string name="plates_closest">Nejblíže možné: %1$s</string>
 </resources>

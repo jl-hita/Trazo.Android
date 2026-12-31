@@ -1272,4 +1272,12 @@
     <string name="manual_need_day">Tilføj mindst én træningsdag.</string>
     <string name="manual_need_exercise">Hver rutine skal have mindst én øvelse.</string>
     <string name="expl_f_lost_more">Også overvejet, blandt andet: %1$s.</string>
+    <string name="finish_minutes">Minutter</string>
+    <string name="exercise_options">Muligheder for øvelsen</string>
+    <string name="workout_warmup_suggested">Forslag: %1$s</string>
+    <string name="plates_title">Skiver</string>
+    <string name="plates_bar">Stang</string>
+    <string name="plates_per_side">På hver side: %1$s</string>
+    <string name="plates_none">Kun stangen.</string>
+    <string name="plates_closest">Nærmest mulige: %1$s</string>
 </resources>

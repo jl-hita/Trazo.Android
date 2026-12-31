@@ -1282,4 +1282,12 @@
     <string name="manual_need_day">Dodaj co najmniej jeden dzień treningowy.</string>
     <string name="manual_need_exercise">Każda rutyna potrzebuje co najmniej jednego ćwiczenia.</string>
     <string name="expl_f_lost_more">Rozważono też między innymi: %1$s.</string>
+    <string name="finish_minutes">Minuty</string>
+    <string name="exercise_options">Opcje ćwiczenia</string>
+    <string name="workout_warmup_suggested">Propozycja: %1$s</string>
+    <string name="plates_title">Talerze</string>
+    <string name="plates_bar">Gryf</string>
+    <string name="plates_per_side">Na każdą stronę: %1$s</string>
+    <string name="plates_none">Sam gryf.</string>
+    <string name="plates_closest">Najbliżej: %1$s</string>
 </resources>
