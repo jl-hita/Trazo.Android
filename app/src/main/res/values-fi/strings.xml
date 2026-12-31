@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Itse pois rajaamasi tai rajoitteen estämät liikkeet jätettiin pois.</string>
     <string name="expl_f_left_out_goal">Tavoitteeseesi huonosti sopivat liikkeet jätettiin pois.</string>
     <string name="expl_f_other">Tallennettuna on vielä tieto, jota tämä versio ei voi näyttää.</string>
+    <string name="paywall_cancel">Voit peruuttaa milloin tahansa Google Playssa.</string>
 </resources>

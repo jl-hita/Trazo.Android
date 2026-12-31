@@ -1275,4 +1275,5 @@
     <string name="expl_f_left_out_excluded">Cviky, které jste vyloučili nebo které zakazuje omezení, byly vynechány.</string>
     <string name="expl_f_left_out_goal">Cviky nevhodné pro váš cíl byly vynechány.</string>
     <string name="expl_f_other">Je zaznamenán ještě jeden údaj, který tato verze neumí zobrazit.</string>
+    <string name="paywall_cancel">Zrušit můžete kdykoli v Google Play.</string>
 </resources>

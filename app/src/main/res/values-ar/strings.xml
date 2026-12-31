@@ -1285,4 +1285,5 @@
     <string name="expl_f_left_out_excluded">استُبعدت تمارين استثنيتها أو تمنعها إحدى القيود.</string>
     <string name="expl_f_left_out_goal">استُبعدت تمارين لا تناسب هدفك.</string>
     <string name="expl_f_other">توجد معلومة مسجلة أخرى لا يستطيع هذا الإصدار عرضها.</string>
+    <string name="paywall_cancel">يمكنك الإلغاء في أي وقت من Google Play.</string>
 </resources>

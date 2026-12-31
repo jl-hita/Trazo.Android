@@ -1270,4 +1270,5 @@
     <string name="expl_f_left_out_excluded">Les exercices que vous avez exclus, ou qu\'une limitation interdit, ont été écartés.</string>
     <string name="expl_f_left_out_goal">Les exercices peu adaptés à votre objectif ont été écartés.</string>
     <string name="expl_f_other">Il y a une autre information enregistrée que cette version ne peut pas afficher.</string>
+    <string name="paywall_cancel">Résiliez à tout moment depuis Google Play.</string>
 </resources>

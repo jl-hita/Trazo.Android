@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Øvelser du har ekskludert, eller som en begrensning utelukker, er utelatt.</string>
     <string name="expl_f_left_out_goal">Øvelser som passer dårlig til målet ditt, er utelatt.</string>
     <string name="expl_f_other">Det finnes enda en registrert opplysning som denne versjonen ikke kan vise.</string>
+    <string name="paywall_cancel">Si opp når som helst i Google Play.</string>
 </resources>

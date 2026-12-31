@@ -1260,4 +1260,5 @@
     <string name="expl_f_left_out_excluded">ご自身で除外した種目や制限で行えない種目は除外しました。</string>
     <string name="expl_f_left_out_goal">目標に合わない種目は除外しました。</string>
     <string name="expl_f_other">このバージョンでは表示できない記録がほかにもあります。</string>
+    <string name="paywall_cancel">Google Play からいつでも解約できます。</string>
 </resources>

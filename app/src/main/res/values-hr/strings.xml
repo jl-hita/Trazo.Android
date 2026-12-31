@@ -1270,4 +1270,5 @@
     <string name="expl_f_left_out_excluded">Izostavljene su vježbe koje ste isključili ili ih zabranjuje ograničenje.</string>
     <string name="expl_f_left_out_goal">Izostavljene su vježbe neprikladne za vaš cilj.</string>
     <string name="expl_f_other">Zabilježen je još jedan podatak koji ova verzija ne može prikazati.</string>
+    <string name="paywall_cancel">Otkažite bilo kada u Google Playu.</string>
 </resources>

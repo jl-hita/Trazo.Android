@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Изоставени се вежби што ги исклучивте или ги забранува ограничување.</string>
     <string name="expl_f_left_out_goal">Изоставени се вежби несоодветни за вашата цел.</string>
     <string name="expl_f_other">Има уште еден запишан податок што оваа верзија не може да го прикаже.</string>
+    <string name="paywall_cancel">Откажете кога било во Google Play.</string>
 </resources>

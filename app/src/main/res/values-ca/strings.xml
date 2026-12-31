@@ -1270,4 +1270,5 @@
     <string name="expl_f_left_out_excluded">S\'han deixat fora exercicis que vas excloure o que una limitació descarta.</string>
     <string name="expl_f_left_out_goal">S\'han deixat fora exercicis poc adequats per al teu objectiu.</string>
     <string name="expl_f_other">Hi ha una altra dada registrada que aquesta versió no pot mostrar.</string>
+    <string name="paywall_cancel">Cancel·la quan vulguis des de Google Play.</string>
 </resources>

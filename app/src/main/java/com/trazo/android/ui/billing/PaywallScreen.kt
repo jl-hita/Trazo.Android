@@ -48,6 +48,7 @@ fun PaywallScreen(viewModel: PaywallViewModel, onClose: () -> Unit) {
                 Text(offer.title, style = MaterialTheme.typography.titleMedium)
                 Text(stringResource(priceText(offer.billingPeriod), offer.formattedPrice))
                 if (offer.hasFreeTrial) Text(stringResource(R.string.paywall_trial), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall)
+                else Text(stringResource(R.string.paywall_cancel), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             }
             state.unavailable -> Notice(stringResource(R.string.paywall_unavailable))
         }

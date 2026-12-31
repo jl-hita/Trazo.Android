@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Von dir ausgeschlossene oder durch eine Einschränkung verbotene Übungen wurden ausgelassen.</string>
     <string name="expl_f_left_out_goal">Für dein Ziel wenig geeignete Übungen wurden ausgelassen.</string>
     <string name="expl_f_other">Es gibt eine weitere Angabe, die diese Version nicht anzeigen kann.</string>
+    <string name="paywall_cancel">Jederzeit über Google Play kündbar.</string>
 </resources>

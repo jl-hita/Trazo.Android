@@ -1260,4 +1260,5 @@
     <string name="expl_f_left_out_excluded">직접 제외했거나 제한 사항이 있는 운동은 제외했습니다.</string>
     <string name="expl_f_left_out_goal">목표에 맞지 않는 운동은 제외했습니다.</string>
     <string name="expl_f_other">이 버전에서 표시할 수 없는 기록이 하나 더 있습니다.</string>
+    <string name="paywall_cancel">Google Play에서 언제든지 해지할 수 있습니다.</string>
 </resources>

@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Övningar du uteslutit, eller som en begränsning förbjuder, har uteslutits.</string>
     <string name="expl_f_left_out_goal">Övningar som passar ditt mål dåligt har uteslutits.</string>
     <string name="expl_f_other">Det finns ytterligare en registrerad uppgift som den här versionen inte kan visa.</string>
+    <string name="paywall_cancel">Säg upp när som helst i Google Play.</string>
 </resources>

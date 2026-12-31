@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Zuk baztertutako edo muga batek galarazten dituen ariketak kanpoan utzi dira.</string>
     <string name="expl_f_left_out_goal">Zure helbururako egokiak ez diren ariketak kanpoan utzi dira.</string>
     <string name="expl_f_other">Bada erregistratutako beste datu bat, bertsio honek erakutsi ezin duena.</string>
+    <string name="paywall_cancel">Edonoiz bertan behera utz dezakezu Google Play-n.</string>
 </resources>

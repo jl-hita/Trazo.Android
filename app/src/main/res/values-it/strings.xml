@@ -1270,4 +1270,5 @@
     <string name="expl_f_left_out_excluded">Sono stati esclusi esercizi che hai escluso tu o che una limitazione impedisce.</string>
     <string name="expl_f_left_out_goal">Sono stati esclusi esercizi poco adatti al tuo obiettivo.</string>
     <string name="expl_f_other">C\'è un altro dato registrato che questa versione non può mostrare.</string>
+    <string name="paywall_cancel">Disdici quando vuoi da Google Play.</string>
 </resources>

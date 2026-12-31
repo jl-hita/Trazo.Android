@@ -1265,4 +1265,5 @@
     <string name="expl_f_left_out_excluded">Øvelser, du har fravalgt, eller som en begrænsning udelukker, er udeladt.</string>
     <string name="expl_f_left_out_goal">Øvelser, der ikke passer til dit mål, er udeladt.</string>
     <string name="expl_f_other">Der er endnu en registreret oplysning, som denne version ikke kan vise.</string>
+    <string name="paywall_cancel">Opsig når som helst i Google Play.</string>
 </resources>
