@@ -931,7 +931,6 @@
     <string name="expl_show_details">Εμφάνιση λεπτομερειών</string>
     <string name="expl_hide_details">Απόκρυψη λεπτομερειών</string>
     <string name="expl_recorded_on">Καταγράφηκε στις %1$s</string>
-    <string name="expl_not_recorded_aspects">Δεν καταγράφηκε: %1$s</string>
     <string name="expl_partial_tag">Ελλιπές</string>
     <string name="expl_aspect_authorship">Ποιος αποφάσισε</string>
     <string name="expl_aspect_need">Ανάγκη που καλύφθηκε</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Συγκρίθηκαν υποψήφιοι: %1$s</string>
     <string name="expl_f_lost">Δεν επιλέχθηκαν: %1$s</string>
     <string name="expl_f_pool">Θέση %1$s από %2$s υποψήφιους κατά εγγενή προτεραιότητα.</string>
-    <string name="expl_f_constraint">%1$s υποψήφιοι αποκλείστηκαν από: %2$s.</string>
-    <string name="expl_f_rotation">Εναλλαγή: %1$s. Χρησιμοποιήθηκαν πριν: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: ο ισοδύναμος όγκος άλλαξε από %2$s σε %3$s σετ (αλλαγή: άμεσος %4$s, δευτερεύων %5$s).</string>
     <string name="expl_f_volume_cause">Το %1$s πήρε τη θέση του %2$s.</string>
     <string name="expl_f_part_not_estimated">Το %1$s συμμετέχει σε %2$s σετ χωρίς εκτιμώμενη ποσότητα· δεν είναι στο σύνολο.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Αυτή η άσκηση προστέθηκε στην προπόνηση.</string>
     <string name="expl_f_superseded">Μια προηγούμενη επιλογή αντικαταστάθηκε από το %1$s (αποφάσισε: %2$s).</string>
     <string name="expl_f_comparison">Κατά την αντικατάσταση, η αναζήτηση περιέγραψε το ζεύγος ως: %1$s.</string>
-    <string name="expl_f_unknown">Καταγεγραμμένο στοιχείο που η εφαρμογή δεν μπορεί ακόμη να περιγράψει: %1$s</string>
     <string name="suit_matches">Ταιριάζει</string>
     <string name="suit_close">Κοντινή</string>
     <string name="suit_partial">Μερική</string>
@@ -1242,4 +1238,31 @@
     <string name="password_hide">Απόκρυψη κωδικού</string>
     <string name="login_use_recovery_code">Χρήση κωδικού ανάκτησης</string>
     <string name="login_use_app_code">Χρήση κωδικού από την εφαρμογή</string>
+    <string name="manual_draft_restored">Ανακτήσαμε το πρόγραμμα που γράφατε.</string>
+    <string name="manual_draft_discard">Ξεκινήστε από την αρχή</string>
+    <string name="manual_discard_title">Απόρριψη αλλαγών;</string>
+    <string name="manual_discard_text">Οι αλλαγές σας δεν αποθηκεύτηκαν.</string>
+    <string name="manual_discard_confirm">Απόρριψη</string>
+    <string name="manual_keep_editing">Συνέχιση επεξεργασίας</string>
+    <string name="paywall_price_week">%1$s την εβδομάδα · αυτόματη ανανέωση</string>
+    <string name="paywall_price_month">%1$s τον μήνα · αυτόματη ανανέωση</string>
+    <string name="paywall_price_quarter">%1$s κάθε 3 μήνες · αυτόματη ανανέωση</string>
+    <string name="paywall_price_half_year">%1$s κάθε 6 μήνες · αυτόματη ανανέωση</string>
+    <string name="paywall_price_year">%1$s τον χρόνο · αυτόματη ανανέωση</string>
+    <string name="account_sub_none">Χωρίς συνδρομή</string>
+    <string name="account_sub_pending">Εκκρεμεί πληρωμή</string>
+    <string name="account_sub_trial">Δωρεάν δοκιμή</string>
+    <string name="account_sub_active">Ενεργή</string>
+    <string name="account_sub_grace">Ενεργή · νέα προσπάθεια χρέωσης</string>
+    <string name="account_sub_on_hold">Σε αναστολή λόγω πληρωμής</string>
+    <string name="account_sub_canceled">Ακυρώθηκε: πρόσβαση έως τη λήξη</string>
+    <string name="account_sub_expired">Έληξε</string>
+    <string name="account_sub_revoked">Επιστράφηκαν τα χρήματα</string>
+    <string name="expl_crit_other">άλλο κριτήριο της μηχανής</string>
+    <string name="expl_f_rotation_used">Λήφθηκαν υπόψη όσα χρησιμοποιήθηκαν σε προηγούμενα μπλοκ: %1$s</string>
+    <string name="expl_f_left_out_level">Παραλείφθηκαν ασκήσεις πάνω από το επίπεδό σας.</string>
+    <string name="expl_f_left_out_equipment">Παραλείφθηκαν ασκήσεις που θέλουν εξοπλισμό που δεν έχετε.</string>
+    <string name="expl_f_left_out_excluded">Παραλείφθηκαν ασκήσεις που αποκλείσατε ή που απαγορεύει κάποιος περιορισμός.</string>
+    <string name="expl_f_left_out_goal">Παραλείφθηκαν ασκήσεις που δεν ταιριάζουν στον στόχο σας.</string>
+    <string name="expl_f_other">Υπάρχει ακόμη ένα καταγεγραμμένο στοιχείο που αυτή η έκδοση δεν μπορεί να εμφανίσει.</string>
 </resources>

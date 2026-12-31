@@ -20,6 +20,8 @@ import com.trazo.android.data.repo.PlanRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -82,6 +84,8 @@ data class ManualPlanState(
     /** What the user says the plan is for, and their level. Null when they do not say; nothing is filled in for them. */
     val goal: String? = null,
     val experience: String? = null,
+    /** The plan being written was brought back from the copy kept on the phone. */
+    val restored: Boolean = false,
     /** What the plan said when it was opened: taking it away has to be told to the server. */
     val savedGoal: String? = null,
     val savedExperience: String? = null
@@ -95,14 +99,39 @@ data class ManualPlanState(
 class ManualPlanViewModel(
     private val plans: PlanRepository, private val exercises: ExerciseRepository, editing: Boolean = false,
     /** Edits this pending session of a generated plan instead of a whole plan. */
-    private val sessionId: String? = null
+    private val sessionId: String? = null,
+    /** Keeps a new plan while it is being written; an edit of a stored plan is not copied. */
+    private val drafts: ManualDraftStore? = null
 ) : ViewModel() {
     private val _state = MutableStateFlow(
         ManualPlanState(editing = editing || sessionId != null, loadingExisting = editing || sessionId != null, session = sessionId != null)
     )
     val state: StateFlow<ManualPlanState> = _state.asStateFlow()
 
-    init { if (sessionId != null) loadSession(sessionId) else if (editing) loadExisting() else loadOptions() }
+    /** What an edit looked like when it was opened, to know whether leaving would lose something. */
+    private var opened: ManualPlanDraft? = null
+
+    init { if (sessionId != null) loadSession(sessionId) else if (editing) loadExisting() else { restore(); keepDraft(); loadOptions() } }
+
+    private fun restore() {
+        val draft = drafts?.load() ?: return
+        _state.update { draft.applyTo(it).copy(restored = true) }
+    }
+
+    private fun keepDraft() {
+        val store = drafts ?: return
+        viewModelScope.launchGuarded(R.string.feature_manual_plan, onFailure = { }) {
+            _state.map { if (it.created) null else ManualPlanDraft.of(it).takeUnless(ManualPlanDraft::isBlank) }
+                .distinctUntilChanged()
+                .collect { draft -> if (draft == null) store.delete() else store.save(draft) }
+        }
+    }
+
+    /** Throws away what was brought back and starts an empty plan. */
+    fun startOver() = _state.update { ManualPlanState(sequenceAvailable = it.sequenceAvailable) }
+
+    /** Whether an edit of a stored plan or session differs from what was opened. */
+    fun hasUnsavedChanges(): Boolean = opened?.let { it != ManualPlanDraft.of(_state.value) } == true
 
     private fun loadSession(id: String) {
         viewModelScope.launchGuarded(R.string.feature_manual_plan, onFailure = { _state.update { it.copy(loadingExisting = false, error = ApiError(ErrorKind.Unknown)) } }) {
@@ -120,6 +149,7 @@ class ManualPlanViewModel(
             _state.update {
                 it.copy(loadingExisting = false, name = session.title, days = mapOf(SESSION_KEY to routine), strengthPlan = goal == STRENGTH_GOAL)
             }
+            opened = ManualPlanDraft.of(_state.value)
         }
     }
 
@@ -161,6 +191,7 @@ class ManualPlanViewModel(
                     )
                 }
             }
+            opened = ManualPlanDraft.of(_state.value)
         }
     }
 

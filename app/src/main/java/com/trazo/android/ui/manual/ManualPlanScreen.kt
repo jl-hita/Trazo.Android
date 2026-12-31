@@ -1,5 +1,6 @@
 package com.trazo.android.ui.manual
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -31,12 +32,27 @@ fun ManualPlanScreen(viewModel: ManualPlanViewModel, onBack: () -> Unit, onCreat
     LaunchedEffect(state.created) { if (state.created) onCreated() }
     val order = Labels.inWeekOrder(WEEK)
     val context = androidx.compose.ui.platform.LocalContext.current
+    // A new plan is kept on the phone, so leaving it loses nothing. Changes to a stored one are only kept by saving.
+    var discarding by remember { mutableStateOf(false) }
+    val leave = { if (viewModel.hasUnsavedChanges()) discarding = true else onBack() }
+    BackHandler(enabled = state.editing && !state.created) { leave() }
+    if (discarding) AlertDialog(
+        onDismissRequest = { discarding = false },
+        title = { Text(stringResource(R.string.manual_discard_title)) },
+        text = { Text(stringResource(R.string.manual_discard_text)) },
+        confirmButton = { TrazoLink(onClick = { discarding = false; onBack() }) { Text(stringResource(R.string.manual_discard_confirm)) } },
+        dismissButton = { TrazoLink(onClick = { discarding = false }) { Text(stringResource(R.string.manual_keep_editing)) } }
+    )
     Column(Modifier.fillMaxSize()) {
         TrazoTopBar(
-            stringResource(if (state.session) R.string.session_edit else if (state.editing) R.string.manual_edit_title else R.string.manual_title), onBack
+            stringResource(if (state.session) R.string.session_edit else if (state.editing) R.string.manual_edit_title else R.string.manual_title), leave
         )
         if (state.loadingExisting) { LoadingBox(Modifier.weight(1f)); return@Column }
         Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            if (state.restored) {
+                Notice(stringResource(R.string.manual_draft_restored))
+                TrazoLink(onClick = viewModel::startOver, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.manual_draft_discard)) }
+            }
             if (!state.session) TrazoField(state.name, viewModel::setName, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.manual_name)) })
 
             if (state.session) {

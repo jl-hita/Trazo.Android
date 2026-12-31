@@ -70,6 +70,7 @@ class AppContainer(context: Context) {
     private val queueStore = JsonFileStore(File(appContext.filesDir, "pending"), network.gson, localCipher, keepUnreadable = true)
     private val draftStore = JsonFileStore(File(appContext.filesDir, "drafts"), network.gson, localCipher)
     val drafts = WorkoutDraftStore(draftStore)
+    val manualDraft: com.trazo.android.ui.manual.ManualDraftStore = com.trazo.android.ui.manual.FileManualDraftStore(draftStore)
     val restAlarms: com.trazo.android.rest.RestAlarmScheduler = com.trazo.android.rest.AndroidRestAlarmScheduler(appContext)
     val exactAlarmChoice by lazy { com.trazo.android.rest.ExactAlarmChoice(appContext) }
 

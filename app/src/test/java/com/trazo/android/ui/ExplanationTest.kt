@@ -21,7 +21,7 @@ import retrofit2.Response
 class ExplanationTest : ViewModelTestBase() {
     private fun read(json: String) = Gson().fromJson(json, ExplanationResult::class.java)
     private fun model(json: String?) = ExplanationModel.of(
-        json?.let(::read), name = { "name:$it" }, muscle = { "m:$it" }, pattern = { "p:$it" }, number = { "n:" + (if (it % 1.0 == 0.0) it.toLong().toString() else it.toString()) }, humanize = { "h:$it" }
+        json?.let(::read), name = { "name:$it" }, muscle = { "m:$it" }, pattern = { "p:$it" }, number = { "n:" + (if (it % 1.0 == 0.0) it.toLong().toString() else it.toString()) }
     )
 
     private fun fact(code: String, vararg v: Pair<String, String>) =
@@ -79,11 +79,11 @@ class ExplanationTest : ViewModelTestBase() {
         assertEquals(listOf<Any>("name:fly, name:dip"), lost.single().args)
     }
 
-    @Test fun `the deciding criterion is a word of the app when known and the engine's own term when not`() {
+    @Test fun `the deciding criterion is a word of the app when known and a plain one when not`() {
         val known = model(result(engineSections)).summary.first { it.code == "DECISION.CRITERION" }
         assertEquals(listOf<Any>(ResRef(R.string.expl_crit_priority)), known.args)
         val other = model(result(listOf(section("choiceAgainstOthers", "Demonstrated", fact("DECISION.CRITERION", "criterion" to "SomeFutureCriterion"))))).blocks.single().lines.single()
-        assertEquals(listOf<Any>("h:SomeFutureCriterion"), other.args)
+        assertEquals(listOf<Any>(ResRef(R.string.expl_crit_other)), other.args)
         assertTrue(other.known)
         // Every value the server's DecisiveCriterion enum can send has its own wording (Tolerance, TieBreak, UnevaluatedData, Undeclared were missing).
         listOf("IntrinsicPriority", "MuscleCoverage", "LiftSpecificity", "Tolerance", "Continuity", "Rotation", "Equipment", "TieBreak", "UnevaluatedData", "WeeklyVariety", "Undeclared").forEach { c ->
@@ -125,12 +125,28 @@ class ExplanationTest : ViewModelTestBase() {
         assertTrue(m.notRecorded.isEmpty())
     }
 
-    @Test fun `an unknown code is kept with a safe sentence and never dropped`() {
-        val m = model(result(listOf(section("authorship", "Demonstrated", fact("FUTURE.THING", "b" to "2", "a" to "x")))))
+    @Test fun `facts the app cannot describe are said once, without their codes`() {
+        val m = model(result(listOf(section("authorship", "Demonstrated", fact("FUTURE.THING", "b" to "2"), fact("OTHER.THING")))))
         val line = m.blocks.single().lines.single()
         assertFalse(line.known)
-        assertEquals(R.string.expl_f_unknown, line.res)
-        assertEquals(listOf<Any>("h:FUTURE THING (a: x, b: n:2)"), line.args)
+        assertEquals(R.string.expl_f_other, line.res)
+        assertTrue(line.args.isEmpty())
+    }
+
+    @Test fun `what was left out is told by reason, once, and never by the engine's rule names`() {
+        fun removed(rule: String, cause: String) = fact("CONSTRAINT.REMOVED", "ruleId" to rule, "cause" to cause, "count" to "9")
+        val m = model(result(listOf(section("constraints", "Demonstrated",
+            removed("A-F03", "ExperienceTooHigh"), removed("P-03", "Advanced"), removed("P-04", "cable"), removed("A-F03", "MissingEquipment"),
+            removed("A-F03", "Excluded"), removed("A-F03", "GoalMismatch"), removed("A-F03", "NotReviewed"), removed("A-F04", ""), removed("A-F13", "")))))
+        val lines = m.blocks.single().lines
+        assertEquals(listOf(R.string.expl_f_left_out_level, R.string.expl_f_left_out_equipment, R.string.expl_f_left_out_excluded, R.string.expl_f_left_out_goal), lines.map { it.res })
+        assertTrue(lines.all { it.args.isEmpty() })
+    }
+
+    @Test fun `continuity names what was used before and says nothing when there is nothing to name`() {
+        fun rotation(used: String) = model(result(listOf(section("continuity", "Demonstrated", fact("CONTINUITY.ROTATION", "mode" to "Rotate", "previousUsed" to used)))))
+        assertEquals(listOf<Any>("name:fly"), rotation("fly").blocks.single().lines.single().args)
+        assertTrue(rotation("").blocks.isEmpty())
     }
 
     @Test fun `an aspect the app has no title for is shown under a generic title`() {
@@ -175,7 +191,7 @@ class ExplanationTest : ViewModelTestBase() {
         val old = read("""{"access":"full","readOnly":false,"explanation":{"exerciseId":"bench","author":"engine","engineReasonApplies":true,"sections":null,"chain":null}}""")
         assertNull(old.engineRecord)
         assertNull(old.contract)
-        assertEquals(ExplanationState.Unavailable, ExplanationModel.of(old, { it }, { it }, { it }, { "$it" }, { it }).state)
+        assertEquals(ExplanationState.Unavailable, ExplanationModel.of(old, { it }, { it }, { it }, { "$it" }).state)
         // A field added later is ignored.
         assertNotNull(read(result(engineSections).replace("\"readOnly\"", "\"somethingNew\":1,\"readOnly\"")).explanation)
     }

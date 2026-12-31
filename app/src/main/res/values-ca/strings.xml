@@ -936,7 +936,6 @@
     <string name="expl_show_details">Mostra els detalls</string>
     <string name="expl_hide_details">Amaga els detalls</string>
     <string name="expl_recorded_on">Registrat el %1$s</string>
-    <string name="expl_not_recorded_aspects">No registrat: %1$s</string>
     <string name="expl_partial_tag">Incomplet</string>
     <string name="expl_aspect_authorship">Qui va decidir</string>
     <string name="expl_aspect_need">Necessitat coberta</string>
@@ -965,8 +964,6 @@
     <string name="expl_f_considered">Candidats comparats: %1$s</string>
     <string name="expl_f_lost">No triats: %1$s</string>
     <string name="expl_f_pool">Va quedar %1$s de %2$s candidats per prioritat intrínseca.</string>
-    <string name="expl_f_constraint">%1$s candidats es van descartar per: %2$s.</string>
-    <string name="expl_f_rotation">Rotació: %1$s. Usats abans: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: el volum equivalent va passar de %2$s a %3$s sèries (canvi: directe %4$s, secundari %5$s).</string>
     <string name="expl_f_volume_cause">%1$s va ocupar el lloc de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s participa en %2$s sèries sense quantitat estimada; no són al total.</string>
@@ -981,7 +978,6 @@
     <string name="expl_f_addition">Aquest exercici es va afegir a la sessió.</string>
     <string name="expl_f_superseded">Una elecció anterior es va substituir per %1$s (decidit per %2$s).</string>
     <string name="expl_f_comparison">En substituir-lo, el cercador va descriure el parell com: %1$s.</string>
-    <string name="expl_f_unknown">Fet registrat que l\'app encara no sap descriure: %1$s</string>
     <string name="suit_matches">Coincideix</string>
     <string name="suit_close">Propera</string>
     <string name="suit_partial">Parcial</string>
@@ -1247,4 +1243,31 @@
     <string name="password_hide">Amaga la contrasenya</string>
     <string name="login_use_recovery_code">Fes servir un codi de recuperació</string>
     <string name="login_use_app_code">Fes servir el codi de l’aplicació</string>
+    <string name="manual_draft_restored">Hem recuperat el pla que estaves escrivint.</string>
+    <string name="manual_draft_discard">Començar de zero</string>
+    <string name="manual_discard_title">Vols descartar els canvis?</string>
+    <string name="manual_discard_text">El que has canviat no s\'ha desat.</string>
+    <string name="manual_discard_confirm">Descartar</string>
+    <string name="manual_keep_editing">Continuar editant</string>
+    <string name="paywall_price_week">%1$s per setmana · renovació automàtica</string>
+    <string name="paywall_price_month">%1$s al mes · renovació automàtica</string>
+    <string name="paywall_price_quarter">%1$s cada 3 mesos · renovació automàtica</string>
+    <string name="paywall_price_half_year">%1$s cada 6 mesos · renovació automàtica</string>
+    <string name="paywall_price_year">%1$s a l\'any · renovació automàtica</string>
+    <string name="account_sub_none">Sense subscripció</string>
+    <string name="account_sub_pending">Pagament pendent</string>
+    <string name="account_sub_trial">Prova gratuïta</string>
+    <string name="account_sub_active">Activa</string>
+    <string name="account_sub_grace">Activa · reintentant el cobrament</string>
+    <string name="account_sub_on_hold">En pausa pel pagament</string>
+    <string name="account_sub_canceled">Cancel·lada: tens accés fins que caduqui</string>
+    <string name="account_sub_expired">Caducada</string>
+    <string name="account_sub_revoked">Reemborsada</string>
+    <string name="expl_crit_other">un altre criteri del motor</string>
+    <string name="expl_f_rotation_used">S\'ha tingut en compte el que ja s\'havia fet servir en blocs anteriors: %1$s</string>
+    <string name="expl_f_left_out_level">S\'han deixat fora exercicis per sobre del teu nivell.</string>
+    <string name="expl_f_left_out_equipment">S\'han deixat fora exercicis que demanen material que no tens.</string>
+    <string name="expl_f_left_out_excluded">S\'han deixat fora exercicis que vas excloure o que una limitació descarta.</string>
+    <string name="expl_f_left_out_goal">S\'han deixat fora exercicis poc adequats per al teu objectiu.</string>
+    <string name="expl_f_other">Hi ha una altra dada registrada que aquesta versió no pot mostrar.</string>
 </resources>

@@ -135,7 +135,7 @@ fun AccountScreen(
                             status == null -> Text(stringResource(R.string.loading), color = TrazoPalette.TextSecondary)
                             !status.enforced -> Text(stringResource(R.string.account_free))
                             else -> {
-                                Text(stringResource(R.string.account_status, Labels.humanize(status.status)))
+                                subscriptionStatusText(status.status)?.let { Text(stringResource(R.string.account_status, stringResource(it))) }
                                 status.expiresAt?.let { Text(stringResource(R.string.account_expires, formatDate(it.take(10)))) }
                                 if (status.hasAccess) Text(stringResource(R.string.account_access_ok), color = TrazoPalette.Ok)
                                 if (status.source == "promo") status.promoExpiresAt?.let { Text(stringResource(R.string.account_promo_until, formatDate(it.take(10))), color = TrazoPalette.Ok) }
@@ -453,3 +453,17 @@ private val languageNames = mapOf(
     "el" to R.string.language_el, "tr" to R.string.language_tr, "ar" to R.string.language_ar, "zh" to R.string.language_zh,
     "ja" to R.string.language_ja, "ko" to R.string.language_ko
 )
+
+/** The words for a subscription state of the server; a state this version does not know is not shown. */
+internal fun subscriptionStatusText(status: String): Int? = when (status) {
+    "none" -> R.string.account_sub_none
+    "pending" -> R.string.account_sub_pending
+    "trial" -> R.string.account_sub_trial
+    "active" -> R.string.account_sub_active
+    "grace_period" -> R.string.account_sub_grace
+    "on_hold" -> R.string.account_sub_on_hold
+    "canceled" -> R.string.account_sub_canceled
+    "expired" -> R.string.account_sub_expired
+    "revoked" -> R.string.account_sub_revoked
+    else -> null
+}

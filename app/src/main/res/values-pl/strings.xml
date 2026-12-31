@@ -941,7 +941,6 @@
     <string name="expl_show_details">Pokaż szczegóły</string>
     <string name="expl_hide_details">Ukryj szczegóły</string>
     <string name="expl_recorded_on">Zapisano %1$s</string>
-    <string name="expl_not_recorded_aspects">Nie zapisano: %1$s</string>
     <string name="expl_partial_tag">Niepełne</string>
     <string name="expl_aspect_authorship">Kto zdecydował</string>
     <string name="expl_aspect_need">Pokryta potrzeba</string>
@@ -970,8 +969,6 @@
     <string name="expl_f_considered">Porównani kandydaci: %1$s</string>
     <string name="expl_f_lost">Niewybrane: %1$s</string>
     <string name="expl_f_pool">Miejsce %1$s z %2$s kandydatów według wewnętrznego priorytetu.</string>
-    <string name="expl_f_constraint">Kandydaci odrzuceni (%1$s) przez: %2$s.</string>
-    <string name="expl_f_rotation">Rotacja: %1$s. Użyte wcześniej: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: objętość równoważna zmieniła się z %2$s na %3$s serii (zmiana: bezpośrednia %4$s, pośrednia %5$s).</string>
     <string name="expl_f_volume_cause">%1$s zajęło miejsce ćwiczenia: %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s uczestniczy w %2$s seriach bez oszacowanej ilości; nie ma ich w sumie.</string>
@@ -986,7 +983,6 @@
     <string name="expl_f_addition">To ćwiczenie dodano do sesji.</string>
     <string name="expl_f_superseded">Wcześniejszy wybór zastąpiono przez %1$s (zdecydował: %2$s).</string>
     <string name="expl_f_comparison">Przy zamianie wyszukiwarka opisała parę tak: %1$s.</string>
-    <string name="expl_f_unknown">Zapisany fakt, którego aplikacja jeszcze nie umie opisać: %1$s</string>
     <string name="suit_matches">Pasuje</string>
     <string name="suit_close">Bliska</string>
     <string name="suit_partial">Częściowa</string>
@@ -1252,4 +1248,31 @@
     <string name="password_hide">Ukryj hasło</string>
     <string name="login_use_recovery_code">Użyj kodu zapasowego</string>
     <string name="login_use_app_code">Użyj kodu z aplikacji</string>
+    <string name="manual_draft_restored">Przywróciliśmy plan, który układałeś.</string>
+    <string name="manual_draft_discard">Zacznij od nowa</string>
+    <string name="manual_discard_title">Odrzucić zmiany?</string>
+    <string name="manual_discard_text">Twoje zmiany nie zostały zapisane.</string>
+    <string name="manual_discard_confirm">Odrzuć</string>
+    <string name="manual_keep_editing">Edytuj dalej</string>
+    <string name="paywall_price_week">%1$s tygodniowo · odnawia się automatycznie</string>
+    <string name="paywall_price_month">%1$s miesięcznie · odnawia się automatycznie</string>
+    <string name="paywall_price_quarter">%1$s co 3 miesiące · odnawia się automatycznie</string>
+    <string name="paywall_price_half_year">%1$s co 6 miesięcy · odnawia się automatycznie</string>
+    <string name="paywall_price_year">%1$s rocznie · odnawia się automatycznie</string>
+    <string name="account_sub_none">Brak subskrypcji</string>
+    <string name="account_sub_pending">Płatność oczekuje</string>
+    <string name="account_sub_trial">Bezpłatny okres próbny</string>
+    <string name="account_sub_active">Aktywna</string>
+    <string name="account_sub_grace">Aktywna · ponawiamy płatność</string>
+    <string name="account_sub_on_hold">Wstrzymana z powodu płatności</string>
+    <string name="account_sub_canceled">Anulowana: dostęp do końca okresu</string>
+    <string name="account_sub_expired">Wygasła</string>
+    <string name="account_sub_revoked">Zwrócona</string>
+    <string name="expl_crit_other">inne kryterium silnika</string>
+    <string name="expl_f_rotation_used">Uwzględniono to, co było już użyte we wcześniejszych blokach: %1$s</string>
+    <string name="expl_f_left_out_level">Pominięto ćwiczenia powyżej Twojego poziomu.</string>
+    <string name="expl_f_left_out_equipment">Pominięto ćwiczenia wymagające sprzętu, którego nie masz.</string>
+    <string name="expl_f_left_out_excluded">Pominięto ćwiczenia przez Ciebie wykluczone lub niedozwolone przez ograniczenie.</string>
+    <string name="expl_f_left_out_goal">Pominięto ćwiczenia słabo pasujące do Twojego celu.</string>
+    <string name="expl_f_other">Zapisano jeszcze jedną informację, której ta wersja nie potrafi pokazać.</string>
 </resources>

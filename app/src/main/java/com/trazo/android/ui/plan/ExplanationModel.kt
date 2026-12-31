@@ -37,7 +37,7 @@ data class ExplanationModel(
     val history: Boolean,
     val recordedAt: String?
 ) {
-    val hasDetails: Boolean get() = blocks.isNotEmpty() || notRecorded.isNotEmpty()
+    val hasDetails: Boolean get() = blocks.isNotEmpty()
 
     companion object {
         const val CONTRACT_PREFIX = "explanation-api/1"
@@ -62,11 +62,11 @@ data class ExplanationModel(
          */
         fun of(
             result: ExplanationResult?, name: (String) -> String, muscle: (String) -> String, pattern: (String) -> String,
-            number: (Double) -> String, humanize: (String) -> String
+            number: (Double) -> String
         ): ExplanationModel {
             val explanation = result?.explanation
             if (result == null || explanation == null || result.contract?.startsWith(CONTRACT_PREFIX) != true) return Unavailable
-            val ctx = Ctx(name, muscle, pattern, number, humanize)
+            val ctx = Ctx(name, muscle, pattern, number)
             val blocks = mutableListOf<ExplanationBlock>()
             val missing = mutableListOf<Int>()
             val sections = explanation.sections.orEmpty().filter { it.aspect != null && it.aspect != "uncertainty" }
@@ -106,7 +106,7 @@ data class ExplanationModel(
 
         private class Ctx(
             val name: (String) -> String, val muscle: (String) -> String, val pattern: (String) -> String,
-            val number: (Double) -> String, val humanize: (String) -> String
+            val number: (Double) -> String
         ) {
             fun n(value: String?): String = value?.toDoubleOrNull()?.let(number) ?: value.orEmpty()
             fun names(csv: String?): String = csv.orEmpty().split(',').filter { it.isNotBlank() }.joinToString(", ") { name(it.trim()) }
@@ -117,11 +117,27 @@ data class ExplanationModel(
             val out = mutableListOf<ExplanationLine>()
             // The several rivals that lost are one sentence, not a list of codes.
             val losers = facts.filter { it.code == "ALTERNATIVE.LOST" }
-            facts.filter { it.code != "ALTERNATIVE.LOST" }.forEach { out += lineOf(it, ctx) }
+            // What the engine left out is told by reason, once each; its own rule names are never shown.
+            facts.filter { it.code == "CONSTRAINT.REMOVED" }.mapNotNull(::leftOut).distinct().forEach { out += ExplanationLine(it, emptyList(), "CONSTRAINT.REMOVED") }
+            facts.filter { it.code != "ALTERNATIVE.LOST" && it.code != "CONSTRAINT.REMOVED" }.forEach { fact -> lineOf(fact, ctx)?.let { out += it } }
             if (losers.isNotEmpty()) out += ExplanationLine(
                 R.string.expl_f_lost, listOf(losers.mapNotNull { it.values?.get("exerciseId") }.distinct().joinToString(", ") { ctx.name(it) }), "ALTERNATIVE.LOST"
             )
-            return out
+            // Several facts this version cannot put into words are said once.
+            return out.distinctBy { if (it.known) it else it.res }
+        }
+
+        /** Why candidates were left out, or null when the reason says nothing to the person. */
+        private fun leftOut(f: ExplanationFactView): Int? {
+            val cause = f.values?.get("cause").orEmpty()
+            val rule = f.values?.get("ruleId").orEmpty()
+            return when {
+                cause == "ExperienceTooHigh" || rule == "P-03" -> R.string.expl_f_left_out_level
+                cause == "MissingEquipment" || rule == "P-04" -> R.string.expl_f_left_out_equipment
+                cause == "Excluded" || rule == "P-05" -> R.string.expl_f_left_out_excluded
+                cause == "GoalMismatch" || rule == "P-06" -> R.string.expl_f_left_out_goal
+                else -> null
+            }
         }
 
         private val CRITERIA = mapOf(
@@ -131,10 +147,10 @@ data class ExplanationModel(
             "Tolerance" to R.string.expl_crit_tolerance, "TieBreak" to R.string.expl_crit_tiebreak, "UnevaluatedData" to R.string.expl_crit_unevaluated, "Undeclared" to R.string.expl_crit_undeclared
         )
 
-        private fun lineOf(f: ExplanationFactView, c: Ctx): ExplanationLine {
+        private fun lineOf(f: ExplanationFactView, c: Ctx): ExplanationLine? {
             val code = f.code.orEmpty()
             val v = f.values.orEmpty()
-            fun unknown() = ExplanationLine(R.string.expl_f_unknown, listOf(c.humanize(code.replace('.', ' ')) + valuesText(v, c)), code, known = false)
+            fun unknown() = ExplanationLine(R.string.expl_f_other, emptyList(), code, known = false)
             return when (code) {
                 "NEED.GAP" -> {
                     val subject = v["muscle"].takeUnless { it.isNullOrBlank() }?.let(c.muscle) ?: v["pattern"].takeUnless { it.isNullOrBlank() }?.let(c.pattern)
@@ -146,18 +162,13 @@ data class ExplanationModel(
                 )
                 "DECISION.CRITERION" -> {
                     val criterion = v["criterion"].orEmpty()
-                    val text: Any = CRITERIA[criterion]?.let { ResRef(it) } ?: c.humanize(criterion)
+                    val text = ResRef(CRITERIA[criterion] ?: R.string.expl_crit_other)
                     ExplanationLine(R.string.expl_f_criterion, listOf(text), code)
                 }
                 "DECISION.CONSIDERED" -> ExplanationLine(R.string.expl_f_considered, listOf(c.n(v["count"])), code)
                 "PRIORITY.POOL_POSITION" -> ExplanationLine(R.string.expl_f_pool, listOf(c.n(v["position"]), c.n(v["of"])), code)
-                "CONSTRAINT.REMOVED" -> ExplanationLine(
-                    R.string.expl_f_constraint,
-                    listOf(c.n(v["count"]), c.humanize(v["ruleId"].orEmpty()) + v["cause"].takeUnless { it.isNullOrBlank() }.let { if (it == null) "" else " – " + c.humanize(it) }), code
-                )
-                "CONTINUITY.ROTATION" -> ExplanationLine(
-                    R.string.expl_f_rotation, listOf(c.humanize(v["mode"].orEmpty()), c.names(v["previousUsed"]).ifBlank { "–" }), code
-                )
+                "CONTINUITY.ROTATION" -> c.names(v["previousUsed"]).takeIf { it.isNotBlank() }
+                    ?.let { ExplanationLine(R.string.expl_f_rotation_used, listOf(it), code) }
                 "VOLUME.CHANGE" -> ExplanationLine(
                     R.string.expl_f_volume_change,
                     listOf(c.muscle(v["muscle"].orEmpty()), c.n(v["before"]), c.n(v["after"]), c.n(v["directCreditedDelta"]), c.n(v["secondaryCreditedDelta"])), code
@@ -186,10 +197,5 @@ data class ExplanationModel(
             "admin" -> R.string.expl_who_admin
             else -> R.string.expl_who_unknown
         }
-
-        /** The values of a fact the app cannot describe, kept visible: " (key: value, key: value)". */
-        private fun valuesText(v: Map<String, String>, c: Ctx): String =
-            v.entries.filter { it.value.isNotBlank() }.sortedBy { it.key }.joinToString(", ", prefix = if (v.isEmpty()) "" else " (", postfix = if (v.isEmpty()) "" else ")") { it.key + ": " + c.n(it.value) }
-                .let { if (it == " ()") "" else it }
     }
 }

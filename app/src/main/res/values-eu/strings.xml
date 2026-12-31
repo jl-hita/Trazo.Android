@@ -931,7 +931,6 @@
     <string name="expl_show_details">Xehetasunak erakutsi</string>
     <string name="expl_hide_details">Xehetasunak ezkutatu</string>
     <string name="expl_recorded_on">%1$s(e)an erregistratua</string>
-    <string name="expl_not_recorded_aspects">Erregistratu gabe: %1$s</string>
     <string name="expl_partial_tag">Osatugabea</string>
     <string name="expl_aspect_authorship">Nork erabaki zuen</string>
     <string name="expl_aspect_need">Estalitako beharra</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Alderatutako hautagaiak: %1$s</string>
     <string name="expl_f_lost">Hautatu gabeak: %1$s</string>
     <string name="expl_f_pool">Lehentasun intrintsekoz %1$s. postua izan zen %2$s hautagairen artean.</string>
-    <string name="expl_f_constraint">%1$s hautagai baztertu ziren hauengatik: %2$s.</string>
-    <string name="expl_f_rotation">Errotazioa: %1$s. Lehenago erabilitakoak: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: bolumen baliokidea %2$s seriedik %3$s seriera pasatu zen (aldaketa: zuzena %4$s, sekundarioa %5$s).</string>
     <string name="expl_f_volume_cause">%1$s(e)k %2$s(r)en lekua hartu zuen.</string>
     <string name="expl_f_part_not_estimated">%1$s(e)k %2$s seriean parte hartzen du kantitate estimaturik gabe; ez daude guztizkoan.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Ariketa hau saioan gehitu zen.</string>
     <string name="expl_f_superseded">Aurreko aukeraketa bat %1$s(r)ekin ordezkatu zen (%2$s(e)k erabakita).</string>
     <string name="expl_f_comparison">Ordezkatzean, bilatzaileak bikotea honela deskribatu zuen: %1$s.</string>
-    <string name="expl_f_unknown">Aplikazioak oraindik deskribatzen ez dakien gertaera erregistratua: %1$s</string>
     <string name="suit_matches">Bat dator</string>
     <string name="suit_close">Hurbila</string>
     <string name="suit_partial">Partziala</string>
@@ -1242,4 +1238,31 @@
     <string name="password_hide">Ezkutatu pasahitza</string>
     <string name="login_use_recovery_code">Erabili berreskuratze-kode bat</string>
     <string name="login_use_app_code">Erabili aplikazioko kodea</string>
+    <string name="manual_draft_restored">Idazten ari zinen plana berreskuratu dugu.</string>
+    <string name="manual_draft_discard">Hutsetik hasi</string>
+    <string name="manual_discard_title">Aldaketak baztertu?</string>
+    <string name="manual_discard_text">Aldatutakoa ez da gorde.</string>
+    <string name="manual_discard_confirm">Baztertu</string>
+    <string name="manual_keep_editing">Editatzen jarraitu</string>
+    <string name="paywall_price_week">%1$s astean · automatikoki berritzen da</string>
+    <string name="paywall_price_month">%1$s hilean · automatikoki berritzen da</string>
+    <string name="paywall_price_quarter">%1$s 3 hilean behin · automatikoki berritzen da</string>
+    <string name="paywall_price_half_year">%1$s 6 hilean behin · automatikoki berritzen da</string>
+    <string name="paywall_price_year">%1$s urtean · automatikoki berritzen da</string>
+    <string name="account_sub_none">Harpidetzarik ez</string>
+    <string name="account_sub_pending">Ordainketa zain</string>
+    <string name="account_sub_trial">Doako proba</string>
+    <string name="account_sub_active">Aktibo</string>
+    <string name="account_sub_grace">Aktibo · ordainketa berriro saiatzen</string>
+    <string name="account_sub_on_hold">Etenda ordainketagatik</string>
+    <string name="account_sub_canceled">Bertan behera: iraungi arte duzu sarbidea</string>
+    <string name="account_sub_expired">Iraungita</string>
+    <string name="account_sub_revoked">Itzulita</string>
+    <string name="expl_crit_other">motorraren beste irizpide bat</string>
+    <string name="expl_f_rotation_used">Aurreko blokeetan erabilitakoa kontuan hartu da: %1$s</string>
+    <string name="expl_f_left_out_level">Zure mailatik gorako ariketak kanpoan utzi dira.</string>
+    <string name="expl_f_left_out_equipment">Ez duzun materiala eskatzen duten ariketak kanpoan utzi dira.</string>
+    <string name="expl_f_left_out_excluded">Zuk baztertutako edo muga batek galarazten dituen ariketak kanpoan utzi dira.</string>
+    <string name="expl_f_left_out_goal">Zure helbururako egokiak ez diren ariketak kanpoan utzi dira.</string>
+    <string name="expl_f_other">Bada erregistratutako beste datu bat, bertsio honek erakutsi ezin duena.</string>
 </resources>

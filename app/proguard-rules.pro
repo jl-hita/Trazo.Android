@@ -15,6 +15,9 @@
 -keep class com.trazo.android.data.local.DraftSet { *; }
 -keep class com.trazo.android.data.local.DraftForm { *; }
 -keep class com.trazo.android.data.local.WorkoutDraft { *; }
+-keep class com.trazo.android.ui.manual.ManualPlanDraft { *; }
+-keep class com.trazo.android.ui.manual.ManualDay { *; }
+-keep class com.trazo.android.ui.manual.ManualExercise { *; }
 # Retrofit service interfaces are used through proxies.
 -keep,allowobfuscation interface com.trazo.android.data.api.*Api
 -keep,allowobfuscation interface com.trazo.android.auth.AuthApi

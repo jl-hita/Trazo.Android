@@ -931,7 +931,6 @@
     <string name="expl_show_details">Details tonen</string>
     <string name="expl_hide_details">Details verbergen</string>
     <string name="expl_recorded_on">Vastgelegd op %1$s</string>
-    <string name="expl_not_recorded_aspects">Niet vastgelegd: %1$s</string>
     <string name="expl_partial_tag">Onvolledig</string>
     <string name="expl_aspect_authorship">Wie besliste</string>
     <string name="expl_aspect_need">Gedekte behoefte</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Vergeleken kandidaten: %1$s</string>
     <string name="expl_f_lost">Niet gekozen: %1$s</string>
     <string name="expl_f_pool">Plaats %1$s van %2$s kandidaten op intrinsieke prioriteit.</string>
-    <string name="expl_f_constraint">%1$s kandidaten werden verwijderd door: %2$s.</string>
-    <string name="expl_f_rotation">Rotatie: %1$s. Eerder gebruikt: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: het equivalente volume ging van %2$s naar %3$s sets (wijziging: direct %4$s, secundair %5$s).</string>
     <string name="expl_f_volume_cause">%1$s nam de plaats in van %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s doet mee in %2$s sets zonder geschatte hoeveelheid; ze zitten niet in het totaal.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Deze oefening is aan de sessie toegevoegd.</string>
     <string name="expl_f_superseded">Een eerdere keuze werd vervangen door %1$s (beslist door %2$s).</string>
     <string name="expl_f_comparison">Bij het wisselen beschreef de zoekfunctie het paar als: %1$s.</string>
-    <string name="expl_f_unknown">Vastgelegd feit dat de app nog niet kan beschrijven: %1$s</string>
     <string name="suit_matches">Komt overeen</string>
     <string name="suit_close">Dichtbij</string>
     <string name="suit_partial">Gedeeltelijk</string>
@@ -1242,4 +1238,31 @@
     <string name="password_hide">Wachtwoord verbergen</string>
     <string name="login_use_recovery_code">Een herstelcode gebruiken</string>
     <string name="login_use_app_code">De code uit de app gebruiken</string>
+    <string name="manual_draft_restored">We hebben het plan teruggehaald dat je aan het schrijven was.</string>
+    <string name="manual_draft_discard">Opnieuw beginnen</string>
+    <string name="manual_discard_title">Wijzigingen verwerpen?</string>
+    <string name="manual_discard_text">Wat je hebt gewijzigd is niet opgeslagen.</string>
+    <string name="manual_discard_confirm">Verwerpen</string>
+    <string name="manual_keep_editing">Verder bewerken</string>
+    <string name="paywall_price_week">%1$s per week · wordt automatisch verlengd</string>
+    <string name="paywall_price_month">%1$s per maand · wordt automatisch verlengd</string>
+    <string name="paywall_price_quarter">%1$s per 3 maanden · wordt automatisch verlengd</string>
+    <string name="paywall_price_half_year">%1$s per 6 maanden · wordt automatisch verlengd</string>
+    <string name="paywall_price_year">%1$s per jaar · wordt automatisch verlengd</string>
+    <string name="account_sub_none">Geen abonnement</string>
+    <string name="account_sub_pending">Betaling in behandeling</string>
+    <string name="account_sub_trial">Gratis proefperiode</string>
+    <string name="account_sub_active">Actief</string>
+    <string name="account_sub_grace">Actief · betaling wordt opnieuw geprobeerd</string>
+    <string name="account_sub_on_hold">Gepauzeerd wegens betaling</string>
+    <string name="account_sub_canceled">Opgezegd: toegang tot het verloopt</string>
+    <string name="account_sub_expired">Verlopen</string>
+    <string name="account_sub_revoked">Terugbetaald</string>
+    <string name="expl_crit_other">een ander criterium van de engine</string>
+    <string name="expl_f_rotation_used">Er is rekening gehouden met wat al in eerdere blokken is gebruikt: %1$s</string>
+    <string name="expl_f_left_out_level">Oefeningen boven je niveau zijn weggelaten.</string>
+    <string name="expl_f_left_out_equipment">Oefeningen die materiaal vragen dat je niet hebt, zijn weggelaten.</string>
+    <string name="expl_f_left_out_excluded">Oefeningen die je uitsloot of die een beperking verbiedt, zijn weggelaten.</string>
+    <string name="expl_f_left_out_goal">Oefeningen die niet goed bij je doel passen, zijn weggelaten.</string>
+    <string name="expl_f_other">Er is nog een gegeven vastgelegd dat deze versie niet kan tonen.</string>
 </resources>

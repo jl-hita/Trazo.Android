@@ -977,7 +977,6 @@
     <string name="expl_show_details">Show details</string>
     <string name="expl_hide_details">Hide details</string>
     <string name="expl_recorded_on">Recorded on %1$s</string>
-    <string name="expl_not_recorded_aspects">Not recorded: %1$s</string>
     <string name="expl_partial_tag">Incomplete</string>
     <string name="expl_aspect_authorship">Who decided</string>
     <string name="expl_aspect_need">Need covered</string>
@@ -1006,8 +1005,6 @@
     <string name="expl_f_considered">Candidates compared: %1$s</string>
     <string name="expl_f_lost">Not chosen: %1$s</string>
     <string name="expl_f_pool">Ranked %1$s of %2$s candidates by intrinsic priority.</string>
-    <string name="expl_f_constraint">%1$s candidates were removed by: %2$s.</string>
-    <string name="expl_f_rotation">Rotation: %1$s. Used before: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: equivalent volume went from %2$s to %3$s sets (change: direct %4$s, secondary %5$s).</string>
     <string name="expl_f_volume_cause">%1$s took the place of %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s takes part in %2$s sets with no estimated amount; they are not in the total.</string>
@@ -1022,7 +1019,6 @@
     <string name="expl_f_addition">This exercise was added to the session.</string>
     <string name="expl_f_superseded">An earlier choice was replaced by %1$s (decided by %2$s).</string>
     <string name="expl_f_comparison">When swapped, the search described the pair as: %1$s.</string>
-    <string name="expl_f_unknown">Recorded fact the app can\'t describe yet: %1$s</string>
     <string name="suit_matches">Matches</string>
     <string name="suit_close">Close</string>
     <string name="suit_partial">Partial</string>
@@ -1288,4 +1284,31 @@
     <string name="password_hide">Hide password</string>
     <string name="login_use_recovery_code">Use a recovery code</string>
     <string name="login_use_app_code">Use the app code</string>
+    <string name="manual_draft_restored">We\'ve brought back the plan you were writing.</string>
+    <string name="manual_draft_discard">Start from scratch</string>
+    <string name="manual_discard_title">Discard changes?</string>
+    <string name="manual_discard_text">What you changed hasn\'t been saved.</string>
+    <string name="manual_discard_confirm">Discard</string>
+    <string name="manual_keep_editing">Keep editing</string>
+    <string name="paywall_price_week">%1$s a week · renews automatically</string>
+    <string name="paywall_price_month">%1$s a month · renews automatically</string>
+    <string name="paywall_price_quarter">%1$s every 3 months · renews automatically</string>
+    <string name="paywall_price_half_year">%1$s every 6 months · renews automatically</string>
+    <string name="paywall_price_year">%1$s a year · renews automatically</string>
+    <string name="account_sub_none">No subscription</string>
+    <string name="account_sub_pending">Payment pending</string>
+    <string name="account_sub_trial">Free trial</string>
+    <string name="account_sub_active">Active</string>
+    <string name="account_sub_grace">Active · payment being retried</string>
+    <string name="account_sub_on_hold">On hold</string>
+    <string name="account_sub_canceled">Cancelled: access until it expires</string>
+    <string name="account_sub_expired">Expired</string>
+    <string name="account_sub_revoked">Refunded</string>
+    <string name="expl_crit_other">another criterion of the engine</string>
+    <string name="expl_f_rotation_used">Taken into account, already used in earlier blocks: %1$s</string>
+    <string name="expl_f_left_out_level">Exercises above your level were left out.</string>
+    <string name="expl_f_left_out_equipment">Exercises needing equipment you don\'t have were left out.</string>
+    <string name="expl_f_left_out_excluded">Exercises you excluded, or that a limitation rules out, were left out.</string>
+    <string name="expl_f_left_out_goal">Exercises not suited to your goal were left out.</string>
+    <string name="expl_f_other">There is one more recorded detail that this version can\'t show.</string>
 </resources>

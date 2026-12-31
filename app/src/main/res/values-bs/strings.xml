@@ -936,7 +936,6 @@
     <string name="expl_show_details">Prikaži detalje</string>
     <string name="expl_hide_details">Sakrij detalje</string>
     <string name="expl_recorded_on">Zabilježeno %1$s</string>
-    <string name="expl_not_recorded_aspects">Nije zabilježeno: %1$s</string>
     <string name="expl_partial_tag">Nepotpuno</string>
     <string name="expl_aspect_authorship">Ko je odlučio</string>
     <string name="expl_aspect_need">Pokrivena potreba</string>
@@ -965,8 +964,6 @@
     <string name="expl_f_considered">Upoređeni kandidati: %1$s</string>
     <string name="expl_f_lost">Nije izabrano: %1$s</string>
     <string name="expl_f_pool">Mjesto %1$s od %2$s kandidata prema suštinskom prioritetu.</string>
-    <string name="expl_f_constraint">%1$s kandidata je uklonjeno zbog: %2$s.</string>
-    <string name="expl_f_rotation">Rotacija: %1$s. Ranije korišteno: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: ekvivalentni volumen promijenio se s %2$s na %3$s serija (promjena: direktne %4$s, sekundarne %5$s).</string>
     <string name="expl_f_volume_cause">%1$s je zauzela mjesto vježbe %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s učestvuje u %2$s serija bez procijenjene količine; one nisu u zbiru.</string>
@@ -981,7 +978,6 @@
     <string name="expl_f_addition">Ova vježba je dodana u trening.</string>
     <string name="expl_f_superseded">Raniji izbor zamijenjen je vježbom %1$s (odlučio: %2$s).</string>
     <string name="expl_f_comparison">Pri zamjeni je pretraga opisala par ovako: %1$s.</string>
-    <string name="expl_f_unknown">Zabilježena činjenica koju aplikacija još ne zna opisati: %1$s</string>
     <string name="suit_matches">Poklapa se</string>
     <string name="suit_close">Bliska</string>
     <string name="suit_partial">Djelimična</string>
@@ -1247,4 +1243,31 @@
     <string name="password_hide">Sakrij lozinku</string>
     <string name="login_use_recovery_code">Koristi kod za oporavak</string>
     <string name="login_use_app_code">Koristi kod iz aplikacije</string>
+    <string name="manual_draft_restored">Vratili smo plan koji ste pisali.</string>
+    <string name="manual_draft_discard">Kreni ispočetka</string>
+    <string name="manual_discard_title">Odbaciti izmjene?</string>
+    <string name="manual_discard_text">Vaše izmjene nisu sačuvane.</string>
+    <string name="manual_discard_confirm">Odbaci</string>
+    <string name="manual_keep_editing">Nastavi uređivati</string>
+    <string name="paywall_price_week">%1$s sedmično · automatski se obnavlja</string>
+    <string name="paywall_price_month">%1$s mjesečno · automatski se obnavlja</string>
+    <string name="paywall_price_quarter">%1$s svaka 3 mjeseca · automatski se obnavlja</string>
+    <string name="paywall_price_half_year">%1$s svakih 6 mjeseci · automatski se obnavlja</string>
+    <string name="paywall_price_year">%1$s godišnje · automatski se obnavlja</string>
+    <string name="account_sub_none">Bez pretplate</string>
+    <string name="account_sub_pending">Plaćanje na čekanju</string>
+    <string name="account_sub_trial">Besplatni probni period</string>
+    <string name="account_sub_active">Aktivna</string>
+    <string name="account_sub_grace">Aktivna · ponovo pokušavamo naplatu</string>
+    <string name="account_sub_on_hold">Zadržana zbog plaćanja</string>
+    <string name="account_sub_canceled">Otkazana: pristup do isteka</string>
+    <string name="account_sub_expired">Istekla</string>
+    <string name="account_sub_revoked">Vraćen novac</string>
+    <string name="expl_crit_other">drugi kriterij sistema</string>
+    <string name="expl_f_rotation_used">Uzeto je u obzir ono već korišteno u prethodnim blokovima: %1$s</string>
+    <string name="expl_f_left_out_level">Izostavljene su vježbe iznad vašeg nivoa.</string>
+    <string name="expl_f_left_out_equipment">Izostavljene su vježbe za koje treba oprema koju nemate.</string>
+    <string name="expl_f_left_out_excluded">Izostavljene su vježbe koje ste isključili ili ih zabranjuje ograničenje.</string>
+    <string name="expl_f_left_out_goal">Izostavljene su vježbe neprikladne za vaš cilj.</string>
+    <string name="expl_f_other">Zabilježen je još jedan podatak koji ova verzija ne može prikazati.</string>
 </resources>

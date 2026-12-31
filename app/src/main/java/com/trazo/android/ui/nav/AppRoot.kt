@@ -398,7 +398,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                     OnboardingScreen(vm, onBack = { nav.popBackStack() }, onPremium = { nav.navigate(Routes.premium("onboarding")) }, onManualPlan = { nav.navigate(Routes.MANUAL_PLAN) }, onCreated = { planVm.load(); nav.popBackStack(Routes.PLAN, false) })
                 }
                 composable(Routes.MANUAL_PLAN) {
-                    val vm: ManualPlanViewModel = containerViewModel { ManualPlanViewModel(it.plans, it.exercises) }
+                    val vm: ManualPlanViewModel = containerViewModel { ManualPlanViewModel(it.plans, it.exercises, drafts = it.manualDraft) }
                     ManualPlanScreen(vm, onBack = { nav.popBackStack() }, onCreated = { planVm.load(); nav.popBackStack() })
                 }
                 composable(Routes.MANUAL_EDIT) {

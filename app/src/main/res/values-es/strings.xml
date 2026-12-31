@@ -954,7 +954,6 @@
     <string name="expl_show_details">Ver detalles</string>
     <string name="expl_hide_details">Ocultar detalles</string>
     <string name="expl_recorded_on">Registrado el %1$s</string>
-    <string name="expl_not_recorded_aspects">No registrado: %1$s</string>
     <string name="expl_partial_tag">Incompleto</string>
     <string name="expl_aspect_authorship">Quién decidió</string>
     <string name="expl_aspect_need">Necesidad cubierta</string>
@@ -983,8 +982,6 @@
     <string name="expl_f_considered">Candidatos comparados: %1$s</string>
     <string name="expl_f_lost">No elegidos: %1$s</string>
     <string name="expl_f_pool">Quedó %1$s de %2$s candidatos por prioridad intrínseca.</string>
-    <string name="expl_f_constraint">%1$s candidatos se descartaron por: %2$s.</string>
-    <string name="expl_f_rotation">Rotación: %1$s. Usados antes: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: el volumen equivalente pasó de %2$s a %3$s series (cambio: directo %4$s, secundario %5$s).</string>
     <string name="expl_f_volume_cause">%1$s ocupó el lugar de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s participa en %2$s series sin cantidad estimada; no están en el total.</string>
@@ -999,7 +996,6 @@
     <string name="expl_f_addition">Este ejercicio se añadió a la sesión.</string>
     <string name="expl_f_superseded">Una elección anterior se sustituyó por %1$s (decidido por %2$s).</string>
     <string name="expl_f_comparison">Al sustituirlo, el buscador describió el par como: %1$s.</string>
-    <string name="expl_f_unknown">Hecho registrado que la app aún no sabe describir: %1$s</string>
     <string name="suit_matches">Coincide</string>
     <string name="suit_close">Cercana</string>
     <string name="suit_partial">Parcial</string>
@@ -1265,4 +1261,31 @@
     <string name="password_hide">Ocultar contraseña</string>
     <string name="login_use_recovery_code">Usar un código de recuperación</string>
     <string name="login_use_app_code">Usar el código de la aplicación</string>
+    <string name="manual_draft_restored">Hemos recuperado el plan que estabas escribiendo.</string>
+    <string name="manual_draft_discard">Empezar de cero</string>
+    <string name="manual_discard_title">¿Descartar los cambios?</string>
+    <string name="manual_discard_text">Lo que has cambiado no se ha guardado.</string>
+    <string name="manual_discard_confirm">Descartar</string>
+    <string name="manual_keep_editing">Seguir editando</string>
+    <string name="paywall_price_week">%1$s a la semana · renovación automática</string>
+    <string name="paywall_price_month">%1$s al mes · renovación automática</string>
+    <string name="paywall_price_quarter">%1$s cada 3 meses · renovación automática</string>
+    <string name="paywall_price_half_year">%1$s cada 6 meses · renovación automática</string>
+    <string name="paywall_price_year">%1$s al año · renovación automática</string>
+    <string name="account_sub_none">Sin suscripción</string>
+    <string name="account_sub_pending">Pago pendiente</string>
+    <string name="account_sub_trial">Prueba gratuita</string>
+    <string name="account_sub_active">Activa</string>
+    <string name="account_sub_grace">Activa · reintentando el cobro</string>
+    <string name="account_sub_on_hold">En pausa por el pago</string>
+    <string name="account_sub_canceled">Cancelada: tienes acceso hasta que caduque</string>
+    <string name="account_sub_expired">Caducada</string>
+    <string name="account_sub_revoked">Reembolsada</string>
+    <string name="expl_crit_other">otro criterio del motor</string>
+    <string name="expl_f_rotation_used">Se tuvo en cuenta lo ya usado en bloques anteriores: %1$s</string>
+    <string name="expl_f_left_out_level">Se dejaron fuera ejercicios por encima de tu nivel.</string>
+    <string name="expl_f_left_out_equipment">Se dejaron fuera ejercicios que piden material que no tienes.</string>
+    <string name="expl_f_left_out_excluded">Se dejaron fuera ejercicios que excluiste o que una limitación descarta.</string>
+    <string name="expl_f_left_out_goal">Se dejaron fuera ejercicios poco adecuados para tu objetivo.</string>
+    <string name="expl_f_other">Hay otro dato registrado que esta versión no puede mostrar.</string>
 </resources>

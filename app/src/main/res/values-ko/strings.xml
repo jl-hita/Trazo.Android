@@ -926,7 +926,6 @@
     <string name="expl_show_details">세부 정보 보기</string>
     <string name="expl_hide_details">세부 정보 숨기기</string>
     <string name="expl_recorded_on">%1$s에 기록됨</string>
-    <string name="expl_not_recorded_aspects">기록되지 않음: %1$s</string>
     <string name="expl_partial_tag">불완전</string>
     <string name="expl_aspect_authorship">결정한 주체</string>
     <string name="expl_aspect_need">충족한 필요</string>
@@ -955,8 +954,6 @@
     <string name="expl_f_considered">비교한 후보: %1$s</string>
     <string name="expl_f_lost">선택되지 않음: %1$s</string>
     <string name="expl_f_pool">고유 우선순위로 후보 %2$s개 중 %1$s위.</string>
-    <string name="expl_f_constraint">후보 %1$s개가 다음 이유로 제외되었습니다: %2$s.</string>
-    <string name="expl_f_rotation">로테이션: %1$s. 이전에 사용: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: 등가 볼륨이 %2$s세트에서 %3$s세트로 바뀌었습니다(변화: 직접 %4$s, 보조 %5$s).</string>
     <string name="expl_f_volume_cause">%1$s이(가) %2$s을(를) 대신했습니다.</string>
     <string name="expl_f_part_not_estimated">%1$s은(는) 추정량 없이 %2$s세트에 참여합니다. 합계에는 포함되지 않습니다.</string>
@@ -971,7 +968,6 @@
     <string name="expl_f_addition">이 운동이 세션에 추가되었습니다.</string>
     <string name="expl_f_superseded">이전 선택이 %1$s(으)로 교체되었습니다(결정: %2$s).</string>
     <string name="expl_f_comparison">교체 시 검색은 이 쌍을 다음과 같이 설명했습니다: %1$s.</string>
-    <string name="expl_f_unknown">앱이 아직 설명하지 못하는 기록된 사실: %1$s</string>
     <string name="suit_matches">일치</string>
     <string name="suit_close">유사</string>
     <string name="suit_partial">부분</string>
@@ -1237,4 +1233,31 @@
     <string name="password_hide">비밀번호 숨기기</string>
     <string name="login_use_recovery_code">복구 코드 사용</string>
     <string name="login_use_app_code">앱 코드 사용</string>
+    <string name="manual_draft_restored">작성 중이던 계획을 복구했습니다.</string>
+    <string name="manual_draft_discard">처음부터 시작</string>
+    <string name="manual_discard_title">변경 사항을 버릴까요?</string>
+    <string name="manual_discard_text">변경한 내용이 저장되지 않았습니다.</string>
+    <string name="manual_discard_confirm">버리기</string>
+    <string name="manual_keep_editing">계속 편집</string>
+    <string name="paywall_price_week">주 %1$s · 자동 갱신</string>
+    <string name="paywall_price_month">월 %1$s · 자동 갱신</string>
+    <string name="paywall_price_quarter">3개월마다 %1$s · 자동 갱신</string>
+    <string name="paywall_price_half_year">6개월마다 %1$s · 자동 갱신</string>
+    <string name="paywall_price_year">연 %1$s · 자동 갱신</string>
+    <string name="account_sub_none">구독 없음</string>
+    <string name="account_sub_pending">결제 대기 중</string>
+    <string name="account_sub_trial">무료 체험</string>
+    <string name="account_sub_active">사용 중</string>
+    <string name="account_sub_grace">사용 중 · 결제 재시도 중</string>
+    <string name="account_sub_on_hold">결제 문제로 보류</string>
+    <string name="account_sub_canceled">해지됨: 만료까지 이용 가능</string>
+    <string name="account_sub_expired">만료됨</string>
+    <string name="account_sub_revoked">환불됨</string>
+    <string name="expl_crit_other">엔진의 다른 기준</string>
+    <string name="expl_f_rotation_used">이전 블록에서 사용한 것을 반영했습니다: %1$s</string>
+    <string name="expl_f_left_out_level">수준보다 높은 운동은 제외했습니다.</string>
+    <string name="expl_f_left_out_equipment">보유하지 않은 장비가 필요한 운동은 제외했습니다.</string>
+    <string name="expl_f_left_out_excluded">직접 제외했거나 제한 사항이 있는 운동은 제외했습니다.</string>
+    <string name="expl_f_left_out_goal">목표에 맞지 않는 운동은 제외했습니다.</string>
+    <string name="expl_f_other">이 버전에서 표시할 수 없는 기록이 하나 더 있습니다.</string>
 </resources>

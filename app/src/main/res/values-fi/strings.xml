@@ -931,7 +931,6 @@
     <string name="expl_show_details">Näytä tiedot</string>
     <string name="expl_hide_details">Piilota tiedot</string>
     <string name="expl_recorded_on">Tallennettu %1$s</string>
-    <string name="expl_not_recorded_aspects">Ei tallennettu: %1$s</string>
     <string name="expl_partial_tag">Vajaa</string>
     <string name="expl_aspect_authorship">Kuka päätti</string>
     <string name="expl_aspect_need">Katettu tarve</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Vertailtuja vaihtoehtoja: %1$s</string>
     <string name="expl_f_lost">Ei valittu: %1$s</string>
     <string name="expl_f_pool">Sijalla %1$s / %2$s vaihtoehdosta sisäisen prioriteetin mukaan.</string>
-    <string name="expl_f_constraint">%1$s vaihtoehtoa poistettiin: %2$s.</string>
-    <string name="expl_f_rotation">Kierto: %1$s. Aiemmin käytetyt: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: vastaava volyymi muuttui %2$s sarjasta %3$s sarjaan (muutos: suora %4$s, toissijainen %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tuli kohteen %2$s tilalle.</string>
     <string name="expl_f_part_not_estimated">%1$s osallistuu %2$s sarjaan ilman arvioitua määrää; ne eivät ole kokonaismäärässä.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Tämä harjoitus lisättiin treeniin.</string>
     <string name="expl_f_superseded">Aiempi valinta korvattiin kohteella %1$s (päättäjä: %2$s).</string>
     <string name="expl_f_comparison">Vaihdettaessa haku kuvasi parin näin: %1$s.</string>
-    <string name="expl_f_unknown">Tallennettu tieto, jota sovellus ei vielä osaa kuvata: %1$s</string>
     <string name="suit_matches">Vastaa</string>
     <string name="suit_close">Läheinen</string>
     <string name="suit_partial">Osittainen</string>
@@ -1242,4 +1238,31 @@
     <string name="password_hide">Piilota salasana</string>
     <string name="login_use_recovery_code">Käytä palautuskoodia</string>
     <string name="login_use_app_code">Käytä sovelluksen koodia</string>
+    <string name="manual_draft_restored">Palautimme ohjelman, jota olit kirjoittamassa.</string>
+    <string name="manual_draft_discard">Aloita alusta</string>
+    <string name="manual_discard_title">Hylätäänkö muutokset?</string>
+    <string name="manual_discard_text">Muutoksiasi ei ole tallennettu.</string>
+    <string name="manual_discard_confirm">Hylkää</string>
+    <string name="manual_keep_editing">Jatka muokkaamista</string>
+    <string name="paywall_price_week">%1$s viikossa · uusiutuu automaattisesti</string>
+    <string name="paywall_price_month">%1$s kuukaudessa · uusiutuu automaattisesti</string>
+    <string name="paywall_price_quarter">%1$s 3 kuukauden välein · uusiutuu automaattisesti</string>
+    <string name="paywall_price_half_year">%1$s 6 kuukauden välein · uusiutuu automaattisesti</string>
+    <string name="paywall_price_year">%1$s vuodessa · uusiutuu automaattisesti</string>
+    <string name="account_sub_none">Ei tilausta</string>
+    <string name="account_sub_pending">Maksu odottaa</string>
+    <string name="account_sub_trial">Maksuton kokeilu</string>
+    <string name="account_sub_active">Voimassa</string>
+    <string name="account_sub_grace">Voimassa · maksua yritetään uudelleen</string>
+    <string name="account_sub_on_hold">Keskeytetty maksun vuoksi</string>
+    <string name="account_sub_canceled">Peruttu: käyttöoikeus päättymiseen asti</string>
+    <string name="account_sub_expired">Päättynyt</string>
+    <string name="account_sub_revoked">Hyvitetty</string>
+    <string name="expl_crit_other">moottorin muu kriteeri</string>
+    <string name="expl_f_rotation_used">Aiemmissa jaksoissa jo käytetyt huomioitiin: %1$s</string>
+    <string name="expl_f_left_out_level">Tasoasi vaativammat liikkeet jätettiin pois.</string>
+    <string name="expl_f_left_out_equipment">Liikkeet, joihin tarvitset puuttuvia välineitä, jätettiin pois.</string>
+    <string name="expl_f_left_out_excluded">Itse pois rajaamasi tai rajoitteen estämät liikkeet jätettiin pois.</string>
+    <string name="expl_f_left_out_goal">Tavoitteeseesi huonosti sopivat liikkeet jätettiin pois.</string>
+    <string name="expl_f_other">Tallennettuna on vielä tieto, jota tämä versio ei voi näyttää.</string>
 </resources>

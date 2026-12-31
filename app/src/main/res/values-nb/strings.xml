@@ -931,7 +931,6 @@
     <string name="expl_show_details">Vis detaljer</string>
     <string name="expl_hide_details">Skjul detaljer</string>
     <string name="expl_recorded_on">Registrert %1$s</string>
-    <string name="expl_not_recorded_aspects">Ikke registrert: %1$s</string>
     <string name="expl_partial_tag">Ufullstendig</string>
     <string name="expl_aspect_authorship">Hvem som bestemte</string>
     <string name="expl_aspect_need">Dekket behov</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Sammenlignede kandidater: %1$s</string>
     <string name="expl_f_lost">Ikke valgt: %1$s</string>
     <string name="expl_f_pool">Nummer %1$s av %2$s kandidater etter iboende prioritet.</string>
-    <string name="expl_f_constraint">%1$s kandidater ble fjernet av: %2$s.</string>
-    <string name="expl_f_rotation">Rotasjon: %1$s. Brukt før: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: det ekvivalente volumet gikk fra %2$s til %3$s sett (endring: direkte %4$s, sekundære %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tok plassen til %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s deltar i %2$s sett uten estimert mengde; de er ikke med i totalen.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Denne øvelsen ble lagt til i økten.</string>
     <string name="expl_f_superseded">Et tidligere valg ble erstattet av %1$s (bestemt av %2$s).</string>
     <string name="expl_f_comparison">Ved byttet beskrev søket paret slik: %1$s.</string>
-    <string name="expl_f_unknown">Registrert faktum appen ennå ikke kan beskrive: %1$s</string>
     <string name="suit_matches">Samsvarer</string>
     <string name="suit_close">Nær</string>
     <string name="suit_partial">Delvis</string>
@@ -1242,4 +1238,31 @@
     <string name="password_hide">Skjul passord</string>
     <string name="login_use_recovery_code">Bruk en gjenopprettingskode</string>
     <string name="login_use_app_code">Bruk koden fra appen</string>
+    <string name="manual_draft_restored">Vi har hentet tilbake planen du holdt på å skrive.</string>
+    <string name="manual_draft_discard">Start på nytt</string>
+    <string name="manual_discard_title">Forkaste endringene?</string>
+    <string name="manual_discard_text">Det du har endret, er ikke lagret.</string>
+    <string name="manual_discard_confirm">Forkast</string>
+    <string name="manual_keep_editing">Fortsett å redigere</string>
+    <string name="paywall_price_week">%1$s per uke · fornyes automatisk</string>
+    <string name="paywall_price_month">%1$s per måned · fornyes automatisk</string>
+    <string name="paywall_price_quarter">%1$s hver 3. måned · fornyes automatisk</string>
+    <string name="paywall_price_half_year">%1$s hver 6. måned · fornyes automatisk</string>
+    <string name="paywall_price_year">%1$s per år · fornyes automatisk</string>
+    <string name="account_sub_none">Ingen abonnement</string>
+    <string name="account_sub_pending">Betaling venter</string>
+    <string name="account_sub_trial">Gratis prøveperiode</string>
+    <string name="account_sub_active">Aktivt</string>
+    <string name="account_sub_grace">Aktivt · betalingen prøves på nytt</string>
+    <string name="account_sub_on_hold">Satt på vent på grunn av betaling</string>
+    <string name="account_sub_canceled">Sagt opp: tilgang til det utløper</string>
+    <string name="account_sub_expired">Utløpt</string>
+    <string name="account_sub_revoked">Refundert</string>
+    <string name="expl_crit_other">et annet kriterium i motoren</string>
+    <string name="expl_f_rotation_used">Det er tatt hensyn til det som allerede er brukt i tidligere blokker: %1$s</string>
+    <string name="expl_f_left_out_level">Øvelser over ditt nivå er utelatt.</string>
+    <string name="expl_f_left_out_equipment">Øvelser som krever utstyr du ikke har, er utelatt.</string>
+    <string name="expl_f_left_out_excluded">Øvelser du har ekskludert, eller som en begrensning utelukker, er utelatt.</string>
+    <string name="expl_f_left_out_goal">Øvelser som passer dårlig til målet ditt, er utelatt.</string>
+    <string name="expl_f_other">Det finnes enda en registrert opplysning som denne versjonen ikke kan vise.</string>
 </resources>
