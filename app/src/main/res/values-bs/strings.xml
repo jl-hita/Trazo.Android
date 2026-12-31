@@ -1306,4 +1306,7 @@
     <string name="priorities_more">Svi mišići i održavanje</string>
     <string name="priorities_less">Sakrij cijelu listu</string>
     <string name="community_ch_none_offered">Trenutno se ne može napraviti nijedan izazov.</string>
+    <string name="widget_name">Sljedeći trening</string>
+    <string name="widget_description">Tvoj sljedeći planirani trening na početnom ekranu.</string>
+    <string name="widget_open">Otvori TRAZO</string>
 </resources>

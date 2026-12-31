@@ -1311,4 +1311,7 @@
     <string name="priorities_more">Wszystkie mięśnie i utrzymanie</string>
     <string name="priorities_less">Ukryj pełną listę</string>
     <string name="community_ch_none_offered">Teraz nie można utworzyć żadnego wyzwania.</string>
+    <string name="widget_name">Następna sesja</string>
+    <string name="widget_description">Następna zaplanowana sesja na ekranie głównym.</string>
+    <string name="widget_open">Otwórz TRAZO</string>
 </resources>

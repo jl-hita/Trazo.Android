@@ -1296,4 +1296,7 @@
     <string name="priorities_more">すべての筋肉と維持</string>
     <string name="priorities_less">全リストを隠す</string>
     <string name="community_ch_none_offered">現在チャレンジは作成できません。</string>
+    <string name="widget_name">次のセッション</string>
+    <string name="widget_description">次の予定セッションをホーム画面に表示します。</string>
+    <string name="widget_open">TRAZOを開く</string>
 </resources>

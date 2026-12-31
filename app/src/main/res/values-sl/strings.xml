@@ -1311,4 +1311,7 @@
     <string name="priorities_more">Vse mišice in vzdrževanje</string>
     <string name="priorities_less">Skrij celoten seznam</string>
     <string name="community_ch_none_offered">Trenutno ni mogoče ustvariti nobenega izziva.</string>
+    <string name="widget_name">Naslednja vadba</string>
+    <string name="widget_description">Vaša naslednja načrtovana vadba na začetnem zaslonu.</string>
+    <string name="widget_open">Odprite TRAZO</string>
 </resources>

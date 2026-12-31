@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Alle Muskeln und Erhaltung</string>
     <string name="priorities_less">Vollständige Liste ausblenden</string>
     <string name="community_ch_none_offered">Im Moment kann keine Challenge erstellt werden.</string>
+    <string name="widget_name">Nächste Einheit</string>
+    <string name="widget_description">Deine nächste geplante Einheit auf dem Startbildschirm.</string>
+    <string name="widget_open">TRAZO öffnen</string>
 </resources>

@@ -1296,4 +1296,7 @@
     <string name="priorities_more">모든 근육 및 유지</string>
     <string name="priorities_less">전체 목록 숨기기</string>
     <string name="community_ch_none_offered">지금은 챌린지를 만들 수 없습니다.</string>
+    <string name="widget_name">다음 세션</string>
+    <string name="widget_description">홈 화면에서 다음 예정 세션을 확인하세요.</string>
+    <string name="widget_open">TRAZO 열기</string>
 </resources>

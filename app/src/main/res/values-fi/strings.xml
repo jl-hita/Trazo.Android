@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Kaikki lihakset ja ylläpito</string>
     <string name="priorities_less">Piilota koko luettelo</string>
     <string name="community_ch_none_offered">Haastetta ei voi luoda juuri nyt.</string>
+    <string name="widget_name">Seuraava harjoitus</string>
+    <string name="widget_description">Seuraava suunniteltu harjoituksesi aloitusnäytöllä.</string>
+    <string name="widget_open">Avaa TRAZO</string>
 </resources>

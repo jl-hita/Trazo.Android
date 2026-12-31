@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Сите мускули и одржување</string>
     <string name="priorities_less">Сокриј ја целата листа</string>
     <string name="community_ch_none_offered">Моментално не може да се создаде предизвик.</string>
+    <string name="widget_name">Следен тренинг</string>
+    <string name="widget_description">Вашиот следен планиран тренинг на почетниот екран.</string>
+    <string name="widget_open">Отворете TRAZO</string>
 </resources>

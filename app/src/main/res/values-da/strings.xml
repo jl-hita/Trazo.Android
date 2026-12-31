@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Alle muskler og vedligeholdelse</string>
     <string name="priorities_less">Skjul hele listen</string>
     <string name="community_ch_none_offered">Der kan ikke oprettes en udfordring lige nu.</string>
+    <string name="widget_name">Næste træning</string>
+    <string name="widget_description">Din næste planlagte træning på startskærmen.</string>
+    <string name="widget_open">Åbn TRAZO</string>
 </resources>

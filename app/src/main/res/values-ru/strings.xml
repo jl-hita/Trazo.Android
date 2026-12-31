@@ -1311,4 +1311,7 @@
     <string name="priorities_more">Все мышцы и поддержание</string>
     <string name="priorities_less">Скрыть полный список</string>
     <string name="community_ch_none_offered">Сейчас нельзя создать вызов.</string>
+    <string name="widget_name">Следующая тренировка</string>
+    <string name="widget_description">Следующая запланированная тренировка на главном экране.</string>
+    <string name="widget_open">Откройте TRAZO</string>
 </resources>

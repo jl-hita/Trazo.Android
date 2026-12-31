@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Muskulu guztiak eta mantentzea</string>
     <string name="priorities_less">Ezkutatu zerrenda osoa</string>
     <string name="community_ch_none_offered">Une honetan ezin da erronkarik sortu.</string>
+    <string name="widget_name">Hurrengo saioa</string>
+    <string name="widget_description">Zure hurrengo saioa hasierako pantailan.</string>
+    <string name="widget_open">Ireki TRAZO</string>
 </resources>

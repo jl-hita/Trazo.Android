@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Todos os músculos e mantemento</string>
     <string name="priorities_less">Agochar a lista completa</string>
     <string name="community_ch_none_offered">Agora mesmo non se pode crear ningún reto.</string>
+    <string name="widget_name">Próxima sesión</string>
+    <string name="widget_description">A túa próxima sesión prevista na pantalla de inicio.</string>
+    <string name="widget_open">Abre TRAZO</string>
 </resources>
