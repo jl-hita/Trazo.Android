@@ -936,7 +936,6 @@
     <string name="expl_show_details">Afficher les détails</string>
     <string name="expl_hide_details">Masquer les détails</string>
     <string name="expl_recorded_on">Enregistré le %1$s</string>
-    <string name="expl_not_recorded_aspects">Non enregistré : %1$s</string>
     <string name="expl_partial_tag">Incomplet</string>
     <string name="expl_aspect_authorship">Qui a décidé</string>
     <string name="expl_aspect_need">Besoin couvert</string>
@@ -965,8 +964,6 @@
     <string name="expl_f_considered">Candidats comparés : %1$s</string>
     <string name="expl_f_lost">Non retenus : %1$s</string>
     <string name="expl_f_pool">Classé %1$s sur %2$s candidats par priorité intrinsèque.</string>
-    <string name="expl_f_constraint">%1$s candidats écartés par : %2$s.</string>
-    <string name="expl_f_rotation">Rotation : %1$s. Déjà utilisés : %2$s.</string>
     <string name="expl_f_volume_change">%1$s : le volume équivalent est passé de %2$s à %3$s séries (variation : direct %4$s, secondaire %5$s).</string>
     <string name="expl_f_volume_cause">%1$s a pris la place de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s intervient dans %2$s séries sans quantité estimée ; elles ne sont pas dans le total.</string>
@@ -981,7 +978,6 @@
     <string name="expl_f_addition">Cet exercice a été ajouté à la séance.</string>
     <string name="expl_f_superseded">Un choix antérieur a été remplacé par %1$s (décidé par %2$s).</string>
     <string name="expl_f_comparison">Lors du remplacement, la recherche a décrit la paire ainsi : %1$s.</string>
-    <string name="expl_f_unknown">Fait enregistré que l\'app ne sait pas encore décrire : %1$s</string>
     <string name="suit_matches">Identique</string>
     <string name="suit_close">Proche</string>
     <string name="suit_partial">Partielle</string>
@@ -1247,4 +1243,32 @@
     <string name="password_hide">Masquer le mot de passe</string>
     <string name="login_use_recovery_code">Utiliser un code de récupération</string>
     <string name="login_use_app_code">Utiliser le code de l’application</string>
+    <string name="manual_draft_restored">Nous avons récupéré le programme que vous écriviez.</string>
+    <string name="manual_draft_discard">Repartir de zéro</string>
+    <string name="manual_discard_title">Abandonner les modifications ?</string>
+    <string name="manual_discard_text">Vos modifications n\'ont pas été enregistrées.</string>
+    <string name="manual_discard_confirm">Abandonner</string>
+    <string name="manual_keep_editing">Continuer à modifier</string>
+    <string name="paywall_price_week">%1$s par semaine · renouvellement automatique</string>
+    <string name="paywall_price_month">%1$s par mois · renouvellement automatique</string>
+    <string name="paywall_price_quarter">%1$s tous les 3 mois · renouvellement automatique</string>
+    <string name="paywall_price_half_year">%1$s tous les 6 mois · renouvellement automatique</string>
+    <string name="paywall_price_year">%1$s par an · renouvellement automatique</string>
+    <string name="account_sub_none">Aucun abonnement</string>
+    <string name="account_sub_pending">Paiement en attente</string>
+    <string name="account_sub_trial">Essai gratuit</string>
+    <string name="account_sub_active">Actif</string>
+    <string name="account_sub_grace">Actif · nouvelle tentative de paiement</string>
+    <string name="account_sub_on_hold">Suspendu pour paiement</string>
+    <string name="account_sub_canceled">Résilié : accès jusqu\'à l\'échéance</string>
+    <string name="account_sub_expired">Expiré</string>
+    <string name="account_sub_revoked">Remboursé</string>
+    <string name="expl_crit_other">un autre critère du moteur</string>
+    <string name="expl_f_rotation_used">Ce qui avait déjà servi dans les blocs précédents a été pris en compte : %1$s</string>
+    <string name="expl_f_left_out_level">Les exercices au-dessus de votre niveau ont été écartés.</string>
+    <string name="expl_f_left_out_equipment">Les exercices demandant du matériel que vous n\'avez pas ont été écartés.</string>
+    <string name="expl_f_left_out_excluded">Les exercices que vous avez exclus, ou qu\'une limitation interdit, ont été écartés.</string>
+    <string name="expl_f_left_out_goal">Les exercices peu adaptés à votre objectif ont été écartés.</string>
+    <string name="expl_f_other">Il y a une autre information enregistrée que cette version ne peut pas afficher.</string>
+    <string name="paywall_cancel">Résiliez à tout moment depuis Google Play.</string>
 </resources>

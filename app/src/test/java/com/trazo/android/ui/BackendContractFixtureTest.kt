@@ -23,7 +23,7 @@ class BackendContractFixtureTest {
     @Test fun `a real explanation is read as recorded and every fact the server sent is a code the app knows`() {
         val result = gson.fromJson(fixture("explanation"), ExplanationResult::class.java)
         assertEquals("explanation-api/1", result.contract)
-        val model = ExplanationModel.of(result, name = { "name:$it" }, muscle = { "m:$it" }, pattern = { "p:$it" }, number = { it.toString() }, humanize = { "h:$it" })
+        val model = ExplanationModel.of(result, name = { "name:$it" }, muscle = { "m:$it" }, pattern = { "p:$it" }, number = { it.toString() })
         assertEquals(ExplanationState.Recorded, model.state)
         assertTrue("every code of a real response must have a sentence", model.blocks.flatMap { it.lines }.all { it.known })
         assertTrue(model.summary.isNotEmpty())

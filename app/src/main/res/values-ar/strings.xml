@@ -951,7 +951,6 @@
     <string name="expl_show_details">عرض التفاصيل</string>
     <string name="expl_hide_details">إخفاء التفاصيل</string>
     <string name="expl_recorded_on">سُجّل في %1$s</string>
-    <string name="expl_not_recorded_aspects">غير مسجّل: %1$s</string>
     <string name="expl_partial_tag">غير مكتمل</string>
     <string name="expl_aspect_authorship">من قرّر</string>
     <string name="expl_aspect_need">الحاجة المغطّاة</string>
@@ -980,8 +979,6 @@
     <string name="expl_f_considered">المرشحون الذين قورنوا: %1$s</string>
     <string name="expl_f_lost">لم يُختاروا: %1$s</string>
     <string name="expl_f_pool">المرتبة %1$s من %2$s مرشحين حسب الأولوية الذاتية.</string>
-    <string name="expl_f_constraint">استُبعد %1$s مرشحين بسبب: %2$s.</string>
-    <string name="expl_f_rotation">التناوب: %1$s. استُخدم سابقًا: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: تغيّر الحجم المكافئ من %2$s إلى %3$s مجموعات (التغيّر: مباشر %4$s، ثانوي %5$s).</string>
     <string name="expl_f_volume_cause">حلّ %1$s محلّ %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s يشارك في %2$s مجموعات بلا كمية مقدّرة؛ وهي ليست في المجموع.</string>
@@ -996,7 +993,6 @@
     <string name="expl_f_addition">أُضيف هذا التمرين إلى الحصة.</string>
     <string name="expl_f_superseded">استُبدل اختيار سابق بـ %1$s (قرّر: %2$s).</string>
     <string name="expl_f_comparison">عند الاستبدال وصف البحث الزوج هكذا: %1$s.</string>
-    <string name="expl_f_unknown">واقعة مسجّلة لا يعرف التطبيق وصفها بعد: %1$s</string>
     <string name="suit_matches">مطابق</string>
     <string name="suit_close">قريب</string>
     <string name="suit_partial">جزئي</string>
@@ -1262,4 +1258,32 @@
     <string name="password_hide">إخفاء كلمة المرور</string>
     <string name="login_use_recovery_code">استخدام رمز استرداد</string>
     <string name="login_use_app_code">استخدام رمز التطبيق</string>
+    <string name="manual_draft_restored">استعدنا الخطة التي كنت تكتبها.</string>
+    <string name="manual_draft_discard">ابدأ من جديد</string>
+    <string name="manual_discard_title">تجاهل التغييرات؟</string>
+    <string name="manual_discard_text">لم يُحفظ ما غيّرته.</string>
+    <string name="manual_discard_confirm">تجاهل</string>
+    <string name="manual_keep_editing">متابعة التعديل</string>
+    <string name="paywall_price_week">%1$s أسبوعيًا · يتجدد تلقائيًا</string>
+    <string name="paywall_price_month">%1$s شهريًا · يتجدد تلقائيًا</string>
+    <string name="paywall_price_quarter">%1$s كل 3 أشهر · يتجدد تلقائيًا</string>
+    <string name="paywall_price_half_year">%1$s كل 6 أشهر · يتجدد تلقائيًا</string>
+    <string name="paywall_price_year">%1$s سنويًا · يتجدد تلقائيًا</string>
+    <string name="account_sub_none">لا يوجد اشتراك</string>
+    <string name="account_sub_pending">الدفع معلّق</string>
+    <string name="account_sub_trial">تجربة مجانية</string>
+    <string name="account_sub_active">نشط</string>
+    <string name="account_sub_grace">نشط · نعيد محاولة الدفع</string>
+    <string name="account_sub_on_hold">موقوف بسبب الدفع</string>
+    <string name="account_sub_canceled">مُلغى: يبقى الوصول حتى انتهاء المدة</string>
+    <string name="account_sub_expired">منتهٍ</string>
+    <string name="account_sub_revoked">استُرد المبلغ</string>
+    <string name="expl_crit_other">معيار آخر للمحرك</string>
+    <string name="expl_f_rotation_used">أُخذ في الحسبان ما استُخدم في المراحل السابقة: %1$s</string>
+    <string name="expl_f_left_out_level">استُبعدت تمارين أعلى من مستواك.</string>
+    <string name="expl_f_left_out_equipment">استُبعدت تمارين تتطلب معدات لا تملكها.</string>
+    <string name="expl_f_left_out_excluded">استُبعدت تمارين استثنيتها أو تمنعها إحدى القيود.</string>
+    <string name="expl_f_left_out_goal">استُبعدت تمارين لا تناسب هدفك.</string>
+    <string name="expl_f_other">توجد معلومة مسجلة أخرى لا يستطيع هذا الإصدار عرضها.</string>
+    <string name="paywall_cancel">يمكنك الإلغاء في أي وقت من Google Play.</string>
 </resources>

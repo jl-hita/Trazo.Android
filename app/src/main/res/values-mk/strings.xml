@@ -931,7 +931,6 @@
     <string name="expl_show_details">Прикажи детали</string>
     <string name="expl_hide_details">Сокриј детали</string>
     <string name="expl_recorded_on">Забележано на %1$s</string>
-    <string name="expl_not_recorded_aspects">Не е забележано: %1$s</string>
     <string name="expl_partial_tag">Нецелосно</string>
     <string name="expl_aspect_authorship">Кој одлучи</string>
     <string name="expl_aspect_need">Покриена потреба</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Споредени кандидати: %1$s</string>
     <string name="expl_f_lost">Не е избрано: %1$s</string>
     <string name="expl_f_pool">Место %1$s од %2$s кандидати според внатрешен приоритет.</string>
-    <string name="expl_f_constraint">%1$s кандидати беа отстранети поради: %2$s.</string>
-    <string name="expl_f_rotation">Ротација: %1$s. Претходно користени: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: еквивалентниот волумен се промени од %2$s на %3$s серии (промена: директен %4$s, секундарен %5$s).</string>
     <string name="expl_f_volume_cause">%1$s го зазеде местото на %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s учествува во %2$s серии без проценета количина; не се во збирот.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Оваа вежба беше додадена во тренингот.</string>
     <string name="expl_f_superseded">Претходен избор беше заменет со %1$s (одлучи: %2$s).</string>
     <string name="expl_f_comparison">При замената, пребарувањето го опиша парот вака: %1$s.</string>
-    <string name="expl_f_unknown">Забележан факт што апликацијата сè уште не може да го опише: %1$s</string>
     <string name="suit_matches">Се совпаѓа</string>
     <string name="suit_close">Блиска</string>
     <string name="suit_partial">Делумна</string>
@@ -1242,4 +1238,32 @@
     <string name="password_hide">Сокриј лозинка</string>
     <string name="login_use_recovery_code">Користи код за обновување</string>
     <string name="login_use_app_code">Користи го кодот од апликацијата</string>
+    <string name="manual_draft_restored">Го вративме планот што го пишувавте.</string>
+    <string name="manual_draft_discard">Почни одново</string>
+    <string name="manual_discard_title">Да се отфрлат промените?</string>
+    <string name="manual_discard_text">Вашите промени не се зачувани.</string>
+    <string name="manual_discard_confirm">Отфрли</string>
+    <string name="manual_keep_editing">Продолжи со уредување</string>
+    <string name="paywall_price_week">%1$s неделно · се обновува автоматски</string>
+    <string name="paywall_price_month">%1$s месечно · се обновува автоматски</string>
+    <string name="paywall_price_quarter">%1$s на 3 месеци · се обновува автоматски</string>
+    <string name="paywall_price_half_year">%1$s на 6 месеци · се обновува автоматски</string>
+    <string name="paywall_price_year">%1$s годишно · се обновува автоматски</string>
+    <string name="account_sub_none">Без претплата</string>
+    <string name="account_sub_pending">Плаќањето е на чекање</string>
+    <string name="account_sub_trial">Бесплатен пробен период</string>
+    <string name="account_sub_active">Активна</string>
+    <string name="account_sub_grace">Активна · повторно се обидуваме да наплатиме</string>
+    <string name="account_sub_on_hold">Паузирана поради плаќање</string>
+    <string name="account_sub_canceled">Откажана: пристап до истекот</string>
+    <string name="account_sub_expired">Истечена</string>
+    <string name="account_sub_revoked">Вратени пари</string>
+    <string name="expl_crit_other">друг критериум на системот</string>
+    <string name="expl_f_rotation_used">Земено е предвид она што веќе е користено во претходните блокови: %1$s</string>
+    <string name="expl_f_left_out_level">Изоставени се вежби над вашето ниво.</string>
+    <string name="expl_f_left_out_equipment">Изоставени се вежби за кои треба опрема што ја немате.</string>
+    <string name="expl_f_left_out_excluded">Изоставени се вежби што ги исклучивте или ги забранува ограничување.</string>
+    <string name="expl_f_left_out_goal">Изоставени се вежби несоодветни за вашата цел.</string>
+    <string name="expl_f_other">Има уште еден запишан податок што оваа верзија не може да го прикаже.</string>
+    <string name="paywall_cancel">Откажете кога било во Google Play.</string>
 </resources>

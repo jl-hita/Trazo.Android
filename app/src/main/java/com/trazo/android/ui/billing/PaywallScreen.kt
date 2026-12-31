@@ -18,6 +18,16 @@ import com.trazo.android.ui.theme.TrazoButton
 import com.trazo.android.ui.theme.TrazoLink
 import com.trazo.android.ui.theme.TrazoPalette
 
+/** How often the price is charged, from the ISO 8601 period Google Play gives; a period with no sentence only says it renews. */
+internal fun priceText(billingPeriod: String): Int = when (billingPeriod) {
+    "P1W" -> R.string.paywall_price_week
+    "P1M" -> R.string.paywall_price_month
+    "P3M" -> R.string.paywall_price_quarter
+    "P6M" -> R.string.paywall_price_half_year
+    "P1Y" -> R.string.paywall_price_year
+    else -> R.string.paywall_price
+}
+
 /**
  * Premium offer. It is opened on demand (from the account, a locked plan or a Premium-only feature); nothing forces the user
  * to see it, since manual plans are free.
@@ -36,8 +46,9 @@ fun PaywallScreen(viewModel: PaywallViewModel, onClose: () -> Unit) {
             state.offer != null -> TrazoCard {
                 val offer = state.offer!!
                 Text(offer.title, style = MaterialTheme.typography.titleMedium)
-                Text(stringResource(R.string.paywall_price, offer.formattedPrice))
+                Text(stringResource(priceText(offer.billingPeriod), offer.formattedPrice))
                 if (offer.hasFreeTrial) Text(stringResource(R.string.paywall_trial), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall)
+                else Text(stringResource(R.string.paywall_cancel), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             }
             state.unavailable -> Notice(stringResource(R.string.paywall_unavailable))
         }
@@ -53,5 +64,7 @@ fun PaywallScreen(viewModel: PaywallViewModel, onClose: () -> Unit) {
         ) { Text(stringResource(R.string.paywall_subscribe)) }
         TrazoLink(onClick = viewModel::restore, enabled = !state.purchasing, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.paywall_restore)) }
         TrazoLink(onClick = onClose, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.paywall_close)) }
+        Spacer(Modifier.height(8.dp))
+        LegalLinks()
     }
 }

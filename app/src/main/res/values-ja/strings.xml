@@ -926,7 +926,6 @@
     <string name="expl_show_details">詳細を表示</string>
     <string name="expl_hide_details">詳細を隠す</string>
     <string name="expl_recorded_on">%1$sに記録</string>
-    <string name="expl_not_recorded_aspects">未記録：%1$s</string>
     <string name="expl_partial_tag">不完全</string>
     <string name="expl_aspect_authorship">決定者</string>
     <string name="expl_aspect_need">満たされた必要性</string>
@@ -955,8 +954,6 @@
     <string name="expl_f_considered">比較した候補：%1$s</string>
     <string name="expl_f_lost">選ばれなかった：%1$s</string>
     <string name="expl_f_pool">本来の優先度で%2$s件の候補中%1$s位。</string>
-    <string name="expl_f_constraint">%1$s件の候補が次の理由で除外されました：%2$s。</string>
-    <string name="expl_f_rotation">ローテーション：%1$s。以前に使用：%2$s。</string>
     <string name="expl_f_volume_change">%1$s：同等ボリュームが%2$sセットから%3$sセットに変化（変化：直接%4$s、二次%5$s）。</string>
     <string name="expl_f_volume_cause">%1$sが%2$sの代わりになりました。</string>
     <string name="expl_f_part_not_estimated">%1$sは推定量のない%2$sセットに関与しています。合計には含まれません。</string>
@@ -971,7 +968,6 @@
     <string name="expl_f_addition">この種目はセッションに追加されました。</string>
     <string name="expl_f_superseded">以前の選択が%1$sに置き換えられました（決定者：%2$s）。</string>
     <string name="expl_f_comparison">置き換え時、検索はこのペアを次のように説明しました：%1$s。</string>
-    <string name="expl_f_unknown">アプリがまだ説明できない記録された事実：%1$s</string>
     <string name="suit_matches">一致</string>
     <string name="suit_close">近い</string>
     <string name="suit_partial">部分的</string>
@@ -1237,4 +1233,32 @@
     <string name="password_hide">パスワードを非表示</string>
     <string name="login_use_recovery_code">リカバリーコードを使う</string>
     <string name="login_use_app_code">アプリのコードを使う</string>
+    <string name="manual_draft_restored">作成中だったプランを復元しました。</string>
+    <string name="manual_draft_discard">最初から作り直す</string>
+    <string name="manual_discard_title">変更を破棄しますか？</string>
+    <string name="manual_discard_text">変更は保存されていません。</string>
+    <string name="manual_discard_confirm">破棄</string>
+    <string name="manual_keep_editing">編集を続ける</string>
+    <string name="paywall_price_week">週%1$s・自動更新</string>
+    <string name="paywall_price_month">月%1$s・自動更新</string>
+    <string name="paywall_price_quarter">3か月ごとに%1$s・自動更新</string>
+    <string name="paywall_price_half_year">6か月ごとに%1$s・自動更新</string>
+    <string name="paywall_price_year">年%1$s・自動更新</string>
+    <string name="account_sub_none">未登録</string>
+    <string name="account_sub_pending">支払い保留中</string>
+    <string name="account_sub_trial">無料トライアル</string>
+    <string name="account_sub_active">有効</string>
+    <string name="account_sub_grace">有効・支払いを再試行中</string>
+    <string name="account_sub_on_hold">支払いのため一時停止</string>
+    <string name="account_sub_canceled">解約済み：期限まで利用できます</string>
+    <string name="account_sub_expired">期限切れ</string>
+    <string name="account_sub_revoked">返金済み</string>
+    <string name="expl_crit_other">エンジンの別の基準</string>
+    <string name="expl_f_rotation_used">以前のブロックで使ったものを考慮しました：%1$s</string>
+    <string name="expl_f_left_out_level">レベルを超える種目は除外しました。</string>
+    <string name="expl_f_left_out_equipment">お持ちでない器具が必要な種目は除外しました。</string>
+    <string name="expl_f_left_out_excluded">ご自身で除外した種目や制限で行えない種目は除外しました。</string>
+    <string name="expl_f_left_out_goal">目標に合わない種目は除外しました。</string>
+    <string name="expl_f_other">このバージョンでは表示できない記録がほかにもあります。</string>
+    <string name="paywall_cancel">Google Play からいつでも解約できます。</string>
 </resources>

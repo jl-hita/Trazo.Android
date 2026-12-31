@@ -941,7 +941,6 @@
     <string name="expl_show_details">Zobraziť podrobnosti</string>
     <string name="expl_hide_details">Skryť podrobnosti</string>
     <string name="expl_recorded_on">Zaznamenané %1$s</string>
-    <string name="expl_not_recorded_aspects">Nezaznamenané: %1$s</string>
     <string name="expl_partial_tag">Neúplné</string>
     <string name="expl_aspect_authorship">Kto rozhodol</string>
     <string name="expl_aspect_need">Pokrytá potreba</string>
@@ -970,8 +969,6 @@
     <string name="expl_f_considered">Porovnaní kandidáti: %1$s</string>
     <string name="expl_f_lost">Nevybrané: %1$s</string>
     <string name="expl_f_pool">Poradie %1$s z %2$s kandidátov podľa vnútornej priority.</string>
-    <string name="expl_f_constraint">%1$s kandidátov bolo vyradených: %2$s.</string>
-    <string name="expl_f_rotation">Rotácia: %1$s. Skôr použité: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: ekvivalentný objem sa zmenil z %2$s na %3$s sérií (zmena: priamy %4$s, sekundárny %5$s).</string>
     <string name="expl_f_volume_cause">%1$s nahradilo cvik %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s sa podieľa na %2$s sériách bez odhadnutého množstva; nie sú v súčte.</string>
@@ -986,7 +983,6 @@
     <string name="expl_f_addition">Tento cvik bol pridaný do lekcie.</string>
     <string name="expl_f_superseded">Skoršia voľba bola nahradená cvikom %1$s (rozhodol: %2$s).</string>
     <string name="expl_f_comparison">Pri výmene vyhľadávanie opísalo dvojicu takto: %1$s.</string>
-    <string name="expl_f_unknown">Zaznamenaný fakt, ktorý aplikácia zatiaľ nevie opísať: %1$s</string>
     <string name="suit_matches">Zhoduje sa</string>
     <string name="suit_close">Blízka</string>
     <string name="suit_partial">Čiastočná</string>
@@ -1252,4 +1248,32 @@
     <string name="password_hide">Skryť heslo</string>
     <string name="login_use_recovery_code">Použiť záložný kód</string>
     <string name="login_use_app_code">Použiť kód z aplikácie</string>
+    <string name="manual_draft_restored">Obnovili sme plán, ktorý ste písali.</string>
+    <string name="manual_draft_discard">Začať odznova</string>
+    <string name="manual_discard_title">Zahodiť zmeny?</string>
+    <string name="manual_discard_text">Vaše zmeny neboli uložené.</string>
+    <string name="manual_discard_confirm">Zahodiť</string>
+    <string name="manual_keep_editing">Pokračovať v úpravách</string>
+    <string name="paywall_price_week">%1$s týždenne · automaticky sa obnovuje</string>
+    <string name="paywall_price_month">%1$s mesačne · automaticky sa obnovuje</string>
+    <string name="paywall_price_quarter">%1$s za 3 mesiace · automaticky sa obnovuje</string>
+    <string name="paywall_price_half_year">%1$s za 6 mesiacov · automaticky sa obnovuje</string>
+    <string name="paywall_price_year">%1$s ročne · automaticky sa obnovuje</string>
+    <string name="account_sub_none">Bez predplatného</string>
+    <string name="account_sub_pending">Čaká sa na platbu</string>
+    <string name="account_sub_trial">Bezplatné skúšobné obdobie</string>
+    <string name="account_sub_active">Aktívne</string>
+    <string name="account_sub_grace">Aktívne · platbu skúšame znova</string>
+    <string name="account_sub_on_hold">Pozastavené pre platbu</string>
+    <string name="account_sub_canceled">Zrušené: prístup do vypršania</string>
+    <string name="account_sub_expired">Vypršalo</string>
+    <string name="account_sub_revoked">Vrátené</string>
+    <string name="expl_crit_other">iné kritérium enginu</string>
+    <string name="expl_f_rotation_used">Zohľadnilo sa to, čo už bolo použité v skorších blokoch: %1$s</string>
+    <string name="expl_f_left_out_level">Cviky nad vašu úroveň boli vynechané.</string>
+    <string name="expl_f_left_out_equipment">Cviky vyžadujúce vybavenie, ktoré nemáte, boli vynechané.</string>
+    <string name="expl_f_left_out_excluded">Cviky, ktoré ste vylúčili alebo ktoré zakazuje obmedzenie, boli vynechané.</string>
+    <string name="expl_f_left_out_goal">Cviky nevhodné pre váš cieľ boli vynechané.</string>
+    <string name="expl_f_other">Je zaznamenaný ešte jeden údaj, ktorý táto verzia nevie zobraziť.</string>
+    <string name="paywall_cancel">Zrušiť môžete kedykoľvek v Google Play.</string>
 </resources>

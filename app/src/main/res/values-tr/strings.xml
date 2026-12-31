@@ -931,7 +931,6 @@
     <string name="expl_show_details">Ayrıntıları göster</string>
     <string name="expl_hide_details">Ayrıntıları gizle</string>
     <string name="expl_recorded_on">%1$s tarihinde kaydedildi</string>
-    <string name="expl_not_recorded_aspects">Kaydedilmedi: %1$s</string>
     <string name="expl_partial_tag">Eksik</string>
     <string name="expl_aspect_authorship">Kim karar verdi</string>
     <string name="expl_aspect_need">Karşılanan ihtiyaç</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Karşılaştırılan adaylar: %1$s</string>
     <string name="expl_f_lost">Seçilmeyenler: %1$s</string>
     <string name="expl_f_pool">Kendi önceliğine göre %2$s adaydan %1$s. sırada.</string>
-    <string name="expl_f_constraint">%1$s aday şu nedenle elendi: %2$s.</string>
-    <string name="expl_f_rotation">Rotasyon: %1$s. Daha önce kullanılanlar: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: eşdeğer hacim %2$s setten %3$s sete çıktı (değişim: doğrudan %4$s, ikincil %5$s).</string>
     <string name="expl_f_volume_cause">%1$s, %2$s egzersizinin yerini aldı.</string>
     <string name="expl_f_part_not_estimated">%1$s, tahmini miktarı olmayan %2$s sette yer alıyor; toplamda değiller.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Bu egzersiz antrenmana eklendi.</string>
     <string name="expl_f_superseded">Önceki bir seçim %1$s ile değiştirildi (karar veren: %2$s).</string>
     <string name="expl_f_comparison">Değiştirirken arama çifti şöyle tanımladı: %1$s.</string>
-    <string name="expl_f_unknown">Uygulamanın henüz tanımlayamadığı kayıtlı bilgi: %1$s</string>
     <string name="suit_matches">Eşleşiyor</string>
     <string name="suit_close">Yakın</string>
     <string name="suit_partial">Kısmi</string>
@@ -1242,4 +1238,32 @@
     <string name="password_hide">Şifreyi gizle</string>
     <string name="login_use_recovery_code">Kurtarma kodu kullan</string>
     <string name="login_use_app_code">Uygulama kodunu kullan</string>
+    <string name="manual_draft_restored">Yazmakta olduğunuz planı geri getirdik.</string>
+    <string name="manual_draft_discard">Sıfırdan başla</string>
+    <string name="manual_discard_title">Değişiklikler atılsın mı?</string>
+    <string name="manual_discard_text">Yaptığınız değişiklikler kaydedilmedi.</string>
+    <string name="manual_discard_confirm">At</string>
+    <string name="manual_keep_editing">Düzenlemeye devam et</string>
+    <string name="paywall_price_week">Haftalık %1$s · otomatik yenilenir</string>
+    <string name="paywall_price_month">Aylık %1$s · otomatik yenilenir</string>
+    <string name="paywall_price_quarter">3 ayda bir %1$s · otomatik yenilenir</string>
+    <string name="paywall_price_half_year">6 ayda bir %1$s · otomatik yenilenir</string>
+    <string name="paywall_price_year">Yıllık %1$s · otomatik yenilenir</string>
+    <string name="account_sub_none">Abonelik yok</string>
+    <string name="account_sub_pending">Ödeme bekleniyor</string>
+    <string name="account_sub_trial">Ücretsiz deneme</string>
+    <string name="account_sub_active">Etkin</string>
+    <string name="account_sub_grace">Etkin · ödeme yeniden deneniyor</string>
+    <string name="account_sub_on_hold">Ödeme nedeniyle askıda</string>
+    <string name="account_sub_canceled">İptal edildi: süre bitene kadar erişim</string>
+    <string name="account_sub_expired">Süresi doldu</string>
+    <string name="account_sub_revoked">İade edildi</string>
+    <string name="expl_crit_other">motorun başka bir ölçütü</string>
+    <string name="expl_f_rotation_used">Önceki bloklarda kullanılanlar dikkate alındı: %1$s</string>
+    <string name="expl_f_left_out_level">Seviyenizin üzerindeki egzersizler dışarıda bırakıldı.</string>
+    <string name="expl_f_left_out_equipment">Sizde olmayan ekipman isteyen egzersizler dışarıda bırakıldı.</string>
+    <string name="expl_f_left_out_excluded">Hariç tuttuğunuz veya bir kısıtlamanın engellediği egzersizler dışarıda bırakıldı.</string>
+    <string name="expl_f_left_out_goal">Hedefinize uygun olmayan egzersizler dışarıda bırakıldı.</string>
+    <string name="expl_f_other">Bu sürümün gösteremediği bir kayıtlı ayrıntı daha var.</string>
+    <string name="paywall_cancel">İstediğiniz zaman Google Play\'den iptal edebilirsiniz.</string>
 </resources>

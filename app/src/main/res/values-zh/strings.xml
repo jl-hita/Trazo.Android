@@ -926,7 +926,6 @@
     <string name="expl_show_details">显示详情</string>
     <string name="expl_hide_details">隐藏详情</string>
     <string name="expl_recorded_on">记录于 %1$s</string>
-    <string name="expl_not_recorded_aspects">未记录：%1$s</string>
     <string name="expl_partial_tag">不完整</string>
     <string name="expl_aspect_authorship">由谁决定</string>
     <string name="expl_aspect_need">满足的需求</string>
@@ -955,8 +954,6 @@
     <string name="expl_f_considered">比较的候选动作：%1$s</string>
     <string name="expl_f_lost">未选择：%1$s</string>
     <string name="expl_f_pool">按自身优先级，在 %2$s 个候选中排第 %1$s。</string>
-    <string name="expl_f_constraint">有 %1$s 个候选被排除，原因：%2$s。</string>
-    <string name="expl_f_rotation">轮换：%1$s。此前使用过：%2$s。</string>
     <string name="expl_f_volume_change">%1$s：等效训练量从 %2$s 组变为 %3$s 组（变化：直接 %4$s，次要 %5$s）。</string>
     <string name="expl_f_volume_cause">%1$s 取代了 %2$s。</string>
     <string name="expl_f_part_not_estimated">%1$s 参与了 %2$s 组但没有估算量；它们不计入总数。</string>
@@ -971,7 +968,6 @@
     <string name="expl_f_addition">这个动作被添加到了训练中。</string>
     <string name="expl_f_superseded">先前的选择被 %1$s 替换（决定者：%2$s）。</string>
     <string name="expl_f_comparison">替换时，搜索将这一对描述为：%1$s。</string>
-    <string name="expl_f_unknown">应用尚无法描述的已记录事实：%1$s</string>
     <string name="suit_matches">匹配</string>
     <string name="suit_close">接近</string>
     <string name="suit_partial">部分</string>
@@ -1237,4 +1233,32 @@
     <string name="password_hide">隐藏密码</string>
     <string name="login_use_recovery_code">使用恢复代码</string>
     <string name="login_use_app_code">使用应用中的代码</string>
+    <string name="manual_draft_restored">已恢复您正在编写的计划。</string>
+    <string name="manual_draft_discard">从头开始</string>
+    <string name="manual_discard_title">放弃更改？</string>
+    <string name="manual_discard_text">您的更改尚未保存。</string>
+    <string name="manual_discard_confirm">放弃</string>
+    <string name="manual_keep_editing">继续编辑</string>
+    <string name="paywall_price_week">每周 %1$s · 自动续订</string>
+    <string name="paywall_price_month">每月 %1$s · 自动续订</string>
+    <string name="paywall_price_quarter">每 3 个月 %1$s · 自动续订</string>
+    <string name="paywall_price_half_year">每 6 个月 %1$s · 自动续订</string>
+    <string name="paywall_price_year">每年 %1$s · 自动续订</string>
+    <string name="account_sub_none">未订阅</string>
+    <string name="account_sub_pending">付款待处理</string>
+    <string name="account_sub_trial">免费试用</string>
+    <string name="account_sub_active">有效</string>
+    <string name="account_sub_grace">有效 · 正在重试扣款</string>
+    <string name="account_sub_on_hold">因付款问题暂停</string>
+    <string name="account_sub_canceled">已取消：到期前仍可使用</string>
+    <string name="account_sub_expired">已过期</string>
+    <string name="account_sub_revoked">已退款</string>
+    <string name="expl_crit_other">引擎的其他标准</string>
+    <string name="expl_f_rotation_used">已考虑之前阶段用过的动作：%1$s</string>
+    <string name="expl_f_left_out_level">已排除超出您水平的动作。</string>
+    <string name="expl_f_left_out_equipment">已排除需要您没有的器械的动作。</string>
+    <string name="expl_f_left_out_excluded">已排除您排除过或受限制无法进行的动作。</string>
+    <string name="expl_f_left_out_goal">已排除不适合您目标的动作。</string>
+    <string name="expl_f_other">还有一条记录是此版本无法显示的。</string>
+    <string name="paywall_cancel">可随时在 Google Play 中取消。</string>
 </resources>

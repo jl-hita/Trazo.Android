@@ -941,7 +941,6 @@
     <string name="expl_show_details">Pokaži podrobnosti</string>
     <string name="expl_hide_details">Skrij podrobnosti</string>
     <string name="expl_recorded_on">Zapisano %1$s</string>
-    <string name="expl_not_recorded_aspects">Ni zapisano: %1$s</string>
     <string name="expl_partial_tag">Nepopolno</string>
     <string name="expl_aspect_authorship">Kdo je odločil</string>
     <string name="expl_aspect_need">Pokrita potreba</string>
@@ -970,8 +969,6 @@
     <string name="expl_f_considered">Primerjani kandidati: %1$s</string>
     <string name="expl_f_lost">Ni izbrano: %1$s</string>
     <string name="expl_f_pool">Mesto %1$s od %2$s kandidatov po lastni prednosti.</string>
-    <string name="expl_f_constraint">%1$s kandidatov je izločil: %2$s.</string>
-    <string name="expl_f_rotation">Rotacija: %1$s. Prej uporabljeno: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: ekvivalentni obseg se je spremenil z %2$s na %3$s serij (sprememba: neposredni %4$s, sekundarni %5$s).</string>
     <string name="expl_f_volume_cause">%1$s je zavzela mesto vaje %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s sodeluje v %2$s serijah brez ocenjene količine; niso v vsoti.</string>
@@ -986,7 +983,6 @@
     <string name="expl_f_addition">Ta vaja je bila dodana vadbi.</string>
     <string name="expl_f_superseded">Prejšnja izbira je bila zamenjana z %1$s (odločil: %2$s).</string>
     <string name="expl_f_comparison">Ob zamenjavi je iskalnik par opisal tako: %1$s.</string>
-    <string name="expl_f_unknown">Zapisano dejstvo, ki ga aplikacija še ne zna opisati: %1$s</string>
     <string name="suit_matches">Ustreza</string>
     <string name="suit_close">Blizu</string>
     <string name="suit_partial">Delno</string>
@@ -1252,4 +1248,32 @@
     <string name="password_hide">Skrij geslo</string>
     <string name="login_use_recovery_code">Uporabi obnovitveno kodo</string>
     <string name="login_use_app_code">Uporabi kodo iz aplikacije</string>
+    <string name="manual_draft_restored">Obnovili smo načrt, ki ste ga pisali.</string>
+    <string name="manual_draft_discard">Začni znova</string>
+    <string name="manual_discard_title">Zavržem spremembe?</string>
+    <string name="manual_discard_text">Vaše spremembe niso shranjene.</string>
+    <string name="manual_discard_confirm">Zavrzi</string>
+    <string name="manual_keep_editing">Uredi naprej</string>
+    <string name="paywall_price_week">%1$s na teden · samodejno se obnavlja</string>
+    <string name="paywall_price_month">%1$s na mesec · samodejno se obnavlja</string>
+    <string name="paywall_price_quarter">%1$s na 3 mesece · samodejno se obnavlja</string>
+    <string name="paywall_price_half_year">%1$s na 6 mesecev · samodejno se obnavlja</string>
+    <string name="paywall_price_year">%1$s na leto · samodejno se obnavlja</string>
+    <string name="account_sub_none">Brez naročnine</string>
+    <string name="account_sub_pending">Čakanje na plačilo</string>
+    <string name="account_sub_trial">Brezplačni preizkus</string>
+    <string name="account_sub_active">Aktivna</string>
+    <string name="account_sub_grace">Aktivna · plačilo poskušamo znova</string>
+    <string name="account_sub_on_hold">Zadržana zaradi plačila</string>
+    <string name="account_sub_canceled">Preklicana: dostop do poteka</string>
+    <string name="account_sub_expired">Potekla</string>
+    <string name="account_sub_revoked">Povrnjena</string>
+    <string name="expl_crit_other">drugo merilo pogona</string>
+    <string name="expl_f_rotation_used">Upoštevano je, kar je bilo že uporabljeno v prejšnjih blokih: %1$s</string>
+    <string name="expl_f_left_out_level">Vaje nad vašo ravnjo so izpuščene.</string>
+    <string name="expl_f_left_out_equipment">Vaje, ki zahtevajo opremo, ki je nimate, so izpuščene.</string>
+    <string name="expl_f_left_out_excluded">Vaje, ki ste jih izključili ali jih prepoveduje omejitev, so izpuščene.</string>
+    <string name="expl_f_left_out_goal">Vaje, neprimerne za vaš cilj, so izpuščene.</string>
+    <string name="expl_f_other">Zabeležen je še en podatek, ki ga ta različica ne zna prikazati.</string>
+    <string name="paywall_cancel">Kadar koli prekličete v Google Play.</string>
 </resources>

@@ -931,7 +931,6 @@
     <string name="expl_show_details">Vis detaljer</string>
     <string name="expl_hide_details">Skjul detaljer</string>
     <string name="expl_recorded_on">Registreret %1$s</string>
-    <string name="expl_not_recorded_aspects">Ikke registreret: %1$s</string>
     <string name="expl_partial_tag">Ufuldstændig</string>
     <string name="expl_aspect_authorship">Hvem besluttede</string>
     <string name="expl_aspect_need">Dækket behov</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Sammenlignede kandidater: %1$s</string>
     <string name="expl_f_lost">Ikke valgt: %1$s</string>
     <string name="expl_f_pool">Nummer %1$s af %2$s kandidater efter iboende prioritet.</string>
-    <string name="expl_f_constraint">%1$s kandidater blev fjernet af: %2$s.</string>
-    <string name="expl_f_rotation">Rotation: %1$s. Brugt før: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: det ækvivalente volumen gik fra %2$s til %3$s sæt (ændring: direkte %4$s, sekundær %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tog pladsen fra %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s deltager i %2$s sæt uden estimeret mængde; de er ikke i totalen.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Denne øvelse blev føjet til sessionen.</string>
     <string name="expl_f_superseded">Et tidligere valg blev erstattet af %1$s (besluttet af %2$s).</string>
     <string name="expl_f_comparison">Ved udskiftningen beskrev søgningen parret sådan: %1$s.</string>
-    <string name="expl_f_unknown">Registreret forhold, appen endnu ikke kan beskrive: %1$s</string>
     <string name="suit_matches">Matcher</string>
     <string name="suit_close">Tæt</string>
     <string name="suit_partial">Delvis</string>
@@ -1242,4 +1238,32 @@
     <string name="password_hide">Skjul adgangskode</string>
     <string name="login_use_recovery_code">Brug en gendannelseskode</string>
     <string name="login_use_app_code">Brug koden fra appen</string>
+    <string name="manual_draft_restored">Vi har gendannet den plan, du var ved at skrive.</string>
+    <string name="manual_draft_discard">Start forfra</string>
+    <string name="manual_discard_title">Kassér ændringer?</string>
+    <string name="manual_discard_text">Det, du har ændret, er ikke gemt.</string>
+    <string name="manual_discard_confirm">Kassér</string>
+    <string name="manual_keep_editing">Rediger videre</string>
+    <string name="paywall_price_week">%1$s om ugen · fornyes automatisk</string>
+    <string name="paywall_price_month">%1$s om måneden · fornyes automatisk</string>
+    <string name="paywall_price_quarter">%1$s hver 3. måned · fornyes automatisk</string>
+    <string name="paywall_price_half_year">%1$s hver 6. måned · fornyes automatisk</string>
+    <string name="paywall_price_year">%1$s om året · fornyes automatisk</string>
+    <string name="account_sub_none">Intet abonnement</string>
+    <string name="account_sub_pending">Betaling afventer</string>
+    <string name="account_sub_trial">Gratis prøveperiode</string>
+    <string name="account_sub_active">Aktivt</string>
+    <string name="account_sub_grace">Aktivt · betalingen forsøges igen</string>
+    <string name="account_sub_on_hold">Sat på pause pga. betaling</string>
+    <string name="account_sub_canceled">Opsagt: adgang indtil udløb</string>
+    <string name="account_sub_expired">Udløbet</string>
+    <string name="account_sub_revoked">Refunderet</string>
+    <string name="expl_crit_other">et andet kriterium i motoren</string>
+    <string name="expl_f_rotation_used">Der er taget højde for det, der allerede er brugt i tidligere blokke: %1$s</string>
+    <string name="expl_f_left_out_level">Øvelser over dit niveau er udeladt.</string>
+    <string name="expl_f_left_out_equipment">Øvelser, der kræver udstyr, du ikke har, er udeladt.</string>
+    <string name="expl_f_left_out_excluded">Øvelser, du har fravalgt, eller som en begrænsning udelukker, er udeladt.</string>
+    <string name="expl_f_left_out_goal">Øvelser, der ikke passer til dit mål, er udeladt.</string>
+    <string name="expl_f_other">Der er endnu en registreret oplysning, som denne version ikke kan vise.</string>
+    <string name="paywall_cancel">Opsig når som helst i Google Play.</string>
 </resources>

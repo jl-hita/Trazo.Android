@@ -941,7 +941,6 @@
     <string name="expl_show_details">Показать подробности</string>
     <string name="expl_hide_details">Скрыть подробности</string>
     <string name="expl_recorded_on">Записано: %1$s</string>
-    <string name="expl_not_recorded_aspects">Не записано: %1$s</string>
     <string name="expl_partial_tag">Неполно</string>
     <string name="expl_aspect_authorship">Кто решил</string>
     <string name="expl_aspect_need">Закрытая потребность</string>
@@ -970,8 +969,6 @@
     <string name="expl_f_considered">Сравнённые кандидаты: %1$s</string>
     <string name="expl_f_lost">Не выбраны: %1$s</string>
     <string name="expl_f_pool">Место %1$s из %2$s кандидатов по собственному приоритету.</string>
-    <string name="expl_f_constraint">Кандидатов отсеяно: %1$s. Причина: %2$s.</string>
-    <string name="expl_f_rotation">Ротация: %1$s. Использовалось раньше: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: эквивалентный объём изменился с %2$s до %3$s подходов (изменение: прямой %4$s, вторичный %5$s).</string>
     <string name="expl_f_volume_cause">%1$s заняло место упражнения %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s участвует в %2$s подходах без оценённого количества; их нет в сумме.</string>
@@ -986,7 +983,6 @@
     <string name="expl_f_addition">Это упражнение добавлено в тренировку.</string>
     <string name="expl_f_superseded">Прежний выбор заменён на %1$s (решил(о): %2$s).</string>
     <string name="expl_f_comparison">При замене поиск описал пару так: %1$s.</string>
-    <string name="expl_f_unknown">Записанный факт, который приложение пока не умеет описывать: %1$s</string>
     <string name="suit_matches">Совпадает</string>
     <string name="suit_close">Близкая</string>
     <string name="suit_partial">Частичная</string>
@@ -1252,4 +1248,32 @@
     <string name="password_hide">Скрыть пароль</string>
     <string name="login_use_recovery_code">Использовать резервный код</string>
     <string name="login_use_app_code">Использовать код из приложения</string>
+    <string name="manual_draft_restored">Мы восстановили план, который вы составляли.</string>
+    <string name="manual_draft_discard">Начать заново</string>
+    <string name="manual_discard_title">Отменить изменения?</string>
+    <string name="manual_discard_text">Ваши изменения не сохранены.</string>
+    <string name="manual_discard_confirm">Отменить</string>
+    <string name="manual_keep_editing">Продолжить редактирование</string>
+    <string name="paywall_price_week">%1$s в неделю · продлевается автоматически</string>
+    <string name="paywall_price_month">%1$s в месяц · продлевается автоматически</string>
+    <string name="paywall_price_quarter">%1$s раз в 3 месяца · продлевается автоматически</string>
+    <string name="paywall_price_half_year">%1$s раз в 6 месяцев · продлевается автоматически</string>
+    <string name="paywall_price_year">%1$s в год · продлевается автоматически</string>
+    <string name="account_sub_none">Нет подписки</string>
+    <string name="account_sub_pending">Ожидается оплата</string>
+    <string name="account_sub_trial">Бесплатный пробный период</string>
+    <string name="account_sub_active">Активна</string>
+    <string name="account_sub_grace">Активна · повторяем списание</string>
+    <string name="account_sub_on_hold">Приостановлена из-за оплаты</string>
+    <string name="account_sub_canceled">Отменена: доступ до окончания срока</string>
+    <string name="account_sub_expired">Истекла</string>
+    <string name="account_sub_revoked">Возвращены деньги</string>
+    <string name="expl_crit_other">другой критерий алгоритма</string>
+    <string name="expl_f_rotation_used">Учтено то, что уже использовалось в прошлых блоках: %1$s</string>
+    <string name="expl_f_left_out_level">Упражнения выше вашего уровня исключены.</string>
+    <string name="expl_f_left_out_equipment">Упражнения, требующие отсутствующего оборудования, исключены.</string>
+    <string name="expl_f_left_out_excluded">Исключены упражнения, которые вы убрали или которые запрещает ограничение.</string>
+    <string name="expl_f_left_out_goal">Упражнения, плохо подходящие для вашей цели, исключены.</string>
+    <string name="expl_f_other">Есть ещё одна записанная деталь, которую эта версия не может показать.</string>
+    <string name="paywall_cancel">Отменить можно в любой момент в Google Play.</string>
 </resources>

@@ -931,7 +931,6 @@
     <string name="expl_show_details">Ver detalles</string>
     <string name="expl_hide_details">Agochar detalles</string>
     <string name="expl_recorded_on">Rexistrado o %1$s</string>
-    <string name="expl_not_recorded_aspects">Non rexistrado: %1$s</string>
     <string name="expl_partial_tag">Incompleto</string>
     <string name="expl_aspect_authorship">Quen decidiu</string>
     <string name="expl_aspect_need">Necesidade cuberta</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Candidatos comparados: %1$s</string>
     <string name="expl_f_lost">Non elixidos: %1$s</string>
     <string name="expl_f_pool">Quedou %1$s de %2$s candidatos por prioridade intrínseca.</string>
-    <string name="expl_f_constraint">%1$s candidatos descartáronse por: %2$s.</string>
-    <string name="expl_f_rotation">Rotación: %1$s. Usados antes: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: o volume equivalente pasou de %2$s a %3$s series (cambio: directo %4$s, secundario %5$s).</string>
     <string name="expl_f_volume_cause">%1$s ocupou o lugar de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s participa en %2$s series sen cantidade estimada; non están no total.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Este exercicio engadiuse á sesión.</string>
     <string name="expl_f_superseded">Unha elección anterior substituíuse por %1$s (decidido por %2$s).</string>
     <string name="expl_f_comparison">Ao substituílo, o buscador describiu o par como: %1$s.</string>
-    <string name="expl_f_unknown">Feito rexistrado que a app aínda non sabe describir: %1$s</string>
     <string name="suit_matches">Coincide</string>
     <string name="suit_close">Próxima</string>
     <string name="suit_partial">Parcial</string>
@@ -1242,4 +1238,32 @@
     <string name="password_hide">Agochar o contrasinal</string>
     <string name="login_use_recovery_code">Usar un código de recuperación</string>
     <string name="login_use_app_code">Usar o código da aplicación</string>
+    <string name="manual_draft_restored">Recuperamos o plan que estabas a escribir.</string>
+    <string name="manual_draft_discard">Comezar de cero</string>
+    <string name="manual_discard_title">Descartar os cambios?</string>
+    <string name="manual_discard_text">O que cambiaches non se gardou.</string>
+    <string name="manual_discard_confirm">Descartar</string>
+    <string name="manual_keep_editing">Seguir editando</string>
+    <string name="paywall_price_week">%1$s á semana · renovación automática</string>
+    <string name="paywall_price_month">%1$s ao mes · renovación automática</string>
+    <string name="paywall_price_quarter">%1$s cada 3 meses · renovación automática</string>
+    <string name="paywall_price_half_year">%1$s cada 6 meses · renovación automática</string>
+    <string name="paywall_price_year">%1$s ao ano · renovación automática</string>
+    <string name="account_sub_none">Sen subscrición</string>
+    <string name="account_sub_pending">Pagamento pendente</string>
+    <string name="account_sub_trial">Proba gratuíta</string>
+    <string name="account_sub_active">Activa</string>
+    <string name="account_sub_grace">Activa · reintentando o cobro</string>
+    <string name="account_sub_on_hold">En pausa polo pagamento</string>
+    <string name="account_sub_canceled">Cancelada: tes acceso ata que caduque</string>
+    <string name="account_sub_expired">Caducada</string>
+    <string name="account_sub_revoked">Reembolsada</string>
+    <string name="expl_crit_other">outro criterio do motor</string>
+    <string name="expl_f_rotation_used">Tívose en conta o xa usado en bloques anteriores: %1$s</string>
+    <string name="expl_f_left_out_level">Deixáronse fóra exercicios por riba do teu nivel.</string>
+    <string name="expl_f_left_out_equipment">Deixáronse fóra exercicios que piden material que non tes.</string>
+    <string name="expl_f_left_out_excluded">Deixáronse fóra exercicios que excluíches ou que unha limitación descarta.</string>
+    <string name="expl_f_left_out_goal">Deixáronse fóra exercicios pouco axeitados para o teu obxectivo.</string>
+    <string name="expl_f_other">Hai outro dato rexistrado que esta versión non pode amosar.</string>
+    <string name="paywall_cancel">Cancela cando queiras desde Google Play.</string>
 </resources>

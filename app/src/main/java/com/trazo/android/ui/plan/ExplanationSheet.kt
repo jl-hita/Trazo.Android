@@ -45,7 +45,7 @@ fun ExplanationSheet(state: ExplanationUiState, exerciseName: String, onRetry: (
                     val model = remember(state.result, names) {
                         ExplanationModel.of(
                             state.result, name = { names[it] ?: Labels.humanize(it) }, muscle = Labels::muscle, pattern = Labels::pattern,
-                            number = { Labels.decimal(it) }, humanize = Labels::humanize
+                            number = { Labels.decimal(it) }
                         )
                     }
                     ExplanationBody(model)
@@ -82,11 +82,6 @@ internal fun ExplanationBody(model: ExplanationModel) {
                 Text(text(line), color = if (line.known) TrazoPalette.Text else TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodyMedium)
             }
         }
-        if (model.notRecorded.isNotEmpty())
-            Text(
-                stringResource(R.string.expl_not_recorded_aspects, model.notRecorded.joinToString(", ") { context.getString(it) }),
-                color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall
-            )
     }
     Text(stringResource(R.string.expl_disclaimer), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
     if (model.history) Text(stringResource(R.string.expl_history_access), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)

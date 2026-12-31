@@ -941,7 +941,6 @@
     <string name="expl_show_details">Zobrazit podrobnosti</string>
     <string name="expl_hide_details">Skrýt podrobnosti</string>
     <string name="expl_recorded_on">Zaznamenáno %1$s</string>
-    <string name="expl_not_recorded_aspects">Nezaznamenáno: %1$s</string>
     <string name="expl_partial_tag">Neúplné</string>
     <string name="expl_aspect_authorship">Kdo rozhodl</string>
     <string name="expl_aspect_need">Pokrytá potřeba</string>
@@ -970,8 +969,6 @@
     <string name="expl_f_considered">Porovnaní kandidáti: %1$s</string>
     <string name="expl_f_lost">Nevybráno: %1$s</string>
     <string name="expl_f_pool">Pořadí %1$s z %2$s kandidátů podle vnitřní priority.</string>
-    <string name="expl_f_constraint">%1$s kandidátů bylo vyřazeno: %2$s.</string>
-    <string name="expl_f_rotation">Rotace: %1$s. Dříve použito: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: ekvivalentní objem se změnil z %2$s na %3$s sérií (změna: přímý %4$s, sekundární %5$s).</string>
     <string name="expl_f_volume_cause">%1$s nahradilo cvik %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s se podílí na %2$s sériích bez odhadnutého množství; nejsou v součtu.</string>
@@ -986,7 +983,6 @@
     <string name="expl_f_addition">Tento cvik byl přidán do lekce.</string>
     <string name="expl_f_superseded">Dřívější volba byla nahrazena cvikem %1$s (rozhodl: %2$s).</string>
     <string name="expl_f_comparison">Při výměně vyhledávání popsalo dvojici takto: %1$s.</string>
-    <string name="expl_f_unknown">Zaznamenaný fakt, který aplikace zatím neumí popsat: %1$s</string>
     <string name="suit_matches">Shoduje se</string>
     <string name="suit_close">Blízká</string>
     <string name="suit_partial">Částečná</string>
@@ -1252,4 +1248,32 @@
     <string name="password_hide">Skrýt heslo</string>
     <string name="login_use_recovery_code">Použít záložní kód</string>
     <string name="login_use_app_code">Použít kód z aplikace</string>
+    <string name="manual_draft_restored">Obnovili jsme plán, který jste psali.</string>
+    <string name="manual_draft_discard">Začít znovu</string>
+    <string name="manual_discard_title">Zahodit změny?</string>
+    <string name="manual_discard_text">Vaše změny nebyly uloženy.</string>
+    <string name="manual_discard_confirm">Zahodit</string>
+    <string name="manual_keep_editing">Pokračovat v úpravách</string>
+    <string name="paywall_price_week">%1$s týdně · automaticky se obnovuje</string>
+    <string name="paywall_price_month">%1$s měsíčně · automaticky se obnovuje</string>
+    <string name="paywall_price_quarter">%1$s za 3 měsíce · automaticky se obnovuje</string>
+    <string name="paywall_price_half_year">%1$s za 6 měsíců · automaticky se obnovuje</string>
+    <string name="paywall_price_year">%1$s ročně · automaticky se obnovuje</string>
+    <string name="account_sub_none">Bez předplatného</string>
+    <string name="account_sub_pending">Čeká se na platbu</string>
+    <string name="account_sub_trial">Zkušební období zdarma</string>
+    <string name="account_sub_active">Aktivní</string>
+    <string name="account_sub_grace">Aktivní · platbu zkoušíme znovu</string>
+    <string name="account_sub_on_hold">Pozastaveno kvůli platbě</string>
+    <string name="account_sub_canceled">Zrušeno: přístup do vypršení</string>
+    <string name="account_sub_expired">Vypršelo</string>
+    <string name="account_sub_revoked">Vráceno</string>
+    <string name="expl_crit_other">jiné kritérium enginu</string>
+    <string name="expl_f_rotation_used">Zohledněno to, co už bylo použito v dřívějších blocích: %1$s</string>
+    <string name="expl_f_left_out_level">Cviky nad vaši úroveň byly vynechány.</string>
+    <string name="expl_f_left_out_equipment">Cviky vyžadující vybavení, které nemáte, byly vynechány.</string>
+    <string name="expl_f_left_out_excluded">Cviky, které jste vyloučili nebo které zakazuje omezení, byly vynechány.</string>
+    <string name="expl_f_left_out_goal">Cviky nevhodné pro váš cíl byly vynechány.</string>
+    <string name="expl_f_other">Je zaznamenán ještě jeden údaj, který tato verze neumí zobrazit.</string>
+    <string name="paywall_cancel">Zrušit můžete kdykoli v Google Play.</string>
 </resources>

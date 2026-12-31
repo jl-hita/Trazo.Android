@@ -931,7 +931,6 @@
     <string name="expl_show_details">Visa detaljer</string>
     <string name="expl_hide_details">Dölj detaljer</string>
     <string name="expl_recorded_on">Registrerad %1$s</string>
-    <string name="expl_not_recorded_aspects">Inte registrerat: %1$s</string>
     <string name="expl_partial_tag">Ofullständig</string>
     <string name="expl_aspect_authorship">Vem som bestämde</string>
     <string name="expl_aspect_need">Täckt behov</string>
@@ -960,8 +959,6 @@
     <string name="expl_f_considered">Jämförda kandidater: %1$s</string>
     <string name="expl_f_lost">Inte valda: %1$s</string>
     <string name="expl_f_pool">Plats %1$s av %2$s kandidater enligt inneboende prioritet.</string>
-    <string name="expl_f_constraint">%1$s kandidater togs bort av: %2$s.</string>
-    <string name="expl_f_rotation">Rotation: %1$s. Använda tidigare: %2$s.</string>
     <string name="expl_f_volume_change">%1$s: den ekvivalenta volymen gick från %2$s till %3$s set (förändring: direkt %4$s, sekundär %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tog platsen efter %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s deltar i %2$s set utan uppskattad mängd; de ingår inte i summan.</string>
@@ -976,7 +973,6 @@
     <string name="expl_f_addition">Den här övningen lades till i passet.</string>
     <string name="expl_f_superseded">Ett tidigare val ersattes av %1$s (bestämt av %2$s).</string>
     <string name="expl_f_comparison">Vid bytet beskrev sökningen paret så här: %1$s.</string>
-    <string name="expl_f_unknown">Registrerat faktum som appen ännu inte kan beskriva: %1$s</string>
     <string name="suit_matches">Matchar</string>
     <string name="suit_close">Nära</string>
     <string name="suit_partial">Delvis</string>
@@ -1242,4 +1238,32 @@
     <string name="password_hide">Dölj lösenord</string>
     <string name="login_use_recovery_code">Använd en återställningskod</string>
     <string name="login_use_app_code">Använd koden från appen</string>
+    <string name="manual_draft_restored">Vi har återställt planen du höll på att skriva.</string>
+    <string name="manual_draft_discard">Börja om</string>
+    <string name="manual_discard_title">Kasta ändringarna?</string>
+    <string name="manual_discard_text">Det du ändrat har inte sparats.</string>
+    <string name="manual_discard_confirm">Kasta</string>
+    <string name="manual_keep_editing">Fortsätt redigera</string>
+    <string name="paywall_price_week">%1$s per vecka · förnyas automatiskt</string>
+    <string name="paywall_price_month">%1$s per månad · förnyas automatiskt</string>
+    <string name="paywall_price_quarter">%1$s var 3:e månad · förnyas automatiskt</string>
+    <string name="paywall_price_half_year">%1$s var 6:e månad · förnyas automatiskt</string>
+    <string name="paywall_price_year">%1$s per år · förnyas automatiskt</string>
+    <string name="account_sub_none">Ingen prenumeration</string>
+    <string name="account_sub_pending">Betalning väntar</string>
+    <string name="account_sub_trial">Gratis provperiod</string>
+    <string name="account_sub_active">Aktiv</string>
+    <string name="account_sub_grace">Aktiv · betalningen försöks igen</string>
+    <string name="account_sub_on_hold">Pausad på grund av betalning</string>
+    <string name="account_sub_canceled">Uppsagd: åtkomst tills den löper ut</string>
+    <string name="account_sub_expired">Utgången</string>
+    <string name="account_sub_revoked">Återbetald</string>
+    <string name="expl_crit_other">ett annat kriterium i motorn</string>
+    <string name="expl_f_rotation_used">Hänsyn har tagits till det som redan använts i tidigare block: %1$s</string>
+    <string name="expl_f_left_out_level">Övningar över din nivå har uteslutits.</string>
+    <string name="expl_f_left_out_equipment">Övningar som kräver utrustning du inte har har uteslutits.</string>
+    <string name="expl_f_left_out_excluded">Övningar du uteslutit, eller som en begränsning förbjuder, har uteslutits.</string>
+    <string name="expl_f_left_out_goal">Övningar som passar ditt mål dåligt har uteslutits.</string>
+    <string name="expl_f_other">Det finns ytterligare en registrerad uppgift som den här versionen inte kan visa.</string>
+    <string name="paywall_cancel">Säg upp när som helst i Google Play.</string>
 </resources>
