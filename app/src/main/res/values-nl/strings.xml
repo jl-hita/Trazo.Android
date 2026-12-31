@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Het schema had een open plek voor een oefening.</string>
     <string name="expl_f_below_range">%1$s lag bij de keuze onder het weekdoel: %2$s van %3$s sets (%4$s tekort).</string>
     <string name="expl_f_criterion">Beslist door: %1$s</string>
-    <string name="expl_crit_priority">de intrinsieke prioriteit</string>
+    <string name="expl_crit_priority">hoe goed de oefening voor deze plek scoort</string>
     <string name="expl_crit_coverage">de spierdekking</string>
     <string name="expl_crit_lifts">de specificiteit voor je prioriteitsoefeningen</string>
     <string name="expl_crit_continuity">de continuïteit met het vorige blok</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">een criterium dat niet is vastgelegd</string>
     <string name="expl_f_considered">Vergeleken kandidaten: %1$s</string>
     <string name="expl_f_lost">Niet gekozen: %1$s</string>
-    <string name="expl_f_pool">Plaats %1$s van %2$s kandidaten op intrinsieke prioriteit.</string>
     <string name="expl_f_volume_change">%1$s: het equivalente volume ging van %2$s naar %3$s sets (wijziging: direct %4$s, secundair %5$s).</string>
     <string name="expl_f_volume_cause">%1$s nam de plaats in van %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s doet mee in %2$s sets zonder geschatte hoeveelheid; ze zitten niet in het totaal.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Er is nog een gegeven vastgelegd dat deze versie niet kan tonen.</string>
     <string name="paywall_cancel">Altijd opzegbaar via Google Play.</string>
     <string name="workout_reps_needed">Vul de herhalingen in om de set af te vinken.</string>
+    <string name="xp_stat_workouts_one">Training</string>
+    <string name="xp_stat_sets_one">Set</string>
+    <string name="manual_need_name">Geef het plan een naam.</string>
+    <string name="manual_need_day">Voeg minstens één trainingsdag toe.</string>
+    <string name="manual_need_exercise">Elke routine heeft minstens één oefening nodig.</string>
+    <string name="expl_f_lost_more">Ook overwogen, onder andere: %1$s.</string>
 </resources>

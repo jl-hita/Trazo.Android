@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Planak ariketa baterako hutsune bat zuen.</string>
     <string name="expl_f_below_range">%1$s bere asteko helburuaren azpitik zegoen hautatzean: %2$s / %3$s serie (%4$s falta ziren).</string>
     <string name="expl_f_criterion">Honek erabaki zuen: %1$s</string>
-    <string name="expl_crit_priority">bere lehentasun intrintsekoa</string>
+    <string name="expl_crit_priority">ariketak tarte honetarako duen balorazioa</string>
     <string name="expl_crit_coverage">muskulu-estaldura</string>
     <string name="expl_crit_lifts">zure lehentasunezko altxaldiekiko espezifikotasuna</string>
     <string name="expl_crit_continuity">aurreko blokearekiko jarraitutasuna</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">erregistratu ez zen irizpide bat</string>
     <string name="expl_f_considered">Alderatutako hautagaiak: %1$s</string>
     <string name="expl_f_lost">Hautatu gabeak: %1$s</string>
-    <string name="expl_f_pool">Lehentasun intrintsekoz %1$s. postua izan zen %2$s hautagairen artean.</string>
     <string name="expl_f_volume_change">%1$s: bolumen baliokidea %2$s seriedik %3$s seriera pasatu zen (aldaketa: zuzena %4$s, sekundarioa %5$s).</string>
     <string name="expl_f_volume_cause">%1$s(e)k %2$s(r)en lekua hartu zuen.</string>
     <string name="expl_f_part_not_estimated">%1$s(e)k %2$s seriean parte hartzen du kantitate estimaturik gabe; ez daude guztizkoan.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Bada erregistratutako beste datu bat, bertsio honek erakutsi ezin duena.</string>
     <string name="paywall_cancel">Edonoiz bertan behera utz dezakezu Google Play-n.</string>
     <string name="workout_reps_needed">Idatzi errepikapenak seriea markatzeko.</string>
+    <string name="xp_stat_workouts_one">Entrenamendua</string>
+    <string name="xp_stat_sets_one">Seriea</string>
+    <string name="manual_need_name">Eman izen bat planari.</string>
+    <string name="manual_need_day">Gehitu gutxienez entrenamendu egun bat.</string>
+    <string name="manual_need_exercise">Errutina bakoitzak gutxienez ariketa bat behar du.</string>
+    <string name="expl_f_lost_more">Besteak beste, hauek ere baloratu dira: %1$s.</string>
 </resources>

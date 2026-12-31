@@ -950,7 +950,7 @@
     <string name="expl_f_need_generic">Plan je imao slobodno mjesto za jednu vježbu.</string>
     <string name="expl_f_below_range">%1$s je pri izboru bio ispod sedmičnog cilja: %2$s od %3$s serija (nedostajalo je %4$s).</string>
     <string name="expl_f_criterion">Odlučeno prema: %1$s</string>
-    <string name="expl_crit_priority">njen suštinski prioritet</string>
+    <string name="expl_crit_priority">koliko je vježba dobro ocijenjena za to mjesto</string>
     <string name="expl_crit_coverage">pokrivenost mišića</string>
     <string name="expl_crit_lifts">specifičnost prema tvojim prioritetnim dizanjima</string>
     <string name="expl_crit_continuity">kontinuitet s prethodnim blokom</string>
@@ -963,7 +963,6 @@
     <string name="expl_crit_undeclared">kriterij koji nije zabilježen</string>
     <string name="expl_f_considered">Upoređeni kandidati: %1$s</string>
     <string name="expl_f_lost">Nije izabrano: %1$s</string>
-    <string name="expl_f_pool">Mjesto %1$s od %2$s kandidata prema suštinskom prioritetu.</string>
     <string name="expl_f_volume_change">%1$s: ekvivalentni volumen promijenio se s %2$s na %3$s serija (promjena: direktne %4$s, sekundarne %5$s).</string>
     <string name="expl_f_volume_cause">%1$s je zauzela mjesto vježbe %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s učestvuje u %2$s serija bez procijenjene količine; one nisu u zbiru.</string>
@@ -1272,4 +1271,10 @@
     <string name="expl_f_other">Zabilježen je još jedan podatak koji ova verzija ne može prikazati.</string>
     <string name="paywall_cancel">Otkažite bilo kada u Google Playu.</string>
     <string name="workout_reps_needed">Upišite ponavljanja da biste označili seriju.</string>
+    <string name="xp_stat_workouts_one">Trening</string>
+    <string name="xp_stat_sets_one">Serija</string>
+    <string name="manual_need_name">Dajte planu ime.</string>
+    <string name="manual_need_day">Dodajte barem jedan dan treninga.</string>
+    <string name="manual_need_exercise">Svaka rutina treba barem jednu vježbu.</string>
+    <string name="expl_f_lost_more">Razmatrane su, među ostalima: %1$s.</string>
 </resources>

@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Planen hade en ledig plats för en övning.</string>
     <string name="expl_f_below_range">%1$s låg under veckomålet vid valet: %2$s av %3$s set (%4$s saknades).</string>
     <string name="expl_f_criterion">Bestämt av: %1$s</string>
-    <string name="expl_crit_priority">dess inneboende prioritet</string>
+    <string name="expl_crit_priority">hur högt övningen värderas för den här platsen</string>
     <string name="expl_crit_coverage">muskeltäckningen</string>
     <string name="expl_crit_lifts">specificiteten mot dina prioriterade lyft</string>
     <string name="expl_crit_continuity">kontinuiteten med föregående block</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">ett kriterium som inte registrerades</string>
     <string name="expl_f_considered">Jämförda kandidater: %1$s</string>
     <string name="expl_f_lost">Inte valda: %1$s</string>
-    <string name="expl_f_pool">Plats %1$s av %2$s kandidater enligt inneboende prioritet.</string>
     <string name="expl_f_volume_change">%1$s: den ekvivalenta volymen gick från %2$s till %3$s set (förändring: direkt %4$s, sekundär %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tog platsen efter %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s deltar i %2$s set utan uppskattad mängd; de ingår inte i summan.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Det finns ytterligare en registrerad uppgift som den här versionen inte kan visa.</string>
     <string name="paywall_cancel">Säg upp när som helst i Google Play.</string>
     <string name="workout_reps_needed">Skriv in repetitionerna för att markera setet.</string>
+    <string name="xp_stat_workouts_one">Pass</string>
+    <string name="xp_stat_sets_one">Set</string>
+    <string name="manual_need_name">Ge planen ett namn.</string>
+    <string name="manual_need_day">Lägg till minst en träningsdag.</string>
+    <string name="manual_need_exercise">Varje rutin behöver minst en övning.</string>
+    <string name="expl_f_lost_more">Även övervägda, bland andra: %1$s.</string>
 </resources>

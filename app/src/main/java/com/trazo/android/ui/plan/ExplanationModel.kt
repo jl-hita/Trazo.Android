@@ -120,9 +120,14 @@ data class ExplanationModel(
             // What the engine left out is told by reason, once each; its own rule names are never shown.
             facts.filter { it.code == "CONSTRAINT.REMOVED" }.mapNotNull(::leftOut).distinct().forEach { out += ExplanationLine(it, emptyList(), "CONSTRAINT.REMOVED") }
             facts.filter { it.code != "ALTERNATIVE.LOST" && it.code != "CONSTRAINT.REMOVED" }.forEach { fact -> lineOf(fact, ctx)?.let { out += it } }
-            if (losers.isNotEmpty()) out += ExplanationLine(
-                R.string.expl_f_lost, listOf(losers.mapNotNull { it.values?.get("exerciseId") }.distinct().joinToString(", ") { ctx.name(it) }), "ALTERNATIVE.LOST"
-            )
+            if (losers.isNotEmpty()) {
+                // A few names say what it competed with; the whole list is noise.
+                val names = losers.mapNotNull { it.values?.get("exerciseId") }.distinct()
+                out += ExplanationLine(
+                    if (names.size > SHOWN_RIVALS) R.string.expl_f_lost_more else R.string.expl_f_lost,
+                    listOf(names.take(SHOWN_RIVALS).joinToString(", ") { ctx.name(it) }), "ALTERNATIVE.LOST"
+                )
+            }
             // Several facts this version cannot put into words are said once.
             return out.distinctBy { if (it.known) it else it.res }
         }
@@ -139,6 +144,8 @@ data class ExplanationModel(
                 else -> null
             }
         }
+
+        private const val SHOWN_RIVALS = 3
 
         private val CRITERIA = mapOf(
             "IntrinsicPriority" to R.string.expl_crit_priority, "MuscleCoverage" to R.string.expl_crit_coverage,
@@ -166,7 +173,8 @@ data class ExplanationModel(
                     ExplanationLine(R.string.expl_f_criterion, listOf(text), code)
                 }
                 "DECISION.CONSIDERED" -> ExplanationLine(R.string.expl_f_considered, listOf(c.n(v["count"])), code)
-                "PRIORITY.POOL_POSITION" -> ExplanationLine(R.string.expl_f_pool, listOf(c.n(v["position"]), c.n(v["of"])), code)
+                // A place in an internal ranking says nothing a person can act on.
+                "PRIORITY.POOL_POSITION" -> null
                 "CONTINUITY.ROTATION" -> c.names(v["previousUsed"]).takeIf { it.isNotBlank() }
                     ?.let { ExplanationLine(R.string.expl_f_rotation_used, listOf(it), code) }
                 "VOLUME.CHANGE" -> ExplanationLine(

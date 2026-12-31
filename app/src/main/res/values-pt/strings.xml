@@ -950,7 +950,7 @@
     <string name="expl_f_need_generic">O plano tinha um lugar livre para um exercício.</string>
     <string name="expl_f_below_range">%1$s estava abaixo do objetivo semanal ao escolher: %2$s de %3$s séries (faltavam %4$s).</string>
     <string name="expl_f_criterion">Decidido por: %1$s</string>
-    <string name="expl_crit_priority">a sua prioridade intrínseca</string>
+    <string name="expl_crit_priority">a avaliação do exercício para esta posição</string>
     <string name="expl_crit_coverage">a cobertura muscular</string>
     <string name="expl_crit_lifts">a especificidade com os seus levantamentos prioritários</string>
     <string name="expl_crit_continuity">a continuidade com o bloco anterior</string>
@@ -963,7 +963,6 @@
     <string name="expl_crit_undeclared">um critério que não foi registado</string>
     <string name="expl_f_considered">Candidatos comparados: %1$s</string>
     <string name="expl_f_lost">Não escolhidos: %1$s</string>
-    <string name="expl_f_pool">Posição %1$s de %2$s candidatos por prioridade intrínseca.</string>
     <string name="expl_f_volume_change">%1$s: o volume equivalente passou de %2$s para %3$s séries (alteração: direto %4$s, secundário %5$s).</string>
     <string name="expl_f_volume_cause">%1$s ocupou o lugar de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s participa em %2$s séries sem quantidade estimada; não estão no total.</string>
@@ -1272,4 +1271,10 @@
     <string name="expl_f_other">Há outro dado registado que esta versão não consegue mostrar.</string>
     <string name="paywall_cancel">Cancele quando quiser no Google Play.</string>
     <string name="workout_reps_needed">Escreva as repetições para marcar a série.</string>
+    <string name="xp_stat_workouts_one">Treino</string>
+    <string name="xp_stat_sets_one">Série</string>
+    <string name="manual_need_name">Dê um nome ao plano.</string>
+    <string name="manual_need_day">Adicione pelo menos um dia de treino.</string>
+    <string name="manual_need_exercise">Cada rotina precisa de pelo menos um exercício.</string>
+    <string name="expl_f_lost_more">Também foram considerados, entre outros: %1$s.</string>
 </resources>

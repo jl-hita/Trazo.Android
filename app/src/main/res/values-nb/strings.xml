@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Planen hadde en ledig plass til en øvelse.</string>
     <string name="expl_f_below_range">%1$s lå under ukemålet ved valget: %2$s av %3$s sett (%4$s manglet).</string>
     <string name="expl_f_criterion">Bestemt av: %1$s</string>
-    <string name="expl_crit_priority">dens iboende prioritet</string>
+    <string name="expl_crit_priority">hvor godt øvelsen er vurdert til denne plassen</string>
     <string name="expl_crit_coverage">muskeldekningen</string>
     <string name="expl_crit_lifts">spesifisiteten mot dine prioriterte løft</string>
     <string name="expl_crit_continuity">kontinuiteten med forrige blokk</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">et kriterium som ikke ble registrert</string>
     <string name="expl_f_considered">Sammenlignede kandidater: %1$s</string>
     <string name="expl_f_lost">Ikke valgt: %1$s</string>
-    <string name="expl_f_pool">Nummer %1$s av %2$s kandidater etter iboende prioritet.</string>
     <string name="expl_f_volume_change">%1$s: det ekvivalente volumet gikk fra %2$s til %3$s sett (endring: direkte %4$s, sekundære %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tok plassen til %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s deltar i %2$s sett uten estimert mengde; de er ikke med i totalen.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Det finnes enda en registrert opplysning som denne versjonen ikke kan vise.</string>
     <string name="paywall_cancel">Si opp når som helst i Google Play.</string>
     <string name="workout_reps_needed">Skriv inn repetisjonene for å markere settet.</string>
+    <string name="xp_stat_workouts_one">Økt</string>
+    <string name="xp_stat_sets_one">Sett</string>
+    <string name="manual_need_name">Gi planen et navn.</string>
+    <string name="manual_need_day">Legg til minst én treningsdag.</string>
+    <string name="manual_need_exercise">Hver rutine trenger minst én øvelse.</string>
+    <string name="expl_f_lost_more">Også vurdert, blant annet: %1$s.</string>
 </resources>

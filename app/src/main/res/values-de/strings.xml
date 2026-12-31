@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Der Plan hatte einen freien Platz für eine Übung.</string>
     <string name="expl_f_below_range">%1$s lag bei der Auswahl unter dem Wochenziel: %2$s von %3$s Sätzen (%4$s fehlten).</string>
     <string name="expl_f_criterion">Entschieden durch: %1$s</string>
-    <string name="expl_crit_priority">ihre intrinsische Priorität</string>
+    <string name="expl_crit_priority">wie gut die Übung für diesen Platz bewertet ist</string>
     <string name="expl_crit_coverage">die Muskelabdeckung</string>
     <string name="expl_crit_lifts">die Spezifität zu deinen Prioritätsübungen</string>
     <string name="expl_crit_continuity">die Kontinuität mit dem vorherigen Block</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">ein Kriterium, das nicht aufgezeichnet wurde</string>
     <string name="expl_f_considered">Verglichene Kandidaten: %1$s</string>
     <string name="expl_f_lost">Nicht gewählt: %1$s</string>
-    <string name="expl_f_pool">Platz %1$s von %2$s Kandidaten nach intrinsischer Priorität.</string>
     <string name="expl_f_volume_change">%1$s: Das äquivalente Volumen ging von %2$s auf %3$s Sätze (Änderung: direkt %4$s, sekundär %5$s).</string>
     <string name="expl_f_volume_cause">%1$s ersetzte %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s ist an %2$s Sätzen ohne geschätzte Menge beteiligt; sie zählen nicht zur Summe.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Es gibt eine weitere Angabe, die diese Version nicht anzeigen kann.</string>
     <string name="paywall_cancel">Jederzeit über Google Play kündbar.</string>
     <string name="workout_reps_needed">Trage die Wiederholungen ein, um den Satz abzuhaken.</string>
+    <string name="xp_stat_workouts_one">Training</string>
+    <string name="xp_stat_sets_one">Satz</string>
+    <string name="manual_need_name">Gib dem Plan einen Namen.</string>
+    <string name="manual_need_day">Füge mindestens einen Trainingstag hinzu.</string>
+    <string name="manual_need_exercise">Jede Routine braucht mindestens eine Übung.</string>
+    <string name="expl_f_lost_more">Auch geprüft wurden unter anderem: %1$s.</string>
 </resources>

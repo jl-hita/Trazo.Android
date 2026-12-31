@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Το πρόγραμμα είχε μια κενή θέση για μια άσκηση.</string>
     <string name="expl_f_below_range">Το %1$s ήταν κάτω από τον εβδομαδιαίο στόχο όταν επιλέχθηκε: %2$s από %3$s σετ (έλειπαν %4$s).</string>
     <string name="expl_f_criterion">Αποφάσισε: %1$s</string>
-    <string name="expl_crit_priority">η εγγενής προτεραιότητά της</string>
+    <string name="expl_crit_priority">η αξιολόγηση της άσκησης για αυτή τη θέση</string>
     <string name="expl_crit_coverage">η κάλυψη των μυών</string>
     <string name="expl_crit_lifts">η ειδικότητα προς τις βασικές σου ασκήσεις</string>
     <string name="expl_crit_continuity">η συνέχεια με το προηγούμενο μπλοκ</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">ένα κριτήριο που δεν καταγράφηκε</string>
     <string name="expl_f_considered">Συγκρίθηκαν υποψήφιοι: %1$s</string>
     <string name="expl_f_lost">Δεν επιλέχθηκαν: %1$s</string>
-    <string name="expl_f_pool">Θέση %1$s από %2$s υποψήφιους κατά εγγενή προτεραιότητα.</string>
     <string name="expl_f_volume_change">%1$s: ο ισοδύναμος όγκος άλλαξε από %2$s σε %3$s σετ (αλλαγή: άμεσος %4$s, δευτερεύων %5$s).</string>
     <string name="expl_f_volume_cause">Το %1$s πήρε τη θέση του %2$s.</string>
     <string name="expl_f_part_not_estimated">Το %1$s συμμετέχει σε %2$s σετ χωρίς εκτιμώμενη ποσότητα· δεν είναι στο σύνολο.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Υπάρχει ακόμη ένα καταγεγραμμένο στοιχείο που αυτή η έκδοση δεν μπορεί να εμφανίσει.</string>
     <string name="paywall_cancel">Ακυρώστε όποτε θέλετε από το Google Play.</string>
     <string name="workout_reps_needed">Γράψτε τις επαναλήψεις για να σημειώσετε το σετ.</string>
+    <string name="xp_stat_workouts_one">Προπόνηση</string>
+    <string name="xp_stat_sets_one">Σετ</string>
+    <string name="manual_need_name">Δώστε όνομα στο πρόγραμμα.</string>
+    <string name="manual_need_day">Προσθέστε τουλάχιστον μία ημέρα προπόνησης.</string>
+    <string name="manual_need_exercise">Κάθε ρουτίνα χρειάζεται τουλάχιστον μία άσκηση.</string>
+    <string name="expl_f_lost_more">Εξετάστηκαν επίσης, μεταξύ άλλων: %1$s.</string>
 </resources>

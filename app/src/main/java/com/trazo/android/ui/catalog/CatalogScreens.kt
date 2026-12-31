@@ -118,7 +118,6 @@ private fun ExerciseDetailBody(state: ExerciseDetailState, onRetry: () -> Unit, 
         d == null -> ErrorBox(state.error ?: com.trazo.android.data.net.ApiError(com.trazo.android.data.net.ErrorKind.Unknown), onRetry)
         else -> Column(modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val displayName = d.localizedName ?: Labels.localName(d.nameEs, d.nameEn)
-            Text(displayName, style = MaterialTheme.typography.headlineSmall)
             val alternateName = when (d.localizedNameLanguage) {
                 "en" -> d.nameEs
                 "es" -> d.nameEn

@@ -940,7 +940,7 @@
     <string name="expl_f_need_generic">계획에는 운동 하나를 위한 빈자리가 있었습니다.</string>
     <string name="expl_f_below_range">선택 당시 %1$s은(는) 주간 목표 미달이었습니다: %3$s세트 중 %2$s세트(%4$s 부족).</string>
     <string name="expl_f_criterion">결정 기준: %1$s</string>
-    <string name="expl_crit_priority">고유 우선순위</string>
+    <string name="expl_crit_priority">이 자리에 대한 운동의 평가</string>
     <string name="expl_crit_coverage">근육 커버리지</string>
     <string name="expl_crit_lifts">우선 리프트와의 특이성</string>
     <string name="expl_crit_continuity">이전 블록과의 연속성</string>
@@ -953,7 +953,6 @@
     <string name="expl_crit_undeclared">기록되지 않은 기준</string>
     <string name="expl_f_considered">비교한 후보: %1$s</string>
     <string name="expl_f_lost">선택되지 않음: %1$s</string>
-    <string name="expl_f_pool">고유 우선순위로 후보 %2$s개 중 %1$s위.</string>
     <string name="expl_f_volume_change">%1$s: 등가 볼륨이 %2$s세트에서 %3$s세트로 바뀌었습니다(변화: 직접 %4$s, 보조 %5$s).</string>
     <string name="expl_f_volume_cause">%1$s이(가) %2$s을(를) 대신했습니다.</string>
     <string name="expl_f_part_not_estimated">%1$s은(는) 추정량 없이 %2$s세트에 참여합니다. 합계에는 포함되지 않습니다.</string>
@@ -1262,4 +1261,10 @@
     <string name="expl_f_other">이 버전에서 표시할 수 없는 기록이 하나 더 있습니다.</string>
     <string name="paywall_cancel">Google Play에서 언제든지 해지할 수 있습니다.</string>
     <string name="workout_reps_needed">세트를 표시하려면 반복 횟수를 입력하세요.</string>
+    <string name="xp_stat_workouts_one">운동</string>
+    <string name="xp_stat_sets_one">세트</string>
+    <string name="manual_need_name">계획 이름을 입력하세요.</string>
+    <string name="manual_need_day">훈련일을 하루 이상 추가하세요.</string>
+    <string name="manual_need_exercise">각 루틴에 운동을 하나 이상 추가하세요.</string>
+    <string name="expl_f_lost_more">그 밖에 %1$s 등도 검토했습니다.</string>
 </resources>

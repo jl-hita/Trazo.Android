@@ -950,7 +950,7 @@
     <string name="expl_f_need_generic">El pla tenia un buit per a un exercici.</string>
     <string name="expl_f_below_range">%1$s estava per sota del seu objectiu setmanal en triar-lo: %2$s de %3$s sèries (en faltaven %4$s).</string>
     <string name="expl_f_criterion">Decidit per: %1$s</string>
-    <string name="expl_crit_priority">la seva prioritat intrínseca</string>
+    <string name="expl_crit_priority">com de ben valorat està l\'exercici per a aquest lloc</string>
     <string name="expl_crit_coverage">la cobertura muscular</string>
     <string name="expl_crit_lifts">l\'especificitat amb els teus llevaments prioritaris</string>
     <string name="expl_crit_continuity">la continuïtat amb el bloc anterior</string>
@@ -963,7 +963,6 @@
     <string name="expl_crit_undeclared">un criteri que no es va registrar</string>
     <string name="expl_f_considered">Candidats comparats: %1$s</string>
     <string name="expl_f_lost">No triats: %1$s</string>
-    <string name="expl_f_pool">Va quedar %1$s de %2$s candidats per prioritat intrínseca.</string>
     <string name="expl_f_volume_change">%1$s: el volum equivalent va passar de %2$s a %3$s sèries (canvi: directe %4$s, secundari %5$s).</string>
     <string name="expl_f_volume_cause">%1$s va ocupar el lloc de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s participa en %2$s sèries sense quantitat estimada; no són al total.</string>
@@ -1272,4 +1271,10 @@
     <string name="expl_f_other">Hi ha una altra dada registrada que aquesta versió no pot mostrar.</string>
     <string name="paywall_cancel">Cancel·la quan vulguis des de Google Play.</string>
     <string name="workout_reps_needed">Escriu les repeticions per marcar la sèrie.</string>
+    <string name="xp_stat_workouts_one">Entrenament</string>
+    <string name="xp_stat_sets_one">Sèrie</string>
+    <string name="manual_need_name">Posa un nom al pla.</string>
+    <string name="manual_need_day">Afegeix almenys un dia d\'entrenament.</string>
+    <string name="manual_need_exercise">Cada rutina necessita almenys un exercici.</string>
+    <string name="expl_f_lost_more">També es van valorar, entre altres: %1$s.</string>
 </resources>

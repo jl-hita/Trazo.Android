@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Планот имаше слободно место за вежба.</string>
     <string name="expl_f_below_range">%1$s беше под неделната цел при изборот: %2$s од %3$s серии (недостигаа %4$s).</string>
     <string name="expl_f_criterion">Одлучи: %1$s</string>
-    <string name="expl_crit_priority">нејзиниот внатрешен приоритет</string>
+    <string name="expl_crit_priority">колку добро е оценета вежбата за ова место</string>
     <string name="expl_crit_coverage">покриеноста на мускулите</string>
     <string name="expl_crit_lifts">специфичноста според твоите приоритетни дизања</string>
     <string name="expl_crit_continuity">континуитетот со претходниот блок</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">критериум што не е запишан</string>
     <string name="expl_f_considered">Споредени кандидати: %1$s</string>
     <string name="expl_f_lost">Не е избрано: %1$s</string>
-    <string name="expl_f_pool">Место %1$s од %2$s кандидати според внатрешен приоритет.</string>
     <string name="expl_f_volume_change">%1$s: еквивалентниот волумен се промени од %2$s на %3$s серии (промена: директен %4$s, секундарен %5$s).</string>
     <string name="expl_f_volume_cause">%1$s го зазеде местото на %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s учествува во %2$s серии без проценета количина; не се во збирот.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Има уште еден запишан податок што оваа верзија не може да го прикаже.</string>
     <string name="paywall_cancel">Откажете кога било во Google Play.</string>
     <string name="workout_reps_needed">Внесете повторувања за да ја означите серијата.</string>
+    <string name="xp_stat_workouts_one">Тренинг</string>
+    <string name="xp_stat_sets_one">Серија</string>
+    <string name="manual_need_name">Дајте му име на планот.</string>
+    <string name="manual_need_day">Додајте барем еден ден за тренинг.</string>
+    <string name="manual_need_exercise">Секоја рутина треба барем една вежба.</string>
+    <string name="expl_f_lost_more">Беа разгледани и, меѓу другите: %1$s.</string>
 </resources>

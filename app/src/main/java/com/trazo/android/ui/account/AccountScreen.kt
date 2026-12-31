@@ -145,7 +145,8 @@ fun AccountScreen(
                     if (state.status?.canUpgrade == true) {
                         TrazoButton(onClick = onPremium, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.premium_get)) }
                     }
-                    TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(if (state.status?.enforced == false) R.string.referral_title else R.string.referral_open)) }
+                    // While everything is free, Premium days as a reward mean nothing: they are not offered.
+                    if (state.status?.enforced == true) TrazoButton(onClick = onReferrals, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.referral_open)) }
                 }
 
                 AccountSection.Preferences -> {

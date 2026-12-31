@@ -58,7 +58,7 @@ class ExplanationTest : ViewModelTestBase() {
         val m = model(result(engineSections))
         assertEquals(ExplanationState.Recorded, m.state)
         assertEquals(listOf("AUTHOR.IS", "NEED.GAP", "DECISION.CRITERION"), m.summary.map { it.code })
-        assertEquals(listOf(R.string.expl_aspect_authorship, R.string.expl_aspect_need, R.string.expl_aspect_choice, R.string.expl_aspect_priority), m.blocks.map { it.title })
+        assertEquals(listOf(R.string.expl_aspect_authorship, R.string.expl_aspect_need, R.string.expl_aspect_choice), m.blocks.map { it.title })
         assertEquals("2026-12-27T10:00:00+00:00", m.recordedAt)
         assertFalse(m.history)
     }
@@ -68,8 +68,8 @@ class ExplanationTest : ViewModelTestBase() {
         val below = m.blocks.first { it.aspect == "programmaticNeed" }.lines.first { it.code == "NEED.MUSCLE_BELOW_RANGE" }
         assertEquals(listOf<Any>("m:Chest", "n:4.5", "n:12", "n:7.5"), below.args)
         assertEquals(listOf<Any>("p:HorizontalPush".let { "m:Chest" }), m.blocks.first { it.aspect == "programmaticNeed" }.lines.first { it.code == "NEED.GAP" }.args)
-        val pool = m.blocks.first { it.aspect == "intrinsicPriority" }.lines.single()
-        assertEquals(listOf<Any>("n:1", "n:6"), pool.args)
+        // A place in an internal ranking is not shown.
+        assertTrue(m.blocks.none { it.aspect == "intrinsicPriority" })
     }
 
     @Test fun `the rivals that lost are one sentence with their names`() {
