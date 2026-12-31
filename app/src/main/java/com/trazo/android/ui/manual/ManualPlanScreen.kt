@@ -1,5 +1,8 @@
 package com.trazo.android.ui.manual
 
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.clickable
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -252,21 +255,39 @@ private fun Stepper(label: String, onLess: () -> Unit, onMore: () -> Unit) {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun ExercisePicker(state: ManualPlanState, vm: ManualPlanViewModel) {
+    var muscle by rememberSaveable { mutableStateOf<String?>(null) }
     AlertDialog(
         onDismissRequest = vm::closePicker,
         title = { Text(stringResource(R.string.manual_add_exercise)) },
         text = {
             Column {
                 TrazoField(state.query, vm::search, Modifier.fillMaxWidth(), label = { Text(stringResource(R.string.manual_search)) })
+                // Only the muscles of what was found, so no chip ever empties the list.
+                val muscles = state.results.flatMap { it.primaryMuscles }.distinct()
+                val chosen = muscle?.takeIf { it in muscles }
+                if (muscles.size > 1) Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    muscles.forEach { option ->
+                        FilterChip(selected = chosen == option, onClick = { muscle = if (chosen == option) null else option }, label = { Text(Labels.muscle(option)) })
+                    }
+                }
+                val shown = state.results.filter { chosen == null || chosen in it.primaryMuscles }
                 when {
                     state.searching && state.results.isEmpty() -> LoadingBox(Modifier.height(120.dp))
-                    state.results.isEmpty() -> Text(stringResource(R.string.manual_search_empty), color = TrazoPalette.TextSecondary, modifier = Modifier.padding(top = 12.dp))
+                    shown.isEmpty() -> Text(stringResource(R.string.manual_search_empty), color = TrazoPalette.TextSecondary, modifier = Modifier.padding(top = 12.dp))
                     else -> LazyColumn(Modifier.heightIn(max = 320.dp).padding(top = 8.dp)) {
-                        items(state.results, key = { it.id }) { item ->
-                            TextButton(onClick = { vm.pick(item, name(item)) }, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) {
-                                Text(name(item), Modifier.fillMaxWidth())
+                        items(shown, key = { it.id }) { item ->
+                            Row(
+                                Modifier.fillMaxWidth().clickable { vm.pick(item, name(item)) }.padding(vertical = 6.dp),
+                                verticalAlignment = androidx.compose.ui.Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)
+                            ) {
+                                ExerciseThumb(exerciseImageUrl(item.id), name(item), 48.dp)
+                                Column(Modifier.weight(1f)) {
+                                    Text(name(item), style = MaterialTheme.typography.bodyMedium)
+                                    Text(Labels.muscles(item.primaryMuscles), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                                }
                             }
                         }
                     }

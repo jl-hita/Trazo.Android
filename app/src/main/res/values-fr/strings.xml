@@ -1290,4 +1290,20 @@
     <string name="load_more_than_last">%1$s kg de plus que la dernière fois.</string>
     <string name="load_less_than_last">%1$s kg de moins que la dernière fois.</string>
     <string name="onb_preview_first_week">Voici la première semaine ; les minutes sont une estimation, échauffement et repos compris. Les suivantes changent les séries et l\'effort, et suivent ce que vous enregistrez.</string>
+    <string name="records_show_all">Tout voir (%1$d)</string>
+    <string name="records_show_less">Voir moins</string>
+    <string name="paywall_free_title">Gratuit</string>
+    <string name="paywall_free_manual">Les programmes que vous écrivez</string>
+    <string name="paywall_free_log">Suivi, historique et analyse</string>
+    <string name="paywall_premium_title">Premium ajoute</string>
+    <string name="paywall_premium_plans">Des programmes générés pour vous</string>
+    <string name="paywall_premium_adapt">Des ajustements après vos séances</string>
+    <string name="paywall_premium_loads">Des charges recommandées</string>
+    <string name="paywall_example">Exemple : vous faites toutes les séries de développé couché en haut de la fourchette avec des répétitions en réserve ; la fois suivante, le programme propose un peu plus de poids.</string>
+    <string name="equipment_profile_gym">Salle complète</string>
+    <string name="equipment_profile_dumbbells">Haltères à la maison</string>
+    <string name="equipment_profile_none">Sans matériel</string>
+    <string name="priorities_more">Tous les muscles et entretien</string>
+    <string name="priorities_less">Masquer la liste complète</string>
+    <string name="community_ch_none_offered">Aucun défi ne peut être créé pour le moment.</string>
 </resources>

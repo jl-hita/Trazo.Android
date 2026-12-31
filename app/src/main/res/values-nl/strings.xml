@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg meer dan de vorige keer.</string>
     <string name="load_less_than_last">%1$s kg minder dan de vorige keer.</string>
     <string name="onb_preview_first_week">Dit is de eerste week; de minuten zijn een schatting met warming-up en rust. Latere weken veranderen sets en inspanning en volgen wat je registreert.</string>
+    <string name="records_show_all">Alles tonen (%1$d)</string>
+    <string name="records_show_less">Minder tonen</string>
+    <string name="paywall_free_title">Gratis</string>
+    <string name="paywall_free_manual">Schema\'s die je zelf schrijft</string>
+    <string name="paywall_free_log">Registratie, geschiedenis en analyse</string>
+    <string name="paywall_premium_title">Premium voegt toe</string>
+    <string name="paywall_premium_plans">Schema\'s die voor je worden gemaakt</string>
+    <string name="paywall_premium_adapt">Aanpassingen na je trainingen</string>
+    <string name="paywall_premium_loads">Aanbevolen gewichten</string>
+    <string name="paywall_example">Voorbeeld: je doet alle sets bankdrukken bovenin het bereik met herhalingen over; de volgende keer stelt het schema iets meer gewicht voor.</string>
+    <string name="equipment_profile_gym">Volledige sportschool</string>
+    <string name="equipment_profile_dumbbells">Dumbbells thuis</string>
+    <string name="equipment_profile_none">Zonder materiaal</string>
+    <string name="priorities_more">Alle spieren en onderhoud</string>
+    <string name="priorities_less">Volledige lijst verbergen</string>
+    <string name="community_ch_none_offered">Er kan nu geen uitdaging worden gemaakt.</string>
 </resources>

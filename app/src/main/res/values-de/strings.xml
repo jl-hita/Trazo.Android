@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg mehr als beim letzten Mal.</string>
     <string name="load_less_than_last">%1$s kg weniger als beim letzten Mal.</string>
     <string name="onb_preview_first_week">Das ist die erste Woche; die Minuten sind geschätzt, mit Aufwärmen und Pausen. Spätere Wochen ändern Sätze und Anstrengung und richten sich nach deinen Einträgen.</string>
+    <string name="records_show_all">Alle anzeigen (%1$d)</string>
+    <string name="records_show_less">Weniger anzeigen</string>
+    <string name="paywall_free_title">Kostenlos</string>
+    <string name="paywall_free_manual">Selbst geschriebene Pläne</string>
+    <string name="paywall_free_log">Protokoll, Verlauf und Analyse</string>
+    <string name="paywall_premium_title">Premium bietet zusätzlich</string>
+    <string name="paywall_premium_plans">Für dich erstellte Pläne</string>
+    <string name="paywall_premium_adapt">Anpassungen nach deinen Einheiten</string>
+    <string name="paywall_premium_loads">Empfohlene Gewichte</string>
+    <string name="paywall_example">Beispiel: Du schaffst alle Sätze Bankdrücken am oberen Ende des Bereichs mit Reserve; beim nächsten Mal schlägt der Plan etwas mehr Gewicht vor.</string>
+    <string name="equipment_profile_gym">Komplettes Studio</string>
+    <string name="equipment_profile_dumbbells">Kurzhanteln zu Hause</string>
+    <string name="equipment_profile_none">Ohne Geräte</string>
+    <string name="priorities_more">Alle Muskeln und Erhaltung</string>
+    <string name="priorities_less">Vollständige Liste ausblenden</string>
+    <string name="community_ch_none_offered">Im Moment kann keine Challenge erstellt werden.</string>
 </resources>

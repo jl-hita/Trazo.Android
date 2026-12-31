@@ -1331,4 +1331,20 @@
     <string name="load_more_than_last">%1$s kg more than last time.</string>
     <string name="load_less_than_last">%1$s kg less than last time.</string>
     <string name="onb_preview_first_week">This is the first week; the minutes are estimates that include warm-up and rest. Later weeks change sets and effort, and follow what you log.</string>
+    <string name="records_show_all">See all (%1$d)</string>
+    <string name="records_show_less">Show fewer</string>
+    <string name="paywall_free_title">Free</string>
+    <string name="paywall_free_manual">Plans you write yourself</string>
+    <string name="paywall_free_log">Logging, history and analysis</string>
+    <string name="paywall_premium_title">Premium adds</string>
+    <string name="paywall_premium_plans">Plans generated for you</string>
+    <string name="paywall_premium_adapt">Adjustments after your sessions</string>
+    <string name="paywall_premium_loads">Recommended loads</string>
+    <string name="paywall_example">Example: you do every set of a bench press at the top of the range with reps to spare; next time the plan proposes a little more weight.</string>
+    <string name="equipment_profile_gym">Full gym</string>
+    <string name="equipment_profile_dumbbells">Dumbbells at home</string>
+    <string name="equipment_profile_none">No equipment</string>
+    <string name="priorities_more">All muscles and maintenance</string>
+    <string name="priorities_less">Hide the full list</string>
+    <string name="community_ch_none_offered">No challenge can be created right now.</string>
 </resources>

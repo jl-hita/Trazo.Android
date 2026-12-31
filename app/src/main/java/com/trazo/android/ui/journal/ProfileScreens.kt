@@ -111,7 +111,7 @@ private fun Profile(profile: Achievements, displayName: String?) {
             if (mine.isNotEmpty()) TrazoCard {
                 Text(title, style = MaterialTheme.typography.titleMedium)
                 mine.forEach { achievement ->
-                    Milestone(achievement) { date ->
+                    Milestone(achievement, title) { date ->
                         share = ShareSource(
                             milestones, date, listOf(ShareFigure(title, amount(achievement, achievement.target), load = false)),
                             listOfNotNull(achievement.detail)
@@ -124,13 +124,14 @@ private fun Profile(profile: Achievements, displayName: String?) {
 }
 
 @Composable
-private fun Milestone(achievement: Achievement, onShare: (String) -> Unit) {
+private fun Milestone(achievement: Achievement, category: String, onShare: (String) -> Unit) {
     val reached = achievement.unlockedOn?.let { formatDate(it) }
     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         val short = achievement.target.let { if (it >= 1_000_000) "${whole(it / 1_000_000)}M" else if (it >= 1000) "${Labels.decimal(it / 1000, 1)}k" else whole(it) }
         Hexagon(short, reached != null)
         Column(Modifier.weight(1f)) {
-            Text(amount(achievement, achievement.target), style = MaterialTheme.typography.titleSmall)
+            // A bare number says nothing on its own: what it counts goes with it.
+            Text(category + ": " + amount(achievement, achievement.target), style = MaterialTheme.typography.titleSmall)
             achievement.detail?.let { Text(it, color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall) }
             if (reached != null) Text(stringResource(R.string.xp_unlocked_on, reached), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             else {

@@ -49,6 +49,17 @@ fun OnboardingScreen(viewModel: OnboardingViewModel, onBack: () -> Unit, onPremi
                 val labels = equipmentOptions.associateWith { Labels.equipment(it) }
                 val shown = filterEquipment(equipmentOptions, query) { labels.getValue(it) }
                 Column {
+                    // Where one trains, in one tap.
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        val profiles = listOf(
+                            R.string.equipment_profile_gym to equipmentOptions.toSet(),
+                            R.string.equipment_profile_dumbbells to equipmentOptions.filter { it == "dumbbell" || it == "bench" }.toSet(),
+                            R.string.equipment_profile_none to setOf(NO_EQUIPMENT)
+                        )
+                        profiles.forEach { (label, items) ->
+                            FilterChip(selected = items.isNotEmpty() && state.equipment == items, onClick = { viewModel.chooseEquipment(items) }, label = { Text(stringResource(label)) })
+                        }
+                    }
                     OutlinedTextField(
                         value = query,
                         onValueChange = { query = it },

@@ -1305,4 +1305,20 @@
     <string name="load_more_than_last">أكثر من المرة السابقة بمقدار %1$s كغ.</string>
     <string name="load_less_than_last">أقل من المرة السابقة بمقدار %1$s كغ.</string>
     <string name="onb_preview_first_week">هذا هو الأسبوع الأول، والدقائق تقديرية تشمل الإحماء والراحة. تتغير المجموعات والجهد في الأسابيع التالية وفق ما تسجّله.</string>
+    <string name="records_show_all">عرض الكل (%1$d)</string>
+    <string name="records_show_less">عرض أقل</string>
+    <string name="paywall_free_title">مجانًا</string>
+    <string name="paywall_free_manual">خطط تكتبها بنفسك</string>
+    <string name="paywall_free_log">التسجيل والسجل والتحليل</string>
+    <string name="paywall_premium_title">يضيف Premium</string>
+    <string name="paywall_premium_plans">خططًا منشأة لك</string>
+    <string name="paywall_premium_adapt">تعديلات بعد جلساتك</string>
+    <string name="paywall_premium_loads">أوزانًا مقترحة</string>
+    <string name="paywall_example">مثال: تنجز كل مجموعات ضغط الصدر عند أعلى النطاق مع تكرارات احتياطية، فتقترح الخطة وزنًا أكبر قليلًا في المرة التالية.</string>
+    <string name="equipment_profile_gym">صالة رياضية كاملة</string>
+    <string name="equipment_profile_dumbbells">دمبلز في المنزل</string>
+    <string name="equipment_profile_none">بلا معدات</string>
+    <string name="priorities_more">كل العضلات والمحافظة</string>
+    <string name="priorities_less">إخفاء القائمة الكاملة</string>
+    <string name="community_ch_none_offered">لا يمكن إنشاء أي تحدٍّ الآن.</string>
 </resources>

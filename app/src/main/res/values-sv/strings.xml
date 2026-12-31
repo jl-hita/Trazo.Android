@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">%1$s kg mer än senast.</string>
     <string name="load_less_than_last">%1$s kg mindre än senast.</string>
     <string name="onb_preview_first_week">Det här är första veckan; minuterna är en uppskattning med uppvärmning och vila. Senare veckor ändrar set och ansträngning och följer det du loggar.</string>
+    <string name="records_show_all">Visa alla (%1$d)</string>
+    <string name="records_show_less">Visa färre</string>
+    <string name="paywall_free_title">Gratis</string>
+    <string name="paywall_free_manual">Program du skriver själv</string>
+    <string name="paywall_free_log">Loggning, historik och analys</string>
+    <string name="paywall_premium_title">Premium lägger till</string>
+    <string name="paywall_premium_plans">Program som skapas åt dig</string>
+    <string name="paywall_premium_adapt">Justeringar efter dina pass</string>
+    <string name="paywall_premium_loads">Rekommenderade vikter</string>
+    <string name="paywall_example">Exempel: du klarar alla set i bänkpress högst i intervallet med reps kvar; nästa gång föreslår programmet lite mer vikt.</string>
+    <string name="equipment_profile_gym">Fullt gym</string>
+    <string name="equipment_profile_dumbbells">Hantlar hemma</string>
+    <string name="equipment_profile_none">Utan utrustning</string>
+    <string name="priorities_more">Alla muskler och underhåll</string>
+    <string name="priorities_less">Dölj hela listan</string>
+    <string name="community_ch_none_offered">Ingen utmaning kan skapas just nu.</string>
 </resources>

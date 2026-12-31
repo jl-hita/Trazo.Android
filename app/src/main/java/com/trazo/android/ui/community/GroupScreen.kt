@@ -106,6 +106,7 @@ fun GroupScreen(viewModel: GroupViewModel, onBack: () -> Unit, onInvites: () -> 
                     if (group.challenges.isEmpty()) Text(stringResource(R.string.community_no_challenges), color = TrazoPalette.TextSecondary)
                     group.challenges.forEach { c -> ChallengeCard(c, showGroup = false) { onChallenge(c.id) } }
                     if (me.isAdmin && group.templates.isNotEmpty()) WideButton(stringResource(R.string.community_ch_new), { newChallenge = true })
+                    if (me.isAdmin && group.templates.isEmpty() && group.members.size >= 2) Text(stringResource(R.string.community_ch_none_offered), color = TrazoPalette.TextSecondary)
                     if (me.isAdmin && group.members.size < 2) Text(stringResource(R.string.community_ch_need_members), color = TrazoPalette.TextSecondary)
                     SectionTitle(stringResource(R.string.community_activity))
                     if (screen.activity.isEmpty()) Text(stringResource(R.string.community_no_activity), color = TrazoPalette.TextSecondary)

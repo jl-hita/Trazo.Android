@@ -1,5 +1,9 @@
 package com.trazo.android.ui.plan
 
+import com.trazo.android.ui.theme.TrazoLink
+import androidx.compose.material3.FilterChip
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -65,10 +69,27 @@ object MusclePriorities {
 }
 
 /** One row per muscle with a dropdown for the three choices; Emphasize is disabled once three muscles are emphasized. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun MusclePriorityEditor(priorities: Map<String, String>, onChange: (muscle: String, priority: String) -> Unit, modifier: Modifier = Modifier) {
+    // Someone who already keeps a muscle at maintenance sees the whole list at once.
+    var detail by remember { mutableStateOf(priorities.containsValue(MusclePriorities.MAINTAIN)) }
     Column(modifier, verticalArrangement = Arrangement.spacedBy(2.dp)) {
-        MusclePriorities.muscles.forEach { muscle ->
+        Text(stringResource(MusclePriorities.label(MusclePriorities.EMPHASIZE)), style = MaterialTheme.typography.titleSmall)
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            MusclePriorities.muscles.forEach { muscle ->
+                val on = MusclePriorities.of(priorities, muscle) == MusclePriorities.EMPHASIZE
+                FilterChip(
+                    selected = on, enabled = on || MusclePriorities.canEmphasize(priorities, muscle),
+                    onClick = { onChange(muscle, if (on) MusclePriorities.GROW else MusclePriorities.EMPHASIZE) },
+                    label = { Text(Labels.muscle(muscle)) }
+                )
+            }
+        }
+        TrazoLink(onClick = { detail = !detail }, modifier = Modifier.heightIn(min = MinTouch)) {
+            Text(stringResource(if (detail) R.string.priorities_less else R.string.priorities_more))
+        }
+        if (detail) MusclePriorities.muscles.forEach { muscle ->
             val current = MusclePriorities.of(priorities, muscle)
             var expanded by remember { mutableStateOf(false) }
             Row(Modifier.fillMaxWidth().heightIn(min = MinTouch), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {

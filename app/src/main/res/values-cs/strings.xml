@@ -1295,4 +1295,20 @@
     <string name="load_more_than_last">O %1$s kg více než minule.</string>
     <string name="load_less_than_last">O %1$s kg méně než minule.</string>
     <string name="onb_preview_first_week">Toto je první týden; minuty jsou odhad včetně rozcvičení a pauz. Další týdny mění série a úsilí a řídí se tím, co zaznamenáte.</string>
+    <string name="records_show_all">Zobrazit vše (%1$d)</string>
+    <string name="records_show_less">Zobrazit méně</string>
+    <string name="paywall_free_title">Zdarma</string>
+    <string name="paywall_free_manual">Plány, které si píšete sami</string>
+    <string name="paywall_free_log">Záznamy, historie a analýza</string>
+    <string name="paywall_premium_title">Premium přidává</string>
+    <string name="paywall_premium_plans">Plány vytvořené pro vás</string>
+    <string name="paywall_premium_adapt">Úpravy po trénincích</string>
+    <string name="paywall_premium_loads">Doporučené zátěže</string>
+    <string name="paywall_example">Příklad: zvládnete všechny série bench pressu na horní hranici rozsahu s rezervou; příště plán navrhne o něco větší váhu.</string>
+    <string name="equipment_profile_gym">Plně vybavená posilovna</string>
+    <string name="equipment_profile_dumbbells">Jednoručky doma</string>
+    <string name="equipment_profile_none">Bez vybavení</string>
+    <string name="priorities_more">Všechny svaly a udržování</string>
+    <string name="priorities_less">Skrýt celý seznam</string>
+    <string name="community_ch_none_offered">Momentálně nelze vytvořit žádnou výzvu.</string>
 </resources>

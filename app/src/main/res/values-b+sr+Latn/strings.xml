@@ -1290,4 +1290,20 @@
     <string name="load_more_than_last">%1$s kg više nego prošli put.</string>
     <string name="load_less_than_last">%1$s kg manje nego prošli put.</string>
     <string name="onb_preview_first_week">Ovo je prva nedelja; minuti su procena sa zagrevanjem i odmorima. Sledeće nedelje menjaju serije i napor i prate ono što zabeležite.</string>
+    <string name="records_show_all">Prikaži sve (%1$d)</string>
+    <string name="records_show_less">Prikaži manje</string>
+    <string name="paywall_free_title">Besplatno</string>
+    <string name="paywall_free_manual">Planovi koje sami pišete</string>
+    <string name="paywall_free_log">Beleženje, istorija i analiza</string>
+    <string name="paywall_premium_title">Premium dodaje</string>
+    <string name="paywall_premium_plans">Planove napravljene za vas</string>
+    <string name="paywall_premium_adapt">Prilagođavanja posle treninga</string>
+    <string name="paywall_premium_loads">Preporučena opterećenja</string>
+    <string name="paywall_example">Primer: sve serije potiska s klupe uradite na vrhu raspona s rezervom; sledeći put plan predlaže malo veću težinu.</string>
+    <string name="equipment_profile_gym">Kompletna teretana</string>
+    <string name="equipment_profile_dumbbells">Bučice kod kuće</string>
+    <string name="equipment_profile_none">Bez opreme</string>
+    <string name="priorities_more">Svi mišići i održavanje</string>
+    <string name="priorities_less">Sakrij ceo spisak</string>
+    <string name="community_ch_none_offered">Trenutno nije moguće napraviti nijedan izazov.</string>
 </resources>

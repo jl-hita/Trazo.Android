@@ -1285,4 +1285,20 @@
     <string name="load_more_than_last">Geçen seferden %1$s kg fazla.</string>
     <string name="load_less_than_last">Geçen seferden %1$s kg az.</string>
     <string name="onb_preview_first_week">Bu ilk hafta; dakikalar ısınma ve dinlenmeyle birlikte bir tahmindir. Sonraki haftalarda setler ve efor değişir ve kaydettiklerinizi izler.</string>
+    <string name="records_show_all">Tümünü gör (%1$d)</string>
+    <string name="records_show_less">Daha az göster</string>
+    <string name="paywall_free_title">Ücretsiz</string>
+    <string name="paywall_free_manual">Kendi yazdığınız programlar</string>
+    <string name="paywall_free_log">Kayıt, geçmiş ve analiz</string>
+    <string name="paywall_premium_title">Premium şunları ekler</string>
+    <string name="paywall_premium_plans">Sizin için oluşturulan programlar</string>
+    <string name="paywall_premium_adapt">Antrenman sonrası ayarlamalar</string>
+    <string name="paywall_premium_loads">Önerilen ağırlıklar</string>
+    <string name="paywall_example">Örnek: bench press setlerinin hepsini aralığın üstünde, yedek tekrarla yaparsınız; bir sonraki sefer program biraz daha ağırlık önerir.</string>
+    <string name="equipment_profile_gym">Tam donanımlı salon</string>
+    <string name="equipment_profile_dumbbells">Evde dambıl</string>
+    <string name="equipment_profile_none">Ekipmansız</string>
+    <string name="priorities_more">Tüm kaslar ve koruma</string>
+    <string name="priorities_less">Tam listeyi gizle</string>
+    <string name="community_ch_none_offered">Şu anda meydan okuma oluşturulamıyor.</string>
 </resources>

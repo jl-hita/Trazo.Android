@@ -1280,4 +1280,20 @@
     <string name="load_more_than_last">前回より%1$s kg重くなっています。</string>
     <string name="load_less_than_last">前回より%1$s kg軽くなっています。</string>
     <string name="onb_preview_first_week">これは最初の週です。分数はウォームアップと休憩を含む目安です。以降の週はセット数と強度が変わり、記録内容に合わせて調整されます。</string>
+    <string name="records_show_all">すべて表示（%1$d）</string>
+    <string name="records_show_less">表示を減らす</string>
+    <string name="paywall_free_title">無料</string>
+    <string name="paywall_free_manual">自分で作るプラン</string>
+    <string name="paywall_free_log">記録・履歴・分析</string>
+    <string name="paywall_premium_title">Premiumで追加</string>
+    <string name="paywall_premium_plans">あなた向けに作成されるプラン</string>
+    <string name="paywall_premium_adapt">セッション後の調整</string>
+    <string name="paywall_premium_loads">おすすめの重量</string>
+    <string name="paywall_example">例：ベンチプレスの全セットを回数範囲の上限で余力を残してこなすと、次回は少し重い重量が提案されます。</string>
+    <string name="equipment_profile_gym">フル装備のジム</string>
+    <string name="equipment_profile_dumbbells">自宅でダンベル</string>
+    <string name="equipment_profile_none">器具なし</string>
+    <string name="priorities_more">すべての筋肉と維持</string>
+    <string name="priorities_less">全リストを隠す</string>
+    <string name="community_ch_none_offered">現在チャレンジは作成できません。</string>
 </resources>

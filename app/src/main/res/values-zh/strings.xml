@@ -1280,4 +1280,20 @@
     <string name="load_more_than_last">比上次多 %1$s kg。</string>
     <string name="load_less_than_last">比上次少 %1$s kg。</string>
     <string name="onb_preview_first_week">这是第一周；时长为包含热身和休息的估算值。之后几周的组数和强度会变化，并根据你的记录调整。</string>
+    <string name="records_show_all">查看全部（%1$d）</string>
+    <string name="records_show_less">收起</string>
+    <string name="paywall_free_title">免费</string>
+    <string name="paywall_free_manual">自己编写的计划</string>
+    <string name="paywall_free_log">记录、历史与分析</string>
+    <string name="paywall_premium_title">Premium 增加</string>
+    <string name="paywall_premium_plans">为你生成的计划</string>
+    <string name="paywall_premium_adapt">训练后的调整</string>
+    <string name="paywall_premium_loads">推荐重量</string>
+    <string name="paywall_example">示例：卧推每组都做到次数范围上限且仍有余力，下次计划会建议稍重一些的重量。</string>
+    <string name="equipment_profile_gym">器械齐全的健身房</string>
+    <string name="equipment_profile_dumbbells">家用哑铃</string>
+    <string name="equipment_profile_none">无器械</string>
+    <string name="priorities_more">全部肌肉与维持</string>
+    <string name="priorities_less">隐藏完整列表</string>
+    <string name="community_ch_none_offered">目前无法创建挑战。</string>
 </resources>
