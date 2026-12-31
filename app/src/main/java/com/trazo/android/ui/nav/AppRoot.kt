@@ -32,6 +32,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner
+import androidx.lifecycle.ViewModelStoreOwner
+import androidx.lifecycle.ViewModelStore
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewmodel.initializer
@@ -127,12 +130,23 @@ private inline fun <reified VM : ViewModel> containerViewModel(key: String? = nu
     return viewModel(key = key, factory = viewModelFactory { initializer { create(c) } })
 }
 
+/**
+ * Where the screens of the signed-in account keep what they loaded. It survives a rotation like the activity's own store, and is
+ * emptied on signing out: the next account on the same phone never sees the previous one's screens.
+ */
+internal class AccountScreens : ViewModel(), ViewModelStoreOwner {
+    override val viewModelStore = ViewModelStore()
+    override fun onCleared() = viewModelStore.clear()
+}
+
 /** Top of the UI: chooses between loading, sign-in and the app. Premium is an optional screen inside the app. */
 @Composable
 fun AppRoot(actionType: String?, actionToken: String?, pushKind: String? = null, onPushHandled: () -> Unit = {}) {
     val c = container()
     val app: AppViewModel = containerViewModel { AppViewModel(it.auth, it.subscription, it.sessionEvents, it::signOut, it.plans::forgetCachedPlan, forgetAccount = it::forgetDeletedAccount) }
     val state by app.state.collectAsStateWithLifecycle()
+    val screens: AccountScreens = viewModel()
+    LaunchedEffect(state is AppState.SignedOut) { if (state is AppState.SignedOut) screens.viewModelStore.clear() }
     // A failure the app survived says which function is not available (and has already been reported as a ticket).
     val context = LocalContext.current
     LaunchedEffect(Unit) {
@@ -147,8 +161,10 @@ fun AppRoot(actionType: String?, actionToken: String?, pushKind: String? = null,
             when (val s = state) {
                 AppState.Loading -> LoadingBox(Modifier.safeDrawingPadding())
                 AppState.SignedOut -> LoginScreen(c.auth, BuildConfig.GOOGLE_WEB_CLIENT_ID, actionType, actionToken, onSignedIn = app::onSignedIn)
-                is AppState.Ready -> com.trazo.android.ui.common.HealthGate(c.healthConsent) {
-                    MainNavigation(s.user, s.status, onLogout = app::signOut, onAccountDeleted = app::onAccountDeleted, pushKind = pushKind, onPushHandled = onPushHandled)
+                is AppState.Ready -> CompositionLocalProvider(LocalViewModelStoreOwner provides screens) {
+                    com.trazo.android.ui.common.HealthGate(c.healthConsent) {
+                        MainNavigation(s.user, s.status, onLogout = app::signOut, onAccountDeleted = app::onAccountDeleted, pushKind = pushKind, onPushHandled = onPushHandled)
+                    }
                 }
             }
         }

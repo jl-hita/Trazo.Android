@@ -1321,4 +1321,7 @@
     <string name="priorities_more">كل العضلات والمحافظة</string>
     <string name="priorities_less">إخفاء القائمة الكاملة</string>
     <string name="community_ch_none_offered">لا يمكن إنشاء أي تحدٍّ الآن.</string>
+    <string name="widget_name">الجلسة التالية</string>
+    <string name="widget_description">جلستك المخططة التالية على الشاشة الرئيسية.</string>
+    <string name="widget_open">افتح TRAZO</string>
 </resources>

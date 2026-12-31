@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Όλοι οι μύες και συντήρηση</string>
     <string name="priorities_less">Απόκρυψη πλήρους λίστας</string>
     <string name="community_ch_none_offered">Αυτή τη στιγμή δεν μπορεί να δημιουργηθεί πρόκληση.</string>
+    <string name="widget_name">Επόμενη προπόνηση</string>
+    <string name="widget_description">Η επόμενη προπόνησή σας στην αρχική οθόνη.</string>
+    <string name="widget_open">Άνοιγμα TRAZO</string>
 </resources>

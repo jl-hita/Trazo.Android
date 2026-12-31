@@ -1347,4 +1347,7 @@
     <string name="priorities_more">All muscles and maintenance</string>
     <string name="priorities_less">Hide the full list</string>
     <string name="community_ch_none_offered">No challenge can be created right now.</string>
+    <string name="widget_name">Next session</string>
+    <string name="widget_description">Your next planned session on the home screen.</string>
+    <string name="widget_open">Open TRAZO</string>
 </resources>

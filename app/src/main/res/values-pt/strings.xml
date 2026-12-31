@@ -1306,4 +1306,7 @@
     <string name="priorities_more">Todos os músculos e manutenção</string>
     <string name="priorities_less">Ocultar a lista completa</string>
     <string name="community_ch_none_offered">De momento não é possível criar nenhum desafio.</string>
+    <string name="widget_name">Próxima sessão</string>
+    <string name="widget_description">A sua próxima sessão no ecrã principal.</string>
+    <string name="widget_open">Abra o TRAZO</string>
 </resources>

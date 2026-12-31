@@ -1296,4 +1296,7 @@
     <string name="priorities_more">全部肌肉与维持</string>
     <string name="priorities_less">隐藏完整列表</string>
     <string name="community_ch_none_offered">目前无法创建挑战。</string>
+    <string name="widget_name">下一次训练</string>
+    <string name="widget_description">在主屏幕查看下一次计划训练。</string>
+    <string name="widget_open">打开 TRAZO</string>
 </resources>

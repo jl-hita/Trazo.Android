@@ -1306,4 +1306,7 @@
     <string name="priorities_more">Tous les muscles et entretien</string>
     <string name="priorities_less">Masquer la liste complète</string>
     <string name="community_ch_none_offered">Aucun défi ne peut être créé pour le moment.</string>
+    <string name="widget_name">Prochaine séance</string>
+    <string name="widget_description">Votre prochaine séance prévue sur l\'écran d\'accueil.</string>
+    <string name="widget_open">Ouvrez TRAZO</string>
 </resources>

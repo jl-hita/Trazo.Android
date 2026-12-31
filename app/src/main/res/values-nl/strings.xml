@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Alle spieren en onderhoud</string>
     <string name="priorities_less">Volledige lijst verbergen</string>
     <string name="community_ch_none_offered">Er kan nu geen uitdaging worden gemaakt.</string>
+    <string name="widget_name">Volgende training</string>
+    <string name="widget_description">Je volgende geplande training op het startscherm.</string>
+    <string name="widget_open">Open TRAZO</string>
 </resources>

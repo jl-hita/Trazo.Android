@@ -1306,4 +1306,7 @@
     <string name="priorities_more">Tots els músculs i manteniment</string>
     <string name="priorities_less">Amagar la llista completa</string>
     <string name="community_ch_none_offered">Ara mateix no es pot crear cap repte.</string>
+    <string name="widget_name">Propera sessió</string>
+    <string name="widget_description">La teva propera sessió prevista a la pantalla d\'inici.</string>
+    <string name="widget_open">Obre TRAZO</string>
 </resources>

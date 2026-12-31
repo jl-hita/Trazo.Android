@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Tüm kaslar ve koruma</string>
     <string name="priorities_less">Tam listeyi gizle</string>
     <string name="community_ch_none_offered">Şu anda meydan okuma oluşturulamıyor.</string>
+    <string name="widget_name">Sıradaki antrenman</string>
+    <string name="widget_description">Sıradaki planlı antrenmanınız ana ekranda.</string>
+    <string name="widget_open">TRAZO\'yu açın</string>
 </resources>

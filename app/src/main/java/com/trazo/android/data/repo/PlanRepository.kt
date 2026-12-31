@@ -578,6 +578,9 @@ class PlanRepository(
     }
 
     /** Wipes every local copy: used on sign-out, account deletion and when someone else signs in. */
+    /** The week the phone keeps, if it is still good; never asks the server. */
+    suspend fun cachedWeek(): WeekView? = disk { cache.week() }
+
     fun clearLocal() {
         edited = null
         _week.value = null

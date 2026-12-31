@@ -152,6 +152,8 @@ class AppContainer(context: Context) {
     /** Everything stored on this phone for the signed-in account, except the session token. */
     fun clearAccountData() {
         plans.clearLocal()
+        // Nothing of the account stays on the home screen.
+        CoroutineScope(Dispatchers.IO).launchGuarded { com.trazo.android.widget.TodayWidget.refresh(appContext) }
         offlineCache.clear()
         exerciseCache.clear()
         healthConsent.clear()
@@ -251,6 +253,8 @@ class TrazoApp : Application() {
         val startup = CoroutineScope(SupervisorJob() + Dispatchers.IO)
         startup.launchGuarded { container.errorReporter.flush() }
         startup.launchGuarded { container.plans.resumePendingSync() }
+        // The home screen widget follows the week the app holds.
+        startup.launchGuarded { container.plans.week.collect { com.trazo.android.widget.TodayWidget.refresh(this@TrazoApp) } }
         startup.launchGuarded(R.string.feature_account) { container.researchPrompt.resume() }
         startup.launchGuarded { container.readInstallReferrer() }
         // Firebase has to be running before a message or a token refresh wakes the app's service.

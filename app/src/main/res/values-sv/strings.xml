@@ -1301,4 +1301,7 @@
     <string name="priorities_more">Alla muskler och underhåll</string>
     <string name="priorities_less">Dölj hela listan</string>
     <string name="community_ch_none_offered">Ingen utmaning kan skapas just nu.</string>
+    <string name="widget_name">Nästa pass</string>
+    <string name="widget_description">Ditt nästa planerade pass på startskärmen.</string>
+    <string name="widget_open">Öppna TRAZO</string>
 </resources>

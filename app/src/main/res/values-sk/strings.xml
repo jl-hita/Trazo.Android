@@ -1311,4 +1311,7 @@
     <string name="priorities_more">Všetky svaly a udržiavanie</string>
     <string name="priorities_less">Skryť celý zoznam</string>
     <string name="community_ch_none_offered">Momentálne nemožno vytvoriť žiadnu výzvu.</string>
+    <string name="widget_name">Ďalší tréning</string>
+    <string name="widget_description">Váš ďalší naplánovaný tréning na ploche.</string>
+    <string name="widget_open">Otvorte TRAZO</string>
 </resources>
