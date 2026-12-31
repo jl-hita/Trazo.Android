@@ -195,10 +195,12 @@ fun WorkoutScreen(
             val ex = entry.exercise
             Text(
                 stringResource(R.string.session_sets_reps, ex.sets, ex.minRepetitions, ex.maxRepetitions) +
-                    (ex.targetRir?.let { " · " + stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it)) } ?: "") +
-                    (ex.targetLoadKg?.let { " · " + stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)) } ?: ""),
+                    (ex.targetRir?.let { " · " + stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it)) } ?: ""),
                 style = MaterialTheme.typography.titleLarge
             )
+            ex.targetLoadKg?.let {
+                Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), style = MaterialTheme.typography.titleLarge, color = TrazoPalette.Accent)
+            }
             ex.lastPerformance?.let { LastTimeInfo(it, ex.targetLoadKg == null && ex.mode.asksForWeight, ex.mode, state.session?.manual == true) }
             ex.replacedPerformance?.let { ReplacedInfo(ex, it, viewModel.catalog) }
             ex.lastPerformance?.loadQuestion?.let { question ->
@@ -237,6 +239,7 @@ fun WorkoutScreen(
                 SetRow(
                     ex.mode, stringResource(R.string.workout_set, index + 1), stringResource(R.string.workout_mark_set, index + 1),
                     stringResource(R.string.workout_set_done, index + 1), set,
+                    previous = ex.lastPerformance?.sets?.firstOrNull { it.setNumber == index + 1 && it.repetitions != null },
                     onChange = { t -> viewModel.updateSet(ex.exerciseId, index, t) },
                     onToggle = {
                         viewModel.toggleDone(ex.exerciseId, index)
@@ -394,7 +397,7 @@ private fun WarmupLine(ex: ExerciseView, working: Double?) {
         val loads = working?.let { WarmupLoads.of(it, sets) }.orEmpty()
         if (loads.isNotEmpty()) Text(
             stringResource(R.string.workout_warmup_suggested, loads.joinToString(" · ") { (kg, reps) -> WorkoutViewModel.formatKg(kg) + "\u00A0kg\u00A0×\u00A0" + reps }),
-            style = MaterialTheme.typography.bodySmall
+            style = MaterialTheme.typography.bodySmall, color = TrazoPalette.Accent
         )
         if (open && note != null) Text(note, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
     }
@@ -643,7 +646,7 @@ private fun RirRow(value: String, meaning: String, style: TextStyle) {
 }
 
 @Composable
-private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit) {
+private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: String, set: SetEntry, onChange: ((SetEntry) -> SetEntry) -> Unit, onToggle: () -> Unit, previous: LastSetView? = null) {
     val haptics = LocalHapticFeedback.current
     val stacked = stackedSets()
     // Marking a set with no repetitions says what is missing and takes the person to the field.
@@ -663,10 +666,12 @@ private fun SetRow(mode: LoadMode, title: String, markLabel: String, doneLabel: 
             isError = set.weight.isNotBlank() && WorkoutViewModel.parseWeight(set.weight) == null)
         TrazoField(set.reps, { v -> onChange { it.copy(reps = v.filter(Char::isDigit).take(3)) } }, Modifier.weight(0.9f).focusRequester(repsField).semantics { contentDescription = reps },
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Next),
-            isError = (missing && set.reps.isBlank()) || (set.reps.isNotBlank() && WorkoutViewModel.parseReps(set.reps) == null))
+            isError = (missing && set.reps.isBlank()) || (set.reps.isNotBlank() && WorkoutViewModel.parseReps(set.reps) == null),
+            placeholder = previous?.repetitions?.toString())
         TrazoField(set.rir, { v -> onChange { it.copy(rir = v) } }, Modifier.weight(0.8f).semantics { contentDescription = rir },
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal, imeAction = ImeAction.Done),
-            isError = set.rir.isNotBlank() && WorkoutViewModel.parseRir(set.rir) == null)
+            isError = set.rir.isNotBlank() && WorkoutViewModel.parseRir(set.rir) == null,
+            placeholder = previous?.rir?.let { WorkoutViewModel.formatKg(it) })
         val label = if (set.done) doneLabel else markLabel
         FilledIconToggleButton(
             checked = set.done,

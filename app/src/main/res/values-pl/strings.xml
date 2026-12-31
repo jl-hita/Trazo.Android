@@ -1290,4 +1290,5 @@
     <string name="plates_per_side">Na każdą stronę: %1$s</string>
     <string name="plates_none">Sam gryf.</string>
     <string name="plates_closest">Najbliżej: %1$s</string>
+    <string name="login_need_email">Najpierw wpisz swój e-mail.</string>
 </resources>

@@ -1285,4 +1285,5 @@
     <string name="plates_per_side">A cada costat: %1$s</string>
     <string name="plates_none">Només la barra.</string>
     <string name="plates_closest">El més proper possible: %1$s</string>
+    <string name="login_need_email">Escriu primer el teu correu.</string>
 </resources>

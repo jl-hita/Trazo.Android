@@ -1285,4 +1285,5 @@
     <string name="plates_per_side">De chaque côté : %1$s</string>
     <string name="plates_none">La barre seule.</string>
     <string name="plates_closest">Au plus proche : %1$s</string>
+    <string name="login_need_email">Saisissez d\'abord votre e-mail.</string>
 </resources>

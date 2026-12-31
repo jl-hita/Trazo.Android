@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">Pro Seite: %1$s</string>
     <string name="plates_none">Nur die Stange.</string>
     <string name="plates_closest">Nächstmöglich: %1$s</string>
+    <string name="login_need_email">Gib zuerst deine E-Mail-Adresse ein.</string>
 </resources>

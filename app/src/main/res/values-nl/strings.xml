@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">Per kant: %1$s</string>
     <string name="plates_none">Alleen de stang.</string>
     <string name="plates_closest">Dichtstbij mogelijk: %1$s</string>
+    <string name="login_need_email">Vul eerst je e-mailadres in.</string>
 </resources>

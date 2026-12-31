@@ -109,6 +109,12 @@ fun AccountScreen(
                     }
                     if (state.rejectedLogs.isNotEmpty()) com.trazo.android.ui.plan.RejectedLogs(state.rejectedLogs, viewModel::retryRejected, viewModel::discardRejected)
 
+                    TrazoCard(onClick = onCatalog) {
+                        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                            Text(stringResource(R.string.catalog_title), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
+                            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TrazoPalette.TextSecondary)
+                        }
+                    }
                     AccountSection.entries.forEach { entry ->
                         val unread = state.review?.unread ?: 0
                         TrazoCard(onClick = { section = entry }) {
@@ -154,7 +160,6 @@ fun AccountScreen(
                     ThemeSection(theme)
                     Spacer(Modifier.height(8.dp))
                     TrazoButton(onClick = onEnergy, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.energy_title)) }
-                    TrazoButton(onClick = onCatalog, secondary = true, modifier = Modifier.fillMaxWidth().heightIn(min = MinTouch)) { Text(stringResource(R.string.catalog_title)) }
                     if (hasPlan) {
                         SectionTitle(stringResource(R.string.account_plan))
                         state.archiveError?.let { InlineError(it) }

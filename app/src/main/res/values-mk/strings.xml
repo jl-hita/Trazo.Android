@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">На секоја страна: %1$s</string>
     <string name="plates_none">Само шипката.</string>
     <string name="plates_closest">Најблиску можно: %1$s</string>
+    <string name="login_need_email">Прво внесете ја вашата е-пошта.</string>
 </resources>

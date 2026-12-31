@@ -219,7 +219,7 @@ fun ExercisePrescription(
             Text(techniqueHelp(it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             techniqueReason(it.reason)?.let { why -> Text(why, color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall) }
         }
-        ex.targetLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Link) }
+        ex.targetLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Accent, style = MaterialTheme.typography.titleSmall) }
         // Never done and no target: the weight is the person's to choose today (only for a load that is moved).
         if (ex.targetLoadKg == null && ex.lastPerformance == null && ex.mode == LoadMode.External) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         advice()

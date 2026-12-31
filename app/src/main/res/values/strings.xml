@@ -1326,4 +1326,5 @@
     <string name="plates_per_side">On each side: %1$s</string>
     <string name="plates_none">Just the bar.</string>
     <string name="plates_closest">Closest possible: %1$s</string>
+    <string name="login_need_email">Enter your email first.</string>
 </resources>

@@ -1275,4 +1275,5 @@
     <string name="plates_per_side">每侧：%1$s</string>
     <string name="plates_none">仅杠铃杆。</string>
     <string name="plates_closest">最接近：%1$s</string>
+    <string name="login_need_email">请先输入邮箱。</string>
 </resources>

@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">På hver side: %1$s</string>
     <string name="plates_none">Bare stangen.</string>
     <string name="plates_closest">Nærmeste mulige: %1$s</string>
+    <string name="login_need_email">Skriv inn e-posten din først.</string>
 </resources>

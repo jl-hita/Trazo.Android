@@ -1275,4 +1275,5 @@
     <string name="plates_per_side">片側：%1$s</string>
     <string name="plates_none">バーのみ。</string>
     <string name="plates_closest">最も近い重量：%1$s</string>
+    <string name="login_need_email">先にメールアドレスを入力してください。</string>
 </resources>

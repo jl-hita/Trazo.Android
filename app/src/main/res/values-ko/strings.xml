@@ -1275,4 +1275,5 @@
     <string name="plates_per_side">한쪽: %1$s</string>
     <string name="plates_none">바만.</string>
     <string name="plates_closest">가장 가까운 무게: %1$s</string>
+    <string name="login_need_email">먼저 이메일을 입력하세요.</string>
 </resources>

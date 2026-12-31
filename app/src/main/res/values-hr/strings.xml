@@ -1285,4 +1285,5 @@
     <string name="plates_per_side">Sa svake strane: %1$s</string>
     <string name="plates_none">Samo šipka.</string>
     <string name="plates_closest">Najbliže moguće: %1$s</string>
+    <string name="login_need_email">Prvo upišite svoju e-poštu.</string>
 </resources>

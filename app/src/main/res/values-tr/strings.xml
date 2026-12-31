@@ -1280,4 +1280,5 @@
     <string name="plates_per_side">Her tarafa: %1$s</string>
     <string name="plates_none">Sadece bar.</string>
     <string name="plates_closest">En yakını: %1$s</string>
+    <string name="login_need_email">Önce e-posta adresinizi yazın.</string>
 </resources>

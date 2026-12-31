@@ -1290,4 +1290,5 @@
     <string name="plates_per_side">Na vsaki strani: %1$s</string>
     <string name="plates_none">Samo drog.</string>
     <string name="plates_closest">Najbližje možno: %1$s</string>
+    <string name="login_need_email">Najprej vnesite svoj e-poštni naslov.</string>
 </resources>

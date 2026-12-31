@@ -24,15 +24,12 @@ import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Star
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -168,13 +165,13 @@ private fun TabLabel(text: String) {
     )
 }
 
-internal data class Tab(val route: String, val labelRes: Int, val icon: ImageVector)
+internal data class Tab(val route: String, val labelRes: Int, val iconRes: Int)
 
 internal val TABS = listOf(
-    Tab(Routes.PLAN, R.string.nav_plan, Icons.Filled.Home),
-    Tab(Routes.PROGRESS, R.string.nav_progress, Icons.Filled.Star),
-    Tab(Routes.COMMUNITY, R.string.nav_community, GroupIcon),
-    Tab(Routes.ACCOUNT, R.string.nav_account, Icons.Filled.Person)
+    Tab(Routes.PLAN, R.string.nav_plan, R.drawable.ic_tab_plan),
+    Tab(Routes.PROGRESS, R.string.nav_progress, R.drawable.ic_tab_progress),
+    Tab(Routes.COMMUNITY, R.string.nav_community, R.drawable.ic_tab_community),
+    Tab(Routes.ACCOUNT, R.string.nav_account, R.drawable.ic_tab_account)
 )
 
 @Composable
@@ -254,7 +251,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                     NavigationBarItem(
                         selected = route == tab.route,
                         onClick = { nav.navigateTab(tab.route) },
-                        icon = { Icon(tab.icon, contentDescription = null) },
+                        icon = { Icon(painterResource(tab.iconRes), contentDescription = null) },
                         label = { TabLabel(stringResource(tab.labelRes)) },
                         colors = NavigationBarItemDefaults.colors(
                             selectedIconColor = TrazoPalette.Text, selectedTextColor = TrazoPalette.Text,
@@ -274,7 +271,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         NavigationRailItem(
                             selected = route == tab.route,
                             onClick = { nav.navigateTab(tab.route) },
-                            icon = { Icon(tab.icon, contentDescription = null) },
+                            icon = { Icon(painterResource(tab.iconRes), contentDescription = null) },
                             label = { TabLabel(stringResource(tab.labelRes)) },
                             colors = NavigationRailItemDefaults.colors(
                                 selectedIconColor = TrazoPalette.Text, selectedTextColor = TrazoPalette.Text,
