@@ -121,7 +121,9 @@ fun PlanScreen(
                         (week.sessions.firstOrNull { it.id == draft.id } ?: state.next?.session?.takeIf { it.id == draft.id })
                             ?.let { it.log == null && it.status == "Planned" && !it.awaitsReview } == true
                 }
-                items(halfDone, key = { "resume-" + it.id }) { session ->
+                // The half-done session that is also the next one is resumed from that card, not from a second one.
+                val nextId = state.next?.session?.id?.takeIf { week.timeline != "Finished" && halfDone.any { draft -> draft.id == it } }
+                items(halfDone.filter { it.id != nextId }, key = { "resume-" + it.id }) { session ->
                     TrazoCard {
                         Text(session.title, style = MaterialTheme.typography.titleLarge)
                         TrazoButton(onClick = { onResumeWorkout(session.id) }, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
@@ -130,7 +132,7 @@ fun PlanScreen(
                     }
                 }
                 // A finished plan has nothing "next": the way on is the button to create the following plan, below.
-                state.next?.takeIf { week.timeline != "Finished" }?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache, nothingHeld = nothingHeld) } }
+                state.next?.takeIf { week.timeline != "Finished" }?.let { next -> item { NextSessionCard(next, openable = { id -> week.sessions.any { it.id == id } || id == next.session?.id }, onOpenSession = onOpenSession, rescheduling = state.rescheduling, onReschedule = viewModel::reschedule, skipping = state.skipping, onSkip = viewModel::skip, onRebuild = viewModel::startNextPlan, offline = state.fromCache, nothingHeld = nothingHeld, onResume = nextId?.let { id -> { onResumeWorkout(id) } }) } }
                 item(key = "recap") { recap() }
                 if (state.fromCache) item { Notice(stringResource(R.string.offline_copy)) }
                 if (pending > 0) item {
@@ -276,7 +278,8 @@ private fun WeekHeader(plan: PlanView?, week: WeekView) {
         if (plan != null) Text(stringResource(if (sequence) R.string.plan_cycle_of else R.string.plan_week_of, week.weekNumber, plan.totalWeeks), style = MaterialTheme.typography.titleLarge)
         // A sequence plan has no calendar: only its position in the program is shown.
         if (week.weekStart != null && week.weekEnd != null) Text("${formatDate(week.weekStart)} – ${formatDate(week.weekEnd)}", color = TrazoPalette.TextSecondary)
-        week.mesocycle?.let {
+        // Blocks and phases are the engine's: a plan the person wrote has none to speak of.
+        week.mesocycle?.takeUnless { plan?.origin == "Manual" }?.let {
             val phase = blockPhase(it)
             Text(stringResource(if (sequence) R.string.plan_block_cycle else R.string.plan_block, it.sequence, phase, it.weekInBlock, it.weeks), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             // What changes in these weeks; the block line above says how many are left before the plan proper.

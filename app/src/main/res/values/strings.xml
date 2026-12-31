@@ -991,7 +991,7 @@
     <string name="expl_f_need_generic">The plan had an open place for an exercise.</string>
     <string name="expl_f_below_range">%1$s was below its weekly target when this was chosen: %2$s of %3$s sets (%4$s short).</string>
     <string name="expl_f_criterion">Decided by: %1$s</string>
-    <string name="expl_crit_priority">its intrinsic priority</string>
+    <string name="expl_crit_priority">how well the exercise is rated for this slot</string>
     <string name="expl_crit_coverage">muscle coverage</string>
     <string name="expl_crit_lifts">specificity to your priority lifts</string>
     <string name="expl_crit_continuity">continuity with the previous block</string>
@@ -1004,7 +1004,6 @@
     <string name="expl_crit_undeclared">a criterion that was not recorded</string>
     <string name="expl_f_considered">Candidates compared: %1$s</string>
     <string name="expl_f_lost">Not chosen: %1$s</string>
-    <string name="expl_f_pool">Ranked %1$s of %2$s candidates by intrinsic priority.</string>
     <string name="expl_f_volume_change">%1$s: equivalent volume went from %2$s to %3$s sets (change: direct %4$s, secondary %5$s).</string>
     <string name="expl_f_volume_cause">%1$s took the place of %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s takes part in %2$s sets with no estimated amount; they are not in the total.</string>
@@ -1313,4 +1312,10 @@
     <string name="expl_f_other">There is one more recorded detail that this version can\'t show.</string>
     <string name="paywall_cancel">Cancel any time in Google Play.</string>
     <string name="workout_reps_needed">Write the repetitions to mark this set.</string>
+    <string name="xp_stat_workouts_one">Workout</string>
+    <string name="xp_stat_sets_one">Set</string>
+    <string name="manual_need_name">Give the plan a name.</string>
+    <string name="manual_need_day">Add at least one training day.</string>
+    <string name="manual_need_exercise">Every routine needs at least one exercise.</string>
+    <string name="expl_f_lost_more">Also considered, among others: %1$s.</string>
 </resources>

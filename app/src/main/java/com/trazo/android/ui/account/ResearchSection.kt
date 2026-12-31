@@ -69,3 +69,31 @@ fun ResearchSection(research: ResearchPrompt) {
     )
     error?.let { InlineError(it) }
 }
+
+/**
+ * The research question, offered once on the plan screen after the plan can be seen. It waits there: nothing is interrupted and
+ * nothing is assumed. The whole text is read before agreeing.
+ */
+@Composable
+fun ResearchCard(research: ResearchPrompt) {
+    var due by remember { mutableStateOf(false) }
+    var reading by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) { due = research.shouldAsk() }
+    if (!due) return
+    TrazoCard {
+        Text(stringResource(R.string.research_title), style = MaterialTheme.typography.titleSmall)
+        Text(stringResource(R.string.research_summary), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        Row {
+            TrazoLink(onClick = { reading = true }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.research_read_all)) }
+            Spacer(Modifier.weight(1f))
+            TrazoLink(onClick = { research.decline(); due = false }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.health_decline)) }
+        }
+    }
+    if (reading) AlertDialog(
+        onDismissRequest = { reading = false },
+        title = { Text(stringResource(R.string.research_title)) },
+        text = { Text(stringResource(R.string.research_prompt), Modifier.verticalScroll(rememberScrollState())) },
+        confirmButton = { TextButton(onClick = { research.accept(); reading = false; due = false }) { Text(stringResource(R.string.research_accept)) } },
+        dismissButton = { TextButton(onClick = { research.decline(); reading = false; due = false }) { Text(stringResource(R.string.health_decline)) } }
+    )
+}

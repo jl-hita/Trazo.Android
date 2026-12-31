@@ -955,7 +955,7 @@
     <string name="expl_f_need_generic">Plán mal voľné miesto pre cvik.</string>
     <string name="expl_f_below_range">%1$s bol pri výbere pod týždenným cieľom: %2$s z %3$s sérií (chýbalo %4$s).</string>
     <string name="expl_f_criterion">Rozhodol: %1$s</string>
-    <string name="expl_crit_priority">jeho vnútorná priorita</string>
+    <string name="expl_crit_priority">ako dobre je cvik hodnotený pre toto miesto</string>
     <string name="expl_crit_coverage">pokrytie svalov</string>
     <string name="expl_crit_lifts">špecifickosť voči tvojim prioritným zdvihom</string>
     <string name="expl_crit_continuity">nadväznosť na predchádzajúci blok</string>
@@ -968,7 +968,6 @@
     <string name="expl_crit_undeclared">kritérium, ktoré nebolo zaznamenané</string>
     <string name="expl_f_considered">Porovnaní kandidáti: %1$s</string>
     <string name="expl_f_lost">Nevybrané: %1$s</string>
-    <string name="expl_f_pool">Poradie %1$s z %2$s kandidátov podľa vnútornej priority.</string>
     <string name="expl_f_volume_change">%1$s: ekvivalentný objem sa zmenil z %2$s na %3$s sérií (zmena: priamy %4$s, sekundárny %5$s).</string>
     <string name="expl_f_volume_cause">%1$s nahradilo cvik %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s sa podieľa na %2$s sériách bez odhadnutého množstva; nie sú v súčte.</string>
@@ -1277,4 +1276,10 @@
     <string name="expl_f_other">Je zaznamenaný ešte jeden údaj, ktorý táto verzia nevie zobraziť.</string>
     <string name="paywall_cancel">Zrušiť môžete kedykoľvek v Google Play.</string>
     <string name="workout_reps_needed">Zadajte opakovania, aby ste sériu označili.</string>
+    <string name="xp_stat_workouts_one">Tréning</string>
+    <string name="xp_stat_sets_one">Séria</string>
+    <string name="manual_need_name">Pomenujte plán.</string>
+    <string name="manual_need_day">Pridajte aspoň jeden tréningový deň.</string>
+    <string name="manual_need_exercise">Každá rutina potrebuje aspoň jeden cvik.</string>
+    <string name="expl_f_lost_more">Zvažovali sa okrem iného: %1$s.</string>
 </resources>

@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Ohjelmassa oli vapaa paikka harjoitukselle.</string>
     <string name="expl_f_below_range">%1$s oli valinnan hetkellä viikkotavoitteensa alla: %2$s / %3$s sarjaa (%4$s puuttui).</string>
     <string name="expl_f_criterion">Päättäjä: %1$s</string>
-    <string name="expl_crit_priority">sen sisäinen prioriteetti</string>
+    <string name="expl_crit_priority">liikkeen arvio tähän paikkaan</string>
     <string name="expl_crit_coverage">lihasten kattavuus</string>
     <string name="expl_crit_lifts">sopivuus tärkeimpiin nostoihisi</string>
     <string name="expl_crit_continuity">jatkuvuus edellisen jakson kanssa</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">kirjaamatta jäänyt peruste</string>
     <string name="expl_f_considered">Vertailtuja vaihtoehtoja: %1$s</string>
     <string name="expl_f_lost">Ei valittu: %1$s</string>
-    <string name="expl_f_pool">Sijalla %1$s / %2$s vaihtoehdosta sisäisen prioriteetin mukaan.</string>
     <string name="expl_f_volume_change">%1$s: vastaava volyymi muuttui %2$s sarjasta %3$s sarjaan (muutos: suora %4$s, toissijainen %5$s).</string>
     <string name="expl_f_volume_cause">%1$s tuli kohteen %2$s tilalle.</string>
     <string name="expl_f_part_not_estimated">%1$s osallistuu %2$s sarjaan ilman arvioitua määrää; ne eivät ole kokonaismäärässä.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Tallennettuna on vielä tieto, jota tämä versio ei voi näyttää.</string>
     <string name="paywall_cancel">Voit peruuttaa milloin tahansa Google Playssa.</string>
     <string name="workout_reps_needed">Kirjoita toistot, niin voit merkitä sarjan.</string>
+    <string name="xp_stat_workouts_one">Treeni</string>
+    <string name="xp_stat_sets_one">Sarja</string>
+    <string name="manual_need_name">Anna ohjelmalle nimi.</string>
+    <string name="manual_need_day">Lisää vähintään yksi harjoituspäivä.</string>
+    <string name="manual_need_exercise">Jokaisessa rutiinissa on oltava vähintään yksi liike.</string>
+    <string name="expl_f_lost_more">Myös harkittiin muun muassa: %1$s.</string>
 </resources>

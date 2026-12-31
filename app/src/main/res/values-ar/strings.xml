@@ -965,7 +965,7 @@
     <string name="expl_f_need_generic">كان في الخطة مكان شاغر لتمرين.</string>
     <string name="expl_f_below_range">كان %1$s تحت هدفه الأسبوعي عند الاختيار: %2$s من %3$s مجموعات (ينقص %4$s).</string>
     <string name="expl_f_criterion">قرّر: %1$s</string>
-    <string name="expl_crit_priority">أولويته الذاتية</string>
+    <string name="expl_crit_priority">تقييم التمرين لهذا الموضع</string>
     <string name="expl_crit_coverage">تغطية العضلات</string>
     <string name="expl_crit_lifts">ملاءمته لرفعاتك ذات الأولوية</string>
     <string name="expl_crit_continuity">الاستمرارية مع الكتلة السابقة</string>
@@ -978,7 +978,6 @@
     <string name="expl_crit_undeclared">معيار لم يُسجَّل</string>
     <string name="expl_f_considered">المرشحون الذين قورنوا: %1$s</string>
     <string name="expl_f_lost">لم يُختاروا: %1$s</string>
-    <string name="expl_f_pool">المرتبة %1$s من %2$s مرشحين حسب الأولوية الذاتية.</string>
     <string name="expl_f_volume_change">%1$s: تغيّر الحجم المكافئ من %2$s إلى %3$s مجموعات (التغيّر: مباشر %4$s، ثانوي %5$s).</string>
     <string name="expl_f_volume_cause">حلّ %1$s محلّ %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s يشارك في %2$s مجموعات بلا كمية مقدّرة؛ وهي ليست في المجموع.</string>
@@ -1287,4 +1286,10 @@
     <string name="expl_f_other">توجد معلومة مسجلة أخرى لا يستطيع هذا الإصدار عرضها.</string>
     <string name="paywall_cancel">يمكنك الإلغاء في أي وقت من Google Play.</string>
     <string name="workout_reps_needed">اكتب عدد التكرارات لتعليم المجموعة.</string>
+    <string name="xp_stat_workouts_one">تمرين</string>
+    <string name="xp_stat_sets_one">مجموعة</string>
+    <string name="manual_need_name">أعطِ الخطة اسمًا.</string>
+    <string name="manual_need_day">أضف يوم تمرين واحدًا على الأقل.</string>
+    <string name="manual_need_exercise">يحتاج كل روتين إلى تمرين واحد على الأقل.</string>
+    <string name="expl_f_lost_more">كما أُخذت في الاعتبار، من بين تمارين أخرى: %1$s.</string>
 </resources>

@@ -968,7 +968,7 @@
     <string name="expl_f_need_generic">El plan tenía un hueco para un ejercicio.</string>
     <string name="expl_f_below_range">%1$s estaba por debajo de su objetivo semanal al elegirlo: %2$s de %3$s series (faltaban %4$s).</string>
     <string name="expl_f_criterion">Decidido por: %1$s</string>
-    <string name="expl_crit_priority">su prioridad intrínseca</string>
+    <string name="expl_crit_priority">lo bien valorado que está el ejercicio para este hueco</string>
     <string name="expl_crit_coverage">la cobertura muscular</string>
     <string name="expl_crit_lifts">la especificidad con tus levantamientos prioritarios</string>
     <string name="expl_crit_continuity">la continuidad con el bloque anterior</string>
@@ -981,7 +981,6 @@
     <string name="expl_crit_undeclared">un criterio que no se registró</string>
     <string name="expl_f_considered">Candidatos comparados: %1$s</string>
     <string name="expl_f_lost">No elegidos: %1$s</string>
-    <string name="expl_f_pool">Quedó %1$s de %2$s candidatos por prioridad intrínseca.</string>
     <string name="expl_f_volume_change">%1$s: el volumen equivalente pasó de %2$s a %3$s series (cambio: directo %4$s, secundario %5$s).</string>
     <string name="expl_f_volume_cause">%1$s ocupó el lugar de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s participa en %2$s series sin cantidad estimada; no están en el total.</string>
@@ -1290,4 +1289,10 @@
     <string name="expl_f_other">Hay otro dato registrado que esta versión no puede mostrar.</string>
     <string name="paywall_cancel">Cancela cuando quieras desde Google Play.</string>
     <string name="workout_reps_needed">Escribe las repeticiones para marcar la serie.</string>
+    <string name="xp_stat_workouts_one">Entreno</string>
+    <string name="xp_stat_sets_one">Serie</string>
+    <string name="manual_need_name">Ponle un nombre al plan.</string>
+    <string name="manual_need_day">Añade al menos un día de entrenamiento.</string>
+    <string name="manual_need_exercise">Cada rutina necesita al menos un ejercicio.</string>
+    <string name="expl_f_lost_more">También se valoraron, entre otros: %1$s.</string>
 </resources>

@@ -950,7 +950,7 @@
     <string name="expl_f_need_generic">Le plan avait une place libre pour un exercice.</string>
     <string name="expl_f_below_range">%1$s était sous son objectif hebdomadaire lors du choix : %2$s séries sur %3$s (%4$s manquantes).</string>
     <string name="expl_f_criterion">Décidé par : %1$s</string>
-    <string name="expl_crit_priority">sa priorité intrinsèque</string>
+    <string name="expl_crit_priority">la note de l\'exercice pour cette place</string>
     <string name="expl_crit_coverage">la couverture musculaire</string>
     <string name="expl_crit_lifts">la spécificité avec vos mouvements prioritaires</string>
     <string name="expl_crit_continuity">la continuité avec le bloc précédent</string>
@@ -963,7 +963,6 @@
     <string name="expl_crit_undeclared">un critère qui n\'a pas été enregistré</string>
     <string name="expl_f_considered">Candidats comparés : %1$s</string>
     <string name="expl_f_lost">Non retenus : %1$s</string>
-    <string name="expl_f_pool">Classé %1$s sur %2$s candidats par priorité intrinsèque.</string>
     <string name="expl_f_volume_change">%1$s : le volume équivalent est passé de %2$s à %3$s séries (variation : direct %4$s, secondaire %5$s).</string>
     <string name="expl_f_volume_cause">%1$s a pris la place de %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s intervient dans %2$s séries sans quantité estimée ; elles ne sont pas dans le total.</string>
@@ -1272,4 +1271,10 @@
     <string name="expl_f_other">Il y a une autre information enregistrée que cette version ne peut pas afficher.</string>
     <string name="paywall_cancel">Résiliez à tout moment depuis Google Play.</string>
     <string name="workout_reps_needed">Saisissez les répétitions pour valider la série.</string>
+    <string name="xp_stat_workouts_one">Séance</string>
+    <string name="xp_stat_sets_one">Série</string>
+    <string name="manual_need_name">Donnez un nom au programme.</string>
+    <string name="manual_need_day">Ajoutez au moins un jour d\'entraînement.</string>
+    <string name="manual_need_exercise">Chaque routine doit contenir au moins un exercice.</string>
+    <string name="expl_f_lost_more">Ont aussi été envisagés, entre autres : %1$s.</string>
 </resources>

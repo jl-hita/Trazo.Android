@@ -940,7 +940,7 @@
     <string name="expl_f_need_generic">プランには種目を入れる空きがありました。</string>
     <string name="expl_f_below_range">選択時、%1$sは週間目標を下回っていました：%3$sセット中%2$sセット（不足%4$s）。</string>
     <string name="expl_f_criterion">決定要因：%1$s</string>
-    <string name="expl_crit_priority">本来の優先度</string>
+    <string name="expl_crit_priority">この枠に対する種目の評価</string>
     <string name="expl_crit_coverage">筋肉のカバー</string>
     <string name="expl_crit_lifts">優先する種目との特異性</string>
     <string name="expl_crit_continuity">前のブロックとの継続性</string>
@@ -953,7 +953,6 @@
     <string name="expl_crit_undeclared">記録されなかった基準</string>
     <string name="expl_f_considered">比較した候補：%1$s</string>
     <string name="expl_f_lost">選ばれなかった：%1$s</string>
-    <string name="expl_f_pool">本来の優先度で%2$s件の候補中%1$s位。</string>
     <string name="expl_f_volume_change">%1$s：同等ボリュームが%2$sセットから%3$sセットに変化（変化：直接%4$s、二次%5$s）。</string>
     <string name="expl_f_volume_cause">%1$sが%2$sの代わりになりました。</string>
     <string name="expl_f_part_not_estimated">%1$sは推定量のない%2$sセットに関与しています。合計には含まれません。</string>
@@ -1262,4 +1261,10 @@
     <string name="expl_f_other">このバージョンでは表示できない記録がほかにもあります。</string>
     <string name="paywall_cancel">Google Play からいつでも解約できます。</string>
     <string name="workout_reps_needed">セットを記録するには回数を入力してください。</string>
+    <string name="xp_stat_workouts_one">トレーニング</string>
+    <string name="xp_stat_sets_one">セット</string>
+    <string name="manual_need_name">プランの名前を入力してください。</string>
+    <string name="manual_need_day">トレーニング日を1日以上追加してください。</string>
+    <string name="manual_need_exercise">各ルーティンに種目を1つ以上入れてください。</string>
+    <string name="expl_f_lost_more">ほかにも%1$sなどを検討しました。</string>
 </resources>

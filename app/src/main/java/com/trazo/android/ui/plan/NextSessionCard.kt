@@ -64,7 +64,9 @@ fun NextSessionCard(
     /** The card comes from the copy on the phone: nothing that needs the server is offered. */
     offline: Boolean = false,
     /** The server was read and holds nothing back for pain. */
-    nothingHeld: Boolean = false
+    nothingHeld: Boolean = false,
+    /** The session was left half done: going on with it is the main thing to do. */
+    onResume: (() -> Unit)? = null
 ) {
     var skipDialog by rememberSaveable { mutableStateOf(false) }
     var rebuildDialog by rememberSaveable { mutableStateOf(false) }
@@ -124,7 +126,10 @@ fun NextSessionCard(
             }
         }
 
-        if (openable(session.id)) TrazoButton(onClick = { onOpenSession(session.id) }, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
+        if (onResume != null) TrazoButton(onClick = onResume, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
+            Text(stringResource(R.string.session_resume))
+        }
+        if (openable(session.id)) TrazoButton(onClick = { onOpenSession(session.id) }, secondary = onResume != null, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
             Text(stringResource(R.string.next_view))
         }
         // Omitting is always the user's decision: the session is not done, not counted as training and the plan goes on with the next one.

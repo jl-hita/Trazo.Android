@@ -940,7 +940,7 @@
     <string name="expl_f_need_generic">计划中有一个空位用于一个动作。</string>
     <string name="expl_f_below_range">选择时 %1$s 低于每周目标：%3$s 组中的 %2$s 组（差 %4$s）。</string>
     <string name="expl_f_criterion">决定依据：%1$s</string>
-    <string name="expl_crit_priority">其自身优先级</string>
+    <string name="expl_crit_priority">该动作在此位置的评分</string>
     <string name="expl_crit_coverage">肌肉覆盖</string>
     <string name="expl_crit_lifts">与你的重点动作的针对性</string>
     <string name="expl_crit_continuity">与上一个训练周期的连续性</string>
@@ -953,7 +953,6 @@
     <string name="expl_crit_undeclared">未记录的标准</string>
     <string name="expl_f_considered">比较的候选动作：%1$s</string>
     <string name="expl_f_lost">未选择：%1$s</string>
-    <string name="expl_f_pool">按自身优先级，在 %2$s 个候选中排第 %1$s。</string>
     <string name="expl_f_volume_change">%1$s：等效训练量从 %2$s 组变为 %3$s 组（变化：直接 %4$s，次要 %5$s）。</string>
     <string name="expl_f_volume_cause">%1$s 取代了 %2$s。</string>
     <string name="expl_f_part_not_estimated">%1$s 参与了 %2$s 组但没有估算量；它们不计入总数。</string>
@@ -1262,4 +1261,10 @@
     <string name="expl_f_other">还有一条记录是此版本无法显示的。</string>
     <string name="paywall_cancel">可随时在 Google Play 中取消。</string>
     <string name="workout_reps_needed">填写次数后才能标记该组。</string>
+    <string name="xp_stat_workouts_one">训练</string>
+    <string name="xp_stat_sets_one">组</string>
+    <string name="manual_need_name">请为计划命名。</string>
+    <string name="manual_need_day">请至少添加一个训练日。</string>
+    <string name="manual_need_exercise">每个训练日程至少需要一个动作。</string>
+    <string name="expl_f_lost_more">还考虑过：%1$s 等。</string>
 </resources>

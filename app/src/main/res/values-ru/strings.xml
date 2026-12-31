@@ -955,7 +955,7 @@
     <string name="expl_f_need_generic">В плане было свободное место для упражнения.</string>
     <string name="expl_f_below_range">При выборе %1$s была ниже недельной цели: %2$s из %3$s подходов (не хватало %4$s).</string>
     <string name="expl_f_criterion">Решило: %1$s</string>
-    <string name="expl_crit_priority">его собственный приоритет</string>
+    <string name="expl_crit_priority">оценка упражнения для этого места</string>
     <string name="expl_crit_coverage">охват мышц</string>
     <string name="expl_crit_lifts">соответствие вашим приоритетным движениям</string>
     <string name="expl_crit_continuity">преемственность с предыдущим блоком</string>
@@ -968,7 +968,6 @@
     <string name="expl_crit_undeclared">критерий, который не был записан</string>
     <string name="expl_f_considered">Сравнённые кандидаты: %1$s</string>
     <string name="expl_f_lost">Не выбраны: %1$s</string>
-    <string name="expl_f_pool">Место %1$s из %2$s кандидатов по собственному приоритету.</string>
     <string name="expl_f_volume_change">%1$s: эквивалентный объём изменился с %2$s до %3$s подходов (изменение: прямой %4$s, вторичный %5$s).</string>
     <string name="expl_f_volume_cause">%1$s заняло место упражнения %2$s.</string>
     <string name="expl_f_part_not_estimated">%1$s участвует в %2$s подходах без оценённого количества; их нет в сумме.</string>
@@ -1277,4 +1276,10 @@
     <string name="expl_f_other">Есть ещё одна записанная деталь, которую эта версия не может показать.</string>
     <string name="paywall_cancel">Отменить можно в любой момент в Google Play.</string>
     <string name="workout_reps_needed">Введите повторения, чтобы отметить подход.</string>
+    <string name="xp_stat_workouts_one">Тренировка</string>
+    <string name="xp_stat_sets_one">Подход</string>
+    <string name="manual_need_name">Назовите план.</string>
+    <string name="manual_need_day">Добавьте хотя бы один тренировочный день.</string>
+    <string name="manual_need_exercise">В каждой тренировке нужно хотя бы одно упражнение.</string>
+    <string name="expl_f_lost_more">Рассматривались также, среди прочих: %1$s.</string>
 </resources>

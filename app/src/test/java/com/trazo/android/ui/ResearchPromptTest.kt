@@ -14,7 +14,7 @@ import kotlinx.coroutines.test.runTest
 import org.junit.Assert.*
 import org.junit.Test
 
-/** The research consent asked after generating a plan with free Premium. */
+/** The research consent offered on the plan screen with free Premium: asked once and never in the way of a new plan. */
 @OptIn(ExperimentalCoroutinesApi::class)
 class ResearchPromptTest : ViewModelTestBase() {
     private class Store(var value: Boolean = false) : ResearchPromptStore {
@@ -39,26 +39,18 @@ class ResearchPromptTest : ViewModelTestBase() {
     private val prompt = ResearchPrompt({ free }, { ApiResult.Success(consented) }, { saved += it; saveResult }, store, scheduler)
     private val offline = ApiResult.Failure(ApiError(ErrorKind.Network))
 
-    private fun createdPlan(): OnboardingViewModel {
-        val viewModel = OnboardingViewModel(plansRepo(FakePlansApi()), research = prompt)
+    @Test fun `creating a plan never waits for the question`() = runTest(dispatcher) {
+        val viewModel = OnboardingViewModel(plansRepo(FakePlansApi()))
         dispatcher.scheduler.advanceUntilIdle()
-        viewModel.toggleDay("Monday")
-        viewModel.toggleDay("Wednesday")
-        viewModel.toggleDay("Friday")
+        listOf("Monday", "Wednesday", "Friday").forEach(viewModel::toggleDay)
         viewModel.submit()
         dispatcher.scheduler.advanceUntilIdle()
-        return viewModel
+        assertTrue(viewModel.state.value.created)
     }
 
-    @Test fun `it is asked after the plan is created and leaving waits for the answer`() = runTest(dispatcher) {
-        val viewModel = createdPlan()
-        assertTrue(viewModel.state.value.researchQuestion)
-        assertFalse(viewModel.state.value.created)
-        assertTrue(saved.isEmpty())
-
-        viewModel.acceptResearch()
-
-        assertTrue(viewModel.state.value.created)
+    @Test fun `a yes is sent`() = runTest(dispatcher) {
+        assertTrue(prompt.shouldAsk())
+        prompt.accept()
         assertEquals(1, scheduled)
         assertTrue(prompt.sync())
         assertEquals(listOf(true), saved)
@@ -66,17 +58,14 @@ class ResearchPromptTest : ViewModelTestBase() {
     }
 
     @Test fun `a no is not sent and is not asked again`() = runTest(dispatcher) {
-        val viewModel = createdPlan()
-        viewModel.declineResearch()
-
-        assertTrue(viewModel.state.value.created)
+        prompt.decline()
         assertTrue(saved.isEmpty())
         assertFalse(prompt.shouldAsk())
     }
 
     @Test fun `a yes the server did not get is kept and sent later`() = runTest(dispatcher) {
         saveResult = offline
-        createdPlan().acceptResearch()
+        prompt.accept()
 
         assertFalse(prompt.sync())
         assertTrue(store.waiting)
@@ -101,9 +90,9 @@ class ResearchPromptTest : ViewModelTestBase() {
 
     @Test fun `nobody who pays or already consented is asked`() = runTest(dispatcher) {
         free = false
-        assertTrue(createdPlan().state.value.created)
+        assertFalse(prompt.shouldAsk())
         free = true
         consented = true
-        assertTrue(createdPlan().state.value.created)
+        assertFalse(prompt.shouldAsk())
     }
 }

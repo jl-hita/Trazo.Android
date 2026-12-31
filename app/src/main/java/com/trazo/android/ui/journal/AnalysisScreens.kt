@@ -185,7 +185,7 @@ private fun Totals(stats: PeriodStats) {
                         whole((now.workouts * grow).toDouble()), style = MaterialTheme.typography.displayLarge,
                         fontWeight = FontWeight.Black
                     )
-                    Text(stringResource(R.string.xp_stat_workouts), color = HeroColors.Soft)
+                    Text(stringResource(if (now.workouts == 1) R.string.xp_stat_workouts_one else R.string.xp_stat_workouts), color = HeroColors.Soft)
                 }
                 Sparkline(stats.buckets.map { it.workouts.toDouble() }, Modifier.weight(1f).height(64.dp))
             }
@@ -198,7 +198,7 @@ private fun Totals(stats: PeriodStats) {
         }
         Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_days, now.trainingDays.toDouble(), before?.trainingDays?.toDouble())
-            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_sets, now.sets.toDouble(), before?.sets?.toDouble())
+            cell(Modifier.weight(1f).fillMaxHeight(), if (now.sets == 1) R.string.xp_stat_sets_one else R.string.xp_stat_sets, now.sets.toDouble(), before?.sets?.toDouble())
             cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_records, now.records.toDouble(), before?.records?.toDouble())
         }
         Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -129,6 +129,9 @@ fun ManualPlanScreen(viewModel: ManualPlanViewModel, onBack: () -> Unit, onCreat
 
             state.error?.let { InlineError(it, Modifier.padding(top = 8.dp)) }
         }
+        state.missing?.takeUnless { state.submitting || state.loadingExisting }?.let {
+            Text(stringResource(it), Modifier.padding(horizontal = 16.dp), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+        }
         TrazoButton(
             onClick = { viewModel.submit(order) }, enabled = state.canSubmit,
             modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(min = MinTouch)
@@ -240,7 +243,8 @@ private fun DayCard(
 
 @Composable
 private fun Stepper(label: String, onLess: () -> Unit, onMore: () -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
+    // Apart from the one above, so each pair of buttons reads with its own line.
+    Row(Modifier.padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(label, Modifier.weight(1f), color = TrazoPalette.TextSecondary)
         OutlinedButton(onClick = onLess, modifier = Modifier.heightIn(min = MinTouch)) { Text("−") }
         Spacer(Modifier.width(8.dp))

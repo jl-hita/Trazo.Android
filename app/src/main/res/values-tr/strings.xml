@@ -945,7 +945,7 @@
     <string name="expl_f_need_generic">Planda bir egzersiz için boş bir yer vardı.</string>
     <string name="expl_f_below_range">%1$s seçim anında haftalık hedefinin altındaydı: %2$s / %3$s set (%4$s eksikti).</string>
     <string name="expl_f_criterion">Karar veren: %1$s</string>
-    <string name="expl_crit_priority">kendi önceliği</string>
+    <string name="expl_crit_priority">egzersizin bu sıra için ne kadar uygun görüldüğü</string>
     <string name="expl_crit_coverage">kas kapsaması</string>
     <string name="expl_crit_lifts">öncelikli hareketlerine uygunluk</string>
     <string name="expl_crit_continuity">önceki blokla süreklilik</string>
@@ -958,7 +958,6 @@
     <string name="expl_crit_undeclared">kaydedilmemiş bir ölçüt</string>
     <string name="expl_f_considered">Karşılaştırılan adaylar: %1$s</string>
     <string name="expl_f_lost">Seçilmeyenler: %1$s</string>
-    <string name="expl_f_pool">Kendi önceliğine göre %2$s adaydan %1$s. sırada.</string>
     <string name="expl_f_volume_change">%1$s: eşdeğer hacim %2$s setten %3$s sete çıktı (değişim: doğrudan %4$s, ikincil %5$s).</string>
     <string name="expl_f_volume_cause">%1$s, %2$s egzersizinin yerini aldı.</string>
     <string name="expl_f_part_not_estimated">%1$s, tahmini miktarı olmayan %2$s sette yer alıyor; toplamda değiller.</string>
@@ -1267,4 +1266,10 @@
     <string name="expl_f_other">Bu sürümün gösteremediği bir kayıtlı ayrıntı daha var.</string>
     <string name="paywall_cancel">İstediğiniz zaman Google Play\'den iptal edebilirsiniz.</string>
     <string name="workout_reps_needed">Seti işaretlemek için tekrar sayısını yazın.</string>
+    <string name="xp_stat_workouts_one">Antrenman</string>
+    <string name="xp_stat_sets_one">Set</string>
+    <string name="manual_need_name">Plana bir ad verin.</string>
+    <string name="manual_need_day">En az bir antrenman günü ekleyin.</string>
+    <string name="manual_need_exercise">Her rutinde en az bir egzersiz olmalı.</string>
+    <string name="expl_f_lost_more">Diğerlerinin yanında şunlar da değerlendirildi: %1$s.</string>
 </resources>

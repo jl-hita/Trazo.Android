@@ -91,6 +91,14 @@ data class ManualPlanState(
     val savedExperience: String? = null
 ) {
     val isSequence: Boolean get() = schedulingMode == "Sequence"
+    /** What is still needed before the plan can be saved, to say it next to the button. */
+    val missing: Int?
+        get() = when {
+            !session && name.isBlank() -> R.string.manual_need_name
+            days.isEmpty() -> R.string.manual_need_day
+            days.values.any { it.exercises.isEmpty() } -> R.string.manual_need_exercise
+            else -> null
+        }
     val canSubmit: Boolean
         get() = (session || name.isNotBlank()) && days.isNotEmpty() && days.values.all { it.exercises.isNotEmpty() } && !submitting
 }
