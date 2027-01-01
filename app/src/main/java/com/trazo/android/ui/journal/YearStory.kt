@@ -66,7 +66,7 @@ private val Indigo = Color(0xFF48418F)
 private val Plum = Color(0xFF713B63)
 private val Amber = Color(0xFF7C5522)
 private val Slate = Color(0xFF35506B)
-private val Night = Color(0xFF0D1119)
+private val Night = Color(0xFF080D18)
 
 /** The year told one figure at a time. Only what was recorded: a page without data is not there. */
 @Composable

@@ -212,12 +212,12 @@ fun ExercisePrescription(
                 }
             }
         }
+        Text(stringResource(R.string.session_sets_reps, ex.sets, ex.minRepetitions, ex.maxRepetitions), style = MaterialTheme.typography.headlineSmall)
         val parts = buildList {
-            add(stringResource(R.string.session_sets_reps, ex.sets, ex.minRepetitions, ex.maxRepetitions))
             ex.targetRir?.let { add(stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it))) }
             add(stringResource(R.string.session_rest, Labels.clock(ex.restSeconds)))
         }
-        Text(parts.joinToString(" · "), style = MaterialTheme.typography.titleSmall)
+        Text(parts.joinToString(" · "), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
         supersetText?.let { Text(it, color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall) }
         ex.technique?.let {
             Text(techniqueSummary(it), color = TrazoPalette.Link)

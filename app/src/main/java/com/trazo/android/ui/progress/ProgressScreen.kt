@@ -1,5 +1,11 @@
 package com.trazo.android.ui.progress
 
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.clickable
+import com.trazo.android.ui.theme.TrazoStroke
+import com.trazo.android.ui.journal.HeroCard
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -102,18 +108,18 @@ private fun ProgressContent(
     var allRecords by rememberSaveable { mutableStateOf(false) }
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                StatCard(Modifier.weight(1f), stringResource(R.string.progress_streak), stringResource(R.string.progress_weeks_value, s.streakWeeks))
-                StatCard(
-                    Modifier.weight(1f), stringResource(R.string.progress_this_week),
-                    if (s.weeklyGoal > 0) stringResource(R.string.progress_of_goal, s.sessionsThisWeek, s.weeklyGoal) else s.sessionsThisWeek.toString()
-                )
-            }
-        }
-        item {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                StatCard(Modifier.weight(1f), stringResource(R.string.progress_last_30), s.sessionsLast30Days.toString())
-                StatCard(Modifier.weight(1f), stringResource(R.string.progress_volume), "${com.trazo.android.ui.journal.whole(s.totalVolumeKg)} kg")
+            HeroCard(stroke = false) {
+                Text(stringResource(R.string.progress_volume), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                Text("${com.trazo.android.ui.journal.whole(s.totalVolumeKg)} kg", style = MaterialTheme.typography.displaySmall)
+                TrazoStroke(Modifier.padding(bottom = 10.dp), width = 96.dp)
+                FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                    Figure(Modifier.padding(end = 12.dp), stringResource(R.string.progress_streak), stringResource(R.string.progress_weeks_value, s.streakWeeks))
+                    Figure(
+                        Modifier.padding(end = 12.dp), stringResource(R.string.progress_this_week),
+                        if (s.weeklyGoal > 0) stringResource(R.string.progress_of_goal, s.sessionsThisWeek, s.weeklyGoal) else s.sessionsThisWeek.toString()
+                    )
+                    Figure(Modifier, stringResource(R.string.progress_last_30), s.sessionsLast30Days.toString())
+                }
             }
         }
         item(key = "energy") { energy() }
@@ -123,11 +129,13 @@ private fun ProgressContent(
         }
         if (records.isNotEmpty()) {
             item { SectionTitle(stringResource(R.string.progress_records)) }
-            items(if (allRecords) records else records.take(RECORDS_SHOWN), key = { "record-" + it.exerciseId }) { e ->
+            item(key = "records") {
                 TrazoCard {
-                    Text(stringResource(R.string.progress_new_record), color = TrazoPalette.Ok, style = MaterialTheme.typography.labelLarge)
-                    Text(e.name, style = MaterialTheme.typography.titleMedium)
-                    Text(stringResource(R.string.progress_best_1rm, formatKgText(e.bestEstimatedOneRepMaxKg)), color = TrazoPalette.TextSecondary)
+                    (if (allRecords) records else records.take(RECORDS_SHOWN)).forEachIndexed { index, e ->
+                        if (index > 0) HorizontalDivider(Modifier.padding(vertical = 6.dp), color = TrazoPalette.Border)
+                        Text(e.name, style = MaterialTheme.typography.titleMedium)
+                        Text(stringResource(R.string.progress_best_1rm, formatKgText(e.bestEstimatedOneRepMaxKg)), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodyMedium)
+                    }
                 }
             }
         }
@@ -160,10 +168,10 @@ private fun ProgressContent(
 private const val RECORDS_SHOWN = 3
 
 @Composable
-private fun StatCard(modifier: Modifier, label: String, value: String) {
-    TrazoCard(modifier) {
-        Text(label, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-        Text(value, style = MaterialTheme.typography.headlineSmall)
+private fun Figure(modifier: Modifier, label: String, value: String) {
+    Column(modifier) {
+        Text(value, style = MaterialTheme.typography.titleLarge)
+        Text(label, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelSmall)
     }
 }
 
@@ -175,10 +183,12 @@ private fun MuscleRow(m: MuscleVolume) {
     val top = (m.setsByWeek.maxOrNull() ?: 0.0).coerceAtLeast(1.0).toFloat()
     val breakdown = remember(m) { VolumeBreakdown.of(m) }
     var detail by rememberSaveable(m.muscle) { mutableStateOf(false) }
-    Column {
+    val opens = breakdown?.direct != null && breakdown.secondary != null
+    val action = stringResource(if (detail) R.string.volume_hide_parts else R.string.volume_show_parts)
+    Column(if (opens) Modifier.clickable(onClickLabel = action) { detail = !detail } else Modifier) {
     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
-            Text(Labels.muscle(m.muscle), style = MaterialTheme.typography.bodyMedium)
+            Text(Labels.muscle(m.muscle) + if (opens) (if (detail) "  \u25b4" else "  \u25be") else "", style = MaterialTheme.typography.titleSmall)
             Text(
                 stringResource(R.string.progress_sets_this_week, formatKgText(m.setsByWeek.lastOrNull())),
                 color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
@@ -199,7 +209,7 @@ private fun MuscleRow(m: MuscleVolume) {
         }
     }
     m.prescribedPerSevenDays?.takeIf { it > 0 }?.let { PlannedBar(m.setsByWeek.lastOrNull() ?: 0.0, it) }
-    if (breakdown != null) VolumeBreakdownDetail(breakdown, detail) { detail = !detail }
+    if (breakdown != null) VolumeBreakdownDetail(breakdown, detail)
     }
 }
 
@@ -224,14 +234,11 @@ private fun PlannedBar(done: Double, planned: Double) {
  * there are any (never hidden, never zero, never summed); the split of direct and secondary opens on demand.
  */
 @Composable
-private fun VolumeBreakdownDetail(b: VolumeBreakdown, open: Boolean, onToggle: () -> Unit) {
+private fun VolumeBreakdownDetail(b: VolumeBreakdown, open: Boolean) {
     val note = MaterialTheme.typography.bodySmall
     if (b.notEstimated > 0.0) Text(stringResource(R.string.volume_not_estimated, Labels.decimal(b.notEstimated)), color = TrazoPalette.Muted, style = note)
     if (b.unknown > 0.0) Text(stringResource(R.string.volume_unknown, Labels.decimal(b.unknown)), color = TrazoPalette.Muted, style = note)
     if (b.direct != null && b.secondary != null) {
-        TrazoLink(onClick = onToggle, modifier = Modifier.heightIn(min = MinTouch)) {
-            Text(stringResource(if (open) R.string.volume_hide_parts else R.string.volume_show_parts))
-        }
         if (open) {
             Text(stringResource(R.string.volume_direct, Labels.decimal(b.direct)), style = note)
             Text(stringResource(R.string.volume_secondary, Labels.decimal(b.secondary)), style = note)

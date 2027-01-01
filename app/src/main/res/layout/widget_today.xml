@@ -22,7 +22,7 @@
         android:layout_height="wrap_content"
         android:ellipsize="end"
         android:maxLines="2"
-        android:textColor="#FFE8EDF5"
+        android:textColor="#FFF2F6FF"
         android:textSize="16sp"
         android:textStyle="bold" />
 
@@ -30,6 +30,6 @@
         android:id="@+id/widget_detail"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:textColor="#FFAAB6C7"
+        android:textColor="#FFA9B7CF"
         android:textSize="13sp" />
 </LinearLayout>

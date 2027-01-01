@@ -1000,7 +1000,7 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
                 WorkoutViewModel.groupAdvice(report.exercises).forEach { same ->
                     TrazoCard {
                         val about = same.mapNotNull { names[it.exerciseId] }.joinToString(", ")
-                        if (about.isNotEmpty()) Text(about, style = MaterialTheme.typography.titleMedium)
+                        if (about.isNotEmpty()) Text(about, color = TrazoPalette.TextSecondary, style = if (same.size == 1) MaterialTheme.typography.titleMedium else MaterialTheme.typography.bodySmall)
                         Text(same.first().explanation)
                         // One load for all is said once; different ones say whose each is.
                         val loads = same.mapNotNull { advice -> advice.nextLoadKg?.let { advice.exerciseId to it } }
@@ -1034,22 +1034,24 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
 
 @Composable
 private fun SummaryCard(summary: WorkoutSummary) {
-    TrazoCard {
+    com.trazo.android.ui.journal.HeroCard(stroke = false) {
+        Text(stringResource(R.string.session_done), style = MaterialTheme.typography.headlineSmall)
+        com.trazo.android.ui.theme.TrazoStroke(Modifier.padding(top = 2.dp, bottom = 12.dp), width = 96.dp)
+        if (summary.volumeKg > 0)
+            SummaryFigure(WorkoutViewModel.formatKg(summary.volumeKg.toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth(), big = true)
         Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SummaryFigure(summary.sets.toString(), pluralStringResource(R.plurals.finish_sets, summary.sets), Modifier.weight(1f))
             SummaryFigure(summary.exercises.toString(), pluralStringResource(R.plurals.finish_exercises, summary.exercises), Modifier.weight(1f))
             summary.minutes?.let { SummaryFigure(it.toString(), pluralStringResource(R.plurals.finish_minutes_label, it), Modifier.weight(1f)) }
         }
-        if (summary.volumeKg > 0)
-            SummaryFigure(WorkoutViewModel.formatKg(summary.volumeKg.toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth())
     }
 }
 
 @Composable
-private fun SummaryFigure(value: String, label: String, modifier: Modifier) {
-    Column(modifier.padding(vertical = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(value, style = MaterialTheme.typography.headlineMedium)
-        Text(label, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
+private fun SummaryFigure(value: String, label: String, modifier: Modifier, big: Boolean = false) {
+    Column(modifier.padding(vertical = 4.dp), horizontalAlignment = Alignment.Start) {
+        Text(value, style = if (big) MaterialTheme.typography.displaySmall else MaterialTheme.typography.headlineMedium)
+        Text(label, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelMedium)
     }
 }
 

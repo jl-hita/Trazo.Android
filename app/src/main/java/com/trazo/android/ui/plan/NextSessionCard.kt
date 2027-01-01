@@ -1,5 +1,6 @@
 package com.trazo.android.ui.plan
 
+import com.trazo.android.ui.journal.HeroCard
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -71,13 +72,13 @@ fun NextSessionCard(
     var skipDialog by rememberSaveable { mutableStateOf(false) }
     var rebuildDialog by rememberSaveable { mutableStateOf(false) }
     val session: SessionView? = next.session
-    TrazoCard {
-        Text(stringResource(R.string.next_title), style = MaterialTheme.typography.labelLarge, color = TrazoPalette.TextSecondary)
+    HeroCard {
+        Text(stringResource(R.string.next_title), style = MaterialTheme.typography.labelLarge, color = TrazoPalette.Accent)
         if (session == null) {
             Text(stringResource(R.string.next_none), color = TrazoPalette.TextSecondary)
-            return@TrazoCard
+            return@HeroCard
         }
-        Text(session.title, style = MaterialTheme.typography.titleLarge)
+        Text(session.title, style = MaterialTheme.typography.headlineMedium)
         positionLine(next)?.let { Text(it, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }
 
         val availability = next.availability
@@ -129,7 +130,7 @@ fun NextSessionCard(
         if (onResume != null) TrazoButton(onClick = onResume, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
             Text(stringResource(R.string.session_resume))
         }
-        if (openable(session.id)) TrazoButton(onClick = { onOpenSession(session.id) }, secondary = onResume != null, modifier = Modifier.padding(top = 8.dp).heightIn(min = MinTouch)) {
+        if (openable(session.id)) TrazoButton(onClick = { onOpenSession(session.id) }, secondary = onResume != null, modifier = Modifier.fillMaxWidth().padding(top = 8.dp).heightIn(min = MinTouch)) {
             Text(stringResource(R.string.next_view))
         }
         // Omitting is always the user's decision: the session is not done, not counted as training and the plan goes on with the next one.

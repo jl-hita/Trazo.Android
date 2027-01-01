@@ -1,5 +1,7 @@
 package com.trazo.android.ui.plan
 
+import androidx.compose.foundation.layout.size
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.background
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -277,7 +279,7 @@ fun blockPhase(m: com.trazo.android.data.model.MesocycleView): String {
 private fun WeekHeader(plan: PlanView?, week: WeekView) {
     Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
         val sequence = plan?.schedulingMode == "Sequence"
-        if (plan != null) Text(stringResource(if (sequence) R.string.plan_cycle_of else R.string.plan_week_of, week.weekNumber, plan.totalWeeks), style = MaterialTheme.typography.titleLarge)
+        if (plan != null) Text(stringResource(if (sequence) R.string.plan_cycle_of else R.string.plan_week_of, week.weekNumber, plan.totalWeeks), style = MaterialTheme.typography.headlineLarge)
         // A sequence plan has no calendar: only its position in the program is shown.
         if (week.weekStart != null && week.weekEnd != null) Text("${formatDate(week.weekStart)} – ${formatDate(week.weekEnd)}", color = TrazoPalette.TextSecondary)
         // Blocks and phases are the engine's: a plan the person wrote has none to speak of.
@@ -293,26 +295,42 @@ private fun WeekHeader(plan: PlanView?, week: WeekView) {
 @Composable
 private fun SessionCard(session: SessionView, queued: Boolean = false, onClick: () -> Unit) {
     TrazoCard(onClick = onClick) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        val done = session.log != null
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            DateTile(session.date, done)
             Column(Modifier.weight(1f)) {
                 Text(session.title, style = MaterialTheme.typography.titleMedium)
                 Text(sessionWhen(session), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                Text(
+                    stringResource(R.string.plan_session_minutes, session.estimatedDurationMinutes) + " · " +
+                        stringResource(R.string.plan_session_exercises, session.exercises.size),
+                    color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall
+                )
             }
-            val done = session.log != null
             Text(
                 when {
                     queued -> stringResource(R.string.session_queued)
                     session.awaitsReview -> stringResource(R.string.session_needs_review)
                     else -> statusLabel(session.log?.outcome ?: session.status)
                 },
-                color = if (done || queued) TrazoPalette.Ok else TrazoPalette.Muted, style = MaterialTheme.typography.labelLarge
+                color = if (done || queued) TrazoPalette.Ok else TrazoPalette.Muted, style = MaterialTheme.typography.labelMedium
             )
         }
-        Text(
-            stringResource(R.string.plan_session_minutes, session.estimatedDurationMinutes) + " · " +
-                stringResource(R.string.plan_session_exercises, session.exercises.size),
-            color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
-        )
+    }
+}
+
+/** The day of a session as a calendar leaf, filled once it is done. Decoration: the line beside it says the date. */
+@Composable
+private fun DateTile(date: String?, done: Boolean) {
+    val day = date?.let { runCatching { java.time.LocalDate.parse(it) }.getOrNull() } ?: return
+    // With large text the words need the width.
+    if (androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.3f) return
+    val ink = if (done) TrazoPalette.OnPrimary else TrazoPalette.Text
+    Column(
+        Modifier.size(52.dp).background(if (done) TrazoPalette.PrimaryButton else TrazoPalette.SecondaryButton, RoundedCornerShape(12.dp)).clearAndSetSemantics {},
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center
+    ) {
+        Text(day.dayOfMonth.toString(), color = ink, style = MaterialTheme.typography.titleLarge, maxLines = 1)
     }
 }
 
@@ -485,13 +503,19 @@ fun PlanOverviewScreen(viewModel: PlanViewModel, loadViewModel: LoadViewModel, o
                 }
                 item { SectionTitle(stringResource(R.string.overview_phases)) }
                 item { PhaseStrip(plan.macrocycle.phases, plan.currentPhase) }
-                items(plan.macrocycle.phases, key = { it.sequence }) { phase ->
+                item(key = "phase-list") {
                     TrazoCard {
-                        Text(phase.name, style = MaterialTheme.typography.titleMedium)
-                        val range = if (phase.startDate != null && phase.endDate != null) "${formatDate(phase.startDate)} – ${formatDate(phase.endDate)}"
-                        else stringResource(R.string.overview_phase_cycles, phase.startPeriod, phase.endPeriod)
-                        Text("${Labels.phase(phase.type)} · $range", color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                        Text(phase.objective)
+                        // Each kind of phase says what it is for once; the later ones of the same kind only name their dates.
+                        val explained = mutableSetOf<String>()
+                        plan.macrocycle.phases.forEachIndexed { index, phase ->
+                            if (index > 0) HorizontalDivider(Modifier.padding(vertical = 6.dp), color = TrazoPalette.Border)
+                            val current = phase.sequence == plan.currentPhase
+                            Text(phase.name, style = MaterialTheme.typography.titleMedium, color = if (current) TrazoPalette.Accent else TrazoPalette.Text)
+                            val range = if (phase.startDate != null && phase.endDate != null) "${formatDate(phase.startDate)} – ${formatDate(phase.endDate)}"
+                            else stringResource(R.string.overview_phase_cycles, phase.startPeriod, phase.endPeriod)
+                            Text("${Labels.phase(phase.type)} · $range", color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+                            if (explained.add(phase.objective) || current) Text(phase.objective, style = MaterialTheme.typography.bodySmall)
+                        }
                     }
                 }
                 item { Notice(stringResource(if (plan.origin == "Manual") R.string.overview_future_note_manual else R.string.overview_future_note)) }

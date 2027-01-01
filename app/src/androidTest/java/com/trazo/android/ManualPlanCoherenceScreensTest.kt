@@ -62,7 +62,7 @@ class ManualPlanCoherenceScreensTest {
     @Test fun goalAndLevelAreOfferedWithNothingChosen() {
         val vm = ManualPlanViewModel(plans, ExerciseRepository(FakeExercisesApi()))
         compose.setContent { TrazoTheme { ManualPlanScreen(vm, onBack = {}, onCreated = {}) } }
-        waitFor(text(R.string.manual_goal_title).uppercase())
+        waitFor(text(R.string.manual_goal_title))
 
         ManualPlanViewModel.GOALS.forEach { compose.onNodeWithText(Labels.goal(it)).performScrollTo().assertIsNotSelected() }
         Labels.experienceLevels.forEach { compose.onNodeWithText(Labels.experience(it)).performScrollTo().assertIsNotSelected() }

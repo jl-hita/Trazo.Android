@@ -1,5 +1,7 @@
 package com.trazo.android.ui.journal
 
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.padding
 import com.trazo.android.ui.common.isolate
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -56,12 +58,13 @@ fun WeekRecap(viewModel: RecapViewModel, version: Any?, onOpen: (String) -> Unit
     val now = stats.current
     TrazoCard {
         Text(stringResource(R.string.xp_home_week), color = TrazoPalette.Eyebrow, style = MaterialTheme.typography.labelMedium)
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+        // With large text the figures that do not fit go to a second line instead of touching.
+        FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             listOf(
                 R.string.xp_stat_workouts to whole(now.workouts), R.string.xp_stat_sets to whole(now.sets),
                 R.string.xp_stat_volume to isolate("${whole(now.volumeKg)} kg"), R.string.xp_stat_records to whole(now.records)
             ).forEach { (label, value) ->
-                Column {
+                Column(Modifier.padding(end = 8.dp)) {
                     Text(value, style = MaterialTheme.typography.titleLarge)
                     Text(stringResource(label), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.labelSmall)
                 }

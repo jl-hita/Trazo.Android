@@ -1,6 +1,5 @@
 package com.trazo.android.ui.theme
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
@@ -21,6 +20,11 @@ import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.ExperimentalTextApi
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontVariation
+import com.trazo.android.R
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.VisualTransformation
@@ -45,6 +49,8 @@ class TrazoColors(
     val Accent: Color,
     val PrimaryButton: Color,
     val PrimaryButtonBorder: Color,
+    /** What is written on a [PrimaryButton] fill. */
+    val OnPrimary: Color,
     val SecondaryButton: Color,
     val SecondaryButtonBorder: Color,
     val SecondaryButtonText: Color,
@@ -55,26 +61,30 @@ class TrazoColors(
     val WarningText: Color
 )
 
-/** Palette taken from the TRAZO administration web app, so both clients look the same. The default look. */
+/**
+ * The brand (brand/README.md): the navy of the icon as the ground, the blue of the "T" for what can be pressed and the teal of the
+ * stroke for what TRAZO decides. The default look.
+ */
 internal val TrazoDarkColors = TrazoColors(
     isDark = true,
-    Background = Color(0xFF0D1119),
-    Card = Color(0xFF131B27),
-    Sidebar = Color(0xFF111722),
-    Border = Color(0xFF293444),
+    Background = Color(0xFF080D18),
+    Card = Color(0xFF111A2C),
+    Sidebar = Color(0xFF0C1322),
+    Border = Color(0xFF223049),
     InputBorder = Color(0xFF5C7391),
-    Focus = Color(0xFF6D8EB5),
-    Text = Color(0xFFE8EDF5),
-    TextSecondary = Color(0xFFAAB6C7),
-    Muted = Color(0xFF7F8DA0),
-    Eyebrow = Color(0xFF8291A6),
-    Link = Color(0xFF8FB0D6),
+    Focus = Color(0xFF6FA8FF),
+    Text = Color(0xFFF2F6FF),
+    TextSecondary = Color(0xFFA9B7CF),
+    Muted = Color(0xFF7E8DA8),
+    Eyebrow = Color(0xFF8FB0E8),
+    Link = Color(0xFF8FB0E8),
     Accent = Color(0xFF00D4B4),
-    PrimaryButton = Color(0xFF3B6EA8),
-    PrimaryButtonBorder = Color(0xFF6D9BD2),
-    SecondaryButton = Color(0xFF1B2A3E),
-    SecondaryButtonBorder = Color(0xFF4A6585),
-    SecondaryButtonText = Color(0xFFE4EDF8),
+    PrimaryButton = Color(0xFF3D8BFF),
+    PrimaryButtonBorder = Color(0xFF6FA8FF),
+    OnPrimary = Color(0xFF061027),
+    SecondaryButton = Color(0xFF1A2842),
+    SecondaryButtonBorder = Color(0xFF34496E),
+    SecondaryButtonText = Color(0xFFE6EEF8),
     Error = Color(0xFFF0A3A3),
     Ok = Color(0xFF7FD3A0),
     WarningBackground = Color(0xFF2A2412),
@@ -82,26 +92,27 @@ internal val TrazoDarkColors = TrazoColors(
     WarningText = Color(0xFFE6D39B)
 )
 
-/** The same identity on an off-white background: the same blue, with accents dark enough to be read on it. */
+/** The same identity on a light ground, with the brand navy as the ink and accents dark enough to be read on it. */
 internal val TrazoLightColors = TrazoColors(
     isDark = false,
-    Background = Color(0xFFF4F6F9),
+    Background = Color(0xFFF2F5FB),
     Card = Color(0xFFFFFFFF),
     Sidebar = Color(0xFFFFFFFF),
-    Border = Color(0xFFD5DEE9),
+    Border = Color(0xFFDAE3F1),
     InputBorder = Color(0xFF7C8A9E),
-    Focus = Color(0xFF2A5C93),
-    Text = Color(0xFF101826),
-    TextSecondary = Color(0xFF445268),
-    Muted = Color(0xFF5B6A80),
-    Eyebrow = Color(0xFF56657B),
-    Link = Color(0xFF2A5C93),
+    Focus = Color(0xFF0B6BFF),
+    Text = Color(0xFF0B1F44),
+    TextSecondary = Color(0xFF41527A),
+    Muted = Color(0xFF596988),
+    Eyebrow = Color(0xFF36508A),
+    Link = Color(0xFF0A55C9),
     Accent = Color(0xFF00705F),
-    PrimaryButton = Color(0xFF3B6EA8),
-    PrimaryButtonBorder = Color(0xFF2F5A8A),
-    SecondaryButton = Color(0xFFE8EEF6),
-    SecondaryButtonBorder = Color(0xFFAFC0D6),
-    SecondaryButtonText = Color(0xFF1B2A3E),
+    PrimaryButton = Color(0xFF0B66F5),
+    PrimaryButtonBorder = Color(0xFF0A55C9),
+    OnPrimary = Color(0xFFFFFFFF),
+    SecondaryButton = Color(0xFFE6EEF8),
+    SecondaryButtonBorder = Color(0xFFB7C7E2),
+    SecondaryButtonText = Color(0xFF0B1F44),
     Error = Color(0xFFB3261E),
     Ok = Color(0xFF17703F),
     WarningBackground = Color(0xFFFFF6DA),
@@ -123,12 +134,12 @@ val TrazoPalette: TrazoColors
 internal val TrazoDarkScheme = darkColorScheme(
     primary = TrazoDarkColors.Link,
     onPrimary = TrazoDarkColors.Background,
-    primaryContainer = Color(0xFF25456B),
+    primaryContainer = Color(0xFF17386B),
     onPrimaryContainer = TrazoDarkColors.SecondaryButtonText,
     inversePrimary = TrazoDarkColors.PrimaryButton,
     secondary = TrazoDarkColors.SecondaryButton,
     onSecondary = TrazoDarkColors.SecondaryButtonText,
-    secondaryContainer = Color(0xFF2A3D57),
+    secondaryContainer = Color(0xFF223A63),
     onSecondaryContainer = TrazoDarkColors.SecondaryButtonText,
     tertiary = TrazoDarkColors.Ok,
     onTertiary = TrazoDarkColors.Background,
@@ -142,11 +153,11 @@ internal val TrazoDarkScheme = darkColorScheme(
     onSurfaceVariant = TrazoDarkColors.TextSecondary,
     surfaceTint = TrazoDarkColors.Link,
     surfaceDim = TrazoDarkColors.Background,
-    surfaceBright = Color(0xFF223249),
+    surfaceBright = Color(0xFF223456),
     surfaceContainerLowest = TrazoDarkColors.Background,
     surfaceContainerLow = TrazoDarkColors.Sidebar,
-    surfaceContainer = Color(0xFF162030),
-    surfaceContainerHigh = Color(0xFF172131),
+    surfaceContainer = Color(0xFF142036),
+    surfaceContainerHigh = Color(0xFF142036),
     surfaceContainerHighest = TrazoDarkColors.SecondaryButton,
     inverseSurface = TrazoDarkColors.Text,
     inverseOnSurface = TrazoDarkColors.Background,
@@ -163,12 +174,12 @@ internal val TrazoDarkScheme = darkColorScheme(
 internal val TrazoLightScheme = lightColorScheme(
     primary = TrazoLightColors.Link,
     onPrimary = Color.White,
-    primaryContainer = Color(0xFFD6E4F7),
-    onPrimaryContainer = Color(0xFF10325C),
+    primaryContainer = Color(0xFFD9E7FF),
+    onPrimaryContainer = Color(0xFF0B1F44),
     inversePrimary = TrazoDarkColors.Link,
     secondary = TrazoLightColors.SecondaryButton,
     onSecondary = TrazoLightColors.SecondaryButtonText,
-    secondaryContainer = Color(0xFFD6E2F2),
+    secondaryContainer = Color(0xFFDCE7FA),
     onSecondaryContainer = TrazoLightColors.SecondaryButtonText,
     tertiary = TrazoLightColors.Ok,
     onTertiary = Color.White,
@@ -204,9 +215,9 @@ fun TrazoTheme(dark: Boolean = true, content: @Composable () -> Unit) {
         MaterialTheme(
             colorScheme = if (dark) TrazoDarkScheme else TrazoLightScheme,
             shapes = Shapes(
-                small = RoundedCornerShape(6.dp),
-                medium = RoundedCornerShape(8.dp),
-                large = RoundedCornerShape(10.dp)
+                small = RoundedCornerShape(10.dp),
+                medium = RoundedCornerShape(14.dp),
+                large = RoundedCornerShape(20.dp)
             ),
             typography = TrazoType,
             content = content
@@ -214,16 +225,28 @@ fun TrazoTheme(dark: Boolean = true, content: @Composable () -> Unit) {
     }
 }
 
-/** The system font with tabular figures everywhere; titles and figures carry more weight than text. */
+/** The typeface of the wordmark (Manrope, SIL OFL; one variable file). Scripts it lacks fall back to the system font. */
+@OptIn(ExperimentalTextApi::class)
+val Manrope = FontFamily(
+    listOf(FontWeight.Normal, FontWeight.Medium, FontWeight.SemiBold, FontWeight.Bold, FontWeight.ExtraBold).map { weight ->
+        Font(R.font.manrope, weight, variationSettings = FontVariation.Settings(FontVariation.weight(weight.weight)))
+    }
+)
+
+/** Manrope with tabular figures everywhere: figures and titles are heavy and tight, text is plain. */
 private val TrazoType = Typography().run {
-    fun TextStyle.tabular() = copy(fontFeatureSettings = "tnum")
-    fun TextStyle.strong() = copy(fontFeatureSettings = "tnum", fontWeight = FontWeight.SemiBold)
+    fun TextStyle.brand(weight: FontWeight, spacing: Float = 0f) =
+        copy(fontFamily = Manrope, fontWeight = weight, letterSpacing = spacing.sp, fontFeatureSettings = "tnum")
     Typography(
-        displayLarge = displayLarge.strong(), displayMedium = displayMedium.strong(), displaySmall = displaySmall.strong(),
-        headlineLarge = headlineLarge.strong(), headlineMedium = headlineMedium.strong(), headlineSmall = headlineSmall.strong(),
-        titleLarge = titleLarge.strong(), titleMedium = titleMedium.strong(), titleSmall = titleSmall.strong(),
-        bodyLarge = bodyLarge.tabular(), bodyMedium = bodyMedium.tabular(), bodySmall = bodySmall.tabular(),
-        labelLarge = labelLarge.tabular(), labelMedium = labelMedium.tabular(), labelSmall = labelSmall.tabular()
+        displayLarge = displayLarge.brand(FontWeight.ExtraBold, -1f), displayMedium = displayMedium.brand(FontWeight.ExtraBold, -0.8f),
+        displaySmall = displaySmall.brand(FontWeight.ExtraBold, -0.6f),
+        headlineLarge = headlineLarge.brand(FontWeight.ExtraBold, -0.6f), headlineMedium = headlineMedium.brand(FontWeight.ExtraBold, -0.5f),
+        headlineSmall = headlineSmall.brand(FontWeight.ExtraBold, -0.3f),
+        titleLarge = titleLarge.brand(FontWeight.Bold, -0.2f), titleMedium = titleMedium.brand(FontWeight.Bold),
+        titleSmall = titleSmall.brand(FontWeight.Bold),
+        bodyLarge = bodyLarge.brand(FontWeight.Medium), bodyMedium = bodyMedium.brand(FontWeight.Medium), bodySmall = bodySmall.brand(FontWeight.Medium),
+        labelLarge = labelLarge.brand(FontWeight.Bold), labelMedium = labelMedium.brand(FontWeight.SemiBold),
+        labelSmall = labelSmall.brand(FontWeight.SemiBold)
     )
 }
 
@@ -234,7 +257,7 @@ fun Eyebrow(text: String, modifier: Modifier = Modifier) {
         text,
         modifier = modifier,
         color = TrazoPalette.Eyebrow,
-        style = TextStyle(fontSize = 10.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.6.sp)
+        style = TextStyle(fontFamily = Manrope, fontSize = 11.sp, fontWeight = FontWeight.ExtraBold, letterSpacing = 1.4.sp)
     )
 }
 
@@ -264,7 +287,7 @@ fun TrazoField(
     singleLine = singleLine,
     minLines = if (singleLine) 1 else minLines,
     maxLines = if (singleLine) 1 else 6,
-    shape = RoundedCornerShape(6.dp),
+    shape = RoundedCornerShape(12.dp),
     colors = OutlinedTextFieldDefaults.colors(
         focusedBorderColor = TrazoPalette.Focus,
         unfocusedBorderColor = TrazoPalette.InputBorder,
@@ -287,19 +310,18 @@ fun TrazoButton(
     content: @Composable RowScope.() -> Unit
 ) {
     val container = if (secondary) TrazoPalette.SecondaryButton else TrazoPalette.PrimaryButton
-    val border = if (secondary) TrazoPalette.SecondaryButtonBorder else TrazoPalette.PrimaryButtonBorder
-    val text = if (secondary) TrazoPalette.SecondaryButtonText else Color.White
+    val text = if (secondary) TrazoPalette.SecondaryButtonText else TrazoPalette.OnPrimary
     Button(
         onClick = onClick,
         modifier = modifier,
         enabled = enabled,
-        shape = RoundedCornerShape(6.dp),
-        border = BorderStroke(1.dp, if (enabled) border else border.copy(alpha = 0.45f)),
+        shape = RoundedCornerShape(14.dp),
         colors = ButtonDefaults.buttonColors(
             containerColor = container,
             contentColor = text,
-            disabledContainerColor = container.copy(alpha = 0.45f),
-            disabledContentColor = text.copy(alpha = 0.6f)
+            // Disabled is a quiet surface, legible in both looks, rather than a faded blue.
+            disabledContainerColor = TrazoPalette.SecondaryButton.copy(alpha = 0.6f),
+            disabledContentColor = TrazoPalette.Muted
         ),
         content = content
     )

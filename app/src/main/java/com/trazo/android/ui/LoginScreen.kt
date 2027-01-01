@@ -130,13 +130,12 @@ fun LoginScreen(
             verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Column(
-                Modifier.widthIn(max = 440.dp).fillMaxWidth().border(1.dp, TrazoPalette.Border, RoundedCornerShape(10.dp))
-                    .background(TrazoPalette.Card, RoundedCornerShape(10.dp)).padding(24.dp),
+                Modifier.widthIn(max = 440.dp).fillMaxWidth().padding(horizontal = 12.dp, vertical = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Image(painterResource(if (TrazoPalette.isDark) R.drawable.trazo_wordmark_dark else R.drawable.trazo_wordmark_light), contentDescription = stringResource(R.string.app_name), modifier = Modifier.height(64.dp))
+                Image(painterResource(if (TrazoPalette.isDark) R.drawable.trazo_wordmark_dark else R.drawable.trazo_wordmark_light), contentDescription = stringResource(R.string.app_name), modifier = Modifier.height(88.dp))
                 // The brand line, the same in every language.
-                Text("Strength, engineered.", color = TrazoPalette.Accent, style = MaterialTheme.typography.titleMedium)
+                Text("Strength, engineered.", color = TrazoPalette.Text, style = MaterialTheme.typography.headlineSmall)
                 Spacer(Modifier.height(24.dp))
                 if (actionType == "reset-password" && !actionToken.isNullOrBlank()) {
                     Text(stringResource(R.string.login_reset_title), style = MaterialTheme.typography.titleLarge)
