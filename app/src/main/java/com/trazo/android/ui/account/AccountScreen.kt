@@ -116,13 +116,13 @@ fun AccountScreen(
                     if (state.rejectedLogs.isNotEmpty()) com.trazo.android.ui.plan.RejectedLogs(state.rejectedLogs, viewModel::retryRejected, viewModel::discardRejected)
 
                     TrazoCard {
+                        // Separators go between rows only: nothing above the first one, whichever it is.
                         onImport?.let {
-                            HorizontalDivider(color = TrazoPalette.Border)
                             MenuRow(stringResource(R.string.import_title), onClick = it)
                         }
-                        AccountSection.entries.forEach { entry ->
+                        AccountSection.entries.forEachIndexed { index, entry ->
                             val unread = state.review?.unread ?: 0
-                            HorizontalDivider(color = TrazoPalette.Border)
+                            if (index > 0 || onImport != null) HorizontalDivider(color = TrazoPalette.Border)
                             MenuRow(
                                 stringResource(entry.title),
                                 note = if (entry == AccountSection.Help && unread > 0) stringResource(R.string.account_review_unread, unread) else null
