@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Plan</string>
     <string name="nav_catalog">Übungen</string>
@@ -133,7 +133,7 @@
     <string name="session_target_load">Ziel: %1$s kg</string>
     <string name="session_warmup">Aufwärmsätze: %1$d</string>
     <string name="session_first_load">Noch kein Zielgewicht: Du wählst es im ersten Satz selbst.</string>
-    <string name="workout_first_load">Erstes Mal bei dieser Übung: Wähle ein Gewicht, mit dem du %1$d–%2$d Wiederholungen schaffst und noch zwei in Reserve hast.</string>
+    <string name="workout_first_load">Erstes Mal mit dieser Übung: Wähle ein Gewicht für %1$d–%2$d Wiederholungen und behalte so viele in Reserve, wie der RIR angibt.</string>
     <string name="workout_next_lighter">Der erste Satz war schwerer als geplant: nimm für die übrigen das nächstleichtere Gewicht, das du hast.</string>
     <string name="workout_next_heavier">Der erste Satz war viel leichter als geplant: nimm für die übrigen das nächstschwerere Gewicht, das du hast, wenn der Sprung nicht groß ist.</string>
     <string name="workout_guidance_next">Beim nächsten Mal kannst du steigern: nimm das nächstschwerere Gewicht, das du hast. Ist der Sprung groß, behalte die Last und steigere die Wiederholungen.</string>
@@ -144,8 +144,8 @@
     <string name="exercise_mode_bodyweight">Körpergewicht</string>
     <string name="exercise_mode_loadable">Körpergewicht + optionales Zusatzgewicht</string>
     <string name="exercise_mode_assisted">Mit Maschinenunterstützung</string>
-    <string name="workout_first_bodyweight">Erstes Mal bei dieser Übung: Mach %1$d–%2$d Wiederholungen pro Satz und lass noch zwei in Reserve.</string>
-    <string name="workout_first_assisted">Erstes Mal bei dieser Übung: Wähle die Unterstützung, mit der du %1$d–%2$d Wiederholungen schaffst und noch zwei in Reserve hast.</string>
+    <string name="workout_first_bodyweight">Erstes Mal mit dieser Übung: %1$d–%2$d Wiederholungen pro Satz, behalte so viele in Reserve, wie der RIR angibt.</string>
+    <string name="workout_first_assisted">Erstes Mal mit dieser Übung: Wähle die Unterstützung für %1$d–%2$d Wiederholungen und behalte so viele in Reserve, wie der RIR angibt.</string>
     <string name="session_swapped">Getauscht</string>
     <string name="session_view_exercise">Übung ansehen</string>
     <string name="workout_title">Training</string>
@@ -301,7 +301,6 @@
     <string name="finish_session_reading">Auswertung der Einheit</string>
     <string name="finish_suggested_load">Vorgeschlagenes Gewicht: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">TRAINIEREN · BESSER WERDEN · VORANKOMMEN</string>
     <string name="login_email">E-Mail</string>
     <string name="login_password">Passwort</string>
     <string name="login_name">Name</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">Füge mindestens einen Trainingstag hinzu.</string>
     <string name="manual_need_exercise">Jede Routine braucht mindestens eine Übung.</string>
     <string name="expl_f_lost_more">Auch geprüft wurden unter anderem: %1$s.</string>
-    <string name="finish_minutes">Minuten</string>
     <string name="exercise_options">Übungsoptionen</string>
     <string name="workout_warmup_suggested">Vorschlag: %1$s</string>
     <string name="plates_title">Scheiben</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Nächste Einheit</string>
     <string name="widget_description">Deine nächste geplante Einheit auf dem Startbildschirm.</string>
     <string name="widget_open">TRAZO öffnen</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Satz</item>
+        <item quantity="other">Sätze</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Übung</item>
+        <item quantity="other">Übungen</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minute</item>
+        <item quantity="other">Minuten</item>
+    </plurals>
+    <string name="program_session_single">Mit deiner Auswahl: Einheiten von %1$d Min.</string>
 </resources>

@@ -137,7 +137,6 @@ fun LoginScreen(
                 Image(painterResource(if (TrazoPalette.isDark) R.drawable.trazo_wordmark_dark else R.drawable.trazo_wordmark_light), contentDescription = stringResource(R.string.app_name), modifier = Modifier.height(64.dp))
                 // The brand line, the same in every language.
                 Text("Strength, engineered.", color = TrazoPalette.Accent, style = MaterialTheme.typography.titleMedium)
-                Eyebrow(stringResource(R.string.login_tagline))
                 Spacer(Modifier.height(24.dp))
                 if (actionType == "reset-password" && !actionToken.isNullOrBlank()) {
                     Text(stringResource(R.string.login_reset_title), style = MaterialTheme.typography.titleLarge)

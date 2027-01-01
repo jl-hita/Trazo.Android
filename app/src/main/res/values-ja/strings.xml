@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">プラン</string>
     <string name="nav_catalog">種目</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">目標：%1$s kg</string>
     <string name="session_warmup">ウォームアップセット：%1$d</string>
     <string name="session_first_load">目標重量はまだありません。最初のセットで自分で決めましょう。</string>
-    <string name="workout_first_load">この種目は初めてです。余力を2回ほど残して%1$d〜%2$d回できる重さを選んでください。</string>
+    <string name="workout_first_load">この種目は初めてです。%1$d〜%2$d回こなせる重量を選び、RIRの回数を余力として残してください。</string>
     <string name="workout_next_lighter">1セット目が予定よりきつめでした。残りは手元にある一段軽い重量を使ってください。</string>
     <string name="workout_next_heavier">1セット目が予定よりかなり楽でした。増え幅が大きくなければ、残りは一段重い重量を使ってください。</string>
     <string name="workout_guidance_next">次回は重量を上げられます。手元にある一段重いものを使ってください。増え幅が大きい場合は、そのまま回数を増やしてください。</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">自重</string>
     <string name="exercise_mode_loadable">自重＋任意の追加重量</string>
     <string name="exercise_mode_assisted">マシン補助あり</string>
-    <string name="workout_first_bodyweight">この種目は初めてです。1セット%1$d〜%2$d回を、余力を2回ほど残して行いましょう。</string>
-    <string name="workout_first_assisted">この種目は初めてです。余力を2回ほど残して%1$d〜%2$d回できる補助量を選んでください。</string>
+    <string name="workout_first_bodyweight">この種目は初めてです。1セット%1$d〜%2$d回行い、RIRの回数を余力として残してください。</string>
+    <string name="workout_first_assisted">この種目は初めてです。%1$d〜%2$d回こなせる補助重量を選び、RIRの回数を余力として残してください。</string>
     <string name="session_swapped">入れ替え済み</string>
     <string name="session_view_exercise">種目を見る</string>
     <string name="workout_title">トレーニング</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">トレーニングの振り返り</string>
     <string name="finish_suggested_load">おすすめの重量: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">鍛える · 上達する · 前進する</string>
     <string name="login_email">メールアドレス</string>
     <string name="login_password">パスワード</string>
     <string name="login_name">名前</string>
@@ -1267,7 +1266,6 @@
     <string name="manual_need_day">トレーニング日を1日以上追加してください。</string>
     <string name="manual_need_exercise">各ルーティンに種目を1つ以上入れてください。</string>
     <string name="expl_f_lost_more">ほかにも%1$sなどを検討しました。</string>
-    <string name="finish_minutes">分</string>
     <string name="exercise_options">種目のメニュー</string>
     <string name="workout_warmup_suggested">目安：%1$s</string>
     <string name="plates_title">プレート</string>
@@ -1299,4 +1297,14 @@
     <string name="widget_name">次のセッション</string>
     <string name="widget_description">次の予定セッションをホーム画面に表示します。</string>
     <string name="widget_open">TRAZOを開く</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="other">セット</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="other">種目</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="other">分</item>
+    </plurals>
+    <string name="program_session_single">選択内容では1回%1$d分です</string>
 </resources>

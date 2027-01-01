@@ -92,7 +92,7 @@ fun ProgramSheet(sheet: ProgramSheetView) {
         val shortest = sheet.shortestSessionMinutes
         val longest = sheet.longestSessionMinutes
         if (shortest != null && longest != null && longest > 0) {
-            Text(stringResource(R.string.program_session_range, shortest, longest), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
+            Text(if (shortest == longest) stringResource(R.string.program_session_single, shortest) else stringResource(R.string.program_session_range, shortest, longest), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             if (longest > sheet.program.sessionMinutes) {
                 Text(stringResource(R.string.program_session_over, sheet.program.sessionMinutes), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             }

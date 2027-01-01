@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name" translatable="false">TRAZO</string>
 
     <!-- Navigation -->
@@ -140,7 +140,7 @@
     <string name="session_target_load">Target: %1$s kg</string>
     <string name="session_warmup">Warm-up sets: %1$d</string>
     <string name="session_first_load">No weight target yet: you choose it on your first set.</string>
-    <string name="workout_first_load">First time with this exercise: choose a weight that lets you do %1$d–%2$d repetitions with a couple left in reserve.</string>
+    <string name="workout_first_load">First time with this exercise: choose a weight you can lift for %1$d–%2$d reps, keeping the reps in reserve shown by the RIR.</string>
     <string name="workout_next_lighter">The first set was harder than planned: use the next lighter weight you have for the rest.</string>
     <string name="workout_next_heavier">The first set was much easier than planned: use the next heavier weight you have for the rest, if it is not a big jump.</string>
     <string name="workout_guidance_next">Next time you can go up: use the next heavier weight you have. If it is a big jump, keep the load and add repetitions.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Bodyweight</string>
     <string name="exercise_mode_loadable">Bodyweight + optional weight</string>
     <string name="exercise_mode_assisted">Machine assisted</string>
-    <string name="workout_first_bodyweight">First time with this exercise: do %1$d–%2$d repetitions per set, leaving a couple in reserve.</string>
-    <string name="workout_first_assisted">First time with this exercise: choose the assistance that lets you do %1$d–%2$d repetitions with a couple left in reserve.</string>
+    <string name="workout_first_bodyweight">First time with this exercise: do %1$d–%2$d reps per set, keeping the reps in reserve shown by the RIR.</string>
+    <string name="workout_first_assisted">First time with this exercise: choose the assistance that lets you do %1$d–%2$d reps, keeping the reps in reserve shown by the RIR.</string>
     <string name="session_swapped">Swapped</string>
     <string name="session_view_exercise">View exercise</string>
     <string name="workout_title">Workout</string>
@@ -312,7 +312,6 @@
     <string name="finish_suggested_load">Suggested load: %1$s kg</string>
 
     <!-- Login -->
-    <string name="login_tagline">TRAIN · IMPROVE · ADVANCE</string>
     <string name="login_email">Email</string>
     <string name="login_password">Password</string>
     <string name="login_name">Name</string>
@@ -1318,7 +1317,6 @@
     <string name="manual_need_day">Add at least one training day.</string>
     <string name="manual_need_exercise">Every routine needs at least one exercise.</string>
     <string name="expl_f_lost_more">Also considered, among others: %1$s.</string>
-    <string name="finish_minutes">Minutes</string>
     <string name="exercise_options">Exercise options</string>
     <string name="workout_warmup_suggested">Suggested: %1$s</string>
     <string name="plates_title">Plates</string>
@@ -1350,4 +1348,17 @@
     <string name="widget_name">Next session</string>
     <string name="widget_description">Your next planned session on the home screen.</string>
     <string name="widget_open">Open TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Set</item>
+        <item quantity="other">Sets</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Exercise</item>
+        <item quantity="other">Exercises</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minute</item>
+        <item quantity="other">Minutes</item>
+    </plurals>
+    <string name="program_session_single">With what you chose, %1$d min sessions</string>
 </resources>

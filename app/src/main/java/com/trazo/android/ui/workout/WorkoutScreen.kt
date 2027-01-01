@@ -31,6 +31,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
@@ -1035,9 +1036,9 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
 private fun SummaryCard(summary: WorkoutSummary) {
     TrazoCard {
         Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            SummaryFigure(summary.sets.toString(), stringResource(if (summary.sets == 1) R.string.xp_stat_sets_one else R.string.xp_stat_sets), Modifier.weight(1f))
-            SummaryFigure(summary.exercises.toString(), stringResource(R.string.xp_stat_exercises), Modifier.weight(1f))
-            summary.minutes?.let { SummaryFigure(it.toString(), stringResource(R.string.finish_minutes), Modifier.weight(1f)) }
+            SummaryFigure(summary.sets.toString(), pluralStringResource(R.plurals.finish_sets, summary.sets), Modifier.weight(1f))
+            SummaryFigure(summary.exercises.toString(), pluralStringResource(R.plurals.finish_exercises, summary.exercises), Modifier.weight(1f))
+            summary.minutes?.let { SummaryFigure(it.toString(), pluralStringResource(R.plurals.finish_minutes_label, it), Modifier.weight(1f)) }
         }
         if (summary.volumeKg > 0)
             SummaryFigure(WorkoutViewModel.formatKg(summary.volumeKg.toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth())

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">الخطة</string>
     <string name="nav_catalog">التمارين</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">الهدف: %1$s كغ</string>
     <string name="session_warmup">مجموعات الإحماء: %1$d</string>
     <string name="session_first_load">لا يوجد وزن مستهدف بعد: تختاره بنفسك في المجموعة الأولى.</string>
-    <string name="workout_first_load">أول مرة لهذا التمرين: اختر وزنًا يتيح لك %1$d–%2$d تكرارًا مع إبقاء تكرارين تقريبًا في الاحتياط.</string>
+    <string name="workout_first_load">أول مرة مع هذا التمرين: اختر وزنًا يتيح %1$d–%2$d تكرارات مع إبقاء ما يشير إليه RIR احتياطًا.</string>
     <string name="workout_next_lighter">كانت المجموعة الأولى أصعب من المخطط: استخدم لبقية المجموعات الوزن الأخف التالي المتوفر لديك.</string>
     <string name="workout_next_heavier">كانت المجموعة الأولى أسهل بكثير من المخطط: استخدم لبقية المجموعات الوزن الأثقل التالي المتوفر لديك، إن لم تكن القفزة كبيرة.</string>
     <string name="workout_guidance_next">في المرة القادمة يمكنك الزيادة: استخدم الوزن الأثقل التالي المتوفر لديك. إذا كانت القفزة كبيرة، فاحتفظ بالحمل وأضف تكرارات.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">وزن الجسم</string>
     <string name="exercise_mode_loadable">وزن الجسم + وزن إضافي اختياري</string>
     <string name="exercise_mode_assisted">بمساعدة الجهاز</string>
-    <string name="workout_first_bodyweight">أول مرة لهذا التمرين: أنجز %1$d–%2$d تكرارًا في كل مجموعة مع إبقاء تكرارين تقريبًا في الاحتياط.</string>
-    <string name="workout_first_assisted">أول مرة لهذا التمرين: اختر المساعدة التي تتيح لك %1$d–%2$d تكرارًا مع إبقاء تكرارين تقريبًا في الاحتياط.</string>
+    <string name="workout_first_bodyweight">أول مرة مع هذا التمرين: نفّذ %1$d–%2$d تكرارات في كل مجموعة مع إبقاء ما يشير إليه RIR احتياطًا.</string>
+    <string name="workout_first_assisted">أول مرة مع هذا التمرين: اختر المساعدة التي تتيح %1$d–%2$d تكرارات مع إبقاء ما يشير إليه RIR احتياطًا.</string>
     <string name="session_swapped">تم الاستبدال</string>
     <string name="session_view_exercise">عرض التمرين</string>
     <string name="workout_title">التمرين</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">قراءة الجلسة</string>
     <string name="finish_suggested_load">الوزن المقترح: %1$s كغ</string>
     <!-- Login -->
-    <string name="login_tagline">تدرّب · تحسّن · تقدّم</string>
     <string name="login_email">البريد الإلكتروني</string>
     <string name="login_password">كلمة المرور</string>
     <string name="login_name">الاسم</string>
@@ -1292,7 +1291,6 @@
     <string name="manual_need_day">أضف يوم تمرين واحدًا على الأقل.</string>
     <string name="manual_need_exercise">يحتاج كل روتين إلى تمرين واحد على الأقل.</string>
     <string name="expl_f_lost_more">كما أُخذت في الاعتبار، من بين تمارين أخرى: %1$s.</string>
-    <string name="finish_minutes">دقائق</string>
     <string name="exercise_options">خيارات التمرين</string>
     <string name="workout_warmup_suggested">اقتراح: %1$s</string>
     <string name="plates_title">الأقراص</string>
@@ -1324,4 +1322,29 @@
     <string name="widget_name">الجلسة التالية</string>
     <string name="widget_description">جلستك المخططة التالية على الشاشة الرئيسية.</string>
     <string name="widget_open">افتح TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="zero">مجموعة</item>
+        <item quantity="one">مجموعة</item>
+        <item quantity="two">مجموعتان</item>
+        <item quantity="few">مجموعات</item>
+        <item quantity="many">مجموعة</item>
+        <item quantity="other">مجموعة</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="zero">تمرين</item>
+        <item quantity="one">تمرين</item>
+        <item quantity="two">تمرينان</item>
+        <item quantity="few">تمارين</item>
+        <item quantity="many">تمرينًا</item>
+        <item quantity="other">تمرين</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="zero">دقيقة</item>
+        <item quantity="one">دقيقة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">دقائق</item>
+        <item quantity="many">دقيقة</item>
+        <item quantity="other">دقيقة</item>
+    </plurals>
+    <string name="program_session_single">حسب اختيارك: حصص مدتها %1$d دقيقة</string>
 </resources>

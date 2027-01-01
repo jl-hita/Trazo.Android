@@ -31,7 +31,7 @@ class TranslationCoverageTest {
         val strings = Regex("<string name=\"([^\"]+)\"([^>]*)>(.*?)</string>", RegexOption.DOT_MATCHES_ALL).findAll(text)
             .filter { !it.groupValues[2].contains("translatable=\"false\"") }
             .map { Entry(it.groupValues[1], mapOf("" to it.groupValues[3])) }
-        val plurals = Regex("<plurals name=\"([^\"]+)\">(.*?)</plurals>", RegexOption.DOT_MATCHES_ALL).findAll(text).map { m ->
+        val plurals = Regex("<plurals name=\"([^\"]+)\"[^>]*>(.*?)</plurals>", RegexOption.DOT_MATCHES_ALL).findAll(text).map { m ->
             Entry(m.groupValues[1], Regex("<item quantity=\"(\\w+)\">(.*?)</item>", RegexOption.DOT_MATCHES_ALL).findAll(m.groupValues[2]).associate { it.groupValues[1] to it.groupValues[2] })
         }
         return (strings + plurals).toList()

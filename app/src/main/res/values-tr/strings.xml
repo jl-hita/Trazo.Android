@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Plan</string>
     <string name="nav_catalog">Egzersizler</string>
@@ -133,7 +133,7 @@
     <string name="session_target_load">Hedef: %1$s kg</string>
     <string name="session_warmup">Isınma setleri: %1$d</string>
     <string name="session_first_load">Henüz hedef ağırlık yok: ilk sette kendin seçersin.</string>
-    <string name="workout_first_load">Bu hareketle ilk kez: %1$d–%2$d tekrar yapabileceğin, yedekte iki tekrar bırakacağın bir ağırlık seç.</string>
+    <string name="workout_first_load">Bu egzersizi ilk kez yapıyorsunuz: %1$d–%2$d tekrar yapabileceğiniz bir ağırlık seçin ve RIR değeri kadar tekrarı yedekte bırakın.</string>
     <string name="workout_next_lighter">İlk set planlanandan zor geçti: kalan setlerde elindeki bir hafif ağırlığı kullan.</string>
     <string name="workout_next_heavier">İlk set planlanandan çok daha kolaydı: sıçrama büyük değilse kalan setlerde bir ağır ağırlığı kullan.</string>
     <string name="workout_guidance_next">Bir dahaki sefere artırabilirsin: elindeki bir ağır ağırlığı kullan. Sıçrama büyükse yükü koru ve tekrar ekle.</string>
@@ -144,8 +144,8 @@
     <string name="exercise_mode_bodyweight">Vücut ağırlığı</string>
     <string name="exercise_mode_loadable">Vücut ağırlığı + isteğe bağlı ağırlık</string>
     <string name="exercise_mode_assisted">Makine yardımıyla</string>
-    <string name="workout_first_bodyweight">Bu hareketle ilk kez: sette %1$d–%2$d tekrar yap, yedekte iki tekrar bırak.</string>
-    <string name="workout_first_assisted">Bu hareketle ilk kez: %1$d–%2$d tekrar yapabileceğin, yedekte iki tekrar bırakacağın bir yardım miktarı seç.</string>
+    <string name="workout_first_bodyweight">Bu egzersizi ilk kez yapıyorsunuz: her sette %1$d–%2$d tekrar yapın ve RIR değeri kadar tekrarı yedekte bırakın.</string>
+    <string name="workout_first_assisted">Bu egzersizi ilk kez yapıyorsunuz: %1$d–%2$d tekrar yapabileceğiniz desteği seçin ve RIR değeri kadar tekrarı yedekte bırakın.</string>
     <string name="session_swapped">Değiştirildi</string>
     <string name="session_view_exercise">Egzersizi gör</string>
     <string name="workout_title">Antrenman</string>
@@ -301,7 +301,6 @@
     <string name="finish_session_reading">Seans değerlendirmesi</string>
     <string name="finish_suggested_load">Önerilen yük: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">ANTRENMAN YAP · GELİŞ · İLERLE</string>
     <string name="login_email">E-posta</string>
     <string name="login_password">Parola</string>
     <string name="login_name">Ad</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">En az bir antrenman günü ekleyin.</string>
     <string name="manual_need_exercise">Her rutinde en az bir egzersiz olmalı.</string>
     <string name="expl_f_lost_more">Diğerlerinin yanında şunlar da değerlendirildi: %1$s.</string>
-    <string name="finish_minutes">Dakika</string>
     <string name="exercise_options">Egzersiz seçenekleri</string>
     <string name="workout_warmup_suggested">Öneri: %1$s</string>
     <string name="plates_title">Plakalar</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Sıradaki antrenman</string>
     <string name="widget_description">Sıradaki planlı antrenmanınız ana ekranda.</string>
     <string name="widget_open">TRAZO\'yu açın</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Set</item>
+        <item quantity="other">Set</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Egzersiz</item>
+        <item quantity="other">Egzersiz</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Dakika</item>
+        <item quantity="other">Dakika</item>
+    </plurals>
+    <string name="program_session_single">Seçiminizle %1$d dakikalık seanslar</string>
 </resources>
