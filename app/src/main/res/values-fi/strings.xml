@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d setti</item>
         <item quantity="other">%1$d settiä</item>
     </plurals>
+    <string name="import_title">Tuo Strongista tai Hevystä</string>
+    <string name="import_intro">Vie tietosi CSV-tiedostona Strongista tai Hevystä ja valitse se tässä. Treenisi näkyvät Päiväkirjassa ja Kehityksessä; ohjelmasi ei muutu. Muistiinpanoja ja lämmittelysarjoja ei tuoda.</string>
+    <string name="import_choose">Valitse tiedosto</string>
+    <string name="import_workouts">Treenejä: %1$d</string>
+    <string name="import_sets">Sarjoja: %1$d</string>
+    <string name="import_range">%1$s – %2$s</string>
+    <string name="import_already">Jo tuotu: %1$d</string>
+    <string name="import_skipped">Ohitetut rivit (lämmittelyt, aikasarjat): %1$d</string>
+    <string name="import_unit">Tiedoston painoyksikkö</string>
+    <string name="import_unmatched">Tarkistettavat liikkeet</string>
+    <string name="import_unmatched_note">Valitse TRAZOn liike tai säilytä nimi: silloin se näkyy vain Päiväkirjassa.</string>
+    <string name="import_keep">Säilytä nimi</string>
+    <string name="import_recognised">Tunnistetut liikkeet: %1$d</string>
+    <string name="import_confirm">Tuo</string>
+    <string name="import_done">Tuotuja treenejä: %1$d</string>
+    <string name="import_nothing">Tiedostossa ei ole uutta tuotavaa.</string>
+    <string name="import_unreadable">Tiedosto ei ole Strongin tai Hevyn treenivienti.</string>
+    <string name="import_too_big">Tiedosto on liian suuri.</string>
+    <string name="import_existing">Tuotu historia</string>
+    <string name="import_delete">Poista tuotu historia</string>
+    <string name="import_delete_text">Tuodut treenit poistetaan. TRAZOon kirjaamasi säilyvät.</string>
+    <string name="import_delete_confirm">Poista</string>
 </resources>

@@ -70,6 +70,8 @@ fun AccountScreen(
     onReferrals: () -> Unit = {},
     onFeedback: () -> Unit = {},
     onEnergy: () -> Unit = {},
+    /** Null while the server does not offer the import: the row is not shown. */
+    onImport: (() -> Unit)? = null,
     onCatalog: () -> Unit = {},
     dataExport: @Composable () -> Unit = {},
     onDeleteAccount: () -> Unit = {},
@@ -116,6 +118,10 @@ fun AccountScreen(
 
                     TrazoCard {
                         MenuRow(stringResource(R.string.catalog_title), onClick = onCatalog)
+                        onImport?.let {
+                            HorizontalDivider(color = TrazoPalette.Border)
+                            MenuRow(stringResource(R.string.import_title), onClick = it)
+                        }
                         AccountSection.entries.forEach { entry ->
                             val unread = state.review?.unread ?: 0
                             HorizontalDivider(color = TrazoPalette.Border)

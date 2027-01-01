@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d Satz</item>
         <item quantity="other">%1$d Sätze</item>
     </plurals>
+    <string name="import_title">Aus Strong oder Hevy importieren</string>
+    <string name="import_intro">Exportiere deine Daten in Strong oder Hevy als CSV-Datei und wähle sie hier aus. Deine Trainings erscheinen im Tagebuch und im Fortschritt; dein Plan ändert sich nicht. Notizen und Aufwärmsätze werden nicht importiert.</string>
+    <string name="import_choose">Datei wählen</string>
+    <string name="import_workouts">Trainings: %1$d</string>
+    <string name="import_sets">Sätze: %1$d</string>
+    <string name="import_range">Vom %1$s bis %2$s</string>
+    <string name="import_already">Bereits importiert: %1$d</string>
+    <string name="import_skipped">Ausgelassene Zeilen (Aufwärmen, Zeitsätze): %1$d</string>
+    <string name="import_unit">Gewichtseinheit der Datei</string>
+    <string name="import_unmatched">Zu prüfende Übungen</string>
+    <string name="import_unmatched_note">Wähle die TRAZO-Übung oder behalte den Namen: Dann erscheint sie nur im Tagebuch.</string>
+    <string name="import_keep">Namen behalten</string>
+    <string name="import_recognised">Erkannte Übungen: %1$d</string>
+    <string name="import_confirm">Importieren</string>
+    <string name="import_done">Importierte Trainings: %1$d</string>
+    <string name="import_nothing">In dieser Datei gibt es nichts Neues zu importieren.</string>
+    <string name="import_unreadable">Diese Datei ist kein Trainingsexport aus Strong oder Hevy.</string>
+    <string name="import_too_big">Die Datei ist zu groß.</string>
+    <string name="import_existing">Importierter Verlauf</string>
+    <string name="import_delete">Importierten Verlauf löschen</string>
+    <string name="import_delete_text">Die importierten Trainings werden entfernt. Die in TRAZO erfassten bleiben.</string>
+    <string name="import_delete_confirm">Löschen</string>
 </resources>

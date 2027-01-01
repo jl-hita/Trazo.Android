@@ -1327,4 +1327,26 @@
         <item quantity="few">Serija: %1$d</item>
         <item quantity="other">Serija: %1$d</item>
     </plurals>
+    <string name="import_title">Uvoz iz aplikacije Strong ili Hevy</string>
+    <string name="import_intro">Izvezite podatke kao CSV datoteku u aplikaciji Strong ili Hevy i izaberite je ovde. Treninzi će se pojaviti u Dnevniku i Napretku; vaš plan se ne menja. Beleške i serije zagrevanja se ne uvoze.</string>
+    <string name="import_choose">Izaberi datoteku</string>
+    <string name="import_workouts">Treninzi: %1$d</string>
+    <string name="import_sets">Serije: %1$d</string>
+    <string name="import_range">Od %1$s do %2$s</string>
+    <string name="import_already">Već uvezeno: %1$d</string>
+    <string name="import_skipped">Izostavljeni redovi (zagrevanje, serije na vreme): %1$d</string>
+    <string name="import_unit">Jedinica težine u datoteci</string>
+    <string name="import_unmatched">Vežbe za proveru</string>
+    <string name="import_unmatched_note">Izaberite TRAZO vežbu ili zadržite njen naziv: tada će biti samo u Dnevniku.</string>
+    <string name="import_keep">Zadrži naziv</string>
+    <string name="import_recognised">Prepoznate vežbe: %1$d</string>
+    <string name="import_confirm">Uvezi</string>
+    <string name="import_done">Uvezeni treninzi: %1$d</string>
+    <string name="import_nothing">U ovoj datoteci nema ničeg novog za uvoz.</string>
+    <string name="import_unreadable">Ova datoteka nije izvoz treninga iz aplikacije Strong ili Hevy.</string>
+    <string name="import_too_big">Datoteka je prevelika.</string>
+    <string name="import_existing">Uvezena istorija</string>
+    <string name="import_delete">Izbriši uvezenu istoriju</string>
+    <string name="import_delete_text">Uvezeni treninzi biće uklonjeni. Oni upisani u TRAZO ostaju.</string>
+    <string name="import_delete_confirm">Izbriši</string>
 </resources>

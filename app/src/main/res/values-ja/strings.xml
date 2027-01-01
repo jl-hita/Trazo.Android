@@ -1309,4 +1309,26 @@
     <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
         <item quantity="other">%1$dセット</item>
     </plurals>
+    <string name="import_title">StrongやHevyから取り込む</string>
+    <string name="import_intro">StrongまたはHevyでデータをCSVファイルに書き出し、ここで選んでください。トレーニングは日記と進捗に表示されます。プランは変わりません。メモとウォームアップセットは取り込みません。</string>
+    <string name="import_choose">ファイルを選択</string>
+    <string name="import_workouts">トレーニング：%1$d</string>
+    <string name="import_sets">セット：%1$d</string>
+    <string name="import_range">%1$s～%2$s</string>
+    <string name="import_already">取り込み済み：%1$d</string>
+    <string name="import_skipped">除外した行（ウォームアップ、時間制セット）：%1$d</string>
+    <string name="import_unit">ファイルの重量単位</string>
+    <string name="import_unmatched">確認が必要な種目</string>
+    <string name="import_unmatched_note">TRAZOの種目を選ぶか、元の名前のままにします。その場合は日記にのみ表示されます。</string>
+    <string name="import_keep">元の名前のままにする</string>
+    <string name="import_recognised">認識した種目：%1$d</string>
+    <string name="import_confirm">取り込む</string>
+    <string name="import_done">取り込んだトレーニング：%1$d</string>
+    <string name="import_nothing">このファイルに新しく取り込むものはありません。</string>
+    <string name="import_unreadable">このファイルはStrongまたはHevyのトレーニング書き出しではありません。</string>
+    <string name="import_too_big">ファイルが大きすぎます。</string>
+    <string name="import_existing">取り込んだ履歴</string>
+    <string name="import_delete">取り込んだ履歴を削除</string>
+    <string name="import_delete_text">取り込んだトレーニングは削除されます。TRAZOで記録した分は残ります。</string>
+    <string name="import_delete_confirm">削除</string>
 </resources>

@@ -1327,4 +1327,26 @@
         <item quantity="many">%1$d sèries</item>
         <item quantity="other">%1$d sèries</item>
     </plurals>
+    <string name="import_title">Importa de Strong o Hevy</string>
+    <string name="import_intro">Exporta les teves dades com a fitxer CSV a Strong o Hevy i tria\'l aquí. Els teus entrenaments apareixeran al Diari i a Progrés; el teu pla no canvia. No s\'importen les notes ni les sèries d\'escalfament.</string>
+    <string name="import_choose">Tria un fitxer</string>
+    <string name="import_workouts">Entrenaments: %1$d</string>
+    <string name="import_sets">Sèries: %1$d</string>
+    <string name="import_range">Del %1$s al %2$s</string>
+    <string name="import_already">Ja importats: %1$d</string>
+    <string name="import_skipped">Files omeses (escalfaments, sèries per temps): %1$d</string>
+    <string name="import_unit">Unitat de pes del fitxer</string>
+    <string name="import_unmatched">Exercicis per revisar</string>
+    <string name="import_unmatched_note">Tria l\'exercici de TRAZO o deixa el seu nom: llavors només apareixerà al Diari.</string>
+    <string name="import_keep">Deixa el seu nom</string>
+    <string name="import_recognised">Exercicis reconeguts: %1$d</string>
+    <string name="import_confirm">Importa</string>
+    <string name="import_done">Entrenaments importats: %1$d</string>
+    <string name="import_nothing">No hi ha res de nou per importar en aquest fitxer.</string>
+    <string name="import_unreadable">Aquest fitxer no és una exportació d\'entrenaments de Strong o Hevy.</string>
+    <string name="import_too_big">El fitxer és massa gran.</string>
+    <string name="import_existing">Historial importat</string>
+    <string name="import_delete">Esborra l\'historial importat</string>
+    <string name="import_delete_text">S\'eliminaran els entrenaments importats. Els que vas registrar a TRAZO es queden.</string>
+    <string name="import_delete_confirm">Esborra</string>
 </resources>

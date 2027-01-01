@@ -106,6 +106,7 @@ object Routes {
     const val REFERRALS = "referrals"
     const val FEEDBACK = "feedback"
     const val DELETE_ACCOUNT = "account/delete"
+    const val HISTORY_IMPORT = "account/import"
     const val PROGRAMS = "programs"
     const val PROGRAM = "program/{id}"
     fun program(id: String) = "program/$id"
@@ -391,10 +392,17 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                     val vm: AccountViewModel = containerViewModel { AccountViewModel(it.subscription, it.plans, it.researchConsent::archiveQuestion) }
                     val planState by planVm.state.collectAsStateWithLifecycle()
                     LaunchedEffect(subscriptionVersion) { if (subscriptionVersion > 0) vm.load() }
-                    AccountScreen(vm, c.auth, c.language, c.theme, user, hasPlan = planState.week != null || planState.plan != null, generatedPlan = planState.plan?.origin == "Generated", planId = planState.week?.planId ?: planState.plan?.id, onLogout = onLogout, onPremium = { nav.navigate(Routes.premium("account")) }, onPlanArchived = { planVm.load(); nav.navigateTab(Routes.PLAN) }, onLanguageChanged = { planVm.load() }, onReferrals = { nav.navigate(Routes.REFERRALS) }, onFeedback = { nav.navigate(Routes.FEEDBACK) }, onEnergy = { nav.navigate(Routes.ENERGY) }, onDeleteAccount = { nav.navigate(Routes.DELETE_ACCOUNT) }, onCatalog = { nav.navigate(Routes.CATALOG) }, health = { com.trazo.android.ui.account.HealthSection(c.healthConsent, onWithdrawn = { planVm.load() }) }, research = { com.trazo.android.ui.account.ResearchSection(c.researchPrompt) }, dataExport = {
+                    // The app can reach a phone before the server it needs: the import is offered only once the server answers for it.
+                    val importOffered by androidx.compose.runtime.produceState(false) { value = com.trazo.android.data.net.apiCall { c.historyImport.summary() } is com.trazo.android.data.net.ApiResult.Success }
+                    val openImport: (() -> Unit)? = if (importOffered) ({ nav.navigate(Routes.HISTORY_IMPORT) }) else null
+                    AccountScreen(vm, c.auth, c.language, c.theme, user, hasPlan = planState.week != null || planState.plan != null, generatedPlan = planState.plan?.origin == "Generated", planId = planState.week?.planId ?: planState.plan?.id, onLogout = onLogout, onPremium = { nav.navigate(Routes.premium("account")) }, onPlanArchived = { planVm.load(); nav.navigateTab(Routes.PLAN) }, onLanguageChanged = { planVm.load() }, onReferrals = { nav.navigate(Routes.REFERRALS) }, onFeedback = { nav.navigate(Routes.FEEDBACK) }, onEnergy = { nav.navigate(Routes.ENERGY) }, onImport = openImport, onDeleteAccount = { nav.navigate(Routes.DELETE_ACCOUNT) }, onCatalog = { nav.navigate(Routes.CATALOG) }, health = { com.trazo.android.ui.account.HealthSection(c.healthConsent, onWithdrawn = { planVm.load() }) }, research = { com.trazo.android.ui.account.ResearchSection(c.researchPrompt) }, dataExport = {
                         val export: com.trazo.android.ui.account.DataExportViewModel = containerViewModel { com.trazo.android.ui.account.DataExportViewModel(it.dataExport) }
                         com.trazo.android.ui.account.DataExportSection(export)
                     })
+                }
+                composable(Routes.HISTORY_IMPORT) {
+                    val vm: com.trazo.android.ui.account.HistoryImportViewModel = containerViewModel { com.trazo.android.ui.account.HistoryImportViewModel(it.historyImport, it.exercises) }
+                    com.trazo.android.ui.account.HistoryImportScreen(vm, onBack = { nav.popBackStack() })
                 }
                 composable(Routes.DELETE_ACCOUNT) {
                     val vm: com.trazo.android.ui.account.DeleteAccountViewModel = containerViewModel { com.trazo.android.ui.account.DeleteAccountViewModel(it.account) }

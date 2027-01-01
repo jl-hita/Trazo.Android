@@ -1309,4 +1309,26 @@
     <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
         <item quantity="other">%1$d 组</item>
     </plurals>
+    <string name="import_title">从 Strong 或 Hevy 导入</string>
+    <string name="import_intro">在 Strong 或 Hevy 中将数据导出为 CSV 文件，然后在此选择。训练会显示在日记和进展中；你的计划不会改变。不导入备注和热身组。</string>
+    <string name="import_choose">选择文件</string>
+    <string name="import_workouts">训练：%1$d</string>
+    <string name="import_sets">组数：%1$d</string>
+    <string name="import_range">%1$s 至 %2$s</string>
+    <string name="import_already">已导入过：%1$d</string>
+    <string name="import_skipped">已略过的行（热身、计时组）：%1$d</string>
+    <string name="import_unit">文件中的重量单位</string>
+    <string name="import_unmatched">需要确认的动作</string>
+    <string name="import_unmatched_note">选择 TRAZO 动作，或保留原名称：保留后只显示在日记中。</string>
+    <string name="import_keep">保留原名称</string>
+    <string name="import_recognised">已识别的动作：%1$d</string>
+    <string name="import_confirm">导入</string>
+    <string name="import_done">已导入训练：%1$d</string>
+    <string name="import_nothing">此文件中没有可导入的新内容。</string>
+    <string name="import_unreadable">此文件不是 Strong 或 Hevy 的训练导出文件。</string>
+    <string name="import_too_big">文件过大。</string>
+    <string name="import_existing">已导入的历史</string>
+    <string name="import_delete">删除导入的历史</string>
+    <string name="import_delete_text">导入的训练将被删除。你在 TRAZO 中记录的训练会保留。</string>
+    <string name="import_delete_confirm">删除</string>
 </resources>

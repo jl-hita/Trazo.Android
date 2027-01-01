@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d set</item>
         <item quantity="other">%1$d sets</item>
     </plurals>
+    <string name="import_title">Importeren uit Strong of Hevy</string>
+    <string name="import_intro">Exporteer je gegevens als CSV-bestand in Strong of Hevy en kies het hier. Je trainingen verschijnen in je Dagboek en Voortgang; je plan verandert niet. Notities en opwarmsets worden niet geïmporteerd.</string>
+    <string name="import_choose">Bestand kiezen</string>
+    <string name="import_workouts">Trainingen: %1$d</string>
+    <string name="import_sets">Sets: %1$d</string>
+    <string name="import_range">Van %1$s tot %2$s</string>
+    <string name="import_already">Al geïmporteerd: %1$d</string>
+    <string name="import_skipped">Overgeslagen regels (opwarming, tijdsets): %1$d</string>
+    <string name="import_unit">Gewichtseenheid in het bestand</string>
+    <string name="import_unmatched">Te controleren oefeningen</string>
+    <string name="import_unmatched_note">Kies de TRAZO-oefening of houd de eigen naam: dan staat ze alleen in het Dagboek.</string>
+    <string name="import_keep">Naam behouden</string>
+    <string name="import_recognised">Herkende oefeningen: %1$d</string>
+    <string name="import_confirm">Importeren</string>
+    <string name="import_done">Geïmporteerde trainingen: %1$d</string>
+    <string name="import_nothing">Er is niets nieuws te importeren in dit bestand.</string>
+    <string name="import_unreadable">Dit bestand is geen trainingsexport uit Strong of Hevy.</string>
+    <string name="import_too_big">Het bestand is te groot.</string>
+    <string name="import_existing">Geïmporteerde geschiedenis</string>
+    <string name="import_delete">Geïmporteerde geschiedenis verwijderen</string>
+    <string name="import_delete_text">De geïmporteerde trainingen worden verwijderd. Wat je in TRAZO hebt vastgelegd blijft.</string>
+    <string name="import_delete_confirm">Verwijderen</string>
 </resources>
