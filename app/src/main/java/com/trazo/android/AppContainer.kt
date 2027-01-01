@@ -93,6 +93,8 @@ class AppContainer(context: Context) {
 
     val feedback: com.trazo.android.data.api.FeedbackApi = network.create(com.trazo.android.data.api.FeedbackApi::class.java)
 
+    val historyImport: com.trazo.android.data.api.HistoryImportApi = network.create(com.trazo.android.data.api.HistoryImportApi::class.java)
+
     val dataExport: com.trazo.android.data.api.ExportApi = network.create(com.trazo.android.data.api.ExportApi::class.java)
 
     /** Private groups: nothing of them is stored on the phone. */

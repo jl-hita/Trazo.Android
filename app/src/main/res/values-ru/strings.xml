@@ -1336,4 +1336,26 @@
         <item quantity="many">Подходов: %1$d</item>
         <item quantity="other">Подходов: %1$d</item>
     </plurals>
+    <string name="import_title">Импорт из Strong или Hevy</string>
+    <string name="import_intro">Экспортируйте данные из Strong или Hevy в файл CSV и выберите его здесь. Тренировки появятся в Дневнике и Прогрессе; ваш план не изменится. Заметки и разминочные подходы не импортируются.</string>
+    <string name="import_choose">Выбрать файл</string>
+    <string name="import_workouts">Тренировки: %1$d</string>
+    <string name="import_sets">Подходы: %1$d</string>
+    <string name="import_range">С %1$s по %2$s</string>
+    <string name="import_already">Уже импортировано: %1$d</string>
+    <string name="import_skipped">Пропущенные строки (разминка, подходы на время): %1$d</string>
+    <string name="import_unit">Единица веса в файле</string>
+    <string name="import_unmatched">Упражнения для проверки</string>
+    <string name="import_unmatched_note">Выберите упражнение TRAZO или оставьте название: тогда оно будет только в Дневнике.</string>
+    <string name="import_keep">Оставить название</string>
+    <string name="import_recognised">Распознанные упражнения: %1$d</string>
+    <string name="import_confirm">Импортировать</string>
+    <string name="import_done">Импортировано тренировок: %1$d</string>
+    <string name="import_nothing">В этом файле нет ничего нового для импорта.</string>
+    <string name="import_unreadable">Этот файл не является экспортом тренировок из Strong или Hevy.</string>
+    <string name="import_too_big">Файл слишком большой.</string>
+    <string name="import_existing">Импортированная история</string>
+    <string name="import_delete">Удалить импортированную историю</string>
+    <string name="import_delete_text">Импортированные тренировки будут удалены. Записанные в TRAZO останутся.</string>
+    <string name="import_delete_confirm">Удалить</string>
 </resources>

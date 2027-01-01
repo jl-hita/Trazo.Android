@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d σετ</item>
         <item quantity="other">%1$d σετ</item>
     </plurals>
+    <string name="import_title">Εισαγωγή από Strong ή Hevy</string>
+    <string name="import_intro">Εξαγάγετε τα δεδομένα σας ως αρχείο CSV στο Strong ή στο Hevy και επιλέξτε το εδώ. Οι προπονήσεις θα εμφανιστούν στο Ημερολόγιο και στην Πρόοδο· το πλάνο σας δεν αλλάζει. Οι σημειώσεις και τα σετ προθέρμανσης δεν εισάγονται.</string>
+    <string name="import_choose">Επιλογή αρχείου</string>
+    <string name="import_workouts">Προπονήσεις: %1$d</string>
+    <string name="import_sets">Σετ: %1$d</string>
+    <string name="import_range">Από %1$s έως %2$s</string>
+    <string name="import_already">Ήδη εισαγμένες: %1$d</string>
+    <string name="import_skipped">Γραμμές που παραλείφθηκαν (προθέρμανση, χρονομετρημένα σετ): %1$d</string>
+    <string name="import_unit">Μονάδα βάρους στο αρχείο</string>
+    <string name="import_unmatched">Ασκήσεις προς έλεγχο</string>
+    <string name="import_unmatched_note">Επιλέξτε την άσκηση του TRAZO ή κρατήστε το όνομά της: τότε θα εμφανίζεται μόνο στο Ημερολόγιο.</string>
+    <string name="import_keep">Διατήρηση ονόματος</string>
+    <string name="import_recognised">Αναγνωρισμένες ασκήσεις: %1$d</string>
+    <string name="import_confirm">Εισαγωγή</string>
+    <string name="import_done">Προπονήσεις που εισήχθησαν: %1$d</string>
+    <string name="import_nothing">Δεν υπάρχει κάτι νέο για εισαγωγή σε αυτό το αρχείο.</string>
+    <string name="import_unreadable">Το αρχείο δεν είναι εξαγωγή προπονήσεων από Strong ή Hevy.</string>
+    <string name="import_too_big">Το αρχείο είναι πολύ μεγάλο.</string>
+    <string name="import_existing">Εισαγμένο ιστορικό</string>
+    <string name="import_delete">Διαγραφή εισαγμένου ιστορικού</string>
+    <string name="import_delete_text">Οι εισαγμένες προπονήσεις θα αφαιρεθούν. Όσες καταγράψατε στο TRAZO παραμένουν.</string>
+    <string name="import_delete_confirm">Διαγραφή</string>
 </resources>

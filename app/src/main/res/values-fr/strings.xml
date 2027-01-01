@@ -1327,4 +1327,26 @@
         <item quantity="many">%1$d séries</item>
         <item quantity="other">%1$d séries</item>
     </plurals>
+    <string name="import_title">Importer de Strong ou Hevy</string>
+    <string name="import_intro">Exportez vos données au format CSV dans Strong ou Hevy et choisissez le fichier ici. Vos séances apparaîtront dans le Journal et la Progression ; votre programme ne change pas. Les notes et les séries d’échauffement ne sont pas importées.</string>
+    <string name="import_choose">Choisir un fichier</string>
+    <string name="import_workouts">Séances : %1$d</string>
+    <string name="import_sets">Séries : %1$d</string>
+    <string name="import_range">Du %1$s au %2$s</string>
+    <string name="import_already">Déjà importées : %1$d</string>
+    <string name="import_skipped">Lignes ignorées (échauffements, séries chronométrées) : %1$d</string>
+    <string name="import_unit">Unité de poids du fichier</string>
+    <string name="import_unmatched">Exercices à vérifier</string>
+    <string name="import_unmatched_note">Choisissez l’exercice TRAZO ou gardez son nom : il n’apparaîtra alors que dans le Journal.</string>
+    <string name="import_keep">Garder son nom</string>
+    <string name="import_recognised">Exercices reconnus : %1$d</string>
+    <string name="import_confirm">Importer</string>
+    <string name="import_done">Séances importées : %1$d</string>
+    <string name="import_nothing">Il n’y a rien de nouveau à importer dans ce fichier.</string>
+    <string name="import_unreadable">Ce fichier n’est pas un export de séances de Strong ou Hevy.</string>
+    <string name="import_too_big">Le fichier est trop volumineux.</string>
+    <string name="import_existing">Historique importé</string>
+    <string name="import_delete">Supprimer l’historique importé</string>
+    <string name="import_delete_text">Les séances importées seront supprimées. Celles que vous avez enregistrées dans TRAZO restent.</string>
+    <string name="import_delete_confirm">Supprimer</string>
 </resources>

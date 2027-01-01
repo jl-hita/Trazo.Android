@@ -1364,4 +1364,26 @@
         <item quantity="one">%1$d set</item>
         <item quantity="other">%1$d sets</item>
     </plurals>
+    <string name="import_title">Import from Strong or Hevy</string>
+    <string name="import_intro">Export your data as a CSV file in Strong or Hevy and choose it here. Your workouts will appear in your Diary and Progress; your plan does not change. Notes and warm-up sets are left out.</string>
+    <string name="import_choose">Choose file</string>
+    <string name="import_workouts">Workouts: %1$d</string>
+    <string name="import_sets">Sets: %1$d</string>
+    <string name="import_range">From %1$s to %2$s</string>
+    <string name="import_already">Already imported: %1$d</string>
+    <string name="import_skipped">Rows left out (warm-ups, timed sets): %1$d</string>
+    <string name="import_unit">Weight unit in the file</string>
+    <string name="import_unmatched">Exercises to review</string>
+    <string name="import_unmatched_note">Choose the TRAZO exercise, or keep its own name: it will then appear only in the Diary.</string>
+    <string name="import_keep">Keep its name</string>
+    <string name="import_recognised">Recognised exercises: %1$d</string>
+    <string name="import_confirm">Import</string>
+    <string name="import_done">Workouts imported: %1$d</string>
+    <string name="import_nothing">There is nothing new to import in this file.</string>
+    <string name="import_unreadable">This file is not a workout export from Strong or Hevy.</string>
+    <string name="import_too_big">The file is too large.</string>
+    <string name="import_existing">Imported history</string>
+    <string name="import_delete">Delete imported history</string>
+    <string name="import_delete_text">The imported workouts will be removed. The ones you logged in TRAZO stay.</string>
+    <string name="import_delete_confirm">Delete</string>
 </resources>

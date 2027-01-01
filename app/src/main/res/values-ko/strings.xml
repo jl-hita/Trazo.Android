@@ -1309,4 +1309,26 @@
     <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
         <item quantity="other">%1$d세트</item>
     </plurals>
+    <string name="import_title">Strong 또는 Hevy에서 가져오기</string>
+    <string name="import_intro">Strong이나 Hevy에서 데이터를 CSV 파일로 내보낸 뒤 여기에서 선택하세요. 운동은 일지와 진행 상황에 표시되며 계획은 바뀌지 않습니다. 메모와 워밍업 세트는 가져오지 않습니다.</string>
+    <string name="import_choose">파일 선택</string>
+    <string name="import_workouts">운동: %1$d</string>
+    <string name="import_sets">세트: %1$d</string>
+    <string name="import_range">%1$s ~ %2$s</string>
+    <string name="import_already">이미 가져옴: %1$d</string>
+    <string name="import_skipped">제외된 행(워밍업, 시간 세트): %1$d</string>
+    <string name="import_unit">파일의 무게 단위</string>
+    <string name="import_unmatched">확인할 종목</string>
+    <string name="import_unmatched_note">TRAZO 종목을 선택하거나 원래 이름을 유지하세요. 유지하면 일지에만 표시됩니다.</string>
+    <string name="import_keep">원래 이름 유지</string>
+    <string name="import_recognised">인식한 종목: %1$d</string>
+    <string name="import_confirm">가져오기</string>
+    <string name="import_done">가져온 운동: %1$d</string>
+    <string name="import_nothing">이 파일에는 새로 가져올 항목이 없습니다.</string>
+    <string name="import_unreadable">이 파일은 Strong 또는 Hevy의 운동 내보내기 파일이 아닙니다.</string>
+    <string name="import_too_big">파일이 너무 큽니다.</string>
+    <string name="import_existing">가져온 기록</string>
+    <string name="import_delete">가져온 기록 삭제</string>
+    <string name="import_delete_text">가져온 운동이 삭제됩니다. TRAZO에 기록한 운동은 남습니다.</string>
+    <string name="import_delete_confirm">삭제</string>
 </resources>

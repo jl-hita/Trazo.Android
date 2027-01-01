@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d set</item>
         <item quantity="other">%1$d set</item>
     </plurals>
+    <string name="import_title">Importera från Strong eller Hevy</string>
+    <string name="import_intro">Exportera dina data som CSV-fil i Strong eller Hevy och välj den här. Dina pass visas i Dagboken och Framsteg; din plan ändras inte. Anteckningar och uppvärmningsset importeras inte.</string>
+    <string name="import_choose">Välj fil</string>
+    <string name="import_workouts">Pass: %1$d</string>
+    <string name="import_sets">Set: %1$d</string>
+    <string name="import_range">Från %1$s till %2$s</string>
+    <string name="import_already">Redan importerade: %1$d</string>
+    <string name="import_skipped">Utelämnade rader (uppvärmning, tidsset): %1$d</string>
+    <string name="import_unit">Viktenhet i filen</string>
+    <string name="import_unmatched">Övningar att granska</string>
+    <string name="import_unmatched_note">Välj TRAZO-övningen eller behåll namnet: då visas den bara i Dagboken.</string>
+    <string name="import_keep">Behåll namnet</string>
+    <string name="import_recognised">Igenkända övningar: %1$d</string>
+    <string name="import_confirm">Importera</string>
+    <string name="import_done">Importerade pass: %1$d</string>
+    <string name="import_nothing">Det finns inget nytt att importera i filen.</string>
+    <string name="import_unreadable">Filen är inte en träningsexport från Strong eller Hevy.</string>
+    <string name="import_too_big">Filen är för stor.</string>
+    <string name="import_existing">Importerad historik</string>
+    <string name="import_delete">Ta bort importerad historik</string>
+    <string name="import_delete_text">De importerade passen tas bort. De du loggat i TRAZO finns kvar.</string>
+    <string name="import_delete_confirm">Ta bort</string>
 </resources>

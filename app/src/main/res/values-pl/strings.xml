@@ -1336,4 +1336,26 @@
         <item quantity="many">Serie: %1$d</item>
         <item quantity="other">Serie: %1$d</item>
     </plurals>
+    <string name="import_title">Importuj ze Strong lub Hevy</string>
+    <string name="import_intro">Wyeksportuj dane jako plik CSV w Strong lub Hevy i wybierz go tutaj. Treningi pojawią się w Dzienniku i Postępach; Twój plan się nie zmieni. Notatki i serie rozgrzewkowe nie są importowane.</string>
+    <string name="import_choose">Wybierz plik</string>
+    <string name="import_workouts">Treningi: %1$d</string>
+    <string name="import_sets">Serie: %1$d</string>
+    <string name="import_range">Od %1$s do %2$s</string>
+    <string name="import_already">Już zaimportowane: %1$d</string>
+    <string name="import_skipped">Pominięte wiersze (rozgrzewki, serie na czas): %1$d</string>
+    <string name="import_unit">Jednostka ciężaru w pliku</string>
+    <string name="import_unmatched">Ćwiczenia do sprawdzenia</string>
+    <string name="import_unmatched_note">Wybierz ćwiczenie z TRAZO albo zachowaj jego nazwę: wtedy pojawi się tylko w Dzienniku.</string>
+    <string name="import_keep">Zachowaj nazwę</string>
+    <string name="import_recognised">Rozpoznane ćwiczenia: %1$d</string>
+    <string name="import_confirm">Importuj</string>
+    <string name="import_done">Zaimportowane treningi: %1$d</string>
+    <string name="import_nothing">W tym pliku nie ma nic nowego do zaimportowania.</string>
+    <string name="import_unreadable">Ten plik nie jest eksportem treningów ze Strong ani Hevy.</string>
+    <string name="import_too_big">Plik jest za duży.</string>
+    <string name="import_existing">Zaimportowana historia</string>
+    <string name="import_delete">Usuń zaimportowaną historię</string>
+    <string name="import_delete_text">Zaimportowane treningi zostaną usunięte. Zapisane w TRAZO zostaną.</string>
+    <string name="import_delete_confirm">Usuń</string>
 </resources>

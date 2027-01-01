@@ -1354,4 +1354,26 @@
         <item quantity="many">%1$d مجموعة</item>
         <item quantity="other">%1$d مجموعة</item>
     </plurals>
+    <string name="import_title">الاستيراد من Strong أو Hevy</string>
+    <string name="import_intro">صدّر بياناتك كملف CSV من Strong أو Hevy واختره هنا. ستظهر تمارينك في اليوميات والتقدم، ولن تتغير خطتك. لا تُستورد الملاحظات ولا مجموعات الإحماء.</string>
+    <string name="import_choose">اختيار ملف</string>
+    <string name="import_workouts">الحصص: %1$d</string>
+    <string name="import_sets">المجموعات: %1$d</string>
+    <string name="import_range">من %1$s إلى %2$s</string>
+    <string name="import_already">المستوردة سابقًا: %1$d</string>
+    <string name="import_skipped">الأسطر المستبعدة (الإحماء والمجموعات الزمنية): %1$d</string>
+    <string name="import_unit">وحدة الوزن في الملف</string>
+    <string name="import_unmatched">تمارين تحتاج إلى مراجعة</string>
+    <string name="import_unmatched_note">اختر تمرين TRAZO أو احتفظ باسمه: عندها يظهر في اليوميات فقط.</string>
+    <string name="import_keep">الاحتفاظ بالاسم</string>
+    <string name="import_recognised">التمارين المتعرَّف عليها: %1$d</string>
+    <string name="import_confirm">استيراد</string>
+    <string name="import_done">الحصص المستوردة: %1$d</string>
+    <string name="import_nothing">لا يوجد جديد لاستيراده في هذا الملف.</string>
+    <string name="import_unreadable">هذا الملف ليس تصدير تمارين من Strong أو Hevy.</string>
+    <string name="import_too_big">الملف كبير جدًا.</string>
+    <string name="import_existing">السجل المستورد</string>
+    <string name="import_delete">حذف السجل المستورد</string>
+    <string name="import_delete_text">ستُحذف الحصص المستوردة. وتبقى التي سجلتها في TRAZO.</string>
+    <string name="import_delete_confirm">حذف</string>
 </resources>

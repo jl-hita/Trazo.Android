@@ -1336,4 +1336,26 @@
         <item quantity="few">Serij: %1$d</item>
         <item quantity="other">Serij: %1$d</item>
     </plurals>
+    <string name="import_title">Uvoz iz Strong ali Hevy</string>
+    <string name="import_intro">V aplikaciji Strong ali Hevy izvozite podatke kot datoteko CSV in jo izberite tukaj. Vadbe se prikažejo v Dnevniku in Napredku; vaš načrt se ne spremeni. Opombe in ogrevalne serije se ne uvozijo.</string>
+    <string name="import_choose">Izberi datoteko</string>
+    <string name="import_workouts">Vadbe: %1$d</string>
+    <string name="import_sets">Serije: %1$d</string>
+    <string name="import_range">Od %1$s do %2$s</string>
+    <string name="import_already">Že uvoženo: %1$d</string>
+    <string name="import_skipped">Izpuščene vrstice (ogrevanje, časovne serije): %1$d</string>
+    <string name="import_unit">Enota teže v datoteki</string>
+    <string name="import_unmatched">Vaje za pregled</string>
+    <string name="import_unmatched_note">Izberite vajo iz TRAZO ali obdržite njeno ime: potem bo le v Dnevniku.</string>
+    <string name="import_keep">Obdrži ime</string>
+    <string name="import_recognised">Prepoznane vaje: %1$d</string>
+    <string name="import_confirm">Uvozi</string>
+    <string name="import_done">Uvožene vadbe: %1$d</string>
+    <string name="import_nothing">V tej datoteki ni nič novega za uvoz.</string>
+    <string name="import_unreadable">Ta datoteka ni izvoz vadb iz aplikacije Strong ali Hevy.</string>
+    <string name="import_too_big">Datoteka je prevelika.</string>
+    <string name="import_existing">Uvožena zgodovina</string>
+    <string name="import_delete">Izbriši uvoženo zgodovino</string>
+    <string name="import_delete_text">Uvožene vadbe bodo odstranjene. Tiste, vpisane v TRAZO, ostanejo.</string>
+    <string name="import_delete_confirm">Izbriši</string>
 </resources>

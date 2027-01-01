@@ -1336,4 +1336,26 @@
         <item quantity="many">Sérií: %1$d</item>
         <item quantity="other">Sérií: %1$d</item>
     </plurals>
+    <string name="import_title">Import ze Strong nebo Hevy</string>
+    <string name="import_intro">Exportujte data jako soubor CSV ve Strong nebo Hevy a vyberte ho zde. Tréninky se zobrazí v Deníku a Pokroku; váš plán se nezmění. Poznámky a zahřívací série se neimportují.</string>
+    <string name="import_choose">Vybrat soubor</string>
+    <string name="import_workouts">Tréninky: %1$d</string>
+    <string name="import_sets">Série: %1$d</string>
+    <string name="import_range">Od %1$s do %2$s</string>
+    <string name="import_already">Již importované: %1$d</string>
+    <string name="import_skipped">Vynechané řádky (zahřátí, série na čas): %1$d</string>
+    <string name="import_unit">Jednotka váhy v souboru</string>
+    <string name="import_unmatched">Cviky ke kontrole</string>
+    <string name="import_unmatched_note">Vyberte cvik z TRAZO, nebo ponechte jeho název: pak se zobrazí jen v Deníku.</string>
+    <string name="import_keep">Ponechat název</string>
+    <string name="import_recognised">Rozpoznané cviky: %1$d</string>
+    <string name="import_confirm">Importovat</string>
+    <string name="import_done">Importované tréninky: %1$d</string>
+    <string name="import_nothing">V tomto souboru není nic nového k importu.</string>
+    <string name="import_unreadable">Tento soubor není export tréninků ze Strong ani Hevy.</string>
+    <string name="import_too_big">Soubor je příliš velký.</string>
+    <string name="import_existing">Importovaná historie</string>
+    <string name="import_delete">Smazat importovanou historii</string>
+    <string name="import_delete_text">Importované tréninky budou odstraněny. Ty zapsané v TRAZO zůstanou.</string>
+    <string name="import_delete_confirm">Smazat</string>
 </resources>

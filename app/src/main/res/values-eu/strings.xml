@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d serie</item>
         <item quantity="other">%1$d serie</item>
     </plurals>
+    <string name="import_title">Inportatu Strong edo Hevy-tik</string>
+    <string name="import_intro">Esportatu zure datuak CSV fitxategi gisa Strong edo Hevy-n eta aukeratu hemen. Zure entrenamenduak Egunkarian eta Aurrerapenean agertuko dira; zure plana ez da aldatzen. Oharrak eta beroketa-serieak ez dira inportatzen.</string>
+    <string name="import_choose">Aukeratu fitxategia</string>
+    <string name="import_workouts">Entrenamenduak: %1$d</string>
+    <string name="import_sets">Serieak: %1$d</string>
+    <string name="import_range">%1$s – %2$s</string>
+    <string name="import_already">Lehendik inportatuak: %1$d</string>
+    <string name="import_skipped">Baztertutako errenkadak (beroketak, denborazko serieak): %1$d</string>
+    <string name="import_unit">Fitxategiko pisu-unitatea</string>
+    <string name="import_unmatched">Berrikusteko ariketak</string>
+    <string name="import_unmatched_note">Aukeratu TRAZOko ariketa edo utzi bere izena: orduan Egunkarian bakarrik agertuko da.</string>
+    <string name="import_keep">Utzi bere izena</string>
+    <string name="import_recognised">Ezagututako ariketak: %1$d</string>
+    <string name="import_confirm">Inportatu</string>
+    <string name="import_done">Inportatutako entrenamenduak: %1$d</string>
+    <string name="import_nothing">Fitxategi honetan ez dago inportatzeko ezer berririk.</string>
+    <string name="import_unreadable">Fitxategi hau ez da Strong edo Hevy-ko entrenamendu-esportazio bat.</string>
+    <string name="import_too_big">Fitxategia handiegia da.</string>
+    <string name="import_existing">Inportatutako historiala</string>
+    <string name="import_delete">Ezabatu inportatutako historiala</string>
+    <string name="import_delete_text">Inportatutako entrenamenduak ezabatuko dira. TRAZOn erregistratutakoak gelditzen dira.</string>
+    <string name="import_delete_confirm">Ezabatu</string>
 </resources>

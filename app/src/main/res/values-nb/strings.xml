@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d sett</item>
         <item quantity="other">%1$d sett</item>
     </plurals>
+    <string name="import_title">Importer fra Strong eller Hevy</string>
+    <string name="import_intro">Eksporter dataene dine som CSV-fil i Strong eller Hevy og velg den her. Øktene vises i Dagboken og Fremgang; planen din endres ikke. Notater og oppvarmingssett importeres ikke.</string>
+    <string name="import_choose">Velg fil</string>
+    <string name="import_workouts">Økter: %1$d</string>
+    <string name="import_sets">Sett: %1$d</string>
+    <string name="import_range">Fra %1$s til %2$s</string>
+    <string name="import_already">Allerede importert: %1$d</string>
+    <string name="import_skipped">Utelatte rader (oppvarming, tidssett): %1$d</string>
+    <string name="import_unit">Vektenhet i filen</string>
+    <string name="import_unmatched">Øvelser å se over</string>
+    <string name="import_unmatched_note">Velg TRAZO-øvelsen, eller behold navnet: da vises den bare i Dagboken.</string>
+    <string name="import_keep">Behold navnet</string>
+    <string name="import_recognised">Gjenkjente øvelser: %1$d</string>
+    <string name="import_confirm">Importer</string>
+    <string name="import_done">Importerte økter: %1$d</string>
+    <string name="import_nothing">Det er ingenting nytt å importere i denne filen.</string>
+    <string name="import_unreadable">Filen er ikke en økteksport fra Strong eller Hevy.</string>
+    <string name="import_too_big">Filen er for stor.</string>
+    <string name="import_existing">Importert historikk</string>
+    <string name="import_delete">Slett importert historikk</string>
+    <string name="import_delete_text">De importerte øktene fjernes. De du har loggført i TRAZO, blir.</string>
+    <string name="import_delete_confirm">Slett</string>
 </resources>

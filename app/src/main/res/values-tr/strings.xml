@@ -1318,4 +1318,26 @@
         <item quantity="one">%1$d set</item>
         <item quantity="other">%1$d set</item>
     </plurals>
+    <string name="import_title">Strong veya Hevy\'den aktar</string>
+    <string name="import_intro">Strong veya Hevy\'de verilerinizi CSV dosyası olarak dışa aktarın ve buradan seçin. Antrenmanlarınız Günlük ve İlerleme bölümlerinde görünür; planınız değişmez. Notlar ve ısınma setleri aktarılmaz.</string>
+    <string name="import_choose">Dosya seç</string>
+    <string name="import_workouts">Antrenman: %1$d</string>
+    <string name="import_sets">Set: %1$d</string>
+    <string name="import_range">%1$s – %2$s</string>
+    <string name="import_already">Daha önce aktarılan: %1$d</string>
+    <string name="import_skipped">Atlanan satırlar (ısınma, süreli setler): %1$d</string>
+    <string name="import_unit">Dosyadaki ağırlık birimi</string>
+    <string name="import_unmatched">Gözden geçirilecek hareketler</string>
+    <string name="import_unmatched_note">TRAZO hareketini seçin veya kendi adını koruyun: o zaman yalnızca Günlük\'te görünür.</string>
+    <string name="import_keep">Adını koru</string>
+    <string name="import_recognised">Tanınan hareketler: %1$d</string>
+    <string name="import_confirm">Aktar</string>
+    <string name="import_done">Aktarılan antrenman: %1$d</string>
+    <string name="import_nothing">Bu dosyada aktarılacak yeni bir şey yok.</string>
+    <string name="import_unreadable">Bu dosya Strong veya Hevy antrenman dışa aktarımı değil.</string>
+    <string name="import_too_big">Dosya çok büyük.</string>
+    <string name="import_existing">Aktarılan geçmiş</string>
+    <string name="import_delete">Aktarılan geçmişi sil</string>
+    <string name="import_delete_text">Aktarılan antrenmanlar silinir. TRAZO\'da kaydettikleriniz kalır.</string>
+    <string name="import_delete_confirm">Sil</string>
 </resources>

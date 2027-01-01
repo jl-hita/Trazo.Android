@@ -1327,4 +1327,26 @@
         <item quantity="many">%1$d serie</item>
         <item quantity="other">%1$d serie</item>
     </plurals>
+    <string name="import_title">Importa da Strong o Hevy</string>
+    <string name="import_intro">Esporta i tuoi dati come file CSV in Strong o Hevy e sceglilo qui. I tuoi allenamenti compariranno nel Diario e nei Progressi; il tuo piano non cambia. Note e serie di riscaldamento non vengono importate.</string>
+    <string name="import_choose">Scegli file</string>
+    <string name="import_workouts">Allenamenti: %1$d</string>
+    <string name="import_sets">Serie: %1$d</string>
+    <string name="import_range">Dal %1$s al %2$s</string>
+    <string name="import_already">Già importati: %1$d</string>
+    <string name="import_skipped">Righe escluse (riscaldamenti, serie a tempo): %1$d</string>
+    <string name="import_unit">Unità di peso del file</string>
+    <string name="import_unmatched">Esercizi da controllare</string>
+    <string name="import_unmatched_note">Scegli l’esercizio di TRAZO o mantieni il suo nome: comparirà solo nel Diario.</string>
+    <string name="import_keep">Mantieni il nome</string>
+    <string name="import_recognised">Esercizi riconosciuti: %1$d</string>
+    <string name="import_confirm">Importa</string>
+    <string name="import_done">Allenamenti importati: %1$d</string>
+    <string name="import_nothing">In questo file non c’è nulla di nuovo da importare.</string>
+    <string name="import_unreadable">Questo file non è un’esportazione di allenamenti di Strong o Hevy.</string>
+    <string name="import_too_big">Il file è troppo grande.</string>
+    <string name="import_existing">Cronologia importata</string>
+    <string name="import_delete">Elimina la cronologia importata</string>
+    <string name="import_delete_text">Gli allenamenti importati verranno rimossi. Quelli registrati in TRAZO restano.</string>
+    <string name="import_delete_confirm">Elimina</string>
 </resources>
