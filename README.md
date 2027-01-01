@@ -21,20 +21,22 @@ TRAZO helps lifters follow a structured programme, record each session and track
 - **Structured training.** Macrocycle phases, training blocks, weekly schedules and exercise prescriptions are presented in the app.
 - **Workout tracking.** Record sets, repetitions, loads, RIR and session feedback. Workouts can be logged for the day they actually took place, including previous days.
 - **Journal, analysis and sporting profile.** A calendar of every workout, any period beside an equivalent one, week, month and year summaries, milestones and image cards the user chooses to share. The figures come from the backend (`docs/training-journal.md` there); a server without those routes is reported as not offering them yet.
+- **Import workout history.** Import CSV exports from Strong or Hevy from the Account screen. The app previews the file, lets the user match exercises that cannot be recognised confidently, and supports removing the imported history. Imported workouts appear in the journal and progress views, but remain separate from TRAZO workout logs and are not used by plan generation, progression or adaptation.
 - **Progression and adaptation.** The backend uses training history and feedback to adjust upcoming loads, volume and intensity. The app displays those decisions and their context.
 - **Exercise catalogue.** Browse and filter exercises, inspect details and replace an exercise with a suitable alternative.
 - **Flexible scheduling.** Plans can use a calendar or rotate sessions in sequence, without fixed weekdays.
+- **Home-screen widget.** Shows the next session using the plan stored on the device. Its account-specific content is cleared on sign-out.
 - **Account and communication.** Email/password and Google sign-in, email verification, password recovery, optional TOTP two-factor authentication, review requests and conversations. The account can be deleted from the Account screen (with the password or a fresh Google sign-in, plus the 2FA code when enabled), and the privacy policy and terms of use are linked there and on the sign-in screen.
 - **Referrals and subscriptions.** Referral invitations and reward status, with Google Play Billing integration and subscription access controlled by the backend. Paid access enforcement is configurable and is off by default.
 - **Notifications.** Firebase Cloud Messaging delivers review updates and announcements. Firebase configuration is supplied by the API at runtime.
-- **Language support.** The UI is translated into 29 languages: English, Spanish, Catalan, Galician, Basque, Brazilian Portuguese, French, Italian, German, Dutch (also offered as Flemish), Danish, Norwegian Bokmål, Swedish, Finnish, Polish, Czech, Slovak, Slovenian, Croatian, Serbian (Latin alphabet), Bosnian, Macedonian, Russian, Greek, Turkish, Arabic, Simplified Chinese, Japanese and Korean. English is the fallback for any other device language. Translations have not been reviewed by native speakers yet. Weights and decimals follow the decimal separator of the app language, and the API is asked in the app language with English as the fallback.
+- **Language support.** The UI is translated into 29 languages: English, Spanish, Catalan, Galician, Basque, Brazilian Portuguese, French, Italian, German, Dutch (also offered as Flemish), Danish, Norwegian Bokmål, Swedish, Finnish, Polish, Czech, Slovak, Slovenian, Croatian, Serbian (Latin alphabet), Bosnian, Macedonian, Russian, Greek, Turkish, Arabic, Simplified Chinese, Japanese and Korean. English is the fallback for any other device language. Translations have not been reviewed by native speakers yet. Weights and decimals follow the decimal separator of the app language. The app sends its language preference to the API; server-generated explanatory text is currently available in Spanish and English, with English used as the fallback for other languages.
 
 ## Technical overview
 
 | Area | Implementation |
 | --- | --- |
 | Language | Kotlin |
-| UI | Jetpack Compose, Material 3 |
+| UI | Jetpack Compose, Material 3, Manrope typeface and TRAZO brand palette |
 | Networking | Retrofit, OkHttp |
 | Async work | Kotlin Coroutines |
 | Navigation | Navigation Compose |
@@ -46,6 +48,8 @@ TRAZO helps lifters follow a structured programme, record each session and track
 | Minimum Android version | Android 8.0 (API 26) |
 
 The application uses a versioned REST API. The backend owns the training rules and validates subscription access; the Android client is responsible for interaction, local workout state and presenting the server's responses.
+
+The visual system uses Manrope typography, a navy base with blue action accents and teal for decisions made by TRAZO, plus a restrained logo mark and consistent tonal surfaces across light and dark themes. Workout layouts are designed to keep set entry usable on short and landscape screens.
 
 ## Local development
 
