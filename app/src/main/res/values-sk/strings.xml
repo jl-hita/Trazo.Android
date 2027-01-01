@@ -1358,4 +1358,5 @@
     <string name="import_delete">Vymazať importovanú históriu</string>
     <string name="import_delete_text">Importované tréningy sa odstránia. Tie zapísané v TRAZO zostanú.</string>
     <string name="import_delete_confirm">Vymazať</string>
+    <string name="exercise_history_empty">Tento cvik ste ešte nezaznamenali.</string>
 </resources>

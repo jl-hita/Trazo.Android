@@ -1349,4 +1349,5 @@
     <string name="import_delete">Elimina la cronologia importata</string>
     <string name="import_delete_text">Gli allenamenti importati verranno rimossi. Quelli registrati in TRAZO restano.</string>
     <string name="import_delete_confirm">Elimina</string>
+    <string name="exercise_history_empty">Non hai ancora registrato questo esercizio.</string>
 </resources>

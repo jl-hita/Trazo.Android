@@ -1340,4 +1340,5 @@
     <string name="import_delete">Borrar o historial importado</string>
     <string name="import_delete_text">Eliminaranse os adestramentos importados. Os que rexistraches en TRAZO quedan.</string>
     <string name="import_delete_confirm">Borrar</string>
+    <string name="exercise_history_empty">Aínda non rexistraches este exercicio.</string>
 </resources>

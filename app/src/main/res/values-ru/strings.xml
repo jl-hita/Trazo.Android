@@ -1358,4 +1358,5 @@
     <string name="import_delete">Удалить импортированную историю</string>
     <string name="import_delete_text">Импортированные тренировки будут удалены. Записанные в TRAZO останутся.</string>
     <string name="import_delete_confirm">Удалить</string>
+    <string name="exercise_history_empty">Вы ещё не записывали это упражнение.</string>
 </resources>

@@ -1331,4 +1331,5 @@
     <string name="import_delete">取り込んだ履歴を削除</string>
     <string name="import_delete_text">取り込んだトレーニングは削除されます。TRAZOで記録した分は残ります。</string>
     <string name="import_delete_confirm">削除</string>
+    <string name="exercise_history_empty">この種目はまだ記録していません。</string>
 </resources>

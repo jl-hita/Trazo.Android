@@ -1376,4 +1376,5 @@
     <string name="import_delete">حذف السجل المستورد</string>
     <string name="import_delete_text">ستُحذف الحصص المستوردة. وتبقى التي سجلتها في TRAZO.</string>
     <string name="import_delete_confirm">حذف</string>
+    <string name="exercise_history_empty">لم تسجّل هذا التمرين بعد.</string>
 </resources>

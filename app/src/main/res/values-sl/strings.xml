@@ -1358,4 +1358,5 @@
     <string name="import_delete">Izbriši uvoženo zgodovino</string>
     <string name="import_delete_text">Uvožene vadbe bodo odstranjene. Tiste, vpisane v TRAZO, ostanejo.</string>
     <string name="import_delete_confirm">Izbriši</string>
+    <string name="exercise_history_empty">Te vaje še niste zabeležili.</string>
 </resources>

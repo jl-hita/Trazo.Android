@@ -64,6 +64,7 @@ import com.trazo.android.ui.community.*
 import com.trazo.android.ui.catalog.CatalogViewModel
 import com.trazo.android.ui.catalog.ExerciseDetailScreen
 import com.trazo.android.ui.catalog.ExerciseDetailViewModel
+import com.trazo.android.ui.catalog.LocalExerciseHistory
 import com.trazo.android.ui.common.LoadingBox
 import com.trazo.android.ui.onboarding.OnboardingScreen
 import com.trazo.android.ui.onboarding.OnboardingViewModel
@@ -301,7 +302,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
             }
             Box(Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.TopCenter) {
             Box(Modifier.widthIn(max = CONTENT_MAX_WIDTH).fillMaxSize()) {
-            CompositionLocalProvider(LocalOfflineCopy provides c.offlineCache.serving) {
+            CompositionLocalProvider(LocalOfflineCopy provides c.offlineCache.serving, LocalExerciseHistory provides c.plans::progress) {
             NavHost(nav, startDestination = Routes.PLAN) {
                 composable(Routes.PLAN) {
                     val state by planVm.state.collectAsStateWithLifecycle()

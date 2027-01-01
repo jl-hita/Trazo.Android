@@ -1340,4 +1340,5 @@
     <string name="import_delete">Poista tuotu historia</string>
     <string name="import_delete_text">Tuodut treenit poistetaan. TRAZOon kirjaamasi säilyvät.</string>
     <string name="import_delete_confirm">Poista</string>
+    <string name="exercise_history_empty">Et ole vielä kirjannut tätä liikettä.</string>
 </resources>

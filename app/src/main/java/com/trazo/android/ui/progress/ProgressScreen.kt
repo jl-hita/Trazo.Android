@@ -300,16 +300,20 @@ private fun ExerciseCard(e: ExerciseProgress, expanded: Boolean, onToggle: () ->
             listOf(best, stringResource(R.string.progress_sessions, e.sessions), formatDate(e.lastDate)).filter { it.isNotEmpty() }.joinToString(" · "),
             color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
         )
-        if (expanded) {
-            if (e.points.size > 1) ExerciseChart(e.points, useEstimate = e.bestEstimatedOneRepMaxKg != null)
-            e.points.takeLast(5).reversed().forEach { p ->
-                Text(
-                    formatDate(p.date) + ": " + (if (p.topWeightKg > 0) formatKgText(p.topWeightKg) + " kg × " else "") + p.repsAtTop +
-                        " · " + pluralStringResource(R.plurals.progress_sets, p.sets, p.sets),
-                    style = MaterialTheme.typography.bodySmall
-                )
-            }
-        }
+        if (expanded) ExercisePointList(e)
+    }
+}
+
+/** The chart and the latest workouts of one exercise: the same here and on the exercise's own page. */
+@Composable
+internal fun ExercisePointList(e: ExerciseProgress) {
+    if (e.points.size > 1) ExerciseChart(e.points, useEstimate = e.bestEstimatedOneRepMaxKg != null)
+    e.points.takeLast(5).reversed().forEach { p ->
+        Text(
+            formatDate(p.date) + ": " + (if (p.topWeightKg > 0) formatKgText(p.topWeightKg) + " kg × " else "") + p.repsAtTop +
+                " · " + pluralStringResource(R.plurals.progress_sets, p.sets, p.sets),
+            style = MaterialTheme.typography.bodySmall
+        )
     }
 }
 
