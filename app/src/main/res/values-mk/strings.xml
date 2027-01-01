@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">План</string>
     <string name="nav_catalog">Вежби</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Цел: %1$s kg</string>
     <string name="session_warmup">Серии за загревање: %1$d</string>
     <string name="session_first_load">Сè уште нема целна тежина: ја избираш сам во првата серија.</string>
-    <string name="workout_first_load">Прв пат со оваа вежба: избери тежина со која правиш %1$d–%2$d повторувања, а ти остануваат две во резерва.</string>
+    <string name="workout_first_load">Прв пат со оваа вежба: изберете тежина за %1$d–%2$d повторувања и оставете во резерва колку што покажува RIR.</string>
     <string name="workout_next_lighter">Првата серија беше потешка од планираното: за останатите земи ја првата полесна тежина што ја имаш.</string>
     <string name="workout_next_heavier">Првата серија беше многу полесна од планираното: за останатите земи ја првата потешка тежина, ако скокот не е голем.</string>
     <string name="workout_guidance_next">Следниот пат можеш да качиш: земи ја првата потешка тежина што ја имаш. Ако скокот е голем, задржи го оптоварувањето и додај повторувања.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Телесна тежина</string>
     <string name="exercise_mode_loadable">Телесна тежина + опционална тежина</string>
     <string name="exercise_mode_assisted">Со помош на машина</string>
-    <string name="workout_first_bodyweight">Прв пат со оваа вежба: направи %1$d–%2$d повторувања по серија, а да ти останат две во резерва.</string>
-    <string name="workout_first_assisted">Прв пат со оваа вежба: избери помош со која правиш %1$d–%2$d повторувања, а ти остануваат две во резерва.</string>
+    <string name="workout_first_bodyweight">Прв пат со оваа вежба: направете %1$d–%2$d повторувања по серија и оставете во резерва колку што покажува RIR.</string>
+    <string name="workout_first_assisted">Прв пат со оваа вежба: изберете помош за %1$d–%2$d повторувања и оставете во резерва колку што покажува RIR.</string>
     <string name="session_swapped">Заменето</string>
     <string name="session_view_exercise">Прикажи ја вежбата</string>
     <string name="workout_title">Тренинг</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Преглед на тренингот</string>
     <string name="finish_suggested_load">Предложена тежина: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">ТРЕНИРАЈ · ПОДОБРУВАЈ СЕ · НАПРЕДУВАЈ</string>
     <string name="login_email">Е-пошта</string>
     <string name="login_password">Лозинка</string>
     <string name="login_name">Име</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">Додајте барем еден ден за тренинг.</string>
     <string name="manual_need_exercise">Секоја рутина треба барем една вежба.</string>
     <string name="expl_f_lost_more">Беа разгледани и, меѓу другите: %1$s.</string>
-    <string name="finish_minutes">Минути</string>
     <string name="exercise_options">Опции за вежбата</string>
     <string name="workout_warmup_suggested">Предлог: %1$s</string>
     <string name="plates_title">Тегови</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Следен тренинг</string>
     <string name="widget_description">Вашиот следен планиран тренинг на почетниот екран.</string>
     <string name="widget_open">Отворете TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Серија</item>
+        <item quantity="other">Серии</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Вежба</item>
+        <item quantity="other">Вежби</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Минута</item>
+        <item quantity="other">Минути</item>
+    </plurals>
+    <string name="program_session_single">Со вашиот избор: тренинзи од %1$d мин</string>
 </resources>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
 
     <!-- Navigation -->
     <string name="nav_plan">Plan</string>
@@ -138,7 +138,7 @@
     <string name="session_target_load">Objetivo: %1$s kg</string>
     <string name="session_warmup">Series de calentamiento: %1$d</string>
     <string name="session_first_load">Aún sin peso objetivo: lo eliges tú en la primera serie.</string>
-    <string name="workout_first_load">Primera vez con este ejercicio: elige un peso con el que hagas %1$d–%2$d repeticiones dejando un par en reserva.</string>
+    <string name="workout_first_load">Primera vez con este ejercicio: elige un peso con el que hagas %1$d–%2$d repeticiones dejando en reserva las que marca el RIR.</string>
     <string name="workout_next_lighter">La primera serie costó más de lo previsto: usa en las demás el siguiente peso más ligero que tengas.</string>
     <string name="workout_next_heavier">La primera serie fue mucho más fácil de lo previsto: usa en las demás el siguiente peso que tengas, si el salto no es grande.</string>
     <string name="workout_guidance_next">La próxima vez puedes subir: usa el siguiente peso que tengas. Si el salto es grande, mantén la carga y suma repeticiones.</string>
@@ -149,8 +149,8 @@
     <string name="exercise_mode_bodyweight">Peso corporal</string>
     <string name="exercise_mode_loadable">Peso corporal + lastre opcional</string>
     <string name="exercise_mode_assisted">Con ayuda de máquina</string>
-    <string name="workout_first_bodyweight">Primera vez con este ejercicio: haz %1$d–%2$d repeticiones por serie, dejando un par en reserva.</string>
-    <string name="workout_first_assisted">Primera vez con este ejercicio: elige la ayuda con la que hagas %1$d–%2$d repeticiones dejando un par en reserva.</string>
+    <string name="workout_first_bodyweight">Primera vez con este ejercicio: haz %1$d–%2$d repeticiones por serie, dejando en reserva las que marca el RIR.</string>
+    <string name="workout_first_assisted">Primera vez con este ejercicio: elige la ayuda con la que hagas %1$d–%2$d repeticiones dejando en reserva las que marca el RIR.</string>
     <string name="session_swapped">Sustituido</string>
     <string name="session_view_exercise">Ver ejercicio</string>
     <string name="workout_title">Entrenamiento</string>
@@ -315,7 +315,6 @@
     <string name="exercise_image_n">Imagen %2$d de %1$s</string>
 
     <!-- Login -->
-    <string name="login_tagline">ENTRENA · MEJORA · AVANZA</string>
     <string name="login_email">Correo electrónico</string>
     <string name="login_password">Contraseña</string>
     <string name="login_name">Nombre</string>
@@ -1295,7 +1294,6 @@
     <string name="manual_need_day">Añade al menos un día de entrenamiento.</string>
     <string name="manual_need_exercise">Cada rutina necesita al menos un ejercicio.</string>
     <string name="expl_f_lost_more">También se valoraron, entre otros: %1$s.</string>
-    <string name="finish_minutes">Minutos</string>
     <string name="exercise_options">Opciones del ejercicio</string>
     <string name="workout_warmup_suggested">Sugerencia: %1$s</string>
     <string name="plates_title">Discos</string>
@@ -1327,4 +1325,20 @@
     <string name="widget_name">Próxima sesión</string>
     <string name="widget_description">Tu próxima sesión prevista en la pantalla de inicio.</string>
     <string name="widget_open">Abre TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Serie</item>
+        <item quantity="many">Series</item>
+        <item quantity="other">Series</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Ejercicio</item>
+        <item quantity="many">Ejercicios</item>
+        <item quantity="other">Ejercicios</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minuto</item>
+        <item quantity="many">Minutos</item>
+        <item quantity="other">Minutos</item>
+    </plurals>
+    <string name="program_session_single">Con lo que has elegido, sesiones de %1$d min</string>
 </resources>

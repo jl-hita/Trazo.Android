@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Ohjelma</string>
     <string name="nav_catalog">Liikkeet</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Tavoite: %1$s kg</string>
     <string name="session_warmup">Lämmittelysetit: %1$d</string>
     <string name="session_first_load">Tavoitepainoa ei vielä ole: valitset sen itse ensimmäisessä sarjassa.</string>
-    <string name="workout_first_load">Ensimmäinen kerta tällä liikkeellä: valitse paino, jolla jaksat %1$d–%2$d toistoa ja jolla jää pari toistoa varaan.</string>
+    <string name="workout_first_load">Ensimmäinen kerta tällä liikkeellä: valitse paino %1$d–%2$d toistoon ja jätä varaan RIR-arvon verran.</string>
     <string name="workout_next_lighter">Ensimmäinen sarja oli suunniteltua raskaampi: käytä lopuissa seuraavaksi kevyempää painoa, joka sinulla on.</string>
     <string name="workout_next_heavier">Ensimmäinen sarja oli paljon suunniteltua kevyempi: käytä lopuissa seuraavaksi raskaampaa painoa, jos hyppy ei ole suuri.</string>
     <string name="workout_guidance_next">Ensi kerralla voit lisätä: käytä seuraavaksi raskaampaa painoa, joka sinulla on. Jos hyppy on suuri, pidä kuorma ja lisää toistoja.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Kehonpaino</string>
     <string name="exercise_mode_loadable">Kehonpaino + valinnainen lisäpaino</string>
     <string name="exercise_mode_assisted">Koneen avulla</string>
-    <string name="workout_first_bodyweight">Ensimmäinen kerta tällä liikkeellä: tee %1$d–%2$d toistoa sarjassa ja jätä pari toistoa varaan.</string>
-    <string name="workout_first_assisted">Ensimmäinen kerta tällä liikkeellä: valitse apu, jolla jaksat %1$d–%2$d toistoa ja jolla jää pari toistoa varaan.</string>
+    <string name="workout_first_bodyweight">Ensimmäinen kerta tällä liikkeellä: tee %1$d–%2$d toistoa sarjassa ja jätä varaan RIR-arvon verran.</string>
+    <string name="workout_first_assisted">Ensimmäinen kerta tällä liikkeellä: valitse avustus %1$d–%2$d toistoon ja jätä varaan RIR-arvon verran.</string>
     <string name="session_swapped">Vaihdettu</string>
     <string name="session_view_exercise">Näytä liike</string>
     <string name="workout_title">Treeni</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Treenin yhteenveto</string>
     <string name="finish_suggested_load">Ehdotettu paino: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">TREENAA · KEHITY · ETENE</string>
     <string name="login_email">Sähköposti</string>
     <string name="login_password">Salasana</string>
     <string name="login_name">Nimi</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">Lisää vähintään yksi harjoituspäivä.</string>
     <string name="manual_need_exercise">Jokaisessa rutiinissa on oltava vähintään yksi liike.</string>
     <string name="expl_f_lost_more">Myös harkittiin muun muassa: %1$s.</string>
-    <string name="finish_minutes">Minuuttia</string>
     <string name="exercise_options">Liikkeen toiminnot</string>
     <string name="workout_warmup_suggested">Ehdotus: %1$s</string>
     <string name="plates_title">Levypainot</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Seuraava harjoitus</string>
     <string name="widget_description">Seuraava suunniteltu harjoituksesi aloitusnäytöllä.</string>
     <string name="widget_open">Avaa TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Sarja</item>
+        <item quantity="other">Sarjaa</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Harjoitus</item>
+        <item quantity="other">Harjoitusta</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minuutti</item>
+        <item quantity="other">Minuuttia</item>
+    </plurals>
+    <string name="program_session_single">Valinnoillasi harjoitukset kestävät %1$d min</string>
 </resources>

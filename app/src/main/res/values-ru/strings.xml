@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">План</string>
     <string name="nav_catalog">Упражнения</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Цель: %1$s кг</string>
     <string name="session_warmup">Разминочные подходы: %1$d</string>
     <string name="session_first_load">Целевого веса пока нет: ты выбираешь его сам в первом подходе.</string>
-    <string name="workout_first_load">Первый раз с этим упражнением: выбери вес, с которым сделаешь %1$d–%2$d повторений, оставив два в запасе.</string>
+    <string name="workout_first_load">Первый раз с этим упражнением: выберите вес на %1$d–%2$d повторений, оставляя в запасе столько, сколько указывает RIR.</string>
     <string name="workout_next_lighter">Первый подход оказался тяжелее запланированного: в остальных возьмите ближайший меньший вес.</string>
     <string name="workout_next_heavier">Первый подход оказался намного легче запланированного: в остальных возьмите ближайший больший вес, если скачок невелик.</string>
     <string name="workout_guidance_next">В следующий раз можно прибавить: возьмите ближайший больший вес из имеющихся. Если скачок большой, оставьте нагрузку и добавьте повторения.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Собственный вес</string>
     <string name="exercise_mode_loadable">Собственный вес + доп. отягощение</string>
     <string name="exercise_mode_assisted">С помощью тренажёра</string>
-    <string name="workout_first_bodyweight">Первый раз с этим упражнением: делай %1$d–%2$d повторений в подходе, оставляя два в запасе.</string>
-    <string name="workout_first_assisted">Первый раз с этим упражнением: выбери помощь, с которой сделаешь %1$d–%2$d повторений, оставив два в запасе.</string>
+    <string name="workout_first_bodyweight">Первый раз с этим упражнением: делайте %1$d–%2$d повторений в подходе, оставляя в запасе столько, сколько указывает RIR.</string>
+    <string name="workout_first_assisted">Первый раз с этим упражнением: выберите помощь на %1$d–%2$d повторений, оставляя в запасе столько, сколько указывает RIR.</string>
     <string name="session_swapped">Заменено</string>
     <string name="session_view_exercise">Открыть упражнение</string>
     <string name="workout_title">Тренировка</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Разбор тренировки</string>
     <string name="finish_suggested_load">Рекомендуемый вес: %1$s кг</string>
     <!-- Login -->
-    <string name="login_tagline">ТРЕНИРУЙСЯ · УЛУЧШАЙСЯ · ДВИГАЙСЯ ВПЕРЁД</string>
     <string name="login_email">Эл. почта</string>
     <string name="login_password">Пароль</string>
     <string name="login_name">Имя</string>
@@ -1282,7 +1281,6 @@
     <string name="manual_need_day">Добавьте хотя бы один тренировочный день.</string>
     <string name="manual_need_exercise">В каждой тренировке нужно хотя бы одно упражнение.</string>
     <string name="expl_f_lost_more">Рассматривались также, среди прочих: %1$s.</string>
-    <string name="finish_minutes">Минуты</string>
     <string name="exercise_options">Действия с упражнением</string>
     <string name="workout_warmup_suggested">Предлагаем: %1$s</string>
     <string name="plates_title">Блины</string>
@@ -1314,4 +1312,23 @@
     <string name="widget_name">Следующая тренировка</string>
     <string name="widget_description">Следующая запланированная тренировка на главном экране.</string>
     <string name="widget_open">Откройте TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Подход</item>
+        <item quantity="few">Подхода</item>
+        <item quantity="many">Подходов</item>
+        <item quantity="other">Подхода</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Упражнение</item>
+        <item quantity="few">Упражнения</item>
+        <item quantity="many">Упражнений</item>
+        <item quantity="other">Упражнения</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Минута</item>
+        <item quantity="few">Минуты</item>
+        <item quantity="many">Минут</item>
+        <item quantity="other">Минуты</item>
+    </plurals>
+    <string name="program_session_single">С вашим выбором: тренировки по %1$d мин</string>
 </resources>

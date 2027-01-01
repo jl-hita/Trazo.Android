@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Plana</string>
     <string name="nav_catalog">Ariketak</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Helburua: %1$s kg</string>
     <string name="session_warmup">Berotze-serieak: %1$d</string>
     <string name="session_first_load">Oraindik ez dago helburuko pisurik: zuk aukeratzen duzu lehen seriean.</string>
-    <string name="workout_first_load">Ariketa honekin lehen aldia: aukeratu %1$d–%2$d errepikapen egiteko pisua, bi erreserban utzita.</string>
+    <string name="workout_first_load">Ariketa honekin lehen aldia: aukeratu %1$d–%2$d errepikapen egiteko pisua, RIRek adierazten dituenak erreserban utzita.</string>
     <string name="workout_next_lighter">Lehen seriea uste baino gogorragoa izan da: gainerakoetan erabili daukazun hurrengo pisu arinagoa.</string>
     <string name="workout_next_heavier">Lehen seriea uste baino askoz errazagoa izan da: gainerakoetan erabili daukazun hurrengo pisu astunagoa, jauzia handia ez bada.</string>
     <string name="workout_guidance_next">Hurrengoan igo dezakezu: erabili daukazun hurrengo pisu astunagoa. Jauzia handia bada, mantendu karga eta gehitu errepikapenak.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Gorputz-pisua</string>
     <string name="exercise_mode_loadable">Gorputz-pisua + aukerako pisua</string>
     <string name="exercise_mode_assisted">Makinaren laguntzaz</string>
-    <string name="workout_first_bodyweight">Ariketa honekin lehen aldia: egin %1$d–%2$d errepikapen serie bakoitzeko, bi erreserban utzita.</string>
-    <string name="workout_first_assisted">Ariketa honekin lehen aldia: aukeratu %1$d–%2$d errepikapen egiteko laguntza, bi erreserban utzita.</string>
+    <string name="workout_first_bodyweight">Ariketa honekin lehen aldia: egin %1$d–%2$d errepikapen serieko, RIRek adierazten dituenak erreserban utzita.</string>
+    <string name="workout_first_assisted">Ariketa honekin lehen aldia: aukeratu %1$d–%2$d errepikapen egiteko laguntza, RIRek adierazten dituenak erreserban utzita.</string>
     <string name="session_swapped">Aldatuta</string>
     <string name="session_view_exercise">Ikusi ariketa</string>
     <string name="workout_title">Entrenamendua</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Saioaren irakurketa</string>
     <string name="finish_suggested_load">Iradokitako karga: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">ENTRENATU · HOBETU · AURRERA EGIN</string>
     <string name="login_email">Posta elektronikoa</string>
     <string name="login_password">Pasahitza</string>
     <string name="login_name">Izena</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">Gehitu gutxienez entrenamendu egun bat.</string>
     <string name="manual_need_exercise">Errutina bakoitzak gutxienez ariketa bat behar du.</string>
     <string name="expl_f_lost_more">Besteak beste, hauek ere baloratu dira: %1$s.</string>
-    <string name="finish_minutes">Minutu</string>
     <string name="exercise_options">Ariketaren aukerak</string>
     <string name="workout_warmup_suggested">Iradokizuna: %1$s</string>
     <string name="plates_title">Diskoak</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Hurrengo saioa</string>
     <string name="widget_description">Zure hurrengo saioa hasierako pantailan.</string>
     <string name="widget_open">Ireki TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Serie</item>
+        <item quantity="other">Serie</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Ariketa</item>
+        <item quantity="other">Ariketa</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minutu</item>
+        <item quantity="other">Minutu</item>
+    </plurals>
+    <string name="program_session_single">Aukeratutakoarekin, %1$d minutuko saioak</string>
 </resources>

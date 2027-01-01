@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Plan</string>
     <string name="nav_catalog">Øvelser</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Mål: %1$s kg</string>
     <string name="session_warmup">Oppvarmingssett: %1$d</string>
     <string name="session_first_load">Ingen målvekt ennå: du velger den selv i første sett.</string>
-    <string name="workout_first_load">Første gang med denne øvelsen: velg en vekt du klarer %1$d–%2$d repetisjoner med, med et par igjen i reserve.</string>
+    <string name="workout_first_load">Første gang med denne øvelsen: velg en vekt for %1$d–%2$d repetisjoner, og hold igjen så mange som RIR viser.</string>
     <string name="workout_next_lighter">Første sett var tyngre enn planlagt: bruk den nærmeste lettere vekten du har på resten.</string>
     <string name="workout_next_heavier">Første sett var mye lettere enn planlagt: bruk den neste tyngre vekten du har på resten, hvis spranget ikke er stort.</string>
     <string name="workout_guidance_next">Neste gang kan du gå opp: bruk den neste tyngre vekten du har. Er spranget stort, behold belastningen og legg til repetisjoner.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Kroppsvekt</string>
     <string name="exercise_mode_loadable">Kroppsvekt + valgfri vekt</string>
     <string name="exercise_mode_assisted">Med maskinhjelp</string>
-    <string name="workout_first_bodyweight">Første gang med denne øvelsen: ta %1$d–%2$d repetisjoner per sett med et par igjen i reserve.</string>
-    <string name="workout_first_assisted">Første gang med denne øvelsen: velg hjelpen du klarer %1$d–%2$d repetisjoner med, med et par igjen i reserve.</string>
+    <string name="workout_first_bodyweight">Første gang med denne øvelsen: ta %1$d–%2$d repetisjoner per sett, og hold igjen så mange som RIR viser.</string>
+    <string name="workout_first_assisted">Første gang med denne øvelsen: velg assistansen for %1$d–%2$d repetisjoner, og hold igjen så mange som RIR viser.</string>
     <string name="session_swapped">Byttet</string>
     <string name="session_view_exercise">Se øvelsen</string>
     <string name="workout_title">Treningsøkt</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Gjennomgang av økten</string>
     <string name="finish_suggested_load">Foreslått vekt: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">TREN · BLI BEDRE · KOM VIDERE</string>
     <string name="login_email">E-post</string>
     <string name="login_password">Passord</string>
     <string name="login_name">Navn</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">Legg til minst én treningsdag.</string>
     <string name="manual_need_exercise">Hver rutine trenger minst én øvelse.</string>
     <string name="expl_f_lost_more">Også vurdert, blant annet: %1$s.</string>
-    <string name="finish_minutes">Minutter</string>
     <string name="exercise_options">Valg for øvelsen</string>
     <string name="workout_warmup_suggested">Forslag: %1$s</string>
     <string name="plates_title">Skiver</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Neste økt</string>
     <string name="widget_description">Din neste planlagte økt på startskjermen.</string>
     <string name="widget_open">Åpne TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Sett</item>
+        <item quantity="other">Sett</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Øvelse</item>
+        <item quantity="other">Øvelser</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minutt</item>
+        <item quantity="other">Minutter</item>
+    </plurals>
+    <string name="program_session_single">Med dine valg: økter på %1$d min</string>
 </resources>

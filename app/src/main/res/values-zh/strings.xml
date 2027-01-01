@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">计划</string>
     <string name="nav_catalog">动作</string>
@@ -133,7 +133,7 @@
     <string name="session_target_load">目标：%1$s kg</string>
     <string name="session_warmup">热身组：%1$d</string>
     <string name="session_first_load">暂无目标重量：在第一组由你自己选择。</string>
-    <string name="workout_first_load">第一次做这个动作：选一个能完成%1$d–%2$d次、并留有约两次余力的重量。</string>
+    <string name="workout_first_load">第一次做这个动作：选择能完成 %1$d–%2$d 次的重量，并按 RIR 保留余力。</string>
     <string name="workout_next_lighter">第一组比计划吃力：其余组请使用你现有的小一档重量。</string>
     <string name="workout_next_heavier">第一组比计划轻松很多：如果跨度不大，其余组请使用大一档重量。</string>
     <string name="workout_guidance_next">下次可以加重：使用你现有的大一档重量。如果跨度较大，请保持重量并增加次数。</string>
@@ -144,8 +144,8 @@
     <string name="exercise_mode_bodyweight">自重</string>
     <string name="exercise_mode_loadable">自重 + 可选负重</string>
     <string name="exercise_mode_assisted">器械辅助</string>
-    <string name="workout_first_bodyweight">第一次做这个动作：每组做%1$d–%2$d次，并留有约两次余力。</string>
-    <string name="workout_first_assisted">第一次做这个动作：选一个能完成%1$d–%2$d次、并留有约两次余力的辅助重量。</string>
+    <string name="workout_first_bodyweight">第一次做这个动作：每组做 %1$d–%2$d 次，并按 RIR 保留余力。</string>
+    <string name="workout_first_assisted">第一次做这个动作：选择能完成 %1$d–%2$d 次的辅助重量，并按 RIR 保留余力。</string>
     <string name="session_swapped">已替换</string>
     <string name="session_view_exercise">查看动作</string>
     <string name="workout_title">训练</string>
@@ -301,7 +301,6 @@
     <string name="finish_session_reading">训练回顾</string>
     <string name="finish_suggested_load">建议重量：%1$s 公斤</string>
     <!-- Login -->
-    <string name="login_tagline">训练 · 进步 · 前行</string>
     <string name="login_email">电子邮箱</string>
     <string name="login_password">密码</string>
     <string name="login_name">姓名</string>
@@ -1267,7 +1266,6 @@
     <string name="manual_need_day">请至少添加一个训练日。</string>
     <string name="manual_need_exercise">每个训练日程至少需要一个动作。</string>
     <string name="expl_f_lost_more">还考虑过：%1$s 等。</string>
-    <string name="finish_minutes">分钟</string>
     <string name="exercise_options">动作选项</string>
     <string name="workout_warmup_suggested">建议：%1$s</string>
     <string name="plates_title">杠铃片</string>
@@ -1299,4 +1297,14 @@
     <string name="widget_name">下一次训练</string>
     <string name="widget_description">在主屏幕查看下一次计划训练。</string>
     <string name="widget_open">打开 TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="other">组</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="other">个动作</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="other">分钟</item>
+    </plurals>
+    <string name="program_session_single">按你的选择，每次训练 %1$d 分钟</string>
 </resources>

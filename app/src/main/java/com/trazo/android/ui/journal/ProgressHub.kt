@@ -4,7 +4,7 @@ import com.trazo.android.ui.common.isolate
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.ScrollableTabRow
+import androidx.compose.material3.TabRow
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
@@ -27,11 +27,11 @@ fun ProgressHub(overview: @Composable () -> Unit, journal: @Composable () -> Uni
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val titles = listOf(R.string.xp_tab_overview, R.string.xp_tab_journal, R.string.xp_tab_analysis, R.string.xp_tab_profile)
     Column(Modifier.fillMaxSize()) {
-        ScrollableTabRow(tab, containerColor = TrazoPalette.Background, contentColor = TrazoPalette.Link, edgePadding = 8.dp) {
+        TabRow(tab, containerColor = TrazoPalette.Background, contentColor = TrazoPalette.Link) {
             titles.forEachIndexed { index, title ->
                 Tab(
                     selected = tab == index, onClick = { tab = index }, selectedContentColor = TrazoPalette.Text,
-                    unselectedContentColor = TrazoPalette.TextSecondary, text = { Text(stringResource(title)) }
+                    unselectedContentColor = TrazoPalette.TextSecondary, text = { com.trazo.android.ui.nav.TabLabel(stringResource(title)) }
                 )
             }
         }

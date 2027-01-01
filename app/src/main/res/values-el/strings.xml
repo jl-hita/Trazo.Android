@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Πρόγραμμα</string>
     <string name="nav_catalog">Ασκήσεις</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Στόχος: %1$s kg</string>
     <string name="session_warmup">Σετ προθέρμανσης: %1$d</string>
     <string name="session_first_load">Δεν υπάρχει ακόμη στόχος βάρους: το επιλέγεις εσύ στο πρώτο σετ.</string>
-    <string name="workout_first_load">Πρώτη φορά με αυτή την άσκηση: διάλεξε βάρος που σου επιτρέπει %1$d–%2$d επαναλήψεις με δύο ακόμη στο απόθεμα.</string>
+    <string name="workout_first_load">Πρώτη φορά με αυτή την άσκηση: επιλέξτε βάρος για %1$d–%2$d επαναλήψεις, κρατώντας σε εφεδρεία όσες δείχνει το RIR.</string>
     <string name="workout_next_lighter">Το πρώτο σετ ήταν πιο δύσκολο από το αναμενόμενο: στα υπόλοιπα χρησιμοποίησε το αμέσως ελαφρύτερο βάρος που έχεις.</string>
     <string name="workout_next_heavier">Το πρώτο σετ ήταν πολύ πιο εύκολο από το αναμενόμενο: στα υπόλοιπα χρησιμοποίησε το αμέσως βαρύτερο βάρος που έχεις, αν το άλμα δεν είναι μεγάλο.</string>
     <string name="workout_guidance_next">Την επόμενη φορά μπορείς να ανέβεις: χρησιμοποίησε το αμέσως βαρύτερο βάρος που έχεις. Αν το άλμα είναι μεγάλο, κράτα το φορτίο και πρόσθεσε επαναλήψεις.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Σωματικό βάρος</string>
     <string name="exercise_mode_loadable">Σωματικό βάρος + προαιρετικό βάρος</string>
     <string name="exercise_mode_assisted">Με βοήθεια μηχανήματος</string>
-    <string name="workout_first_bodyweight">Πρώτη φορά με αυτή την άσκηση: κάνε %1$d–%2$d επαναλήψεις ανά σετ αφήνοντας δύο στο απόθεμα.</string>
-    <string name="workout_first_assisted">Πρώτη φορά με αυτή την άσκηση: διάλεξε τη βοήθεια που σου επιτρέπει %1$d–%2$d επαναλήψεις με δύο ακόμη στο απόθεμα.</string>
+    <string name="workout_first_bodyweight">Πρώτη φορά με αυτή την άσκηση: κάντε %1$d–%2$d επαναλήψεις ανά σετ, κρατώντας σε εφεδρεία όσες δείχνει το RIR.</string>
+    <string name="workout_first_assisted">Πρώτη φορά με αυτή την άσκηση: επιλέξτε υποβοήθηση για %1$d–%2$d επαναλήψεις, κρατώντας σε εφεδρεία όσες δείχνει το RIR.</string>
     <string name="session_swapped">Αντικαταστάθηκε</string>
     <string name="session_view_exercise">Προβολή άσκησης</string>
     <string name="workout_title">Προπόνηση</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Ανάγνωση της προπόνησης</string>
     <string name="finish_suggested_load">Προτεινόμενο βάρος: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">ΠΡΟΠΟΝΗΣΟΥ · ΒΕΛΤΙΩΣΟΥ · ΠΡΟΧΩΡΑ</string>
     <string name="login_email">Email</string>
     <string name="login_password">Κωδικός πρόσβασης</string>
     <string name="login_name">Όνομα</string>
@@ -1272,7 +1271,6 @@
     <string name="manual_need_day">Προσθέστε τουλάχιστον μία ημέρα προπόνησης.</string>
     <string name="manual_need_exercise">Κάθε ρουτίνα χρειάζεται τουλάχιστον μία άσκηση.</string>
     <string name="expl_f_lost_more">Εξετάστηκαν επίσης, μεταξύ άλλων: %1$s.</string>
-    <string name="finish_minutes">Λεπτά</string>
     <string name="exercise_options">Επιλογές άσκησης</string>
     <string name="workout_warmup_suggested">Πρόταση: %1$s</string>
     <string name="plates_title">Δίσκοι</string>
@@ -1304,4 +1302,17 @@
     <string name="widget_name">Επόμενη προπόνηση</string>
     <string name="widget_description">Η επόμενη προπόνησή σας στην αρχική οθόνη.</string>
     <string name="widget_open">Άνοιγμα TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Σετ</item>
+        <item quantity="other">Σετ</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Άσκηση</item>
+        <item quantity="other">Ασκήσεις</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Λεπτό</item>
+        <item quantity="other">Λεπτά</item>
+    </plurals>
+    <string name="program_session_single">Με τις επιλογές σας: προπονήσεις %1$d λεπτών</string>
 </resources>

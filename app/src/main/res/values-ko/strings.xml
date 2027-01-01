@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">플랜</string>
     <string name="nav_catalog">운동</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">목표: %1$s kg</string>
     <string name="session_warmup">워밍업 세트: %1$d</string>
     <string name="session_first_load">아직 목표 중량이 없습니다. 첫 세트에서 직접 정하세요.</string>
-    <string name="workout_first_load">이 운동은 처음입니다. 2회 정도 여유를 남기고 %1$d–%2$d회 할 수 있는 무게를 고르세요.</string>
+    <string name="workout_first_load">이 운동은 처음입니다. %1$d–%2$d회 할 수 있는 무게를 고르고 RIR만큼 여력을 남기세요.</string>
     <string name="workout_next_lighter">첫 세트가 계획보다 힘들었습니다. 남은 세트에는 가지고 있는 바로 아래 무게를 사용하세요.</string>
     <string name="workout_next_heavier">첫 세트가 계획보다 훨씬 쉬웠습니다. 증가 폭이 크지 않다면 남은 세트에는 바로 위 무게를 사용하세요.</string>
     <string name="workout_guidance_next">다음에는 올릴 수 있습니다. 가지고 있는 바로 위 무게를 사용하세요. 증가 폭이 크면 무게를 유지하고 반복 횟수를 늘리세요.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">맨몸</string>
     <string name="exercise_mode_loadable">맨몸 + 선택 중량</string>
     <string name="exercise_mode_assisted">머신 보조</string>
-    <string name="workout_first_bodyweight">이 운동은 처음입니다. 2회 정도 여유를 남기고 세트당 %1$d–%2$d회 하세요.</string>
-    <string name="workout_first_assisted">이 운동은 처음입니다. 2회 정도 여유를 남기고 %1$d–%2$d회 할 수 있는 보조량을 고르세요.</string>
+    <string name="workout_first_bodyweight">이 운동은 처음입니다. 세트당 %1$d–%2$d회 하고 RIR만큼 여력을 남기세요.</string>
+    <string name="workout_first_assisted">이 운동은 처음입니다. %1$d–%2$d회 할 수 있는 보조 무게를 고르고 RIR만큼 여력을 남기세요.</string>
     <string name="session_swapped">교체됨</string>
     <string name="session_view_exercise">운동 보기</string>
     <string name="workout_title">운동</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">운동 분석</string>
     <string name="finish_suggested_load">추천 중량: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">운동 · 향상 · 전진</string>
     <string name="login_email">이메일</string>
     <string name="login_password">비밀번호</string>
     <string name="login_name">이름</string>
@@ -1267,7 +1266,6 @@
     <string name="manual_need_day">훈련일을 하루 이상 추가하세요.</string>
     <string name="manual_need_exercise">각 루틴에 운동을 하나 이상 추가하세요.</string>
     <string name="expl_f_lost_more">그 밖에 %1$s 등도 검토했습니다.</string>
-    <string name="finish_minutes">분</string>
     <string name="exercise_options">운동 옵션</string>
     <string name="workout_warmup_suggested">추천: %1$s</string>
     <string name="plates_title">원판</string>
@@ -1299,4 +1297,14 @@
     <string name="widget_name">다음 세션</string>
     <string name="widget_description">홈 화면에서 다음 예정 세션을 확인하세요.</string>
     <string name="widget_open">TRAZO 열기</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="other">세트</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="other">운동</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="other">분</item>
+    </plurals>
+    <string name="program_session_single">선택하신 조건으로는 세션이 %1$d분입니다</string>
 </resources>

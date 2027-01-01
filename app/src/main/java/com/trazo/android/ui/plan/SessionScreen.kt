@@ -102,6 +102,7 @@ fun SessionScreen(
                     // Only a plan TRAZO generated has reasons to give; the sheet says so for the user's own.
                     onExplain = if (ui.generated && !session.manual && ui.explanationSupported) ({ viewModel.explain(ex.exerciseId, manual = false) }) else null,
                     done = session.log?.sets?.filter { it.exerciseId == ex.exerciseId },
+                    saysFirstLoad = index == session.exercises.indexOfFirst(::needsFirstLoad),
                     advice = { advice?.let { LoadAdviceLine(it, ex.exerciseId, sessionId) } }
                 )
             }
@@ -171,6 +172,8 @@ fun LoadModeTag(mode: LoadMode) {
     Text(stringResource(text), color = TrazoPalette.Link, style = MaterialTheme.typography.labelMedium)
 }
 
+private fun needsFirstLoad(ex: ExerciseView) = ex.targetLoadKg == null && ex.lastPerformance == null && ex.mode == LoadMode.External
+
 @Composable
 fun ExercisePrescription(
     ex: ExerciseView, onExercise: (String) -> Unit, onSwap: (() -> Unit)? = null, onInfo: (() -> Unit)? = null,
@@ -178,6 +181,8 @@ fun ExercisePrescription(
     onExplain: (() -> Unit)? = null,
     /** The sets logged for this exercise when the session is done (weight, repetitions, reserve). */
     done: List<LoggedSetView>? = null,
+    /** Whether this card says that the first weight is the person's to choose: said once in a session, not on every exercise. */
+    saysFirstLoad: Boolean = true,
     /** What the superset asks after a set of this exercise. */
     supersetText: String? = null,
     /** A load recommendation for this exercise, under its target. */
@@ -221,7 +226,7 @@ fun ExercisePrescription(
         }
         ex.targetLoadKg?.let { Text(stringResource(R.string.session_target_load, WorkoutViewModel.formatKg(it)), color = TrazoPalette.Accent, style = MaterialTheme.typography.titleSmall) }
         // Never done and no target: the weight is the person's to choose today (only for a load that is moved).
-        if (ex.targetLoadKg == null && ex.lastPerformance == null && ex.mode == LoadMode.External) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
+        if (saysFirstLoad && needsFirstLoad(ex)) Text(stringResource(R.string.session_first_load), color = TrazoPalette.Muted, style = MaterialTheme.typography.bodySmall)
         advice()
         // The count here; how to do them is said once, on the screen of the workout.
         ex.warmupSets?.takeIf { it > 0 }?.let { Text(stringResource(R.string.session_warmup, it), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall) }

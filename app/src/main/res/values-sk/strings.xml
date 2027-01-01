@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Plán</string>
     <string name="nav_catalog">Cviky</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Cieľ: %1$s kg</string>
     <string name="session_warmup">Zahrievacie série: %1$d</string>
     <string name="session_first_load">Zatiaľ bez cieľovej váhy: zvolíš si ju v prvej sérii.</string>
-    <string name="workout_first_load">Prvýkrát s týmto cvikom: zvoľ váhu, s ktorou zvládneš %1$d–%2$d opakovaní a ešte ti ostanú dve v rezerve.</string>
+    <string name="workout_first_load">S týmto cvikom prvýkrát: zvoľte váhu na %1$d–%2$d opakovaní a nechajte si v rezerve toľko, koľko udáva RIR.</string>
     <string name="workout_next_lighter">Prvá séria bola ťažšia, než sa čakalo: na zvyšok použi najbližšiu ľahšiu váhu, ktorú máš.</string>
     <string name="workout_next_heavier">Prvá séria bola oveľa ľahšia, než sa čakalo: na zvyšok použi najbližšiu ťažšiu váhu, ak to nie je veľký skok.</string>
     <string name="workout_guidance_next">Nabudúce môžeš pridať: použi najbližšiu ťažšiu váhu, ktorú máš. Ak je skok veľký, nechaj záťaž a pridaj opakovania.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Vlastná váha</string>
     <string name="exercise_mode_loadable">Vlastná váha + voliteľná záťaž</string>
     <string name="exercise_mode_assisted">S asistenciou stroja</string>
-    <string name="workout_first_bodyweight">Prvýkrát s týmto cvikom: rob %1$d–%2$d opakovaní v sérii a nechaj si v rezerve dve.</string>
-    <string name="workout_first_assisted">Prvýkrát s týmto cvikom: zvoľ pomoc, s ktorou zvládneš %1$d–%2$d opakovaní a ešte ti zostanú dve v rezerve.</string>
+    <string name="workout_first_bodyweight">S týmto cvikom prvýkrát: robte %1$d–%2$d opakovaní v sérii a nechajte si v rezerve toľko, koľko udáva RIR.</string>
+    <string name="workout_first_assisted">S týmto cvikom prvýkrát: zvoľte dopomoc na %1$d–%2$d opakovaní a nechajte si v rezerve toľko, koľko udáva RIR.</string>
     <string name="session_swapped">Vymenené</string>
     <string name="session_view_exercise">Zobraziť cvik</string>
     <string name="workout_title">Tréning</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Rozbor tréningu</string>
     <string name="finish_suggested_load">Navrhovaná záťaž: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">TRÉNUJ · ZLEPŠUJ SA · POSÚVAJ SA</string>
     <string name="login_email">E-mail</string>
     <string name="login_password">Heslo</string>
     <string name="login_name">Meno</string>
@@ -1282,7 +1281,6 @@
     <string name="manual_need_day">Pridajte aspoň jeden tréningový deň.</string>
     <string name="manual_need_exercise">Každá rutina potrebuje aspoň jeden cvik.</string>
     <string name="expl_f_lost_more">Zvažovali sa okrem iného: %1$s.</string>
-    <string name="finish_minutes">Minúty</string>
     <string name="exercise_options">Možnosti cviku</string>
     <string name="workout_warmup_suggested">Návrh: %1$s</string>
     <string name="plates_title">Kotúče</string>
@@ -1314,4 +1312,23 @@
     <string name="widget_name">Ďalší tréning</string>
     <string name="widget_description">Váš ďalší naplánovaný tréning na ploche.</string>
     <string name="widget_open">Otvorte TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Séria</item>
+        <item quantity="few">Série</item>
+        <item quantity="many">Série</item>
+        <item quantity="other">Sérií</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Cvik</item>
+        <item quantity="few">Cviky</item>
+        <item quantity="many">Cviku</item>
+        <item quantity="other">Cvikov</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minúta</item>
+        <item quantity="few">Minúty</item>
+        <item quantity="many">Minúty</item>
+        <item quantity="other">Minút</item>
+    </plurals>
+    <string name="program_session_single">S vašou voľbou: tréningy po %1$d min</string>
 </resources>

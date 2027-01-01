@@ -173,7 +173,7 @@ fun AppRoot(actionType: String?, actionToken: String?, pushKind: String? = null,
 
 /** One line whatever the text size: it shrinks to fit its tab. */
 @Composable
-private fun TabLabel(text: String) {
+internal fun TabLabel(text: String) {
     val style = MaterialTheme.typography.labelMedium
     androidx.compose.foundation.text.BasicText(
         text, maxLines = 1, style = style.copy(color = androidx.compose.material3.LocalContentColor.current, textAlign = androidx.compose.ui.text.style.TextAlign.Center),
@@ -332,10 +332,11 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
                         recap = {
                             val recapVm: com.trazo.android.ui.journal.RecapViewModel = containerViewModel { com.trazo.android.ui.journal.RecapViewModel(it.journal) }
                             com.trazo.android.ui.journal.WeekRecap(recapVm, version = delivered, onOpen = { nav.navigateTab(Routes.PROGRESS) })
-                            androidx.compose.foundation.layout.Spacer(Modifier.height(12.dp))
-                            com.trazo.android.ui.account.ResearchCard(c.researchPrompt)
                         },
-                        weekExtra = { week -> com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) }) }
+                        weekExtra = { week ->
+                            com.trazo.android.ui.energy.WeekActivities(c.energy, week.weekStart, week.weekEnd, onActivities = { nav.navigate(Routes.ACTIVITIES) })
+                            com.trazo.android.ui.account.ResearchCard(c.researchPrompt)
+                        }
                     )
                 }
                 composable(Routes.CATALOG) {

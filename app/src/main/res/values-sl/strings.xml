@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Navigation -->
     <string name="nav_plan">Načrt</string>
     <string name="nav_catalog">Vaje</string>
@@ -140,7 +140,7 @@
     <string name="session_target_load">Cilj: %1$s kg</string>
     <string name="session_warmup">Ogrevalne serije: %1$d</string>
     <string name="session_first_load">Ciljne teže še ni: izbereš jo sam v prvi seriji.</string>
-    <string name="workout_first_load">Prvič s to vajo: izberi težo, s katero narediš %1$d–%2$d ponovitev in ti še dve ostaneta v rezervi.</string>
+    <string name="workout_first_load">Prvič s to vajo: izberite utež za %1$d–%2$d ponovitev in pustite v rezervi toliko, kot kaže RIR.</string>
     <string name="workout_next_lighter">Prva serija je bila težja od načrtovane: za ostale vzemi prvo lažjo utež, ki jo imaš.</string>
     <string name="workout_next_heavier">Prva serija je bila precej lažja od načrtovane: za ostale vzemi prvo težjo utež, če skok ni velik.</string>
     <string name="workout_guidance_next">Naslednjič lahko povečaš: vzemi prvo težjo utež, ki jo imaš. Če je skok velik, obdrži obremenitev in dodaj ponovitve.</string>
@@ -151,8 +151,8 @@
     <string name="exercise_mode_bodyweight">Lastna teža</string>
     <string name="exercise_mode_loadable">Lastna teža + izbirna obremenitev</string>
     <string name="exercise_mode_assisted">S pomočjo naprave</string>
-    <string name="workout_first_bodyweight">Prvič s to vajo: naredi %1$d–%2$d ponovitev na serijo in ohrani dve v rezervi.</string>
-    <string name="workout_first_assisted">Prvič s to vajo: izberi pomoč, s katero narediš %1$d–%2$d ponovitev in ti še dve ostaneta v rezervi.</string>
+    <string name="workout_first_bodyweight">Prvič s to vajo: naredite %1$d–%2$d ponovitev na serijo in pustite v rezervi toliko, kot kaže RIR.</string>
+    <string name="workout_first_assisted">Prvič s to vajo: izberite pomoč za %1$d–%2$d ponovitev in pustite v rezervi toliko, kot kaže RIR.</string>
     <string name="session_swapped">Zamenjano</string>
     <string name="session_view_exercise">Ogled vaje</string>
     <string name="workout_title">Trening</string>
@@ -308,7 +308,6 @@
     <string name="finish_session_reading">Pregled treninga</string>
     <string name="finish_suggested_load">Predlagana obremenitev: %1$s kg</string>
     <!-- Login -->
-    <string name="login_tagline">TRENIRAJ · NAPREDUJ · PRIDOBIVAJ</string>
     <string name="login_email">E-pošta</string>
     <string name="login_password">Geslo</string>
     <string name="login_name">Ime</string>
@@ -1282,7 +1281,6 @@
     <string name="manual_need_day">Dodajte vsaj en dan vadbe.</string>
     <string name="manual_need_exercise">Vsaka rutina potrebuje vsaj eno vajo.</string>
     <string name="expl_f_lost_more">Med drugim so bile upoštevane tudi: %1$s.</string>
-    <string name="finish_minutes">Minute</string>
     <string name="exercise_options">Možnosti vaje</string>
     <string name="workout_warmup_suggested">Predlog: %1$s</string>
     <string name="plates_title">Uteži</string>
@@ -1314,4 +1312,23 @@
     <string name="widget_name">Naslednja vadba</string>
     <string name="widget_description">Vaša naslednja načrtovana vadba na začetnem zaslonu.</string>
     <string name="widget_open">Odprite TRAZO</string>
+    <plurals name="finish_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Serija</item>
+        <item quantity="two">Seriji</item>
+        <item quantity="few">Serije</item>
+        <item quantity="other">Serij</item>
+    </plurals>
+    <plurals name="finish_exercises" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Vaja</item>
+        <item quantity="two">Vaji</item>
+        <item quantity="few">Vaje</item>
+        <item quantity="other">Vaj</item>
+    </plurals>
+    <plurals name="finish_minutes_label" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Minuta</item>
+        <item quantity="two">Minuti</item>
+        <item quantity="few">Minute</item>
+        <item quantity="other">Minut</item>
+    </plurals>
+    <string name="program_session_single">Z vašo izbiro: vadbe po %1$d min</string>
 </resources>
