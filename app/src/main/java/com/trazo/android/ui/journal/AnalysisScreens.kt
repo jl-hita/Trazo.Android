@@ -71,7 +71,7 @@ private fun PeriodRow(periods: List<String>, selected: String, names: Map<String
                 selected = period == selected, onClick = { onSelect(period) }, label = { Text(names.getValue(period)) },
                 modifier = Modifier.heightIn(min = MinTouch),
                 colors = FilterChipDefaults.filterChipColors(
-                    selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = Color.White
+                    selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = TrazoPalette.OnPrimary
                 )
             )
         }

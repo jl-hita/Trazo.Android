@@ -46,7 +46,7 @@ class ThemeContrastTest {
             scheme.onError to scheme.error,
             scheme.onErrorContainer to scheme.errorContainer,
             scheme.inverseOnSurface to scheme.inverseSurface,
-            Color.White to colors.PrimaryButton,
+            colors.OnPrimary to colors.PrimaryButton,
             colors.SecondaryButtonText to colors.SecondaryButton,
             colors.TextSecondary to colors.SecondaryButton,
             colors.Background to colors.Ok,

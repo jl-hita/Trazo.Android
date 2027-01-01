@@ -143,6 +143,7 @@ private fun MonthCalendar(month: YearMonth, locale: java.util.Locale, counts: Ma
                         if (date != null) Surface(
                             shape = MaterialTheme.shapes.small,
                             color = if (key == selected) TrazoPalette.PrimaryButton else if (count > 0) TrazoPalette.Card else androidx.compose.ui.graphics.Color.Transparent,
+                            contentColor = if (key == selected) TrazoPalette.OnPrimary else TrazoPalette.Text,
                             modifier = Modifier.fillMaxWidth().clickable(enabled = count > 0) { onDay(key) }
                         ) {
                             Column(Modifier.padding(vertical = 4.dp).semantics(mergeDescendants = true) { contentDescription = formatDate(key) + if (count > 0) ": $count" else "" },

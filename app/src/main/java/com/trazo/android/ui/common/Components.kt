@@ -31,6 +31,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -166,8 +167,9 @@ fun Notice(text: String, modifier: Modifier = Modifier) {
 @Composable
 fun TrazoCard(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
     val colors = CardDefaults.cardColors(containerColor = TrazoPalette.Card, contentColor = TrazoPalette.Text)
-    val border = BorderStroke(1.dp, TrazoPalette.Border)
-    val shape = RoundedCornerShape(10.dp)
+    // On the dark ground the tone of the card is enough; on the light one a hairline keeps white apart from off-white.
+    val border = if (TrazoPalette.isDark) null else BorderStroke(1.dp, TrazoPalette.Border)
+    val shape = RoundedCornerShape(18.dp)
     if (onClick != null) {
         Card(onClick = onClick, modifier = modifier.fillMaxWidth(), shape = shape, colors = colors, border = border) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp), content = content)
@@ -180,7 +182,8 @@ fun TrazoCard(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, cont
 }
 
 @Composable
-fun SectionTitle(text: String, modifier: Modifier = Modifier) = Eyebrow(text.uppercase(), modifier.padding(top = 12.dp, bottom = 4.dp))
+fun SectionTitle(text: String, modifier: Modifier = Modifier) =
+    Text(text, modifier.padding(top = 16.dp, bottom = 4.dp).semantics { heading() }, style = MaterialTheme.typography.titleMedium)
 
 /** The seven weekdays on a single row (equal widths, short names), starting on the first day of the week of the device locale. */
 @Composable
@@ -193,7 +196,7 @@ fun DayPicker(days: List<String>, selected: Set<String>, onToggle: (String) -> U
                 modifier = Modifier.weight(1f).heightIn(min = MinTouch),
                 shape = RoundedCornerShape(8.dp),
                 color = if (on) TrazoPalette.PrimaryButton else TrazoPalette.Card,
-                contentColor = if (on) androidx.compose.ui.graphics.Color.White else TrazoPalette.Text,
+                contentColor = if (on) TrazoPalette.OnPrimary else TrazoPalette.Text,
                 border = BorderStroke(1.dp, if (on) TrazoPalette.PrimaryButton else TrazoPalette.Border)
             ) {
                 Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
@@ -240,7 +243,7 @@ fun ChipGroup(
                 selected = option in selected, onClick = { onToggle(option) }, label = { Text(label(option)) },
                 modifier = Modifier.heightIn(min = MinTouch),
                 colors = FilterChipDefaults.filterChipColors(
-                    selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = androidx.compose.ui.graphics.Color.White
+                    selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = TrazoPalette.OnPrimary
                 )
             )
         }

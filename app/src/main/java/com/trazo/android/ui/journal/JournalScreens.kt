@@ -112,7 +112,7 @@ private fun Day(day: LocalDate, trained: Boolean, selected: Boolean, onDay: (Loc
         modifier = Modifier.fillMaxSize().semantics { contentDescription = label },
         shape = RoundedCornerShape(8.dp),
         color = if (trained) TrazoPalette.PrimaryButton else Color.Transparent,
-        contentColor = if (trained) Color.White else TrazoPalette.TextSecondary,
+        contentColor = if (trained) TrazoPalette.OnPrimary else TrazoPalette.TextSecondary,
         border = BorderStroke(2.dp, if (selected) TrazoPalette.Ok else if (day == LocalDate.now()) TrazoPalette.Focus else Color.Transparent)
     ) {
         Box(contentAlignment = Alignment.Center) { Text(day.dayOfMonth.toString(), style = MaterialTheme.typography.bodySmall) }

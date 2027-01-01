@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="trazo_background">#0D1119</color>
+    <color name="trazo_background">#080D18</color>
 
     <!-- Dark window: no white flash at launch, and the system bars match the app. -->
     <style name="Theme.Trazo" parent="android:Theme.Material.NoActionBar">

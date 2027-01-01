@@ -1,5 +1,7 @@
 package com.trazo.android.ui.journal
 
+import com.trazo.android.ui.theme.TrazoTheme
+import com.trazo.android.ui.theme.brandStroke
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.tween
@@ -34,11 +36,11 @@ import kotlin.math.sin
 
 /** Colours of the showpiece surfaces. They keep the dark look of the brand in either theme, so their text is always legible. */
 internal object HeroColors {
-    val Top = Color(0xFF2B5585)
-    val Bottom = Color(0xFF101A2A)
+    val Top = Color(0xFF17336B)
+    val Bottom = Color(0xFF0C1530)
     val Text = Color(0xFFF2F6FC)
     val Soft = Color(0xFFC3D2E6)
-    val Accent = Color(0xFF8FC1F5)
+    val Accent = Color(0xFF6FA8FF)
     val Good = Color(0xFF7FD6A8)
 }
 
@@ -66,14 +68,26 @@ internal fun DrawScope.brandStrokes(width: Float, height: Float, alpha: Float = 
 
 /** The card that carries the figure that matters on a screen. */
 @Composable
-internal fun HeroCard(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
+internal fun HeroCard(
+    modifier: Modifier = Modifier,
+    /** Off where the content already carries the stroke: there is one per screen. */
+    stroke: Boolean = true,
+    content: @Composable ColumnScope.() -> Unit
+) {
     Box(
         modifier.fillMaxWidth().clip(RoundedCornerShape(20.dp))
             .background(Brush.linearGradient(listOf(HeroColors.Top, HeroColors.Bottom)))
     ) {
-        Canvas(Modifier.matchParentSize()) { brandStrokes(56.dp.toPx(), size.height) }
-        CompositionLocalProvider(LocalContentColor provides HeroColors.Text) {
-            Column(Modifier.fillMaxWidth().padding(20.dp), content = content)
+        // One large stroke of the logo crossing the corner, faint enough to stay behind the words.
+        Canvas(Modifier.matchParentSize()) {
+            if (!stroke) return@Canvas
+            val width = size.width * 0.42f
+            brandStroke(Color(0xFF00D4B4).copy(alpha = 0.22f), size.width - width, 12.dp.toPx(), width)
+        }
+        TrazoTheme(dark = true) {
+            CompositionLocalProvider(LocalContentColor provides HeroColors.Text) {
+                Column(Modifier.fillMaxWidth().padding(20.dp), content = content)
+            }
         }
     }
 }
