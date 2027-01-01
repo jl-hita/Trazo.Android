@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">Sæt denne uge: %1$s</string>
     <string name="progress_exercises">Pr. øvelse</string>
     <string name="progress_sessions">Træningspas: %1$d</string>
-    <string name="progress_sets">%1$d sæt</string>
     <string name="progress_chart_1rm">Estimeret 1RM (kg)</string>
     <string name="progress_chart_reps">Gentagelser</string>
     <string name="workout_superset">Superset %1$s: gå videre til næste øvelse uden hvile</string>
@@ -1315,4 +1314,8 @@
         <item quantity="other">Minutter</item>
     </plurals>
     <string name="program_session_single">Med dine valg: træninger på %1$d min</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">%1$d sæt</item>
+        <item quantity="other">%1$d sæt</item>
+    </plurals>
 </resources>

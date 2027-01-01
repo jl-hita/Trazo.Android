@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">本周 %1$s 组</string>
     <string name="progress_exercises">按动作</string>
     <string name="progress_sessions">%1$d 次训练</string>
-    <string name="progress_sets">%1$d 组</string>
     <string name="progress_chart_1rm">估算 1RM（kg）</string>
     <string name="progress_chart_reps">次数</string>
     <string name="workout_superset">超级组 %1$s：不休息，直接进行下一个动作</string>
@@ -1307,4 +1306,7 @@
         <item quantity="other">分钟</item>
     </plurals>
     <string name="program_session_single">按你的选择，每次训练 %1$d 分钟</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="other">%1$d 组</item>
+    </plurals>
 </resources>

@@ -1,5 +1,7 @@
 package com.trazo.android.ui.journal
 
+import androidx.compose.foundation.layout.Column
+import androidx.compose.ui.res.pluralStringResource
 import com.trazo.android.ui.common.isolate
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -40,7 +42,7 @@ internal fun <T> LoadedBox(state: Loaded<T>, retry: () -> Unit, content: @Compos
 /** A headline number with its name, and how it moved when there is something to compare with. */
 @Composable
 internal fun Figure(label: String, value: String, modifier: Modifier = Modifier, change: String? = null, before: String? = null) {
-    TrazoCard(modifier) {
+    Column(modifier) {
         Text(value, style = MaterialTheme.typography.headlineSmall)
         Text(label, color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
         if (change != null && before != null)
@@ -100,7 +102,7 @@ internal fun WorkoutCard(card: JournalCard, onOpen: () -> Unit) {
         }
         Text(
             listOfNotNull(
-                stringResource(R.string.progress_sets, card.sets),
+                pluralStringResource(R.plurals.progress_sets, card.sets, card.sets),
                 card.volumeKg.takeIf { it > 0 }?.let { isolate("${whole(it)} kg") },
                 stringResource(R.string.xp_partial).takeIf { card.outcome != "Completed" }
             ).joinToString(" · "),

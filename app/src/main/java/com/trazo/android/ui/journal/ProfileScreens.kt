@@ -84,13 +84,13 @@ private fun Profile(profile: Achievements, displayName: String?) {
         if (profile.workouts == 0) item { EmptyBox(stringResource(R.string.xp_journal_empty), Modifier.height(120.dp)) }
         else {
             item {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Figure(stringResource(R.string.xp_stat_weeks), whole(profile.activeWeeks), Modifier.weight(1f).fillMaxHeight())
-                        Figure(stringResource(R.string.xp_stat_sets), whole(profile.sets), Modifier.weight(1f).fillMaxHeight())
-                        Figure(stringResource(R.string.xp_stat_records), whole(profile.records), Modifier.weight(1f).fillMaxHeight())
+                TrazoCard {
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Figure(stringResource(R.string.xp_stat_weeks), whole(profile.activeWeeks), Modifier.weight(1f))
+                        Figure(stringResource(R.string.xp_stat_sets), whole(profile.sets), Modifier.weight(1f))
+                        Figure(stringResource(R.string.xp_stat_records), whole(profile.records), Modifier.weight(1f))
                     }
-                    Figure(stringResource(R.string.xp_stat_volume), isolate("${whole(profile.volumeKg)} kg"), Modifier.fillMaxWidth())
+                    Figure(stringResource(R.string.xp_stat_volume), isolate("${whole(profile.volumeKg)} kg"), Modifier.padding(top = 8.dp))
                 }
             }
             if (profile.favouriteExercises.isNotEmpty()) item {

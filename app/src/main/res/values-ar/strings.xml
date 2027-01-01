@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">مجموعات هذا الأسبوع: %1$s</string>
     <string name="progress_exercises">حسب التمرين</string>
     <string name="progress_sessions">التمارين: %1$d</string>
-    <string name="progress_sets">%1$d مجموعات</string>
     <string name="progress_chart_1rm">1RM المقدّر (كغ)</string>
     <string name="progress_chart_reps">التكرارات</string>
     <string name="workout_superset">سوبر سيت %1$s: انتقل إلى التمرين التالي دون راحة</string>
@@ -1347,4 +1346,12 @@
         <item quantity="other">دقيقة</item>
     </plurals>
     <string name="program_session_single">حسب اختيارك: حصص مدتها %1$d دقيقة</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="zero">%1$d مجموعة</item>
+        <item quantity="one">%1$d مجموعة</item>
+        <item quantity="two">%1$d مجموعتان</item>
+        <item quantity="few">%1$d مجموعات</item>
+        <item quantity="many">%1$d مجموعة</item>
+        <item quantity="other">%1$d مجموعة</item>
+    </plurals>
 </resources>

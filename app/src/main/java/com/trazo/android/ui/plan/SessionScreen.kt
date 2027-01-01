@@ -199,6 +199,12 @@ fun ExercisePrescription(
                 Text(ex.name, style = MaterialTheme.typography.titleMedium)
                 Text(Labels.muscles(ex.primaryMuscles), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
                 LoadModeTag(ex.mode)
+                Text(stringResource(R.string.session_sets_reps, ex.sets, ex.minRepetitions, ex.maxRepetitions), style = MaterialTheme.typography.headlineSmall)
+                val parts = buildList {
+                    ex.targetRir?.let { add(stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it))) }
+                    add(stringResource(R.string.session_rest, Labels.clock(ex.restSeconds)))
+                }
+                Text(parts.joinToString(" · "), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
             }
             // The actions of an exercise wait in one menu instead of a row of links under every card.
             var menu by remember { mutableStateOf(false) }
@@ -212,12 +218,6 @@ fun ExercisePrescription(
                 }
             }
         }
-        Text(stringResource(R.string.session_sets_reps, ex.sets, ex.minRepetitions, ex.maxRepetitions), style = MaterialTheme.typography.headlineSmall)
-        val parts = buildList {
-            ex.targetRir?.let { add(stringResource(R.string.session_rir, WorkoutViewModel.formatKg(it))) }
-            add(stringResource(R.string.session_rest, Labels.clock(ex.restSeconds)))
-        }
-        Text(parts.joinToString(" · "), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
         supersetText?.let { Text(it, color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall) }
         ex.technique?.let {
             Text(techniqueSummary(it), color = TrazoPalette.Link)

@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">Sätze diese Woche: %1$s</string>
     <string name="progress_exercises">Nach Übung</string>
     <string name="progress_sessions">Trainings: %1$d</string>
-    <string name="progress_sets">%1$d Sätze</string>
     <string name="progress_chart_1rm">Geschätztes 1RM (kg)</string>
     <string name="progress_chart_reps">Wiederholungen</string>
     <string name="workout_superset">Supersatz %1$s: Mach ohne Pause mit der nächsten Übung weiter</string>
@@ -1315,4 +1314,8 @@
         <item quantity="other">Minuten</item>
     </plurals>
     <string name="program_session_single">Mit deiner Auswahl: Einheiten von %1$d Min.</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">%1$d Satz</item>
+        <item quantity="other">%1$d Sätze</item>
+    </plurals>
 </resources>

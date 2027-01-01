@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">Σετ αυτή την εβδομάδα: %1$s</string>
     <string name="progress_exercises">Ανά άσκηση</string>
     <string name="progress_sessions">Προπονήσεις: %1$d</string>
-    <string name="progress_sets">%1$d σετ</string>
     <string name="progress_chart_1rm">Εκτιμώμενο 1RM (kg)</string>
     <string name="progress_chart_reps">Επαναλήψεις</string>
     <string name="workout_superset">Σούπερσετ %1$s: πέρασε στην επόμενη άσκηση χωρίς ξεκούραση</string>
@@ -1315,4 +1314,8 @@
         <item quantity="other">Λεπτά</item>
     </plurals>
     <string name="program_session_single">Με τις επιλογές σας: προπονήσεις %1$d λεπτών</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">%1$d σετ</item>
+        <item quantity="other">%1$d σετ</item>
+    </plurals>
 </resources>

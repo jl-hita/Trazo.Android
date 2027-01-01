@@ -1,5 +1,6 @@
 package com.trazo.android.ui.theme
 
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
@@ -337,6 +338,8 @@ fun TrazoLink(
     onClick = onClick,
     modifier = modifier,
     enabled = enabled,
+    // No inner margin: a link starts where the text around it starts.
+    contentPadding = PaddingValues(horizontal = 2.dp, vertical = 8.dp),
     colors = ButtonDefaults.textButtonColors(
         contentColor = TrazoPalette.Link,
         disabledContentColor = TrazoPalette.Muted
