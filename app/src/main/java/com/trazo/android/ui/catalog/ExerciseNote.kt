@@ -16,6 +16,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.trazo.android.R
@@ -46,18 +48,19 @@ internal fun ExerciseNote(exerciseId: String) {
         }
     }
     if (editing) {
-        var text by rememberSaveable(exerciseId) { mutableStateOf(note) }
+        // The cursor starts after what is already written.
+        var text by rememberSaveable(exerciseId, stateSaver = TextFieldValue.Saver) { mutableStateOf(TextFieldValue(note, TextRange(note.length))) }
         AlertDialog(
             onDismissRequest = { editing = false },
             title = { Text(stringResource(if (note.isEmpty()) R.string.note_add else R.string.note_edit)) },
             text = {
                 OutlinedTextField(
-                    value = text, onValueChange = { text = it.take(ExerciseNotesRepository.MAX_LENGTH) },
+                    value = text, onValueChange = { if (it.text.length <= ExerciseNotesRepository.MAX_LENGTH) text = it },
                     supportingText = { Text(stringResource(R.string.note_warning)) }, minLines = 2
                 )
             },
             confirmButton = {
-                TextButton(onClick = { source.save(exerciseId, text); editing = false }, modifier = Modifier.heightIn(min = MinTouch)) {
+                TextButton(onClick = { source.save(exerciseId, text.text); editing = false }, modifier = Modifier.heightIn(min = MinTouch)) {
                     Text(stringResource(R.string.energy_save))
                 }
             },
