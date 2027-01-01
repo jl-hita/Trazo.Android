@@ -1349,4 +1349,8 @@
     <string name="import_delete">Izbriši uvezenu historiju</string>
     <string name="import_delete_text">Uvezeni treninzi bit će uklonjeni. Oni upisani u TRAZO ostaju.</string>
     <string name="import_delete_confirm">Izbriši</string>
+    <string name="exercise_history_empty">Još niste zabilježili ovu vježbu.</string>
+    <string name="note_add">Dodaj bilješku</string>
+    <string name="note_edit">Uredi bilješku</string>
+    <string name="note_warning">Vidiš je samo ti. Ne upisuj zdravstvene podatke.</string>
 </resources>

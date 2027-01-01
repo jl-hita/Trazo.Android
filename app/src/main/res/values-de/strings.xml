@@ -1340,4 +1340,8 @@
     <string name="import_delete">Importierten Verlauf löschen</string>
     <string name="import_delete_text">Die importierten Trainings werden entfernt. Die in TRAZO erfassten bleiben.</string>
     <string name="import_delete_confirm">Löschen</string>
+    <string name="exercise_history_empty">Du hast diese Übung noch nicht protokolliert.</string>
+    <string name="note_add">Notiz hinzufügen</string>
+    <string name="note_edit">Notiz bearbeiten</string>
+    <string name="note_warning">Nur du siehst sie. Schreib keine Gesundheitsdaten hinein.</string>
 </resources>

@@ -1340,4 +1340,8 @@
     <string name="import_delete">Ezabatu inportatutako historiala</string>
     <string name="import_delete_text">Inportatutako entrenamenduak ezabatuko dira. TRAZOn erregistratutakoak gelditzen dira.</string>
     <string name="import_delete_confirm">Ezabatu</string>
+    <string name="exercise_history_empty">Oraindik ez duzu ariketa hau erregistratu.</string>
+    <string name="note_add">Gehitu oharra</string>
+    <string name="note_edit">Editatu oharra</string>
+    <string name="note_warning">Zuk bakarrik ikusten duzu. Ez idatzi osasun-daturik.</string>
 </resources>

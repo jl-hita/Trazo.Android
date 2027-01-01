@@ -1340,4 +1340,8 @@
     <string name="import_delete">Ta bort importerad historik</string>
     <string name="import_delete_text">De importerade passen tas bort. De du loggat i TRAZO finns kvar.</string>
     <string name="import_delete_confirm">Ta bort</string>
+    <string name="exercise_history_empty">Du har inte loggat den här övningen än.</string>
+    <string name="note_add">Lägg till anteckning</string>
+    <string name="note_edit">Redigera anteckning</string>
+    <string name="note_warning">Bara du ser den. Skriv inte hälsouppgifter.</string>
 </resources>

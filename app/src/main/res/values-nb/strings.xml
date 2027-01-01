@@ -1340,4 +1340,8 @@
     <string name="import_delete">Slett importert historikk</string>
     <string name="import_delete_text">De importerte øktene fjernes. De du har loggført i TRAZO, blir.</string>
     <string name="import_delete_confirm">Slett</string>
+    <string name="exercise_history_empty">Du har ikke loggført denne øvelsen ennå.</string>
+    <string name="note_add">Legg til notat</string>
+    <string name="note_edit">Rediger notat</string>
+    <string name="note_warning">Bare du ser det. Ikke skriv helseopplysninger.</string>
 </resources>

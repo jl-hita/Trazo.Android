@@ -1386,4 +1386,8 @@
     <string name="import_delete">Delete imported history</string>
     <string name="import_delete_text">The imported workouts will be removed. The ones you logged in TRAZO stay.</string>
     <string name="import_delete_confirm">Delete</string>
+    <string name="exercise_history_empty">You have not logged this exercise yet.</string>
+    <string name="note_add">Add a note</string>
+    <string name="note_edit">Edit note</string>
+    <string name="note_warning">Only you see it. Don\'t write health data.</string>
 </resources>

@@ -8,6 +8,7 @@
 # Request body declared next to its API: a renamed field would be sent to the server.
 -keep class com.trazo.android.data.api.LanguageRequest { *; }
 -keep class com.trazo.android.data.model.** { *; }
+-keep class com.trazo.android.data.repo.SavedNotes { *; }
 -keep class com.trazo.android.auth.** { *; }
 -keep class com.trazo.android.data.local.Pending** { *; }
 -keep class com.trazo.android.data.local.Cached** { *; }

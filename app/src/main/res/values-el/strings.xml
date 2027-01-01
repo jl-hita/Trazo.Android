@@ -1340,4 +1340,8 @@
     <string name="import_delete">Διαγραφή εισαγμένου ιστορικού</string>
     <string name="import_delete_text">Οι εισαγμένες προπονήσεις θα αφαιρεθούν. Όσες καταγράψατε στο TRAZO παραμένουν.</string>
     <string name="import_delete_confirm">Διαγραφή</string>
+    <string name="exercise_history_empty">Δεν έχετε καταγράψει ακόμα αυτή την άσκηση.</string>
+    <string name="note_add">Προσθήκη σημείωσης</string>
+    <string name="note_edit">Επεξεργασία σημείωσης</string>
+    <string name="note_warning">Τη βλέπετε μόνο εσείς. Μη γράφετε δεδομένα υγείας.</string>
 </resources>

@@ -93,6 +93,15 @@ class AppContainer(context: Context) {
 
     val feedback: com.trazo.android.data.api.FeedbackApi = network.create(com.trazo.android.data.api.FeedbackApi::class.java)
 
+    val exerciseNotes = com.trazo.android.data.repo.ExerciseNotesRepository(
+        network.create(com.trazo.android.data.api.ExerciseNotesApi::class.java),
+        // Written by the person and maybe not sent yet: encrypted, and never dropped because it cannot be read.
+        JsonFileStore(File(appContext.filesDir, "exercise-notes"), network.gson, localCipher, keepUnreadable = true)
+    )
+    private val noteScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    val notes = com.trazo.android.ui.catalog.ExerciseNotes(exerciseNotes, noteScope) { id, text ->
+        noteScope.launchGuarded(R.string.feature_catalog) { exerciseNotes.save(id, text) }
+    }
     val historyImport: com.trazo.android.data.api.HistoryImportApi = network.create(com.trazo.android.data.api.HistoryImportApi::class.java)
 
     val dataExport: com.trazo.android.data.api.ExportApi = network.create(com.trazo.android.data.api.ExportApi::class.java)
@@ -157,6 +166,7 @@ class AppContainer(context: Context) {
         // Nothing of the account stays on the home screen.
         CoroutineScope(Dispatchers.IO).launchGuarded { com.trazo.android.widget.TodayWidget.refresh(appContext) }
         offlineCache.clear()
+        exerciseNotes.clear()
         exerciseCache.clear()
         healthConsent.clear()
         researchPromptStore.clear()

@@ -1349,4 +1349,8 @@
     <string name="import_delete">Supprimer l’historique importé</string>
     <string name="import_delete_text">Les séances importées seront supprimées. Celles que vous avez enregistrées dans TRAZO restent.</string>
     <string name="import_delete_confirm">Supprimer</string>
+    <string name="exercise_history_empty">Vous n’avez pas encore enregistré cet exercice.</string>
+    <string name="note_add">Ajouter une note</string>
+    <string name="note_edit">Modifier la note</string>
+    <string name="note_warning">Vous seul la voyez. N’écrivez pas de données de santé.</string>
 </resources>

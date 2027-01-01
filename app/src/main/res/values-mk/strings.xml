@@ -1340,4 +1340,8 @@
     <string name="import_delete">Избриши ја увезената историја</string>
     <string name="import_delete_text">Увезените тренинзи ќе се отстранат. Тие запишани во TRAZO остануваат.</string>
     <string name="import_delete_confirm">Избриши</string>
+    <string name="exercise_history_empty">Сè уште не сте ја забележале оваа вежба.</string>
+    <string name="note_add">Додај белешка</string>
+    <string name="note_edit">Уреди белешка</string>
+    <string name="note_warning">Ја гледате само вие. Не пишувајте здравствени податоци.</string>
 </resources>

@@ -125,6 +125,8 @@ private fun ExerciseDetailBody(state: ExerciseDetailState, onRetry: () -> Unit, 
             }
             alternateName?.takeIf { it.isNotBlank() && it != displayName }?.let { Text(it, color = TrazoPalette.Muted) }
             ExerciseGallery(state.imageUrls, displayName, state.attribution)
+            ExerciseNote(d.id)
+            ExerciseHistory(d.id)
             (d.localizedDescription ?: d.descriptionEs)?.takeIf { it.isNotBlank() }?.let { Text(it) }
             SectionTitle(stringResource(R.string.exercise_primary))
             Text(Labels.muscles(d.primaryMuscles))

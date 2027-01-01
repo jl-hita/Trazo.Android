@@ -1358,4 +1358,8 @@
     <string name="import_delete">Usuń zaimportowaną historię</string>
     <string name="import_delete_text">Zaimportowane treningi zostaną usunięte. Zapisane w TRAZO zostaną.</string>
     <string name="import_delete_confirm">Usuń</string>
+    <string name="exercise_history_empty">Nie masz jeszcze zapisów tego ćwiczenia.</string>
+    <string name="note_add">Dodaj notatkę</string>
+    <string name="note_edit">Edytuj notatkę</string>
+    <string name="note_warning">Widzisz ją tylko ty. Nie wpisuj danych o zdrowiu.</string>
 </resources>

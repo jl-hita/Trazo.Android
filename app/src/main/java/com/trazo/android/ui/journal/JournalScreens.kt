@@ -1,6 +1,7 @@
 package com.trazo.android.ui.journal
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -28,6 +29,7 @@ import com.trazo.android.R
 import com.trazo.android.data.model.JournalDetail
 import com.trazo.android.data.model.JournalExercise
 import com.trazo.android.data.model.JournalMemory
+import com.trazo.android.ui.progress.formatKgText
 import com.trazo.android.ui.common.*
 import com.trazo.android.ui.plan.formatDate
 import com.trazo.android.ui.share.ShareDialog
@@ -192,6 +194,19 @@ private fun WorkoutDetail(detail: JournalDetail) {
                     listOf(exercise.name)
                 )
             })
+        }
+        detail.muscles?.takeIf { it.isNotEmpty() }?.let { muscles ->
+            item {
+                TrazoCard {
+                    Text(stringResource(R.string.progress_muscles), color = TrazoPalette.Eyebrow, style = MaterialTheme.typography.labelMedium)
+                    muscles.forEach { m ->
+                        Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.SpaceBetween) {
+                            Text(Labels.muscle(m.muscle))
+                            Text(isolate(formatKgText(m.sets)))
+                        }
+                    }
+                }
+            }
         }
         detail.sessionRpe?.let { rpe -> item { Text(stringResource(R.string.xp_effort, Labels.decimal(rpe))) } }
         detail.notes?.takeIf { it.isNotBlank() }?.let { notes ->

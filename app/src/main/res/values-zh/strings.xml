@@ -1331,4 +1331,8 @@
     <string name="import_delete">删除导入的历史</string>
     <string name="import_delete_text">导入的训练将被删除。你在 TRAZO 中记录的训练会保留。</string>
     <string name="import_delete_confirm">删除</string>
+    <string name="exercise_history_empty">你还没有记录过这个动作。</string>
+    <string name="note_add">添加备注</string>
+    <string name="note_edit">编辑备注</string>
+    <string name="note_warning">仅你自己可见。请勿填写健康数据。</string>
 </resources>

@@ -1340,4 +1340,8 @@
     <string name="import_delete">Geïmporteerde geschiedenis verwijderen</string>
     <string name="import_delete_text">De geïmporteerde trainingen worden verwijderd. Wat je in TRAZO hebt vastgelegd blijft.</string>
     <string name="import_delete_confirm">Verwijderen</string>
+    <string name="exercise_history_empty">Je hebt deze oefening nog niet geregistreerd.</string>
+    <string name="note_add">Notitie toevoegen</string>
+    <string name="note_edit">Notitie bewerken</string>
+    <string name="note_warning">Alleen jij ziet dit. Noteer geen gezondheidsgegevens.</string>
 </resources>
