@@ -1359,4 +1359,7 @@
     <string name="import_delete_text">Importované tréningy sa odstránia. Tie zapísané v TRAZO zostanú.</string>
     <string name="import_delete_confirm">Vymazať</string>
     <string name="exercise_history_empty">Tento cvik ste ešte nezaznamenali.</string>
+    <string name="note_add">Pridať poznámku</string>
+    <string name="note_edit">Upraviť poznámku</string>
+    <string name="note_warning">Vidíte ju len vy. Neuvádzajte zdravotné údaje.</string>
 </resources>

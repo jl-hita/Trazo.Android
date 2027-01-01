@@ -1350,4 +1350,7 @@
     <string name="import_delete_text">Uvezeni treninzi biće uklonjeni. Oni upisani u TRAZO ostaju.</string>
     <string name="import_delete_confirm">Izbriši</string>
     <string name="exercise_history_empty">Još niste zabeležili ovu vežbu.</string>
+    <string name="note_add">Dodaj belešku</string>
+    <string name="note_edit">Izmeni belešku</string>
+    <string name="note_warning">Vidiš je samo ti. Ne upisuj zdravstvene podatke.</string>
 </resources>

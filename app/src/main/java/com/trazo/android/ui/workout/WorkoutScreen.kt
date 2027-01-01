@@ -319,6 +319,7 @@ fun WorkoutScreen(
                 if (state.discomfort[ex.exerciseId] == value) viewModel.toggleDiscomfort(ex.exerciseId, value)
                 else health { viewModel.toggleDiscomfort(ex.exerciseId, value) }
             }
+            com.trazo.android.ui.catalog.ExerciseNote(ex.exerciseId)
             @OptIn(ExperimentalLayoutApi::class)
             FlowRow {
                 TrazoLink(onClick = { viewModel.showAlternatives(ex.exerciseId) }, modifier = Modifier.heightIn(min = MinTouch)) { Text(stringResource(R.string.workout_swap)) }

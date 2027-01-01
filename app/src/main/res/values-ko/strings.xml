@@ -1332,4 +1332,7 @@
     <string name="import_delete_text">가져온 운동이 삭제됩니다. TRAZO에 기록한 운동은 남습니다.</string>
     <string name="import_delete_confirm">삭제</string>
     <string name="exercise_history_empty">아직 이 운동을 기록하지 않았습니다.</string>
+    <string name="note_add">메모 추가</string>
+    <string name="note_edit">메모 수정</string>
+    <string name="note_warning">본인만 볼 수 있습니다. 건강 정보는 적지 마세요.</string>
 </resources>

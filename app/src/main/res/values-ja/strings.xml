@@ -1332,4 +1332,7 @@
     <string name="import_delete_text">取り込んだトレーニングは削除されます。TRAZOで記録した分は残ります。</string>
     <string name="import_delete_confirm">削除</string>
     <string name="exercise_history_empty">この種目はまだ記録していません。</string>
+    <string name="note_add">メモを追加</string>
+    <string name="note_edit">メモを編集</string>
+    <string name="note_warning">あなただけが見られます。健康に関する情報は書かないでください。</string>
 </resources>

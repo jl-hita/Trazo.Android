@@ -1377,4 +1377,7 @@
     <string name="import_delete_text">ستُحذف الحصص المستوردة. وتبقى التي سجلتها في TRAZO.</string>
     <string name="import_delete_confirm">حذف</string>
     <string name="exercise_history_empty">لم تسجّل هذا التمرين بعد.</string>
+    <string name="note_add">إضافة ملاحظة</string>
+    <string name="note_edit">تعديل الملاحظة</string>
+    <string name="note_warning">أنت وحدك تراها. لا تكتب بيانات صحية.</string>
 </resources>

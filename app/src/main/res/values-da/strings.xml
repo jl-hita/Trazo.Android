@@ -1341,4 +1341,7 @@
     <string name="import_delete_text">De importerede træninger fjernes. Dem, du har logget i TRAZO, bliver.</string>
     <string name="import_delete_confirm">Slet</string>
     <string name="exercise_history_empty">Du har ikke registreret denne øvelse endnu.</string>
+    <string name="note_add">Tilføj note</string>
+    <string name="note_edit">Rediger note</string>
+    <string name="note_warning">Kun du kan se den. Skriv ikke helbredsoplysninger.</string>
 </resources>

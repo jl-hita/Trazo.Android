@@ -1341,4 +1341,7 @@
     <string name="import_delete_text">Aktarılan antrenmanlar silinir. TRAZO\'da kaydettikleriniz kalır.</string>
     <string name="import_delete_confirm">Sil</string>
     <string name="exercise_history_empty">Bu egzersizi henüz kaydetmediniz.</string>
+    <string name="note_add">Not ekle</string>
+    <string name="note_edit">Notu düzenle</string>
+    <string name="note_warning">Yalnızca siz görürsünüz. Sağlık verisi yazmayın.</string>
 </resources>

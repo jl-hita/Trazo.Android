@@ -1350,4 +1350,7 @@
     <string name="import_delete_text">S\'eliminaran els entrenaments importats. Els que vas registrar a TRAZO es queden.</string>
     <string name="import_delete_confirm">Esborra</string>
     <string name="exercise_history_empty">Encara no has registrat aquest exercici.</string>
+    <string name="note_add">Afegeix una nota</string>
+    <string name="note_edit">Edita la nota</string>
+    <string name="note_warning">Només la veus tu. No hi escriguis dades de salut.</string>
 </resources>

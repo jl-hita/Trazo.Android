@@ -302,7 +302,7 @@ private fun MainNavigation(user: UserSummary?, status: SubscriptionStatus?, onLo
             }
             Box(Modifier.weight(1f).fillMaxHeight(), contentAlignment = Alignment.TopCenter) {
             Box(Modifier.widthIn(max = CONTENT_MAX_WIDTH).fillMaxSize()) {
-            CompositionLocalProvider(LocalOfflineCopy provides c.offlineCache.serving, LocalExerciseHistory provides c.plans::progress) {
+            CompositionLocalProvider(LocalOfflineCopy provides c.offlineCache.serving, LocalExerciseHistory provides c.plans::progress, com.trazo.android.ui.catalog.LocalExerciseNotes provides c.notes) {
             NavHost(nav, startDestination = Routes.PLAN) {
                 composable(Routes.PLAN) {
                     val state by planVm.state.collectAsStateWithLifecycle()
