@@ -72,7 +72,6 @@ fun AccountScreen(
     onEnergy: () -> Unit = {},
     /** Null while the server does not offer the import: the row is not shown. */
     onImport: (() -> Unit)? = null,
-    onCatalog: () -> Unit = {},
     dataExport: @Composable () -> Unit = {},
     onDeleteAccount: () -> Unit = {},
     health: @Composable () -> Unit = {},
@@ -117,7 +116,6 @@ fun AccountScreen(
                     if (state.rejectedLogs.isNotEmpty()) com.trazo.android.ui.plan.RejectedLogs(state.rejectedLogs, viewModel::retryRejected, viewModel::discardRejected)
 
                     TrazoCard {
-                        MenuRow(stringResource(R.string.catalog_title), onClick = onCatalog)
                         onImport?.let {
                             HorizontalDivider(color = TrazoPalette.Border)
                             MenuRow(stringResource(R.string.import_title), onClick = it)
