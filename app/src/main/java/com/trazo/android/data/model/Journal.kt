@@ -20,8 +20,12 @@ data class JournalExercise(
 )
 
 data class JournalDetail(
-    val workout: JournalCard, val sessionRpe: Double?, val notes: String?, val exercises: List<JournalExercise>, val previousSame: JournalCard?
+    val workout: JournalCard, val sessionRpe: Double?, val notes: String?, val exercises: List<JournalExercise>, val previousSame: JournalCard?,
+    /** Sets per muscle of this workout; absent from a server that does not count them. */
+    val muscles: List<JournalMuscle>? = null
 )
+
+data class JournalMuscle(val muscle: String, val sets: Double)
 
 data class JournalThenNow(val exerciseId: String, val name: String, val then: JournalTotals, val now: JournalTotals)
 
