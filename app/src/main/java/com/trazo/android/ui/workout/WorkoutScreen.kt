@@ -1,5 +1,6 @@
 package com.trazo.android.ui.workout
 
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import com.trazo.android.data.model.CatalogExercise
@@ -138,7 +139,10 @@ fun WorkoutScreen(
     if (done != null) { FinishedScreen(done, onExit, energy, loadAdvice); return }
 
     Column(Modifier.fillMaxSize().imePadding()) {
-        TrazoTopBar(state.session?.title ?: stringResource(R.string.workout_title), onBack = { confirmLeave = true })
+        // On a short screen every line counts: the count of sets gives way to the sets, and the way back joins the pager.
+        val short = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < ShortScreenDp
+        val backInPager = short && !showAll && state.entries.size > 1 && state.session?.awaitsReview == false
+        if (!backInPager) TrazoTopBar(state.session?.title ?: stringResource(R.string.workout_title), onBack = { confirmLeave = true })
         if (state.session == null) {
             if (state.restoring) com.trazo.android.ui.common.LoadingBox() else EmptyBox(stringResource(R.string.err_not_found))
             return@Column
@@ -147,8 +151,6 @@ fun WorkoutScreen(
             Notice(stringResource(R.string.session_needs_review_text))
             return@Column
         }
-        // On a short screen every line counts: the count of sets gives way to the sets.
-        val short = androidx.compose.ui.platform.LocalConfiguration.current.screenHeightDp < ShortScreenDp
         if (!short) Row(Modifier.padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
             Text(
                 stringResource(R.string.workout_progress, state.doneSets, state.allSets),
@@ -159,6 +161,9 @@ fun WorkoutScreen(
             }
         }
         if (!showAll && state.entries.size > 1) Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (backInPager) IconButton(onClick = { confirmLeave = true }, modifier = Modifier.size(MinTouch)) {
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = stringResource(R.string.back))
+            }
             IconButton(onClick = { chosen = current - 1 }, enabled = current > 0, modifier = Modifier.size(MinTouch)) {
                 Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = stringResource(R.string.workout_previous_exercise))
             }
@@ -223,17 +228,20 @@ fun WorkoutScreen(
                     )
             }
             // First time with the exercise and no target: say what to do, since the fields start empty.
-            if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(
-                stringResource(
-                    when (ex.mode) {
-                        LoadMode.External -> R.string.workout_first_load
-                        LoadMode.Assisted -> R.string.workout_first_assisted
-                        else -> R.string.workout_first_bodyweight
-                    },
-                    ex.minRepetitions, ex.maxRepetitions
-                ),
-                color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
-            )
+            val firstTime: @Composable () -> Unit = {
+                if (ex.targetLoadKg == null && ex.lastPerformance == null) Text(
+                    stringResource(
+                        when (ex.mode) {
+                            LoadMode.External -> R.string.workout_first_load
+                            LoadMode.Assisted -> R.string.workout_first_assisted
+                            else -> R.string.workout_first_bodyweight
+                        },
+                        ex.minRepetitions, ex.maxRepetitions
+                    ),
+                    color = TrazoPalette.Link, style = MaterialTheme.typography.bodySmall
+                )
+            }
+            if (!short) firstTime()
             // In a plan the person wrote a load is only proposed with Premium and on request, so no warm-up loads there.
             val working = if (state.session?.manual != true && ex.mode == LoadMode.External)
                 WorkoutViewModel.parseWeight(entry.sets.firstOrNull()?.weight.orEmpty()) else null
@@ -277,6 +285,7 @@ fun WorkoutScreen(
                     }
                 }
             }
+            if (short) firstTime()
             QuickActions(entry, onStep = { viewModel.stepWeight(ex.exerciseId, it) }, onRepeat = {
                 viewModel.repeatLast(ex.exerciseId)
                 val index = entry.sets.indexOfFirst { !it.done }
@@ -1038,7 +1047,7 @@ private fun SummaryCard(summary: WorkoutSummary) {
         Text(stringResource(R.string.session_done), style = MaterialTheme.typography.headlineSmall)
         com.trazo.android.ui.theme.TrazoStroke(Modifier.padding(top = 2.dp, bottom = 12.dp), width = 96.dp)
         if (summary.volumeKg > 0)
-            SummaryFigure(WorkoutViewModel.formatKg(summary.volumeKg.toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth(), big = true)
+            SummaryFigure(WorkoutViewModel.formatKg((summary.volumeKg * com.trazo.android.ui.journal.entrance(summary.volumeKg)).toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth(), big = true)
         Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SummaryFigure(summary.sets.toString(), pluralStringResource(R.plurals.finish_sets, summary.sets), Modifier.weight(1f))
             SummaryFigure(summary.exercises.toString(), pluralStringResource(R.plurals.finish_exercises, summary.exercises), Modifier.weight(1f))

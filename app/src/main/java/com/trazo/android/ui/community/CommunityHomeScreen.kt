@@ -58,8 +58,13 @@ private fun Welcome(state: Loaded<CommunityOverview>, onAccept: () -> Unit) {
     LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
         item { Text(stringResource(R.string.nav_community), style = MaterialTheme.typography.headlineMedium) }
         item { Text(stringResource(R.string.community_intro)) }
-        item { TrazoCard { Text(stringResource(R.string.community_share_help)) } }
-        item { TrazoCard { Text(stringResource(R.string.community_rules)) } }
+        item {
+            TrazoCard {
+                Text(stringResource(R.string.community_share_help))
+                androidx.compose.material3.HorizontalDivider(Modifier.padding(vertical = 8.dp), color = com.trazo.android.ui.theme.TrazoPalette.Border)
+                Text(stringResource(R.string.community_rules))
+            }
+        }
         // The documents these rules belong to, readable before accepting.
         item { Column { LegalLinks() } }
         item { CheckRow(stringResource(R.string.community_age), age) { age = it } }

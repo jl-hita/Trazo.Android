@@ -111,7 +111,8 @@ private fun ProgressContent(
         item {
             HeroCard(stroke = false) {
                 Text(stringResource(R.string.progress_volume), color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall)
-                Text("${com.trazo.android.ui.journal.whole(s.totalVolumeKg)} kg", style = MaterialTheme.typography.displaySmall)
+                val counted = com.trazo.android.ui.journal.entrance(s.totalVolumeKg)
+                Text("${com.trazo.android.ui.journal.whole(s.totalVolumeKg * counted)} kg", style = MaterialTheme.typography.displaySmall)
                 TrazoStroke(Modifier.padding(bottom = 10.dp), width = 96.dp)
                 FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     Figure(Modifier.padding(end = 12.dp), stringResource(R.string.progress_streak), stringResource(R.string.progress_weeks_value, s.streakWeeks))
