@@ -1047,7 +1047,7 @@ private fun SummaryCard(summary: WorkoutSummary) {
         Text(stringResource(R.string.session_done), style = MaterialTheme.typography.headlineSmall)
         com.trazo.android.ui.theme.TrazoStroke(Modifier.padding(top = 2.dp, bottom = 12.dp), width = 96.dp)
         if (summary.volumeKg > 0)
-            SummaryFigure(WorkoutViewModel.formatKg(summary.volumeKg.toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth(), big = true)
+            SummaryFigure(WorkoutViewModel.formatKg((summary.volumeKg * com.trazo.android.ui.journal.entrance(summary.volumeKg)).toLong().toDouble()) + "\u00A0kg", stringResource(R.string.xp_stat_volume), Modifier.fillMaxWidth(), big = true)
         Row(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SummaryFigure(summary.sets.toString(), pluralStringResource(R.plurals.finish_sets, summary.sets), Modifier.weight(1f))
             SummaryFigure(summary.exercises.toString(), pluralStringResource(R.plurals.finish_exercises, summary.exercises), Modifier.weight(1f))
