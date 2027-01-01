@@ -241,9 +241,9 @@ fun ChipGroup(
         options.forEach { option ->
             FilterChip(
                 selected = option in selected, onClick = { onToggle(option) }, label = { Text(label(option)) },
-                modifier = Modifier.heightIn(min = MinTouch),
+                modifier = Modifier.heightIn(min = MinTouch), border = null, shape = MaterialTheme.shapes.medium,
                 colors = FilterChipDefaults.filterChipColors(
-                    selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = TrazoPalette.OnPrimary
+                    containerColor = TrazoPalette.SecondaryButton, selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = TrazoPalette.OnPrimary
                 )
             )
         }

@@ -993,6 +993,8 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
             if (report != null) {
                 // A plan the user wrote is not adapted by TRAZO: what follows is a reading of the session.
                 SectionTitle(stringResource(if (report.manual || report.locked) R.string.finish_session_reading else R.string.finish_adaptation))
+                if (report.applied.isEmpty() && !report.locked && !report.manual)
+                    Text(stringResource(R.string.finish_reviewed_kept), style = MaterialTheme.typography.titleMedium)
                 // Without Premium the description of the session is still given; "none" means there was no reading to show.
                 if (!report.locked || report.sessionAction != "none") report.sessionExplanation?.takeIf { it.isNotBlank() }?.let { Text(it) }
                 if (report.locked) Notice(stringResource(R.string.finish_adaptation_locked))
@@ -1019,8 +1021,6 @@ private fun FinishedScreen(done: FinishState.Done, onExit: () -> Unit, energy: @
                     SectionTitle(stringResource(R.string.finish_applied))
                     Text(stringResource(R.string.finish_recalculated, report.applied.size), color = TrazoPalette.Link)
                     report.applied.forEach { Text("• ${it.explanation}") }
-                } else if (!report.locked && !report.manual) {
-                    Text(stringResource(R.string.finish_reviewed_kept), color = TrazoPalette.TextSecondary)
                 }
                 if (report.notes.isNotEmpty()) {
                     SectionTitle(stringResource(R.string.finish_notes_title))

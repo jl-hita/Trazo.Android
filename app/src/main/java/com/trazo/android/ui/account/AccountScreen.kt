@@ -1,5 +1,10 @@
 package com.trazo.android.ui.account
 
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import com.trazo.android.auth.GoogleResult
 import com.trazo.android.auth.requestGoogleIdToken
 import com.trazo.android.ui.theme.TrazoPasswordField
@@ -109,22 +114,15 @@ fun AccountScreen(
                     }
                     if (state.rejectedLogs.isNotEmpty()) com.trazo.android.ui.plan.RejectedLogs(state.rejectedLogs, viewModel::retryRejected, viewModel::discardRejected)
 
-                    TrazoCard(onClick = onCatalog) {
-                        Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                            Text(stringResource(R.string.catalog_title), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium)
-                            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TrazoPalette.TextSecondary)
-                        }
-                    }
-                    AccountSection.entries.forEach { entry ->
-                        val unread = state.review?.unread ?: 0
-                        TrazoCard(onClick = { section = entry }) {
-                            Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-                                Column(Modifier.weight(1f)) {
-                                    Text(stringResource(entry.title), style = MaterialTheme.typography.titleMedium)
-                                    if (entry == AccountSection.Help && unread > 0) Text(stringResource(R.string.account_review_unread, unread), color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall)
-                                }
-                                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TrazoPalette.TextSecondary)
-                            }
+                    TrazoCard {
+                        MenuRow(stringResource(R.string.catalog_title), onClick = onCatalog)
+                        AccountSection.entries.forEach { entry ->
+                            val unread = state.review?.unread ?: 0
+                            HorizontalDivider(color = TrazoPalette.Border)
+                            MenuRow(
+                                stringResource(entry.title),
+                                note = if (entry == AccountSection.Help && unread > 0) stringResource(R.string.account_review_unread, unread) else null
+                            ) { section = entry }
                         }
                     }
 
@@ -472,4 +470,18 @@ internal fun subscriptionStatusText(status: String): Int? = when (status) {
     "expired" -> R.string.account_sub_expired
     "revoked" -> R.string.account_sub_revoked
     else -> null
+}
+
+@Composable
+private fun MenuRow(title: String, note: String? = null, onClick: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick).heightIn(min = 52.dp),
+        verticalAlignment = androidx.compose.ui.Alignment.CenterVertically
+    ) {
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.titleMedium)
+            note?.let { Text(it, color = TrazoPalette.Ok, style = MaterialTheme.typography.bodySmall) }
+        }
+        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TrazoPalette.TextSecondary)
+    }
 }

@@ -170,10 +170,12 @@ private fun WorkoutDetail(detail: JournalDetail) {
             Text(formatDate(card.date), color = TrazoPalette.TextSecondary)
         }
         item {
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Figure(stringResource(R.string.xp_stat_sets), whole(card.sets), Modifier.weight(1f))
-                Figure(stringResource(R.string.xp_stat_volume), isolate("${whole(card.volumeKg)} kg"), Modifier.weight(1.5f))
-                Figure(stringResource(R.string.xp_stat_records), whole(card.records), Modifier.weight(1f))
+            TrazoCard {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Figure(stringResource(R.string.xp_stat_sets), whole(card.sets), Modifier.weight(1f))
+                    Figure(stringResource(R.string.xp_stat_volume), isolate("${whole(card.volumeKg)} kg"), Modifier.weight(1.5f))
+                    Figure(stringResource(R.string.xp_stat_records), whole(card.records), Modifier.weight(1f))
+                }
             }
         }
         detail.previousSame?.let { previous ->

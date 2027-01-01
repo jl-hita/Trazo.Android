@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">%1$s serie aste honetan</string>
     <string name="progress_exercises">Ariketaka</string>
     <string name="progress_sessions">%1$d entrenamendu</string>
-    <string name="progress_sets">%1$d serie</string>
     <string name="progress_chart_1rm">1RM estimatua (kg)</string>
     <string name="progress_chart_reps">Errepikapenak</string>
     <string name="workout_superset">%1$s superseria: pasa hurrengo ariketara atseden hartu gabe</string>
@@ -1315,4 +1314,8 @@
         <item quantity="other">Minutu</item>
     </plurals>
     <string name="program_session_single">Aukeratutakoarekin, %1$d minutuko saioak</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">%1$d serie</item>
+        <item quantity="other">%1$d serie</item>
+    </plurals>
 </resources>

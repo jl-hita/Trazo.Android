@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">Serija ove nedelje: %1$s</string>
     <string name="progress_exercises">Po vežbi</string>
     <string name="progress_sessions">Treninga: %1$d</string>
-    <string name="progress_sets">Serija: %1$d</string>
     <string name="progress_chart_1rm">Procenjeni 1RM (kg)</string>
     <string name="progress_chart_reps">Ponavljanja</string>
     <string name="workout_superset">Superserija %1$s: pređi na sledeću vežbu bez odmora</string>
@@ -1323,4 +1322,9 @@
         <item quantity="other">Minuta</item>
     </plurals>
     <string name="program_session_single">Uz vaš izbor: treninzi od %1$d min</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Serija: %1$d</item>
+        <item quantity="few">Serija: %1$d</item>
+        <item quantity="other">Serija: %1$d</item>
+    </plurals>
 </resources>

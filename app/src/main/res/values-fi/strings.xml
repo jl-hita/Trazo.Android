@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">Setit tällä viikolla: %1$s</string>
     <string name="progress_exercises">Liikkeittäin</string>
     <string name="progress_sessions">Treenit: %1$d</string>
-    <string name="progress_sets">%1$d settiä</string>
     <string name="progress_chart_1rm">Arvioitu 1RM (kg)</string>
     <string name="progress_chart_reps">Toistot</string>
     <string name="workout_superset">Supersetti %1$s: siirry seuraavaan liikkeeseen levähtämättä</string>
@@ -1315,4 +1314,8 @@
         <item quantity="other">Minuuttia</item>
     </plurals>
     <string name="program_session_single">Valinnoillasi harjoitukset kestävät %1$d min</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">%1$d setti</item>
+        <item quantity="other">%1$d settiä</item>
+    </plurals>
 </resources>

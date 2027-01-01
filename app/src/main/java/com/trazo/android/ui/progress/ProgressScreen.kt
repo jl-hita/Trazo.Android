@@ -1,5 +1,6 @@
 package com.trazo.android.ui.progress
 
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.clickable
@@ -303,7 +304,7 @@ private fun ExerciseCard(e: ExerciseProgress, expanded: Boolean, onToggle: () ->
             e.points.takeLast(5).reversed().forEach { p ->
                 Text(
                     formatDate(p.date) + ": " + (if (p.topWeightKg > 0) formatKgText(p.topWeightKg) + " kg × " else "") + p.repsAtTop +
-                        " · " + stringResource(R.string.progress_sets, p.sets),
+                        " · " + pluralStringResource(R.plurals.progress_sets, p.sets, p.sets),
                     style = MaterialTheme.typography.bodySmall
                 )
             }

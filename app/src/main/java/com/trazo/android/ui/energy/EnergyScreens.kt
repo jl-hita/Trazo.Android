@@ -1,5 +1,7 @@
 package com.trazo.android.ui.energy
 
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -241,7 +243,7 @@ fun EnergyProgressCard(api: EnergyApi, onBodyData: () -> Unit, onActivities: () 
     LaunchedEffect(Unit) { guarded(R.string.feature_energy) { summary = (apiCall { api.summary() } as? ApiResult.Success)?.value } }
     val s = summary ?: return
     TrazoCard {
-        SectionTitle(stringResource(R.string.energy_title))
+        Text(stringResource(R.string.energy_title), style = MaterialTheme.typography.titleMedium)
         if (!s.hasBodyData) Hint(stringResource(R.string.energy_offer))
         else {
             s.weeks.orEmpty().takeLast(4).forEach { Text(stringResource(R.string.energy_week, formatDate(it.weekStart), it.kcal)) }

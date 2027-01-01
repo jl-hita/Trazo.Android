@@ -503,7 +503,6 @@
     <string name="progress_sets_this_week">Sérií tento týždeň: %1$s</string>
     <string name="progress_exercises">Podľa cviku</string>
     <string name="progress_sessions">Tréningov: %1$d</string>
-    <string name="progress_sets">Sérií: %1$d</string>
     <string name="progress_chart_1rm">Odhadované 1RM (kg)</string>
     <string name="progress_chart_reps">Opakovania</string>
     <string name="workout_superset">Superset %1$s: pokračuj ďalším cvikom bez pauzy</string>
@@ -1331,4 +1330,10 @@
         <item quantity="other">Minút</item>
     </plurals>
     <string name="program_session_single">S vašou voľbou: tréningy po %1$d min</string>
+    <plurals name="progress_sets" tools:ignore="ImpliedQuantity">
+        <item quantity="one">Sérií: %1$d</item>
+        <item quantity="few">Sérií: %1$d</item>
+        <item quantity="many">Sérií: %1$d</item>
+        <item quantity="other">Sérií: %1$d</item>
+    </plurals>
 </resources>

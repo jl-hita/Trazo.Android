@@ -1,5 +1,6 @@
 package com.trazo.android.ui.journal
 
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
@@ -65,13 +66,13 @@ fun AnalysisContent(viewModel: AnalysisViewModel) {
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun PeriodRow(periods: List<String>, selected: String, names: Map<String, String>, onSelect: (String) -> Unit) {
-    FlowRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         periods.forEach { period ->
             FilterChip(
                 selected = period == selected, onClick = { onSelect(period) }, label = { Text(names.getValue(period)) },
-                modifier = Modifier.heightIn(min = MinTouch),
+                modifier = Modifier.heightIn(min = MinTouch), border = null, shape = MaterialTheme.shapes.medium,
                 colors = FilterChipDefaults.filterChipColors(
-                    selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = TrazoPalette.OnPrimary
+                    containerColor = TrazoPalette.SecondaryButton, selectedContainerColor = TrazoPalette.PrimaryButton, selectedLabelColor = TrazoPalette.OnPrimary
                 )
             )
         }
@@ -194,14 +195,16 @@ private fun Totals(stats: PeriodStats) {
                 )
             }
         }
-        Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_days, now.trainingDays.toDouble(), before?.trainingDays?.toDouble())
-            cell(Modifier.weight(1f).fillMaxHeight(), if (now.sets == 1) R.string.xp_stat_sets_one else R.string.xp_stat_sets, now.sets.toDouble(), before?.sets?.toDouble())
-            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_records, now.records.toDouble(), before?.records?.toDouble())
-        }
-        Row(Modifier.height(IntrinsicSize.Max), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            cell(Modifier.weight(1.6f).fillMaxHeight(), R.string.xp_stat_volume, now.volumeKg, before?.volumeKg, " kg")
-            cell(Modifier.weight(1f).fillMaxHeight(), R.string.xp_stat_exercises, now.exercises.toDouble(), before?.exercises?.toDouble())
+        TrazoCard {
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                cell(Modifier.weight(1f), R.string.xp_stat_days, now.trainingDays.toDouble(), before?.trainingDays?.toDouble())
+                cell(Modifier.weight(1f), if (now.sets == 1) R.string.xp_stat_sets_one else R.string.xp_stat_sets, now.sets.toDouble(), before?.sets?.toDouble())
+                cell(Modifier.weight(1f), R.string.xp_stat_records, now.records.toDouble(), before?.records?.toDouble())
+            }
+            Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                cell(Modifier.weight(2f), R.string.xp_stat_volume, now.volumeKg, before?.volumeKg, " kg")
+                cell(Modifier.weight(1f), R.string.xp_stat_exercises, now.exercises.toDouble(), before?.exercises?.toDouble())
+            }
         }
     }
 }
@@ -247,7 +250,7 @@ private fun Exercise(exercise: PeriodExercise, onShare: (ShareSource) -> Unit) {
     TrazoCard {
         Text(exercise.name, style = MaterialTheme.typography.titleSmall)
         Text(
-            stringResource(R.string.progress_sessions, exercise.workouts) + " · " + stringResource(R.string.progress_sets, exercise.sets) +
+            stringResource(R.string.progress_sessions, exercise.workouts) + " · " + pluralStringResource(R.plurals.progress_sets, exercise.sets, exercise.sets) +
                 if (exercise.volumeKg > 0) " · ${whole(exercise.volumeKg)} kg" else "",
             color = TrazoPalette.TextSecondary, style = MaterialTheme.typography.bodySmall
         )
